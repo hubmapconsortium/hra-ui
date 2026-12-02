@@ -226,6 +226,13 @@ export const appRoutes: Route[] = [
           data: createYamlSpecResolver('assets/content/information-visualization/data.yaml', ContentPageDataSchema),
         },
       },
+      {
+        path: 'visual-analytics-certificate',
+        loadComponent: loadContentComponent,
+        resolve: {
+          data: createYamlSpecResolver('assets/content/visual-analytics-certificate/data.yaml', ContentPageDataSchema),
+        },
+      },
     ],
   },
   {
