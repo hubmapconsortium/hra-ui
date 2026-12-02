@@ -209,6 +209,26 @@ export const appRoutes: Route[] = [
   },
 
   {
+    path: 'teaching',
+    children: [
+      {
+        path: '',
+        pathMatch: 'full',
+        loadComponent: loadContentComponent,
+        resolve: {
+          data: createYamlSpecResolver('assets/content/teaching-page/data.yaml', ContentPageDataSchema),
+        },
+      },
+      {
+        path: 'information-visualization',
+        loadComponent: loadContentComponent,
+        resolve: {
+          data: createYamlSpecResolver('assets/content/information-visualization/data.yaml', ContentPageDataSchema),
+        },
+      },
+    ],
+  },
+  {
     path: 'visitor-info',
     loadComponent: loadContentComponent,
     resolve: {

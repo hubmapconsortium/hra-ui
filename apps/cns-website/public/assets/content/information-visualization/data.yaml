@@ -1,0 +1,76 @@
+$schema: ../../../../src/app/schemas/content-page/content-page.schema.json
+title: E483 & E583 Information Visualization
+subtitle: This course aims to improve data visualization literacy—the expertise and skills needed to read and make data visualizations. It teaches theoretical foundations and advanced tools that help turn data into insights.
+breadcrumbs:
+  - name: Home
+    route: /
+  - name: Teaching
+    route: /teaching
+  - name: E483 & E583 Information Visualization
+content:
+  - component: PageSection
+    tagline: Overview
+    anchor: overview
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          Students will learn basic concepts, practical skills, and team project development.
+
+          This course covers:
+
+          - Visualization frameworks that guide development
+          - Data analysis algorithms that enable extraction of structures and trends in data
+          - Major visualization and interaction techniques
+          - Artificial intelligence in support of data visualization
+          - Trends, opportunities, and challenges in the field
+          - Stakeholder needs acquisition & project specification
+          - Data mining algorithms and visualization tools
+          - Temporal, geospatial, topical, and network visualization techniques
+          - Research and development frontiers
+
+          The course may be taken at Indiana University (IU) for three credits as part of the Online Data Science Program (ENGR-E 483) and as part of the online Data Science M.S. Program (ENGR-E 583) offered by the School of Informatics, Computing, and Engineering. Students seeking enrollment information should contact the Office of Online Education at 812-856-5953 or [siceooe@indiana.edu](mailto:siceooe@indiana.edu).
+
+  - component: PageSection
+    tagline: Syllabus
+    anchor: syllabus
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          The Information Visualization E483/E583 course syllabus includes:
+
+          - Course description
+          - Learning objectives
+          - Course and event schedule
+          - Course grading and late hand-in policies
+          - IU academic honesty and plagiarism policies
+          - IU disability accommodation policies
+      - component: Button
+        label: View syllabus
+        href: /assets/content/information-visualization/e483-e583-course-syllabus.pdf
+        type: cta
+
+  - component: PageSection
+    tagline: Contacting instructors
+    anchor: contacting-instructors
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          - The discussion forums are the most appropriate venue for questions about the course, because it allows other students to see common questions and responses from teaching assistants (TAs) and instructors in the course
+          - The instructors and TAs will monitor the discussion forums and try to respond to the questions that have gone unanswered by other students; in many cases, response from other participants and peers will be adequate and faster
+          - Email should be used as a last resort, in particular, to let instructors know problems with exams and questions about grades and academic dishonesty
+
+  - component: PageSection
+    tagline: Course history
+    anchor: course-history
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          The Cyberinfrastructure for Network Science Center (CNS) launched its inaugural Information Visualization Massive Open Online Course (MOOC) in January 2013, attracting participants from more than 100 countries. The course has moved from Google Coursebuilder to the Canvas platform to improve student communication and feedback, and also to facilitate gamification of learning materials.
+
+          It was one of the first MOOCs offered by Indiana University and the first to offer an opportunity for students to work in teams with actual clients like researchers interested in understanding data patterns and trends, government agencies developing visual interfaces for data holdings, industry representatives looking to maximize return on investment, medical doctors seeking cures, and not-for-profit organizations hoping to communicate impacts and achievements.
+
+          Information visualization continues to broaden its reach from computer science and human-computer interaction into fields like drug discovery, financial analysis and scientific research.
