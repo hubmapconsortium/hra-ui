@@ -52,8 +52,8 @@ content:
         type: cta
 
   - component: PageSection
-    tagline: Contacting instructors
-    anchor: contacting-instructors
+    tagline: Contacting course instructors
+    anchor: contacting-course-instructors
     level: 2
     content:
       - component: Markdown
