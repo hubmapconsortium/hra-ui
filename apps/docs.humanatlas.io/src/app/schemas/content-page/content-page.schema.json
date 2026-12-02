@@ -352,6 +352,9 @@
         "href": {
           "type": "string"
         },
+        "external": {
+          "type": "boolean"
+        },
         "type": {
           "type": "string",
           "enum": [
