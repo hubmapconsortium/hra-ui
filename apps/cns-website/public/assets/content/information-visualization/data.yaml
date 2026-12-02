@@ -32,6 +32,15 @@ content:
           The course may be taken at Indiana University (IU) for three credits as part of the Online Data Science Program (ENGR-E 483) and as part of the online Data Science M.S. Program (ENGR-E 583) offered by the School of Informatics, Computing, and Engineering. Students seeking enrollment information should contact the Office of Online Education at 812-856-5953 or [siceooe@indiana.edu](mailto:siceooe@indiana.edu).
 
   - component: PageSection
+    tagline: Data visualization literacy
+    anchor: data-visualization-literacy
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          In the information age, being able to create and interpret data visualizations is as important as being able to read and write text. This course introduces a theoretical visualization framework to define, measure, and advance student ability in data visualization literacy, discussed in part two of the [_Atlas of Knowledge_](https://www.amazon.com/dp/0262028816), published by The MIT Press. The framework is used to organize course content and exams; support the design of effective workflows; guide visual design, i.e., the mapping of data variables to graphic variable types and graphic symbol types; and communicate effectively using proper terminology.
+
+  - component: PageSection
     tagline: Syllabus
     anchor: syllabus
     level: 2
@@ -50,6 +59,56 @@ content:
         label: View syllabus
         href: /assets/content/information-visualization/e483-e583-course-syllabus.pdf
         type: cta
+
+  - component: PageSection
+    tagline: Grading
+    anchor: grading
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          Final grades are based on:
+
+          - Homework and quizzes (10%)
+          - Midterm (20%)
+          - Final exam (30%)
+          - Client project (30%)
+          - Class participation (10%)
+
+          Participants who receive more than 80% of all available points will receive a personalized letter of accomplishment and digital badge. Those who do not participate in the project but earn more than 80% of all points on exams will receive a participation badge.
+
+  - component: PageSection
+    tagline: Readings
+    anchor: readings
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          [_Visual Insights: A Practical Guide to Making Sense of Data_](https://www.amazon.com/dp/0262526190) by Katy Börner and Ted Polley was created as a companion textbook to the course. It offers a gentle introduction to the design of insightful visualizations, seamlessly blending theory and practice to give readers both the theoretical foundation and the practical skills to render data into insights. Each chapter has a hands-on section that demonstrates how plug-and-play macroscope tools can be used to run advanced data mining and visualization algorithms. The final two chapters present exemplary case studies and discuss future developments.
+
+          [_Atlas of Knowledge: Anyone Can Map_](https://www.amazon.com/dp/0262028816) by Katy Börner introduces a theoretical visualization framework meant to empower anyone to systematically render data into insights. It aims to teach "timeless" knowledge that holds true over a lifetime while referring to an extensive set of references for "timely" advice on what tool and workflow is currently the best for answering a specific question. Specifically, the visualization framework uses a systems science approach to cover major types and levels of analysis; it identifies and explains different types of insight needs, data scales, visualizations, graphic symbols, and graphic variables; and it deeply integrates statistical, geospatial, topical, and network analysis and visualization.
+
+  - component: PageSection
+    tagline: Software
+    anchor: software
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          All of the software and services required for the course are free. The course uses open-source software and freely available services, including:
+
+          - [Sci2](https://sci2.cns.iu.edu/): A data analysis and visualization tool that lets students run replicable workflows, discussed in the _Visual Insights_ textbook
+          - [Gephi](https://gephi.org/): The leading visualization and exploration software for all kinds of graphs and networks
+          - [Inkscape](https://inkscape.org/): Professional-quality vector graphics software that runs on Linux, macOS, and Windows
+
+  - component: PageSection
+    tagline: Accessibility
+    anchor: accessibility
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          Slides are provided for all lectures, and every effort has been made to make the content accessible. However, because this is an information visualization course that relies on visual image comparisons, some of the content cannot by its nature be made accessible for print-disabled users.
 
   - component: PageSection
     tagline: Contacting course instructors
