@@ -282,6 +282,14 @@
     }
   }
 
+  hra-action-card [mat-flat-button] {
+    @include mat.button-overrides(
+      (
+        filled-container-shape: vars.$corner-full,
+      )
+    );
+  }
+
   hra-results-indicator {
     --hra-results-indicator-height: 3.5rem;
     color: vars.$on-surface-variant;
