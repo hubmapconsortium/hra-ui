@@ -11,58 +11,59 @@ content:
     anchor: current-courses
     level: 2
     content:
-      - component: Markdown
-        data: |
-          Courses currently offered at Indiana University and online.
-      - component: FlexContainer
-        rowGap: 1.5rem
-        columnGap: 1.5rem
-        styles:
-          margin-top: 1rem
+      - component: GridContainer
         content:
           - component: ActionCard
             variant: outlined
             styles:
-              flex: 1 1 17rem
               max-width: none
             tagline: E483 & E583 Information Visualization
             content:
               - component: Markdown
-                data: This course provides students with a working knowledge on how to visualize abstract information and hands-on experience in the application of this knowledge to specific domains, different tasks, and diverse, possibly non-technical users.
+                data: |
+                  Indiana University · 3 credits · Online
+
+                  Learn to visualize abstract data, with hands-on projects for real clients and non-technical audiences.
             actionsLeft:
-              component: TextHyperlink
-              text: Learn more
-              url: /teaching/information-visualization
-              ariaLabel: Learn more about E483 & E583 Information Visualization
+              component: Button
+              type: flat
+              label: View course details
+              href: /teaching/information-visualization
+              icon: arrow_right_alt
           - component: ActionCard
             variant: outlined
             styles:
-              flex: 1 1 17rem
               max-width: none
             tagline: Visible Human Massive Open Online Course
             content:
               - component: Markdown
-                data: This free course empowers anyone to help construct and properly use the evolving Human Reference Atlas.
+                data: |
+                  Free · Self-paced · Online
+
+                  Learn how to help construct and properly use the evolving Human Reference Atlas.
             actionsLeft:
-              component: TextHyperlink
-              text: Start course
-              url: https://expand.iu.edu/browse/sice/cns/courses/hubmap-visible-human-mooc
-              external: true
-              ariaLabel: Start the Visible Human Massive Open Online Course
+              component: Button
+              type: flat
+              label: Enroll for free
+              href: https://expand.iu.edu/browse/sice/cns/courses/hubmap-visible-human-mooc
+              icon: open_in_new
           - component: ActionCard
             variant: outlined
             styles:
-              flex: 1 1 17rem
               max-width: none
             tagline: Visual Analytics Certificate
             content:
               - component: Markdown
-                data: This six-week online course focuses on understanding and creating data visualizations that translate complex data into actionable insights.
+                data: |
+                  6 weeks · Online
+
+                  Learn to understand and create data visualizations that turn complex data into actionable insights.
             actionsLeft:
-              component: TextHyperlink
-              text: Learn more
-              url: /teaching/visual-analytics-certificate
-              ariaLabel: Learn more about the Visual Analytics Certificate
+              component: Button
+              type: flat
+              label: View certificate details
+              href: /teaching/visual-analytics-certificate
+              icon: arrow_right_alt
 
   - component: PageSection
     tagline: Past courses
