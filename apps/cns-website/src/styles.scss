@@ -256,6 +256,14 @@
   }
 
   [mat-button] {
+    &.hra-cta-button {
+      @include mat.button-overrides(
+        (
+          text-container-height: 2.5rem,
+        )
+      );
+    }
+
     &.hra-button-variant-secondary.hra-cta-button {
       --mat-button-text-label-text-color: #{vars.$primary};
       --mat-button-text-state-layer-color: #{vars.$primary};
