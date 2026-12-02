@@ -7,12 +7,15 @@ export type TableVariant = z.infer<typeof TableVariantSchema>;
 /** Schema for table variant */
 export const TableVariantSchema = z.enum(['alternating', 'divider', 'basic']).meta({ id: 'TableVariant' });
 
-/** Type for a single table row */
-export type TableRow = z.infer<typeof TableRowSchema>;
+/**
+ * Type for a single table row.
+ * Rows built at runtime (e.g. by the venues table) can hold dates, which JSON content and JSON schemas can't.
+ */
+export type TableRow = Record<string, z.infer<typeof TableRowSchema>[string] | Date>;
 
 /** Schema for a single table row */
 export const TableRowSchema = z
-  .record(z.string(), z.union([z.string(), z.date(), z.number(), z.boolean(), z.array(z.any())]))
+  .record(z.string(), z.union([z.string(), z.number(), z.boolean(), z.array(z.any())]))
   .meta({ id: 'TableRow' });
 
 /** Type for Text Column */
