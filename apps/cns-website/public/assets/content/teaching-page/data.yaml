@@ -94,7 +94,9 @@ content:
 
             This course introduces students to major methods, theories, and applications of structural data mining and modeling. It covers elementary graph theory and matrix algebra, data collection, structural data mining, data modeling, and applications.
 
-            Students will learn how to frame the research question, collect the data, run the analysis, and interpret the results. In addition, they will learn how to design and evaluate descriptive and predictive models of diverse complex networks to improve their understanding of the underlying principles. Upon taking this course students will be able to analyze and describe real networks (power grids, World Wide Web (WWW), social networks, etc.) as well as relevant phenomena such as disease propagation, search, organizational performance, social power, and the diffusion of innovations.
+            Students will learn how to frame the research question, collect the data, run the analysis, and interpret the results. In addition, they will learn how to design and evaluate descriptive and predictive models of diverse complex networks to improve their understanding of the underlying principles.
+
+            Upon taking this course students will be able to analyze and describe real networks (power grids, World Wide Web (WWW), social networks, etc.) as well as relevant phenomena such as disease propagation, search, organizational performance, social power, and the diffusion of innovations.
       - component: PageSection
         tagline: L578 User Interface Design for Information Systems
         anchor: l578
