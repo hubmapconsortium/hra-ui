@@ -45,7 +45,7 @@ content:
               component: Button
               type: flat
               label: Enroll for free
-              href: https://expand.iu.edu/browse/sice/cns/courses/hubmap-visible-human-mooc
+              href: https://expand.iu.edu/browse/sice/cns/courses/visible-human-mooc
               icon: open_in_new
           - component: ActionCard
             variant: outlined
