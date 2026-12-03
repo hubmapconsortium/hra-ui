@@ -222,6 +222,8 @@
       background-color: vars.$background;
 
       .content {
+        margin: 1rem !important;
+
         .tagline {
           color: vars.$on-surface !important;
         }
