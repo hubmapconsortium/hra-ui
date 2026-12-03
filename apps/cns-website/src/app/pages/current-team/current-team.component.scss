@@ -19,12 +19,14 @@
         container-background-color: vars.$surface-bright,
         container-divider-color: vars.$outline-variant,
         container-shape: vars.$corner-none,
-        container-width: 20rem,
+        container-width: calc(20rem + env(safe-area-inset-left)),
         content-background-color: vars.$background,
       )
     );
 
     .sidebar {
+      padding-left: env(safe-area-inset-left);
+
       .filters {
         .team-toggle {
           width: min-content;
@@ -65,21 +67,21 @@
         width: 100%;
         max-width: 81.25rem;
         z-index: 10;
-        padding: 1.5rem 1.25rem 2rem;
+        padding: 1.5rem max(1.25rem, env(safe-area-inset-right)) 2rem max(1.25rem, env(safe-area-inset-left));
         background: vars.$background;
 
         @media (min-width: 640px) {
-          padding: 1.5rem 2.5rem 2rem;
+          padding: 1.5rem max(2.5rem, env(safe-area-inset-right)) 2rem max(2.5rem, env(safe-area-inset-left));
         }
       }
 
       .profile-list {
         max-width: 81.25rem;
         width: 100%;
-        margin: 2rem 1.25rem;
+        margin: 2rem max(1.25rem, env(safe-area-inset-right)) 2rem max(1.25rem, env(safe-area-inset-left));
 
         @media (min-width: 640px) {
-          margin: 2.5rem;
+          margin: 2.5rem max(2.5rem, env(safe-area-inset-right)) 2.5rem max(2.5rem, env(safe-area-inset-left));
         }
 
         .section {

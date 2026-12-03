@@ -13,10 +13,10 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin: 7.5rem 1rem;
+    margin: 7.5rem max(1rem, env(safe-area-inset-right)) 7.5rem max(1rem, env(safe-area-inset-left));
 
     @media (min-width: 640px) {
-      margin: 7.5rem 2.5rem;
+      margin: 7.5rem max(2.5rem, env(safe-area-inset-right)) 7.5rem max(2.5rem, env(safe-area-inset-left));
     }
   }
 
