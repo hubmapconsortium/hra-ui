@@ -13,6 +13,7 @@
   .featured-section {
     width: 19.75rem;
     padding: 1.5rem;
+    padding-left: max(1.5rem, env(safe-area-inset-left));
     background: vars.$surface-variant;
   }
 
@@ -75,6 +76,7 @@
     flex-grow: 1;
     align-items: center;
     gap: 1rem;
+    padding-right: env(safe-area-inset-right);
   }
 
   .nav-items {

@@ -24,15 +24,15 @@
     align-items: center;
     justify-content: center;
     flex-grow: 1;
-    padding: 6.25rem 1.25rem;
+    padding: 6.25rem max(1.25rem, env(safe-area-inset-right)) 6.25rem max(1.25rem, env(safe-area-inset-left));
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
     min-height: calc(100dvh - 3.5rem);
 
     @media (min-width: 640px) {
-      padding-left: 2.5rem;
-      padding-right: 2.5rem;
+      padding-left: max(2.5rem, env(safe-area-inset-left));
+      padding-right: max(2.5rem, env(safe-area-inset-right));
     }
   }
 
