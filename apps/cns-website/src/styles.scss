@@ -222,6 +222,8 @@
       background-color: vars.$background;
 
       .content {
+        margin: 1rem !important;
+
         .tagline {
           color: vars.$on-surface !important;
         }
@@ -257,6 +259,14 @@
   }
 
   [mat-button] {
+    &.hra-cta-button {
+      @include mat.button-overrides(
+        (
+          text-container-height: 2.5rem,
+        )
+      );
+    }
+
     &.hra-button-variant-secondary.hra-cta-button {
       --mat-button-text-label-text-color: #{vars.$primary};
       --mat-button-text-state-layer-color: #{vars.$primary};
@@ -272,6 +282,14 @@
       --mat-button-text-label-text-color: #{vars.$on-primary-container};
       --mat-button-text-state-layer-color: #{vars.$on-primary-container};
     }
+  }
+
+  hra-action-card [mat-flat-button] {
+    @include mat.button-overrides(
+      (
+        filled-container-shape: vars.$corner-full,
+      )
+    );
   }
 
   hra-results-indicator {

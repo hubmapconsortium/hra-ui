@@ -1,0 +1,123 @@
+$schema: ../../../../src/app/schemas/content-page/content-page.schema.json
+title: Teaching at Indiana University
+subtitle: Empowering students to turn data into actionable knowledge.
+breadcrumbs:
+  - name: Home
+    route: /
+  - name: Teaching
+content:
+  - component: PageSection
+    tagline: Current courses
+    anchor: current-courses
+    level: 2
+    content:
+      - component: GridContainer
+        content:
+          - component: ActionCard
+            variant: outlined
+            styles:
+              max-width: none
+            tagline: E483 & E583 Information Visualization
+            content:
+              - component: Markdown
+                data: |
+                  Indiana University · 3 credits
+
+                  Learn to visualize abstract data, with hands-on projects for real clients and non-technical audiences.
+            actionsLeft:
+              component: Button
+              type: flat
+              label: View course details
+              href: /teaching/information-visualization
+              icon: arrow_right_alt
+          - component: ActionCard
+            variant: outlined
+            styles:
+              max-width: none
+            tagline: Visible Human Massive Open Online Course
+            content:
+              - component: Markdown
+                data: |
+                  Online · Self-paced · Free
+
+                  Learn how to help construct and properly use the evolving Human Reference Atlas.
+            actionsLeft:
+              component: Button
+              type: flat
+              label: Enroll for free
+              href: https://expand.iu.edu/browse/sice/cns/courses/visible-human-mooc
+              icon: open_in_new
+          - component: ActionCard
+            variant: outlined
+            styles:
+              max-width: none
+            tagline: Visual Analytics Certificate
+            content:
+              - component: Markdown
+                data: |
+                  Online · 6 weeks
+
+                  Learn to understand and create data visualizations that turn complex data into actionable insights.
+            actionsLeft:
+              component: Button
+              type: flat
+              label: View certificate details
+              href: /teaching/visual-analytics-certificate
+              icon: arrow_right_alt
+
+  - component: PageSection
+    tagline: Past courses
+    anchor: past-courses
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          Courses taught previously at Indiana University.
+      - component: PageSection
+        tagline: S601 Readings in Library and Information Science
+        anchor: s601
+        level: 3
+        content:
+          component: Markdown
+          data: |
+            Years taught: YYYY–YYYY
+
+            Readings and study in any area of library or information science having an extensive literature. A student may enroll for this course twice in the same semester under different instructors. Normally S601 is completed under the direction of a full-time faculty member. Readings done under S601 shall not duplicate the content of any course now in the curriculum of the School of Informatics and Computing.
+      - component: PageSection
+        tagline: S604 & L597 Structural Data Mining and Modeling
+        anchor: s604-l597
+        level: 3
+        content:
+          component: Markdown
+          data: |
+            Years taught: YYYY–YYYY
+
+            This course introduces students to major methods, theories, and applications of structural data mining and modeling. It covers elementary graph theory and matrix algebra, data collection, structural data mining, data modeling, and applications.
+
+            Students will learn how to frame the research question, collect the data, run the analysis, and interpret the results. In addition, they will learn how to design and evaluate descriptive and predictive models of diverse complex networks to improve their understanding of the underlying principles.
+
+            Upon taking this course students will be able to analyze and describe real networks (power grids, World Wide Web (WWW), social networks, etc.) as well as relevant phenomena such as disease propagation, search, organizational performance, social power, and the diffusion of innovations.
+      - component: PageSection
+        tagline: L578 User Interface Design for Information Systems
+        anchor: l578
+        level: 3
+        content:
+          component: Markdown
+          data: |
+            Years taught: YYYY–YYYY
+
+            The explosion of digitally available information is driving the need for more effective, efficient, and natural user interfaces to intelligently support access to information, applications, and people. This course provides an overview about the state of the art in text based, 2-dimensional, and 3-dimensional (collaborative) interface design. It will cover task and user analysis, interface goals & interface design methods, empirical evaluation, and conclude with a discussion of remaining fundamental issues in the field.
+
+            Students will be expected to do readings, provide a presentation on specific readings, and participate in discussion. They will extensively use web design tools (e.g., Fireworks), Javascript, and a 3D Virtual Reality Chat & Design Tool to build a number of highly interactive user interfaces in diverse projects. Students will conduct task and requirement analysis, learn basic interface design principles using JavaScript and 3-D technology through application, and design, develop, implement, and evaluate collaborative 2-D and 3-D environments.
+      - component: PageSection
+        tagline: L542 Introduction to Human Computer Interaction
+        anchor: l542
+        level: 3
+        content:
+          component: Markdown
+          data: |
+            Years taught: YYYY–YYYY
+
+            Human-Computer Interaction, or HCI, tries to extend our understanding of what it means to interact with computers and how to use this knowledge to improve the design and evaluation of products. This course will examine human performance, aspects of technology, methods, techniques, and evaluation of interface design, as well as societal impact.
+
+            Students will be expected to do weekly readings, provide a presentation on specific readings, and participate in discussion. Extensive use will be made of web design tools to build a number of user interfaces. Students will conduct formal software evaluations and usability tests and present the results to the class. The course will be of particular interest for students interested in the development and testing of effective and efficient computer interfaces.
