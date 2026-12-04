@@ -986,7 +986,6 @@
           {
             "type": "string"
           },
-          {},
           {
             "type": "number"
           },
@@ -1084,6 +1083,9 @@
         },
         "external": {
           "type": "boolean"
+        },
+        "ariaLabel": {
+          "type": "string"
         }
       },
       "required": [
