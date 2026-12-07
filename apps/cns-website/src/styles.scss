@@ -251,6 +251,14 @@
     max-width: none !important;
   }
 
+  hra-action-card:has(.actions > .spacer:only-child) .description {
+    margin-bottom: 0 !important;
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+  }
+
   hra-table {
     .mat-sort-header-arrow {
       color: unset !important;
