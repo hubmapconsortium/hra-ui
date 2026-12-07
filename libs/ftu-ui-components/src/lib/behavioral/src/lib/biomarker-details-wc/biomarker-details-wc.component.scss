@@ -44,6 +44,10 @@
     }
   }
 
+  .source-list {
+    height: 100%;
+  }
+
   @include mat.button-toggle-overrides(
     (
       disabled-state-text-color: utils.with-alpha(vars.$secondary, 38%),
