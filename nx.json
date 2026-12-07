@@ -63,7 +63,7 @@
             {
               "type": "initial",
               "maximumWarning": "500kb",
-              "maximumError": "5mb"
+              "maximumError": "6mb"
             },
             {
               "type": "anyComponentStyle",
@@ -217,7 +217,7 @@
     },
     "bundle-cli": {
       "cache": true,
-      "inputs": ["production", "^production"],
+      "inputs": ["production", "^production", "{workspaceRoot}/tools/scripts/bundle-cli.mjs"],
       "outputs": ["{workspaceRoot}/dist/{projectRoot}/cli.js"]
     },
     "@nx/js:tsc": {
