@@ -42,15 +42,30 @@ content:
     anchor: learning-outcomes
     level: 2
     content:
-      - component: Markdown
-        data: |
-          Students will gain:
+      - component: FlexContainer
+        rowGap: 1.5rem
+        columnGap: 1.5rem
+        content:
+          - component: Markdown
+            styles:
+              flex: 7 1 0
+              min-width: min(18rem, 100%)
+            data: |
+              Students will gain:
 
-          - A theoretical foundation of how to design effective analysis workflows and data visualizations
-          - Hands-on skills in the application of visual analytics in real-world case studies
-          - Expertise on how new methods and tools can create value across the product life cycle
-          - An understanding of how to define, measure, and improve data visualization literacy within an institution
-          - Knowledge of research challenges and application areas that power data-driven decision making across industries
+              - A theoretical foundation of how to design effective analysis workflows and data visualizations
+              - Hands-on skills in the application of visual analytics in real-world case studies
+              - Expertise on how new methods and tools can create value across the product life cycle
+              - An understanding of how to define, measure, and improve data visualization literacy within an institution
+              - Knowledge of research challenges and application areas that power data-driven decision making across industries
+
+              Students who complete the course receive a certificate from the Cyberinfrastructure for Network Science Center.
+          - component: Image
+            styles:
+              flex: 3 1 0
+              min-width: 12rem
+            src: assets/content/visual-analytics-certificate/images/certificate-sample.jpg
+            alt: Sample Visual Analytics Certificate letter of accomplishment
 
   - component: PageSection
     tagline: Topics
