@@ -163,6 +163,15 @@
     )
   );
 
+  cns-header,
+  cns-mobile-menu {
+    @include mat.button-overrides(
+      (
+        text-container-shape: vars.$corner-extra-small,
+      )
+    );
+  }
+
   hra-breadcrumbs {
     .label {
       color: vars.$on-surface-variant;
