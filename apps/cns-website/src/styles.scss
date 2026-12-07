@@ -155,6 +155,11 @@
       filled-container-color: vars.$primary-container,
       text-label-text-color: vars.$on-surface,
       text-state-layer-color: vars.$on-surface,
+      text-container-shape: vars.$corner-full,
+      filled-container-shape: vars.$corner-full,
+      outlined-container-shape: vars.$corner-full,
+      protected-container-shape: vars.$corner-full,
+      tonal-container-shape: vars.$corner-full,
     )
   );
 
@@ -281,14 +286,6 @@
       --mat-button-text-label-text-color: #{vars.$on-primary-container};
       --mat-button-text-state-layer-color: #{vars.$on-primary-container};
     }
-  }
-
-  hra-action-card [mat-flat-button] {
-    @include mat.button-overrides(
-      (
-        filled-container-shape: vars.$corner-full,
-      )
-    );
   }
 
   hra-results-indicator {
