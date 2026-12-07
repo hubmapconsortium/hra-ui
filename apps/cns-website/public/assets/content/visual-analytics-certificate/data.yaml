@@ -7,6 +7,20 @@ breadcrumbs:
   - name: Teaching
     route: /teaching
   - name: Visual Analytics Certificate
+headerContent:
+  - component: FlexContainer
+    columnGap: 1rem
+    rowGap: 1rem
+    content:
+      - component: Button
+        label: View flyer
+        href: assets/content/visual-analytics-certificate/visual-analytics-certificate-flyer.pdf
+        type: cta
+      - component: Button
+        label: View FAQ
+        href: assets/content/visual-analytics-certificate/visual-analytics-certificate-faq.pdf
+        type: cta
+        variant: secondary
 content:
   - component: PageSection
     tagline: Overview
@@ -60,12 +74,48 @@ content:
       - component: Markdown
         data: |
           Apply your new knowledge and skills in projects that require you to identify user needs and priorities; select the best data, algorithms, and workflows for temporal, geospatial, topical, and network case studies; communicate actionable insights using standard terminology; and deliver high-quality results on time and on budget.
-
-          - **Monitor science and technology developments:** Sharpen competitiveness by using large-scale datasets to identify emerging areas of research and track development of ideas and products around the globe.
-          - **Manage communication flows:** Learn to optimize communication strategies for higher return on investment by using advanced data mining and visualization techniques to understand who generates and consumes what media.
-          - **Optimize traffic flows:** Solve supply chain challenges through large-scale analysis and visualization of data that captures the movements of products and experts in minute detail.
-          - **Manage customer feedback:** Gain insights into customer opinions about products across geographic regions using geospatial maps and make more informed strategic decisions in feature prioritization and marketing.
-          - **Develop workforce:** Stay ahead of the curve using data science to identify and hire the best experts, train them effectively, and optimize workforce development continuously.
+      - component: GridContainer
+        content:
+          - component: ActionCard
+            variant: outlined
+            image: assets/content/visual-analytics-certificate/images/case-study-science-forecasts.jpg
+            tagline: Monitor science and technology developments
+            content:
+              - component: Markdown
+                data: |
+                  Sharpen competitiveness by using large-scale datasets to identify emerging areas of research and track development of ideas and products around the globe.
+          - component: ActionCard
+            variant: outlined
+            image: assets/content/visual-analytics-certificate/images/case-study-cooccurrence.jpg
+            tagline: Manage communication flows
+            content:
+              - component: Markdown
+                data: |
+                  Learn to optimize communication strategies for higher return on investment by using advanced data mining and visualization techniques to understand who generates and consumes what media.
+          - component: ActionCard
+            variant: outlined
+            image: assets/content/visual-analytics-certificate/images/case-study-ship-traffic.jpg
+            tagline: Optimize traffic flows
+            content:
+              - component: Markdown
+                data: |
+                  Solve supply chain challenges through large-scale analysis and visualization of data that captures the movements of products and experts in minute detail.
+          - component: ActionCard
+            variant: outlined
+            image: assets/content/visual-analytics-certificate/images/case-study-smelly-maps.jpg
+            tagline: Manage customer feedback
+            content:
+              - component: Markdown
+                data: |
+                  Gain insights into customer opinions about products across geographic regions using geospatial maps and make more informed strategic decisions in feature prioritization and marketing.
+          - component: ActionCard
+            variant: outlined
+            image: assets/content/visual-analytics-certificate/images/case-study-megaregions.jpg
+            tagline: Develop workforce
+            content:
+              - component: Markdown
+                data: |
+                  Stay ahead of the curve using data science to identify and hire the best experts, train them effectively, and optimize workforce development continuously.
 
   - component: PageSection
     tagline: Submit a case study
@@ -78,15 +128,52 @@ content:
       - component: Button
         label: Submit a case study
         href: https://docs.google.com/forms/d/e/1FAIpQLScymltI35yg_SjGD-34-fgiRRQPgTKVZ1Pg1hEj73P1qmKL3w/viewform
-        type: cta
+        type: flat
+        icon: open_in_new
 
   - component: PageSection
     tagline: Related books
     anchor: related-books
     level: 2
     content:
+      - component: GridContainer
+        content:
+          - component: ActionCard
+            variant: outlined
+            image: assets/content/visual-analytics-certificate/images/atlas-of-forecasts.jpg
+            tagline: 'Atlas of Forecasts: Modeling and Mapping Desirable Futures'
+            actionsLeft:
+              component: Button
+              type: flat
+              label: Get book
+              href: https://www.amazon.com/dp/0262045958
+              icon: open_in_new
+          - component: ActionCard
+            variant: outlined
+            image: assets/content/visual-analytics-certificate/images/atlas-of-knowledge.jpg
+            tagline: 'Atlas of Knowledge: Anyone Can Map'
+            actionsLeft:
+              component: Button
+              type: flat
+              label: Get book
+              href: https://www.amazon.com/dp/0262028816
+              icon: open_in_new
+          - component: ActionCard
+            variant: outlined
+            image: assets/content/visual-analytics-certificate/images/atlas-of-science.jpg
+            tagline: 'Atlas of Science: Visualizing What We Know'
+            actionsLeft:
+              component: Button
+              type: flat
+              label: Get book
+              href: https://www.amazon.com/dp/0262014459
+              icon: open_in_new
+
+  - component: PageSection
+    tagline: Contact us
+    anchor: contact-us
+    level: 2
+    content:
       - component: Markdown
         data: |
-          - [Atlas of Forecasts: Modeling and Mapping Desirable Futures](https://www.amazon.com/dp/0262045958)
-          - [Atlas of Knowledge: Anyone Can Map](https://www.amazon.com/dp/0262028816)
-          - [Atlas of Science: Visualizing What We Know](https://www.amazon.com/dp/0262014459)
+          Have questions about the Visual Analytics Certificate? Email [cnscntr@iu.edu](mailto:cnscntr@iu.edu).
