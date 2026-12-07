@@ -17,6 +17,7 @@ import { ButtonDef } from '@hra-ui/design-system/buttons/button';
 import { provideSocials } from '@hra-ui/design-system/buttons/social-media-button';
 import { TextHyperlinkDef } from '@hra-ui/design-system/buttons/text-hyperlink';
 import { ActionCardDef } from '@hra-ui/design-system/cards/action-card';
+import { ContentButtonDef } from '@hra-ui/design-system/cards/content-button';
 import { ProfileCardDef } from '@hra-ui/design-system/cards/profile-card';
 import { ApiCommandDef } from '@hra-ui/design-system/content-templates/api-command';
 import { FlexContainerDef } from '@hra-ui/design-system/content-templates/flex-container';
@@ -69,6 +70,7 @@ export const appConfig: ApplicationConfig = {
       ActionCardDef,
       ApiCommandDef,
       ButtonDef,
+      ContentButtonDef,
       FlexContainerDef,
       GoogleMapsDef,
       GridContainerDef,

@@ -2,6 +2,7 @@ import { setContentTemplateSpecs } from '@hra-ui/cdk/content-template';
 import { ButtonSchema } from '@hra-ui/design-system/buttons/button';
 import { TextHyperlinkSchema } from '@hra-ui/design-system/buttons/text-hyperlink';
 import { ActionCardSchema } from '@hra-ui/design-system/cards/action-card';
+import { ContentButtonSchema } from '@hra-ui/design-system/cards/content-button';
 import { ProfileCardSchema } from '@hra-ui/design-system/cards/profile-card';
 import { ApiCommandSchema } from '@hra-ui/design-system/content-templates/api-command';
 import { ContentPageDataSchema } from '@hra-ui/design-system/content-templates/content-page';
@@ -22,6 +23,7 @@ export default z.lazy(() => {
     ActionCardSchema,
     ApiCommandSchema,
     ButtonSchema,
+    ContentButtonSchema,
     FlexContainerSchema,
     GoogleMapsSchema,
     GridContainerSchema,

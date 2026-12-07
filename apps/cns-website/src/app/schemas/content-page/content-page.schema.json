@@ -139,6 +139,9 @@
           "$ref": "#/$defs/Button"
         },
         {
+          "$ref": "#/$defs/ContentButton"
+        },
+        {
           "$ref": "#/$defs/FlexContainer"
         },
         {
@@ -409,6 +412,56 @@
         "href"
       ],
       "additionalProperties": false
+    },
+    "ContentButton": {
+      "type": "object",
+      "properties": {
+        "component": {
+          "type": "string",
+          "const": "ContentButton"
+        },
+        "classes": {
+          "$ref": "#/$defs/Classes"
+        },
+        "styles": {
+          "$ref": "#/$defs/Styles"
+        },
+        "controllers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Controller"
+          }
+        },
+        "imageSrc": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "tagline": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "link": {
+          "type": "string"
+        },
+        "external": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "component",
+        "imageSrc",
+        "tagline",
+        "link"
+      ],
+      "additionalProperties": false,
+      "id": "ContentButton"
     },
     "FlexContainer": {
       "type": "object",
