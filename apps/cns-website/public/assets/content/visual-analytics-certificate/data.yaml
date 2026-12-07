@@ -142,18 +142,30 @@ content:
             imageSrc: assets/content/visual-analytics-certificate/images/atlas-of-macroscopes.jpg
             tagline: 'Atlas of Macroscopes: Interactive Data Visualizations'
             link: https://www.amazon.com/dp/0262049929
+            tags:
+              - The MIT Press
+              - '2025'
           - component: ContentButton
             imageSrc: assets/content/visual-analytics-certificate/images/atlas-of-forecasts.jpg
             tagline: 'Atlas of Forecasts: Modeling and Mapping Desirable Futures'
             link: https://www.amazon.com/dp/0262045958
+            tags:
+              - The MIT Press
+              - '2021'
           - component: ContentButton
             imageSrc: assets/content/visual-analytics-certificate/images/atlas-of-knowledge.jpg
             tagline: 'Atlas of Knowledge: Anyone Can Map'
             link: https://www.amazon.com/dp/0262028816
+            tags:
+              - The MIT Press
+              - '2015'
           - component: ContentButton
             imageSrc: assets/content/visual-analytics-certificate/images/atlas-of-science.jpg
             tagline: 'Atlas of Science: Visualizing What We Know'
             link: https://www.amazon.com/dp/0262014459
+            tags:
+              - The MIT Press
+              - '2010'
 
   - component: PageSection
     tagline: Contact us
