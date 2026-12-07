@@ -28,6 +28,7 @@ content:
               type: flat
               label: View course details
               href: teaching/information-visualization
+              external: false
               icon: arrow_right_alt
           - component: ActionCard
             variant: outlined
@@ -60,6 +61,7 @@ content:
               type: flat
               label: View certificate details
               href: teaching/visual-analytics-certificate
+              external: false
               icon: arrow_right_alt
 
   - component: PageSection
