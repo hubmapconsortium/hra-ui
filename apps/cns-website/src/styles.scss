@@ -19,7 +19,6 @@
       on-secondary-container: map.get(cns.$theme, color, primary, secondary, 100),
       on-tertiary-container: map.get(cns.$theme, color, tertiary, 100),
       on-surface-variant: map.get(cns.$theme, color, primary, neutral-variant, 25),
-      outline: map.get(cns.$theme, color, primary, neutral, 60),
       primary: map.get(cns.$theme, color, primary, 5),
       primary-container: map.get(cns.$theme, color, primary, 10),
       secondary: map.get(cns.$theme, color, primary, secondary, 15),
