@@ -93,7 +93,7 @@ content:
           - IU academic honesty and plagiarism policies
           - IU disability accommodation policies
       - component: Button
-        label: View syllabus (PDF)
+        label: View syllabus
         href: assets/content/information-visualization/e483-e583-course-syllabus.pdf
         type: cta
 

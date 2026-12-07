@@ -13,11 +13,11 @@ headerContent:
     rowGap: 1rem
     content:
       - component: Button
-        label: View flyer (PDF)
+        label: View flyer
         href: assets/content/visual-analytics-certificate/visual-analytics-certificate-flyer.pdf
         type: cta
       - component: Button
-        label: View frequently asked questions (PDF)
+        label: Frequently asked questions
         href: assets/content/visual-analytics-certificate/visual-analytics-certificate-faq.pdf
         type: cta
         variant: secondary
