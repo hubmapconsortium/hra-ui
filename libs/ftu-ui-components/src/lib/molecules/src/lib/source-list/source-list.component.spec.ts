@@ -45,7 +45,7 @@ describe('SourceListComponent', () => {
   it('should openFullscreen', async () => {
     const fullscreenMock = {
       fullscreentabIndex: { set: jest.fn() },
-      isFullscreen: { set: jest.fn() },
+      isFullscreen: Object.assign(() => false, { set: jest.fn() }),
     } as unknown as FtuFullScreenService;
 
     const { fixture } = await render(SourceListComponent, {
@@ -59,6 +59,20 @@ describe('SourceListComponent', () => {
 
     expect(fullscreenMock.fullscreentabIndex.set).toHaveBeenCalledWith(FullscreenTab.SourceList);
     expect(fullscreenMock.isFullscreen.set).toHaveBeenCalledWith(true);
+  });
+
+  it('should fill the available height in fullscreen', async () => {
+    const { fixture } = await render(SourceListComponent, {
+      inputs: {
+        sources: testSources,
+      },
+    });
+    const host = fixture.nativeElement as HTMLElement;
+    expect(host.classList).not.toContain('fullscreen');
+
+    fixture.componentInstance.fullscreenService.isFullscreen.set(true);
+    fixture.detectChanges();
+    expect(host.classList).toContain('fullscreen');
   });
 
   it('should sort age ranges by their lower bound and unknown values last', async () => {
