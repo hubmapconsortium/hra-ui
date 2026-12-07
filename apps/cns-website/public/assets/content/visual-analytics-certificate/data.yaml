@@ -64,7 +64,7 @@ content:
             styles:
               flex: 3 1 0
               min-width: 12rem
-            src: assets/content/visual-analytics-certificate/images/certificate-sample.jpg
+            src: assets/content/visual-analytics-certificate/images/certificate-sample.webp
             alt: Sample Visual Analytics Certificate letter of accomplishment
 
   - component: PageSection
