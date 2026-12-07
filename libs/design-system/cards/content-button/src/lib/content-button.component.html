@@ -4,7 +4,9 @@
   </div>
 
   <div class="content">
-    <span class="date">{{ date() | date }}</span>
+    @if (date(); as date) {
+      <span class="date">{{ date | date }}</span>
+    }
     <span class="tagline">{{ tagline() }}</span>
     @if (tags()?.length) {
       <span class="tags">{{ tags()?.join(' · ') }}</span>
