@@ -49,7 +49,7 @@ content:
           - component: Markdown
             styles:
               flex: 7 1 0
-              min-width: min(18rem, 100%)
+              min-width: min(28rem, 100%)
             data: |
               Students will gain:
 
@@ -64,6 +64,7 @@ content:
             styles:
               flex: 3 1 0
               min-width: 12rem
+              max-width: 30rem
             src: assets/content/visual-analytics-certificate/images/certificate-sample.webp
             alt: Sample Visual Analytics Certificate letter of accomplishment
 
