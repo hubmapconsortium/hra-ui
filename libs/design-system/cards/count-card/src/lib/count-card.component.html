@@ -1,7 +1,11 @@
 <hra-icon class="logo" [svgIcon]="icon()" />
 <div class="count-card-content">
   <div class="count">
-    <span aria-hidden="true">{{ currentCount() | number }}{{ suffix() }}</span>
+    @defer (on viewport({ threshold: 0.5 }); when reducedMotion) {
+      <span aria-hidden="true" #animatedCount>{{ currentCount() | number }}{{ suffix() }}</span>
+    } @placeholder {
+      <span aria-hidden="true">0{{ suffix() }}</span>
+    }
     <span class="cdk-visually-hidden">{{ count() | number }}{{ suffix() }}</span>
   </div>
   <p class="label-text">{{ label() }}</p>
