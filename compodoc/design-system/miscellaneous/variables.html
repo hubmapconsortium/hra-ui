@@ -1255,6 +1255,7 @@
   component: z.literal(&#x27;Button&#x27;),
   label: z.string(),
   href: z.string(),
+  external: z.boolean().optional(),
   type: z.enum([&#x27;default&#x27;, &#x27;flat&#x27;, &#x27;cta&#x27;, &#x27;fab&#x27;]).optional(),
   variant: z.enum([&#x27;primary&#x27;, &#x27;secondary&#x27;]).optional(),
   size: z.enum([&#x27;small&#x27;, &#x27;medium&#x27;]).optional(),

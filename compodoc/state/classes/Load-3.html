@@ -137,7 +137,7 @@
             <h3>File</h3>
         </p>
         <p class="comment">
-            <code>src/lib/cell-summary/cell-summary.actions.ts</code>
+            <code>src/lib/active-ftu/active-ftu.actions.ts</code>
         </p>
 
 
@@ -145,7 +145,7 @@
                 <h3>Description</h3>
             </p>
             <p class="comment">
-                <p>Loads the given Iri to the state</p>
+                <p>Loads the Iri</p>
 
             </p>
 
@@ -153,7 +153,7 @@
                 <h3>Extends</h3>
             </p>
             <p class="comment">
-                        <code>Action(&#x27;[CellSummary] Load&#x27;)</code>
+                        <code>Action(&#x27;[ActiveFtu] Load&#x27;)</code>
             </p>
 
 
@@ -170,13 +170,13 @@
                 </tr>
                         <tr>
                             <td class="col-md-4">
-                                <div class="io-line">Defined in <a href="" data-line="5" class="link-to-prism">src/lib/cell-summary/cell-summary.actions.ts:5</a></div>
+                                <div class="io-line">Defined in <a href="" data-line="5" class="link-to-prism">src/lib/active-ftu/active-ftu.actions.ts:5</a></div>
                             </td>
                         </tr>
 
                 <tr>
                     <td class="col-md-4">
-                            <div class="io-description"><p>Intializes the set iri</p>
+                            <div class="io-description"><p>Creates an instance of set iri.</p>
 </div>
                             <div>
                                     <b>Parameters :</b>
@@ -222,36 +222,35 @@
 
     <div class="tab-pane fade  tab-source-code" id="source">
         <pre class="line-numbers compodoc-sourcecode"><code class="language-typescript">import { Action } from &#x27;@hra-ui/cdk/state&#x27;;
-import { Iri, SourceReference } from &#x27;@hra-ui/services&#x27;;
+import { Iri } from &#x27;@hra-ui/services&#x27;;
 
-/** Loads the given Iri to the state */
-export class Load extends Action(&#x27;[CellSummary] Load&#x27;) {
-  /** Intializes the set iri */
+/** Loads the Iri */
+export class Load extends Action(&#x27;[ActiveFtu] Load&#x27;) {
+  /**
+   * Creates an instance of set iri.
+   * @param iri
+   */
   constructor(readonly iri: Iri) {
     super();
   }
 }
 
-/** Filters summaries by sources */
-export class FilterSummaries extends Action(&#x27;[CellSummary] Filter Summaries&#x27;) {
-  /** Initializes */
-  constructor(readonly sources: SourceReference[]) {
+/** Action to set the illustration url of the active FTU */
+export class SetIllustrationUrl extends Action(&#x27;[ActiveFtu] Set Illustration Url&#x27;) {
+  /**
+   * Creates an instance of set iri.
+   * @param iri
+   */
+  constructor(readonly iri: Iri) {
     super();
   }
 }
 
-/**
- * Action to combine summaries by biomarker
- */
-export class CombineSummariesByBiomarker extends Action(&#x27;[CellSummary] Combine Summaries by Biomarker&#x27;) {}
+/** Clears the Iri */
+export class Clear extends Action(&#x27;[ActiveFtu] Clear&#x27;) {}
 
-/**
- * Compute aggregate of the given data and store to state */
-export class ComputeAggregates extends Action(&#x27;[CellSummary] Compute Aggregates&#x27;) {}
-
-/**
- * Action to reset the current state */
-export class Reset extends Action(&#x27;[CellSummary] Reset&#x27;) {}
+/** Resets state */
+export class Reset extends Action(&#x27;[ActiveFtu] Reset&#x27;) {}
 </code></pre>
     </div>
 </div>
