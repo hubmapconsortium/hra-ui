@@ -1,6 +1,6 @@
 $schema: ../../../../src/app/schemas/content-page/content-page.schema.json
 title: Visual Analytics Certificate
-subtitle: Advance your skills in one of the most in-demand careers through this six-week online course focused on understanding and creating data visualizations that translate complex data into actionable insights.
+subtitle: This six-week online course builds in-demand skills in reading and creating data visualizations that translate complex data into actionable insights.
 breadcrumbs:
   - name: Home
     route: /
@@ -13,11 +13,11 @@ headerContent:
     rowGap: 1rem
     content:
       - component: Button
-        label: View flyer
+        label: View flyer (PDF)
         href: assets/content/visual-analytics-certificate/visual-analytics-certificate-flyer.pdf
         type: cta
       - component: Button
-        label: View FAQ
+        label: View frequently asked questions (PDF)
         href: assets/content/visual-analytics-certificate/visual-analytics-certificate-faq.pdf
         type: cta
         variant: secondary
@@ -32,10 +32,10 @@ content:
           This 30-hour course leads to a Visual Analytics Certificate from the Cyberinfrastructure for Network Science Center at the Indiana University Luddy School of Informatics, Computing, and Engineering, and earns three continuing education units. It is delivered entirely online, and all coursework can be completed asynchronously to fit busy schedules.
 
           - **Learn from experts:** Connect with industry professionals and leading researchers.
-          - **Evolve yourself:** Gain forever knowledge and skill-up in powerful data visualization tools.
-          - **Make a difference:** Embrace data-driven decision-making in your personal and professional life.
+          - **Build lasting skills:** Gain hands-on experience with powerful data visualization tools.
+          - **Make a difference:** Embrace data-driven decision-making in personal and professional life.
 
-          No programming or coding experience is necessary. Past students have found that some familiarity with statistics and the use of spreadsheets for data analysis is helpful.
+          No programming or coding experience is necessary. Some familiarity with statistics and spreadsheets helps.
 
   - component: PageSection
     tagline: Learning outcomes
@@ -55,9 +55,9 @@ content:
 
               - A theoretical foundation of how to design effective analysis workflows and data visualizations
               - Hands-on skills in the application of visual analytics in real-world case studies
-              - Expertise on how new methods and tools can create value across the product life cycle
+              - Expertise in how new methods and tools can create value across the product life cycle
               - An understanding of how to define, measure, and improve data visualization literacy within an institution
-              - Knowledge of research challenges and application areas that power data-driven decision making across industries
+              - Knowledge of research challenges and application areas that power data-driven decision-making across industries
 
               Students who complete the course receive a certificate from the Cyberinfrastructure for Network Science Center.
           - component: Image
@@ -75,12 +75,12 @@ content:
     content:
       - component: Markdown
         data: |
-          - **Week 1:** Data-driven decision making, visual analytics framework, workflow design
-          - **Week 2:** "When": Temporal data analysis and visualization
-          - **Week 3:** "Where": Geospatial data analysis and visualization
-          - **Week 4:** "What": Topical data analysis and visualization
-          - **Week 5:** "With whom": Network analysis and visualization
-          - **Week 6:** Future developments, value creation via data-driven decision making
+          - **Week 1:** Data-driven decision-making, visual analytics framework, workflow design
+          - **Week 2:** Temporal data analysis and visualization ("when")
+          - **Week 3:** Geospatial data analysis and visualization ("where")
+          - **Week 4:** Topical data analysis and visualization ("what")
+          - **Week 5:** Network analysis and visualization ("with whom")
+          - **Week 6:** Future developments, value creation via data-driven decision-making
 
   - component: PageSection
     tagline: Case studies
@@ -89,7 +89,12 @@ content:
     content:
       - component: Markdown
         data: |
-          Apply your new knowledge and skills in projects that require you to identify user needs and priorities; select the best data, algorithms, and workflows for temporal, geospatial, topical, and network case studies; communicate actionable insights using standard terminology; and deliver high-quality results on time and on budget.
+          Students apply their new knowledge and skills in projects that require them to:
+
+          - Identify user needs and priorities
+          - Select the best data, algorithms, and workflows for temporal, geospatial, topical, and network case studies
+          - Communicate actionable insights using standard terminology
+          - Deliver high-quality results on time and on budget
       - component: GridContainer
         content:
           - component: ActionCard
@@ -127,7 +132,7 @@ content:
           - component: ActionCard
             variant: outlined
             image: assets/content/visual-analytics-certificate/images/case-study-megaregions.jpg
-            tagline: Develop workforce
+            tagline: Develop the workforce
             content:
               - component: Markdown
                 data: |
@@ -140,7 +145,7 @@ content:
     content:
       - component: Markdown
         data: |
-          Collaborate with us on solutions that make a difference to you. Submit a project description, and we will implement efficient solutions and provide training materials that will speed adoption by key decision-makers.
+          Organizations can collaborate with us on solutions that matter to them. Submit a project description, and we will implement efficient solutions and provide training materials that speed adoption by key decision-makers.
       - component: Button
         label: Submit a case study
         href: https://docs.google.com/forms/d/e/1FAIpQLScymltI35yg_SjGD-34-fgiRRQPgTKVZ1Pg1hEj73P1qmKL3w/viewform

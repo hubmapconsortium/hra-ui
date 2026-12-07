@@ -20,16 +20,12 @@ content:
           This course covers:
 
           - Visualization frameworks that guide development
-          - Data analysis algorithms that enable extraction of structures and trends in data
-          - Major visualization and interaction techniques
-          - Artificial intelligence in support of data visualization
-          - Trends, opportunities, and challenges in the field
-          - Stakeholder needs acquisition & project specification
-          - Data mining algorithms and visualization tools
+          - Data analysis and data mining algorithms that extract structures and trends from data
+          - Major visualization and interaction techniques and tools
           - Temporal, geospatial, topical, and network visualization techniques
-          - Research and development frontiers
-
-          The course may be taken at Indiana University (IU) for three credits as part of the Online Data Science Program (ENGR-E 483), the online Data Science M.S. Program (ENGR-E 583), or the Information and Library Science M.S. program, offered by the School of Informatics, Computing, and Engineering. For enrollment information, contact the Office of Online Education at 812-856-5953, [siceooe@indiana.edu](mailto:siceooe@indiana.edu), or [datasci@indiana.edu](mailto:datasci@indiana.edu).
+          - Artificial intelligence in support of data visualization
+          - Stakeholder needs acquisition and project specification
+          - Trends, opportunities, challenges, and research frontiers in the field
 
   - component: PageSection
     tagline: Data visualization literacy
@@ -38,7 +34,12 @@ content:
     content:
       - component: Markdown
         data: |
-          In the information age, being able to create and interpret data visualizations is as important as being able to read and write text. This course introduces a theoretical visualization framework to define, measure, and advance student ability in data visualization literacy, discussed in part two of the [_Atlas of Knowledge_](https://www.amazon.com/dp/0262028816), published by The MIT Press. The framework is used to organize course content and exams; support the design of effective workflows; guide visual design, i.e., the mapping of data variables to graphic variable types and graphic symbol types; and communicate effectively using proper terminology.
+          In the information age, being able to create and interpret data visualizations is as important as being able to read and write text. This course introduces a theoretical visualization framework to define, measure, and advance student ability in data visualization literacy, discussed in part two of the [_Atlas of Knowledge_](https://www.amazon.com/dp/0262028816), published by The MIT Press. The framework is used to:
+
+          - Organize course content and exams
+          - Support the design of effective workflows
+          - Guide visual design by mapping data variables to graphic variable types and graphic symbol types
+          - Communicate effectively using proper terminology
 
   - component: PageSection
     tagline: Client projects
@@ -54,6 +55,13 @@ content:
     anchor: taking-the-course
     level: 2
     content:
+      - component: PageSection
+        tagline: Credit and enrollment
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              The course may be taken at Indiana University (IU) for three credits as part of the Online Data Science Program (ENGR-E 483), the online Data Science M.S. Program (ENGR-E 583), or the Information and Library Science M.S. program, offered by the Luddy School of Informatics, Computing, and Engineering. For enrollment information, contact the Office of Online Education at 812-856-5953, [siceooe@indiana.edu](mailto:siceooe@indiana.edu), or [datasci@indiana.edu](mailto:datasci@indiana.edu).
       - component: PageSection
         tagline: Course access
         level: 3
@@ -76,7 +84,7 @@ content:
     content:
       - component: Markdown
         data: |
-          The Information Visualization E483/E583 course syllabus includes:
+          The syllabus includes:
 
           - Course description
           - Learning objectives
@@ -85,7 +93,7 @@ content:
           - IU academic honesty and plagiarism policies
           - IU disability accommodation policies
       - component: Button
-        label: View syllabus
+        label: View syllabus (PDF)
         href: assets/content/information-visualization/e483-e583-course-syllabus.pdf
         type: cta
 
@@ -104,8 +112,6 @@ content:
           - Client project (30%)
           - Class participation (10%)
 
-          Participants who receive more than 80% of all available points will receive a personalized letter of accomplishment and digital badge. Those who do not participate in the project but earn more than 80% of all points on exams will receive a participation badge.
-
   - component: PageSection
     tagline: Readings
     anchor: readings
@@ -113,9 +119,9 @@ content:
     content:
       - component: Markdown
         data: |
-          [_Visual Insights: A Practical Guide to Making Sense of Data_](https://www.amazon.com/dp/0262526190) by Katy Börner and David E. Polley was created as a companion textbook to the course. It offers a gentle introduction to the design of insightful visualizations, seamlessly blending theory and practice to give readers both the theoretical foundation and the practical skills to render data into insights. Each chapter has a hands-on section that demonstrates how plug-and-play macroscope tools can be used to run advanced data mining and visualization algorithms. The final two chapters present exemplary case studies and discuss future developments.
+          [_Visual Insights: A Practical Guide to Making Sense of Data_](https://www.amazon.com/dp/0262526190) by Katy Börner and David E. Polley is the course's companion textbook. It blends theory and practice, and each chapter includes a hands-on section that shows how to run advanced data mining and visualization algorithms with plug-and-play macroscope tools.
 
-          [_Atlas of Knowledge: Anyone Can Map_](https://www.amazon.com/dp/0262028816) by Katy Börner introduces a theoretical visualization framework meant to empower anyone to systematically render data into insights. It aims to teach "timeless" knowledge that holds true over a lifetime while referring to an extensive set of references for "timely" advice on what tool and workflow is currently the best for answering a specific question. Specifically, the visualization framework uses a systems science approach to cover major types and levels of analysis; it identifies and explains different types of insight needs, data scales, visualizations, graphic symbols, and graphic variables; and it deeply integrates statistical, geospatial, topical, and network analysis and visualization.
+          [_Atlas of Knowledge: Anyone Can Map_](https://www.amazon.com/dp/0262028816) by Katy Börner introduces a theoretical visualization framework that helps anyone systematically turn data into insights. It explains types of insight needs, data scales, visualizations, graphic symbols, and graphic variables, and it integrates statistical, geospatial, topical, and network analysis and visualization.
 
   - component: PageSection
     tagline: Software
@@ -124,7 +130,7 @@ content:
     content:
       - component: Markdown
         data: |
-          All of the software and services required for the course are free. The course uses open-source software and freely available services, including:
+          All required software is free, including:
 
           - [Sci2](https://sci2.cns.iu.edu/): A data analysis and visualization tool that lets students run replicable workflows, discussed in the _Visual Insights_ textbook
           - [Gephi](https://gephi.org/): The leading visualization and exploration software for all kinds of graphs and networks
@@ -137,18 +143,16 @@ content:
     content:
       - component: Markdown
         data: |
-          Slides are provided for all lectures, and every effort has been made to make the content accessible. However, because this is an information visualization course that relies on visual image comparisons, some of the content cannot by its nature be made accessible for print-disabled users.
+          Slides are provided for all lectures, and course content is made as accessible as possible. Because the course relies on visual image comparisons, some content can't be made accessible for print-disabled users.
 
   - component: PageSection
-    tagline: Contacting course instructors
-    anchor: contacting-course-instructors
+    tagline: Getting help
+    anchor: getting-help
     level: 2
     content:
       - component: Markdown
         data: |
-          - The discussion forums are the most appropriate venue for questions about the course, because it allows other students to see common questions and responses from teaching assistants (TAs) and instructors in the course.
-          - The instructors and TAs will monitor the discussion forums and try to respond to the questions that have gone unanswered by other students; in many cases, response from other participants and peers will be adequate and faster.
-          - Email should be used as a last resort, in particular, to let instructors know problems with exams and questions about grades and academic dishonesty.
+          Students should post questions about the course in the discussion forums, so other students can see common questions and answers. Instructors and teaching assistants monitor the forums and answer questions that other students haven't. For exam problems, grades, or academic dishonesty, students can message instructors in Canvas.
 
   - component: PageSection
     tagline: Course history
@@ -161,4 +165,4 @@ content:
 
           It was one of the first MOOCs offered by Indiana University and the first to offer an opportunity for students to work in teams with actual clients like researchers interested in understanding data patterns and trends, government agencies developing visual interfaces for data holdings, industry representatives looking to maximize return on investment, medical doctors seeking cures, and not-for-profit organizations hoping to communicate impacts and achievements.
 
-          Information visualization continues to broaden its reach from computer science and human-computer interaction into fields like drug discovery, financial analysis and scientific research.
+          Information visualization continues to broaden its reach from computer science and human-computer interaction into fields like drug discovery, financial analysis, and scientific research.
