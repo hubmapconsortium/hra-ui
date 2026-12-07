@@ -140,6 +140,16 @@ content:
         content:
           - component: ActionCard
             variant: outlined
+            image: assets/content/visual-analytics-certificate/images/atlas-of-macroscopes.jpg
+            tagline: 'Atlas of Macroscopes: Interactive Data Visualizations'
+            actionsLeft:
+              component: Button
+              type: flat
+              label: Get book
+              href: https://www.amazon.com/dp/0262049929
+              icon: open_in_new
+          - component: ActionCard
+            variant: outlined
             image: assets/content/visual-analytics-certificate/images/atlas-of-forecasts.jpg
             tagline: 'Atlas of Forecasts: Modeling and Mapping Desirable Futures'
             actionsLeft:
