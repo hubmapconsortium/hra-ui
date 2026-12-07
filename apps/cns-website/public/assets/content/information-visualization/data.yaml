@@ -29,7 +29,7 @@ content:
           - Temporal, geospatial, topical, and network visualization techniques
           - Research and development frontiers
 
-          The course may be taken at Indiana University (IU) for three credits as part of the Online Data Science Program (ENGR-E 483) and as part of the online Data Science M.S. Program (ENGR-E 583) offered by the School of Informatics, Computing, and Engineering. Students seeking enrollment information should contact the Office of Online Education at 812-856-5953 or [siceooe@indiana.edu](mailto:siceooe@indiana.edu).
+          The course may be taken at Indiana University (IU) for three credits as part of the Online Data Science Program (ENGR-E 483), the online Data Science M.S. Program (ENGR-E 583), or the Information and Library Science M.S. program, offered by the School of Informatics, Computing, and Engineering. For enrollment information, contact the Office of Online Education at 812-856-5953, [siceooe@indiana.edu](mailto:siceooe@indiana.edu), or [datasci@indiana.edu](mailto:datasci@indiana.edu).
 
   - component: PageSection
     tagline: Data visualization literacy
@@ -47,7 +47,27 @@ content:
     content:
       - component: Markdown
         data: |
-          In the second half of the course, students collaborate on real-world projects for a variety of clients. See results from [past client projects](https://ivmooc.cns.iu.edu/clients.html).
+          In the second half of the course, students collaborate on real-world projects for a variety of clients. See results from [past client projects](https://ivmooc.cns.iu.edu/clients.html). Selected results also appear in the _Visual Insights_ textbook.
+
+  - component: PageSection
+    tagline: Taking the course
+    anchor: taking-the-course
+    level: 2
+    content:
+      - component: PageSection
+        tagline: Course access
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              The course runs on Canvas. Students [log in to Canvas](https://canvas.iu.edu) with their IU credentials. After logging in for the first time, students confirm their enrollment and complete a pre-course questionnaire.
+      - component: PageSection
+        tagline: Due dates
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              The syllabus lists all due dates, and any updates are posted on Canvas. Instructors recommend setting aside a dedicated time each week for coursework.
 
   - component: PageSection
     tagline: Syllabus
@@ -137,7 +157,7 @@ content:
     content:
       - component: Markdown
         data: |
-          The Cyberinfrastructure for Network Science Center (CNS) launched its inaugural Information Visualization Massive Open Online Course (MOOC) in January 2013, attracting participants from more than 100 countries. The course has moved from Google Coursebuilder to the Canvas platform to improve student communication and feedback, and also to facilitate gamification of learning materials.
+          The Cyberinfrastructure for Network Science Center (CNS) launched its inaugural Information Visualization Massive Open Online Course (MOOC) in January 2013, attracting participants from more than 100 countries. Participants have come from academia, industry, and government, with backgrounds ranging from high school to PhD. The course has moved from Google Coursebuilder to the Canvas platform to improve student communication and feedback, and also to facilitate gamification of learning materials.
 
           It was one of the first MOOCs offered by Indiana University and the first to offer an opportunity for students to work in teams with actual clients like researchers interested in understanding data patterns and trends, government agencies developing visual interfaces for data holdings, industry representatives looking to maximize return on investment, medical doctors seeking cures, and not-for-profit organizations hoping to communicate impacts and achievements.
 
