@@ -28,12 +28,13 @@ content:
               component: Button
               type: flat
               label: View course details
-              href: /teaching/information-visualization
+              href: teaching/information-visualization
               icon: arrow_right_alt
           - component: ActionCard
             variant: outlined
             styles:
               max-width: none
+            image: assets/content/teaching-page/images/visible-human-mooc.jpg
             tagline: Visible Human Massive Open Online Course
             content:
               - component: Markdown
@@ -51,6 +52,7 @@ content:
             variant: outlined
             styles:
               max-width: none
+            image: assets/content/visual-analytics-certificate/images/hero.jpg
             tagline: Visual Analytics Certificate
             content:
               - component: Markdown
@@ -62,7 +64,7 @@ content:
               component: Button
               type: flat
               label: View certificate details
-              href: /teaching/visual-analytics-certificate
+              href: teaching/visual-analytics-certificate
               icon: arrow_right_alt
 
   - component: PageSection
@@ -80,8 +82,6 @@ content:
         content:
           component: Markdown
           data: |
-            Years taught: YYYY–YYYY
-
             Readings and study in any area of library or information science having an extensive literature. A student may enroll for this course twice in the same semester under different instructors. Normally S601 is completed under the direction of a full-time faculty member. Readings done under S601 shall not duplicate the content of any course now in the curriculum of the School of Informatics and Computing.
       - component: PageSection
         tagline: S604 & L597 Structural Data Mining and Modeling
@@ -90,8 +90,6 @@ content:
         content:
           component: Markdown
           data: |
-            Years taught: YYYY–YYYY
-
             This course introduces students to major methods, theories, and applications of structural data mining and modeling. It covers elementary graph theory and matrix algebra, data collection, structural data mining, data modeling, and applications.
 
             Students will learn how to frame the research question, collect the data, run the analysis, and interpret the results. In addition, they will learn how to design and evaluate descriptive and predictive models of diverse complex networks to improve their understanding of the underlying principles.
@@ -104,8 +102,6 @@ content:
         content:
           component: Markdown
           data: |
-            Years taught: YYYY–YYYY
-
             The explosion of digitally available information is driving the need for more effective, efficient, and natural user interfaces to intelligently support access to information, applications, and people. This course provides an overview about the state of the art in text based, 2-dimensional, and 3-dimensional (collaborative) interface design. It will cover task and user analysis, interface goals & interface design methods, empirical evaluation, and conclude with a discussion of remaining fundamental issues in the field.
 
             Students will be expected to do readings, provide a presentation on specific readings, and participate in discussion. They will extensively use web design tools (e.g., Fireworks), Javascript, and a 3D Virtual Reality Chat & Design Tool to build a number of highly interactive user interfaces in diverse projects. Students will conduct task and requirement analysis, learn basic interface design principles using JavaScript and 3-D technology through application, and design, develop, implement, and evaluate collaborative 2-D and 3-D environments.
@@ -116,8 +112,6 @@ content:
         content:
           component: Markdown
           data: |
-            Years taught: YYYY–YYYY
-
             Human-Computer Interaction, or HCI, tries to extend our understanding of what it means to interact with computers and how to use this knowledge to improve the design and evaluation of products. This course will examine human performance, aspects of technology, methods, techniques, and evaluation of interface design, as well as societal impact.
 
             Students will be expected to do weekly readings, provide a presentation on specific readings, and participate in discussion. Extensive use will be made of web design tools to build a number of user interfaces. Students will conduct formal software evaluations and usability tests and present the results to the class. The course will be of particular interest for students interested in the development and testing of effective and efficient computer interfaces.

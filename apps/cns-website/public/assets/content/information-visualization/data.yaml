@@ -41,6 +41,15 @@ content:
           In the information age, being able to create and interpret data visualizations is as important as being able to read and write text. This course introduces a theoretical visualization framework to define, measure, and advance student ability in data visualization literacy, discussed in part two of the [_Atlas of Knowledge_](https://www.amazon.com/dp/0262028816), published by The MIT Press. The framework is used to organize course content and exams; support the design of effective workflows; guide visual design, i.e., the mapping of data variables to graphic variable types and graphic symbol types; and communicate effectively using proper terminology.
 
   - component: PageSection
+    tagline: Client projects
+    anchor: client-projects
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          In the second half of the course, students collaborate on real-world projects for a variety of clients. See results from [past client projects](https://ivmooc.cns.iu.edu/clients.html).
+
+  - component: PageSection
     tagline: Syllabus
     anchor: syllabus
     level: 2
@@ -57,7 +66,7 @@ content:
           - IU disability accommodation policies
       - component: Button
         label: View syllabus
-        href: /assets/content/information-visualization/e483-e583-course-syllabus.pdf
+        href: assets/content/information-visualization/e483-e583-course-syllabus.pdf
         type: cta
 
   - component: PageSection
@@ -117,9 +126,9 @@ content:
     content:
       - component: Markdown
         data: |
-          - The discussion forums are the most appropriate venue for questions about the course, because it allows other students to see common questions and responses from teaching assistants (TAs) and instructors in the course
-          - The instructors and TAs will monitor the discussion forums and try to respond to the questions that have gone unanswered by other students; in many cases, response from other participants and peers will be adequate and faster
-          - Email should be used as a last resort, in particular, to let instructors know problems with exams and questions about grades and academic dishonesty
+          - The discussion forums are the most appropriate venue for questions about the course, because it allows other students to see common questions and responses from teaching assistants (TAs) and instructors in the course.
+          - The instructors and TAs will monitor the discussion forums and try to respond to the questions that have gone unanswered by other students; in many cases, response from other participants and peers will be adequate and faster.
+          - Email should be used as a last resort, in particular, to let instructors know problems with exams and questions about grades and academic dishonesty.
 
   - component: PageSection
     tagline: Course history
