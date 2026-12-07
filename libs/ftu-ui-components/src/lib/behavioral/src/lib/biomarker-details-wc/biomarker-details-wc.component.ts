@@ -77,7 +77,7 @@ const EMPTY_TISSUE_INFO: TissueInfo = {
 export class BiomarkerDetailsWcComponent {
   /** Tooltip text for percentage of cells legend */
   static readonly PERCENTAGE_TOOLTIP_TEXT =
-    'The percentage of cells in the functional tissue unit (FTU) is calculated by dividing the total number of cells in all FTUs by the number of all cells in that tissue section.';
+    'Circle size shows the percentage of all cells in the datasets for this FTU that are of the cell type in that row. It is calculated by dividing the number of cells of that type by the total number of cells of all types in the table.';
 
   /** Tooltip text for biomarker expression mean legend */
   static readonly EXPRESSION_TOOLTIP_TEXT =

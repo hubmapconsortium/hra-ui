@@ -46,6 +46,7 @@ import {
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
     '[class.no-data-full-screen]': 'hideTitle() && sources().length === 0',
+    '[class.fullscreen]': 'fullscreenService.isFullscreen()',
   },
 })
 export class SourceListComponent {

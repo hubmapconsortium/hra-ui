@@ -113,22 +113,23 @@ GradientLegend:
 SizeLegendInfo:
   type: text
   text: |
-    The percentage of cells in the FTU is calculated by dividing the total number of
-    cells in all FTUs by the number of all cells in that tissue section.
+    Circle size shows the percentage of all cells in this FTU's datasets that are of
+    the cell type in that row. It is calculated by dividing the number of cells of that
+    type by the total number of cells of all types in the table.
 
 SizeLegend:
   type: size
   sizes:
     - label: '0%'
-      radius: .45
+      radius: 1
     - label: '25%'
-      radius: .65
-    - label: '50%'
-      radius: .85
-    - label: '75%'
-      radius: 1.05
-    - label: '100%'
       radius: 1.25
+    - label: '50%'
+      radius: 1.5
+    - label: '75%'
+      radius: 1.75
+    - label: '100%'
+      radius: 2
 
 ContactAcknowledgement:
   type: text

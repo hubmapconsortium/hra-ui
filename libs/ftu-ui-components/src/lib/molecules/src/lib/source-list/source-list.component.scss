@@ -7,6 +7,16 @@
   flex-direction: column;
   max-height: 18.75rem;
 
+  &.fullscreen {
+    height: 100%;
+    max-height: none;
+
+    .table-content {
+      flex: 1;
+      min-height: 0;
+    }
+  }
+
   &.no-data-full-screen {
     .source-list-header {
       display: none;
@@ -85,7 +95,7 @@
 
     @include mat.checkbox-overrides(
       (
-        state-layer-size: 2rem,
+        state-layer-size: 1.5rem,
       )
     );
 
@@ -138,30 +148,62 @@
 
     td[data-column-type='checkbox'],
     th[data-column-type='checkbox'] {
-      min-width: unset;
+      width: 2rem;
+      min-width: 2rem;
       max-width: 2rem;
       padding: 0;
     }
 
-    th:nth-child(2) {
-      min-width: 7.25rem;
-    }
-
-    th:nth-child(4) {
+    .cdk-column-year {
       width: 4.5rem;
       max-width: 4.5rem;
     }
 
-    th:nth-child(5) {
+    .cdk-column-datasetTitle {
       min-width: 7.25rem;
     }
 
-    th:nth-child(9) {
-      min-width: 4.5rem;
+    .cdk-column-title {
+      width: 25rem;
+      min-width: 24rem;
+      max-width: 26rem;
+      padding-left: 0;
     }
 
-    th:nth-child(10) {
-      min-width: 4.75rem;
+    .cdk-column-doi {
+      width: 3.5rem;
+      min-width: 3.5rem;
+      max-width: 3.5rem;
+    }
+    .cdk-column-datasetId {
+      width: 3rem;
+      min-width: 3rem;
+      max-width: 3rem;
+    }
+
+    .cdk-column-cellType {
+      width: 10rem;
+      min-width: 10rem;
+      max-width: 12rem;
+    }
+
+    .cdk-column-healthStatus {
+      width: 10rem;
+      min-width: 10rem;
+      max-width: 12rem;
+    }
+
+    .cdk-column-bmi,
+    .cdk-column-age {
+      width: 4rem;
+      min-width: 4rem;
+      max-width: 4rem;
+    }
+
+    .cdk-column-sex {
+      width: 4rem;
+      min-width: 4rem;
+      max-width: 4rem;
     }
   }
 }
