@@ -15,6 +15,7 @@ content:
         content:
           - component: ActionCard
             variant: outlined
+            image: assets/content/teaching-page/images/information-visualization.jpg
             tagline: E483 & E583 Information Visualization
             content:
               - component: Markdown
