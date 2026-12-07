@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { HraCommonModule } from '@hra-ui/common';
+import { LinkDirective } from '@hra-ui/common/router-ext';
 
 import { CtaButtonDirective } from './directives/cta.directive';
 import { ButtonSize, ButtonSizeDirective } from './directives/size.directive';
@@ -14,6 +15,7 @@ import { ButtonVariant, ButtonVariantDirective } from './directives/variant.dire
   selector: 'hra-button',
   imports: [
     HraCommonModule,
+    LinkDirective,
     MatButtonModule,
     MatIconModule,
     CtaButtonDirective,
@@ -30,6 +32,9 @@ export class ButtonComponent {
 
   /** Button link */
   readonly href = input.required<string>();
+
+  /** Whether the link opens in a new tab. When false, relative links navigate within the app. */
+  readonly external = input<boolean>(true);
 
   /** Button version */
   readonly type = input<'default' | 'flat' | 'cta' | 'fab'>('default');
