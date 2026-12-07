@@ -238,6 +238,10 @@
     }
   }
 
+  hra-grid-container > hra-action-card {
+    max-width: none !important;
+  }
+
   hra-table {
     .mat-sort-header-arrow {
       color: unset !important;

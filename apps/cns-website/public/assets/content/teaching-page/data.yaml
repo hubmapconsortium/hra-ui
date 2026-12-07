@@ -15,8 +15,6 @@ content:
         content:
           - component: ActionCard
             variant: outlined
-            styles:
-              max-width: none
             tagline: E483 & E583 Information Visualization
             content:
               - component: Markdown
@@ -32,8 +30,6 @@ content:
               icon: arrow_right_alt
           - component: ActionCard
             variant: outlined
-            styles:
-              max-width: none
             image: assets/content/teaching-page/images/visible-human-mooc.jpg
             tagline: Visible Human Massive Open Online Course
             content:
@@ -50,8 +46,6 @@ content:
               icon: open_in_new
           - component: ActionCard
             variant: outlined
-            styles:
-              max-width: none
             image: assets/content/visual-analytics-certificate/images/hero.jpg
             tagline: Visual Analytics Certificate
             content:
