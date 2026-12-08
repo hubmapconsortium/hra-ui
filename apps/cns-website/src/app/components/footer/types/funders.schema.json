@@ -1,26 +1,27 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "id": "CnsFunders",
-  "type": "object",
-  "properties": {
-    "$schema": {
-      "type": "string"
-    },
-    "funders": {
-      "type": "array",
-      "items": {
-        "$ref": "#/$defs/CnsFunder"
-      }
-    }
-  },
-  "required": [
-    "$schema",
-    "funders"
-  ],
-  "additionalProperties": false,
+  "$ref": "#/$defs/CnsFunders",
   "$defs": {
+    "CnsFunders": {
+      "type": "object",
+      "properties": {
+        "$schema": {
+          "type": "string"
+        },
+        "funders": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CnsFunder"
+          }
+        }
+      },
+      "required": [
+        "$schema",
+        "funders"
+      ],
+      "additionalProperties": false
+    },
     "CnsFunder": {
-      "id": "CnsFunder",
       "type": "object",
       "properties": {
         "id": {
