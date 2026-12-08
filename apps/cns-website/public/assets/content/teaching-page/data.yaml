@@ -16,13 +16,13 @@ content:
           - component: ActionCard
             variant: outlined
             image: assets/content/teaching-page/images/information-visualization.jpg
-            tagline: E483 & E583 Information Visualization
+            tagline: Information Visualization (E483 & E583)
             content:
               - component: Markdown
                 data: |
                   Indiana University · 3 credits
 
-                  Learn to visualize abstract data, with hands-on projects for real clients and non-technical audiences.
+                  Learn to visualize temporal, geospatial, topical, and network data, and work on hands-on projects for real-world clients.
             actionsLeft:
               component: Button
               type: flat

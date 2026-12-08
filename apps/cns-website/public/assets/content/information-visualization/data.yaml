@@ -1,54 +1,60 @@
 $schema: ../../../../src/app/schemas/content-page/content-page.schema.json
-title: E483 & E583 Information Visualization
+title: Information Visualization (E483 & E583)
 subtitle: This course aims to improve data visualization literacy—the expertise and skills needed to read and make data visualizations. It teaches theoretical foundations and advanced tools that help turn data into insights.
 breadcrumbs:
   - name: Home
     route: /
   - name: Teaching
     route: /teaching
-  - name: E483 & E583 Information Visualization
+  - name: Information Visualization
 content:
   - component: PageSection
-    tagline: Overview
-    anchor: overview
+    tagline: Course description
+    anchor: course-description
     level: 2
     content:
       - component: Markdown
         data: |
-          Students will learn basic concepts, practical skills, and team project development.
+          The visual representation of information requires a deep understanding of human perceptual and cognitive capabilities, data mining and visualization algorithms, interface and interaction design, as well as creativity. If done successfully, data visualizations combine human and machine intelligence to solve tasks that neither could accomplish alone.
 
-          This course covers:
+          This course uses the Data Visualization Literacy Framework to teach key data visualization literacy terminology and typology, as well as the workflow process steps required to produce effective temporal, geospatial, topical, and network visualizations. Börner, Bueckle, and Ginda introduced the framework in their 2019 _Proceedings of the National Academy of Sciences_ article "[Data visualization literacy: Definitions, conceptual frameworks, exercises, and assessments](https://doi.org/10.1073/pnas.1807180116)."
+      - component: PageSection
+        tagline: Learning objectives
+        anchor: learning-objectives
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              The course objective is to provide students with a working knowledge of how to effectively visualize abstract and spatial information. The course uses a combination of online lectures, hands-on assignments, quizzes, and projects. In the first part of the course, students are expected to work through weekly materials, complete assignments and quizzes, actively participate in the online discussion, and work individually on the My Visualization Project. In the second part of the course, students work in teams on real-world client projects.
+      - component: PageSection
+        tagline: Course schedule
+        anchor: course-schedule
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              Each week, the course combines data visualization theory with practical hands-on material and case studies.
 
-          - Visualization frameworks that guide development
-          - Data analysis and data mining algorithms that extract structures and trends from data
-          - Major visualization and interaction techniques and tools
-          - Temporal, geospatial, topical, and network visualization techniques
-          - Artificial intelligence in support of data visualization
-          - Stakeholder needs acquisition and project specification
-          - Trends, opportunities, challenges, and research frontiers in the field
-
-  - component: PageSection
-    tagline: Data visualization literacy
-    anchor: data-visualization-literacy
-    level: 2
-    content:
-      - component: Markdown
-        data: |
-          In the information age, being able to create and interpret data visualizations is as important as being able to read and write text. This course introduces a theoretical visualization framework to define, measure, and advance student ability in data visualization literacy, discussed in part two of the [_Atlas of Knowledge_](https://www.amazon.com/dp/0262028816), published by The MIT Press. The framework is used to:
-
-          - Organize course content and exams
-          - Support the design of effective workflows
-          - Guide visual design by mapping data variables to graphic variable types and graphic symbol types
-          - Communicate effectively using proper terminology
-
-  - component: PageSection
-    tagline: Client projects
-    anchor: client-projects
-    level: 2
-    content:
-      - component: Markdown
-        data: |
-          In the second half of the course, students collaborate on real-world projects for a variety of clients. See results from [past client projects](https://ivmooc.cns.iu.edu/clients.html). Selected results also appear in the _Visual Insights_ textbook.
+              - **Week 1:** Data-driven decision-making, visual analytics framework, workflow design
+              - **Week 2:** Temporal data analysis and visualization ("when")
+              - **Week 3:** Geospatial data analysis and visualization ("where")
+              - **Week 4:** Topical data analysis and visualization ("what")
+              - **Week 5:** Network analysis and visualization ("with whom")
+              - **Week 6:** Future developments, value creation via data-driven decision-making
+              - **Weeks 7–16:** Client projects, where students form teams and tackle a real-world visual analytics project
+      - component: PageSection
+        tagline: Client projects
+        anchor: client-projects
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              In the second half of the course, students collaborate on real-world projects for a variety of clients. Selected results also appear in the _Visual Insights_ textbook.
+          - component: Button
+            label: View past client projects
+            href: teaching/information-visualization/client-projects
+            external: false
+            type: cta
 
   - component: PageSection
     tagline: Taking the course
@@ -61,7 +67,7 @@ content:
         content:
           - component: Markdown
             data: |
-              The course may be taken at Indiana University (IU) for three credits as part of the Online Data Science Program (ENGR-E 483), the online Data Science M.S. Program (ENGR-E 583), or the Information and Library Science M.S. program, offered by the Luddy School of Informatics, Computing, and Engineering. For enrollment information, contact the Office of Online Education at 812-856-5953, [siceooe@indiana.edu](mailto:siceooe@indiana.edu), or [datasci@indiana.edu](mailto:datasci@indiana.edu).
+              The course may be taken at Indiana University (IU) for three credits as part of the Engineering, Data Science, or Information and Library Science program offered by the Luddy School of Informatics, Computing, and Engineering. For enrollment information, contact the Office of Online Education at 812-856-5953, [siceooe@indiana.edu](mailto:siceooe@indiana.edu), or [datasci@indiana.edu](mailto:datasci@indiana.edu).
       - component: PageSection
         tagline: Course access
         level: 3
@@ -96,6 +102,7 @@ content:
         label: View syllabus
         href: assets/content/information-visualization/e483-e583-course-syllabus.pdf
         type: cta
+        variant: secondary
 
   - component: PageSection
     tagline: Grading
@@ -104,13 +111,13 @@ content:
     content:
       - component: Markdown
         data: |
-          Final grades are based on:
+          Course completion is determined by performance in different types of graded activities. Final grades are the sum of the weighted scores for each activity type:
 
-          - Homework and quizzes (10%)
-          - Midterm (20%)
-          - Final exam (30%)
-          - Client project (30%)
-          - Class participation (10%)
+          - Data visualization literacy quizzes (20%)
+          - Hands-on assignments with Power BI and Gephi (20%)
+          - My Visualization Project (20%)
+          - Group client project (30%)
+          - Participation (10%)
 
   - component: PageSection
     tagline: Readings
@@ -122,19 +129,6 @@ content:
           [_Visual Insights: A Practical Guide to Making Sense of Data_](https://www.amazon.com/dp/0262526190) by Katy Börner and David E. Polley is the course's companion textbook. It blends theory and practice, and each chapter includes a hands-on section that shows how to run advanced data mining and visualization algorithms with plug-and-play macroscope tools.
 
           [_Atlas of Knowledge: Anyone Can Map_](https://www.amazon.com/dp/0262028816) by Katy Börner introduces a theoretical visualization framework that helps anyone systematically turn data into insights. It explains types of insight needs, data scales, visualizations, graphic symbols, and graphic variables, and it integrates statistical, geospatial, topical, and network analysis and visualization.
-
-  - component: PageSection
-    tagline: Software
-    anchor: software
-    level: 2
-    content:
-      - component: Markdown
-        data: |
-          All required software is free, including:
-
-          - [Sci2](https://sci2.cns.iu.edu/): A data analysis and visualization tool that lets students run replicable workflows, discussed in the _Visual Insights_ textbook
-          - [Gephi](https://gephi.org/): The leading visualization and exploration software for all kinds of graphs and networks
-          - [Inkscape](https://inkscape.org/): Professional-quality vector graphics software that runs on Linux, macOS, and Windows
 
   - component: PageSection
     tagline: Accessibility
