@@ -16,10 +16,10 @@
   hra-search-filter,
   .content > *:not(cns-footer) {
     max-width: 101.25rem;
-    width: calc(100% - 2.5rem);
+    width: calc(100% - max(1.25rem, env(safe-area-inset-left)) - max(1.25rem, env(safe-area-inset-right)));
 
     @media (min-width: 640px) {
-      width: calc(100% - 5rem);
+      width: calc(100% - max(2.5rem, env(safe-area-inset-left)) - max(2.5rem, env(safe-area-inset-right)));
     }
   }
 
