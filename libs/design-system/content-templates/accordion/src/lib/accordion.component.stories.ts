@@ -1,4 +1,9 @@
 import { provideContentTemplateDefs } from '@hra-ui/cdk/content-template';
+import { ButtonDef } from '@hra-ui/design-system/buttons/button';
+import { ActionCardDef } from '@hra-ui/design-system/cards/action-card';
+import { FlexContainerDef } from '@hra-ui/design-system/content-templates/flex-container';
+import { GridContainerDef } from '@hra-ui/design-system/content-templates/grid-container';
+import { ImageDef } from '@hra-ui/design-system/content-templates/image';
 import { MarkdownDef } from '@hra-ui/design-system/content-templates/markdown';
 import { applicationConfig, Meta, StoryObj } from '@storybook/angular';
 import { AccordionComponent } from './accordion.component';
@@ -40,7 +45,16 @@ const meta: Meta<AccordionComponent> = {
   },
   decorators: [
     applicationConfig({
-      providers: [provideContentTemplateDefs([MarkdownDef])],
+      providers: [
+        provideContentTemplateDefs([
+          ActionCardDef,
+          ButtonDef,
+          FlexContainerDef,
+          GridContainerDef,
+          ImageDef,
+          MarkdownDef,
+        ]),
+      ],
     }),
   ],
 };
@@ -53,5 +67,43 @@ export const Default: Story = {};
 export const WithDivider: Story = {
   args: {
     divider: true,
+  },
+};
+
+export const MixedContent: Story = {
+  args: {
+    divider: true,
+    panels: [
+      {
+        title: 'Panel with mixed content',
+        description: 'Any content template can go in a panel',
+        content: [
+          {
+            component: 'Markdown',
+            data: 'Panels accept the same content templates as page sections, such as text, images, buttons, and cards.',
+          },
+          {
+            component: 'Image',
+            src: 'assets/ui-images/api.png',
+            alt: 'Screenshot of the HRA API documentation',
+          },
+          {
+            component: 'FlexContainer',
+            columnGap: '1rem',
+            content: [
+              { component: 'Button', type: 'cta', label: 'Primary action', href: 'https://humanatlas.io' },
+              { component: 'Button', label: 'Secondary action', href: 'https://humanatlas.io' },
+            ],
+          },
+          {
+            component: 'GridContainer',
+            content: [
+              { component: 'ActionCard', variant: 'outlined', tagline: 'First card', subtagline: 'Card description' },
+              { component: 'ActionCard', variant: 'outlined', tagline: 'Second card', subtagline: 'Card description' },
+            ],
+          },
+        ],
+      },
+    ],
   },
 };

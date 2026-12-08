@@ -18,9 +18,11 @@
         <mat-divider class="divider" />
       }
 
-      @for (item of panel.content; track $index) {
-        <ng-container *hraContentTemplateOutlet="item" />
-      }
+      <div class="content">
+        @for (item of panel.content; track $index) {
+          <ng-container *hraContentTemplateOutlet="item" />
+        }
+      </div>
     </mat-expansion-panel>
   }
 </mat-accordion>
