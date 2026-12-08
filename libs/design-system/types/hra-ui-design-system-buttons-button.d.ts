@@ -13,6 +13,7 @@ declare const ButtonSchema: z.ZodObject<{
     component: z.ZodLiteral<"Button">;
     label: z.ZodString;
     href: z.ZodString;
+    external: z.ZodOptional<z.ZodBoolean>;
     type: z.ZodOptional<z.ZodEnum<{
         default: "default";
         flat: "flat";
@@ -82,6 +83,8 @@ declare class ButtonComponent {
     readonly label: i0.InputSignal<string>;
     /** Button link */
     readonly href: i0.InputSignal<string>;
+    /** Whether the link opens in a new tab. When false, relative links navigate within the app. */
+    readonly external: i0.InputSignal<boolean>;
     /** Button version */
     readonly type: i0.InputSignal<"default" | "flat" | "cta" | "fab">;
     /** Button color variant */
@@ -93,7 +96,7 @@ declare class ButtonComponent {
     /** Icon to use in the button (can't be changed for CTA button) */
     readonly icon: i0.InputSignal<string | undefined>;
     static ɵfac: i0.ɵɵFactoryDeclaration<ButtonComponent, never>;
-    static ɵcmp: i0.ɵɵComponentDeclaration<ButtonComponent, "hra-button", never, { "label": { "alias": "label"; "required": true; "isSignal": true; }; "href": { "alias": "href"; "required": true; "isSignal": true; }; "type": { "alias": "type"; "required": false; "isSignal": true; }; "variant": { "alias": "variant"; "required": false; "isSignal": true; }; "size": { "alias": "size"; "required": false; "isSignal": true; }; "disabled": { "alias": "disabled"; "required": false; "isSignal": true; }; "icon": { "alias": "icon"; "required": false; "isSignal": true; }; }, {}, never, never, true, never>;
+    static ɵcmp: i0.ɵɵComponentDeclaration<ButtonComponent, "hra-button", never, { "label": { "alias": "label"; "required": true; "isSignal": true; }; "href": { "alias": "href"; "required": true; "isSignal": true; }; "external": { "alias": "external"; "required": false; "isSignal": true; }; "type": { "alias": "type"; "required": false; "isSignal": true; }; "variant": { "alias": "variant"; "required": false; "isSignal": true; }; "size": { "alias": "size"; "required": false; "isSignal": true; }; "disabled": { "alias": "disabled"; "required": false; "isSignal": true; }; "icon": { "alias": "icon"; "required": false; "isSignal": true; }; }, {}, never, never, true, never>;
 }
 
 /** Content template definition for DataViewerComponent */

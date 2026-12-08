@@ -728,11 +728,11 @@ declare class BiomarkerDetailsComponent {
     /** Reference to biomarker table */
     table: BiomarkerTableComponent<DataCell>;
     /** Tooltip text for percentage of cells legend */
-    static readonly PERCENTAGE_TOOLTIP_TEXT = "The percentage of cells in the functional tissue unit (FTU) is calculated by dividing the total number of cells in all FTUs by the number of all cells in that tissue section.";
+    static readonly PERCENTAGE_TOOLTIP_TEXT = "Circle size shows the percentage of all cells in the datasets for this FTU that are of the cell type in that row. It is calculated by dividing the number of cells of that type by the total number of cells of all types in the table.";
     /** Tooltip text for biomarker expression mean legend */
     static readonly EXPRESSION_TOOLTIP_TEXT = "Functional tissue unit expression is scaled linearly to the range [0,1]. Scaling is done by designating the minimum value in the current view to 0 and the max is assigned to 1.";
     /** Instance access to percentage tooltip text */
-    readonly percentageTooltipText = "The percentage of cells in the functional tissue unit (FTU) is calculated by dividing the total number of cells in all FTUs by the number of all cells in that tissue section.";
+    readonly percentageTooltipText = "Circle size shows the percentage of all cells in the datasets for this FTU that are of the cell type in that row. It is calculated by dividing the number of cells of that type by the total number of cells of all types in the table.";
     /** Instance access to expression tooltip text */
     readonly expressionTooltipText = "Functional tissue unit expression is scaled linearly to the range [0,1]. Scaling is done by designating the minimum value in the current view to 0 and the max is assigned to 1.";
     /** Table tabs */
@@ -1150,11 +1150,11 @@ declare class TissueLibraryBehaviorComponent {
 /** Component for Biomarker Table Details Web component */
 declare class BiomarkerDetailsWcComponent {
     /** Tooltip text for percentage of cells legend */
-    static readonly PERCENTAGE_TOOLTIP_TEXT = "The percentage of cells in the functional tissue unit (FTU) is calculated by dividing the total number of cells in all FTUs by the number of all cells in that tissue section.";
+    static readonly PERCENTAGE_TOOLTIP_TEXT = "Circle size shows the percentage of all cells in the datasets for this FTU that are of the cell type in that row. It is calculated by dividing the number of cells of that type by the total number of cells of all types in the table.";
     /** Tooltip text for biomarker expression mean legend */
     static readonly EXPRESSION_TOOLTIP_TEXT = "Functional tissue unit expression is scaled linearly to the range [0,1]. Scaling is done by designating the minimum value in the current view to 0 and the max is assigned to 1.";
     /** Instance access to percentage tooltip text */
-    readonly percentageTooltipText = "The percentage of cells in the functional tissue unit (FTU) is calculated by dividing the total number of cells in all FTUs by the number of all cells in that tissue section.";
+    readonly percentageTooltipText = "Circle size shows the percentage of all cells in the datasets for this FTU that are of the cell type in that row. It is calculated by dividing the number of cells of that type by the total number of cells of all types in the table.";
     /** Instance access to expression tooltip text */
     readonly expressionTooltipText = "Functional tissue unit expression is scaled linearly to the range [0,1]. Scaling is done by designating the minimum value in the current view to 0 and the max is assigned to 1.";
     /** Dialog service for opening notice dialogs */
