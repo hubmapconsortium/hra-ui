@@ -17,6 +17,12 @@
         "icons": {
           "$ref": "#/$defs/IconList"
         },
+        "breadcrumbs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/BreadcrumbItem"
+          }
+        },
         "action": {
           "type": "object",
           "properties": {
@@ -91,6 +97,21 @@
           "type": "boolean"
         }
       },
+      "additionalProperties": false
+    },
+    "BreadcrumbItem": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "route": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
       "additionalProperties": false
     },
     "ProjectedContentTemplate": {
@@ -795,6 +816,12 @@
         "anchor": {
           "type": "string"
         },
+        "breadcrumbs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/BreadcrumbItem"
+          }
+        },
         "content": {
           "$ref": "#/$defs/ProjectedContentTemplate"
         }
@@ -878,6 +905,10 @@
                 },
                 {
                   "type": "string",
+                  "const": "date"
+                },
+                {
+                  "type": "string",
                   "const": "numeric"
                 },
                 {
@@ -902,6 +933,9 @@
               "anyOf": [
                 {
                   "$ref": "#/$defs/TextColumnType"
+                },
+                {
+                  "$ref": "#/$defs/DateColumnType"
                 },
                 {
                   "$ref": "#/$defs/NumericColumnType"
@@ -939,6 +973,19 @@
         "type": {
           "type": "string",
           "const": "text"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "additionalProperties": false
+    },
+    "DateColumnType": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "const": "date"
         }
       },
       "required": [
@@ -1172,6 +1219,9 @@
         "external": {
           "type": "boolean"
         },
+        "ariaLabel": {
+          "type": "string"
+        },
         "download": {
           "type": [
             "string",
@@ -1209,6 +1259,12 @@
           "type": "array",
           "items": {
             "$ref": "#/$defs/TableColumn"
+          }
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TableRow"
           }
         },
         "variant": {

@@ -193,9 +193,10 @@ export function withOrdering() {
 
       const sortedGroupedListItems = computed(() => {
         const groups = sortedGroupedItems();
-        return groups.map(
-          ({ label, items }): ListViewGroup => ({ group: label, items: items.map(convertToListViewItem) }),
-        );
+        return groups.map(({ label, items }): ListViewGroup => ({
+          group: label,
+          items: items.map(convertToListViewItem),
+        }));
       });
 
       return {
