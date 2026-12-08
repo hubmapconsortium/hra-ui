@@ -1,5 +1,5 @@
 $schema: ../../../../../src/app/schemas/content-page/content-page.schema.json
-title: Client projects
+title: Client Projects
 subtitle: Sponsors from academia, government, industry, and nonprofits have proposed these real-world projects for student teams in Information Visualization (E483 & E583) at Indiana University (IU).
 breadcrumbs:
   - name: Home
@@ -8,380 +8,342 @@ breadcrumbs:
     route: /teaching
   - name: Information Visualization
     route: /teaching/information-visualization
-  - name: Client projects
+  - name: Client Projects
 content:
   - component: PageSection
-    tagline: Visualizing dysmenorrhea (menstrual pain) symptoms
-    anchor: dysmenorrhea-symptoms
+    tagline: How client projects work
+    anchor: how-client-projects-work
     level: 2
     content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/img-chen.jpg
-            alt: ''
       - component: Markdown
         data: |
-          **Sponsor:** Dr. Chen X. Chen
+          In the second half of the course, students form teams and work on a real-world visual analytics project for a client. Each brief describes the client’s goal, the data they shared, and any conditions for publishing results. Selected results appear in the _Visual Insights_ textbook.
+  - component: PageSection
+    tagline: Health and medicine
+    anchor: health-and-medicine
+    level: 2
+    content:
       - component: PageSection
-        tagline: Project description
+        tagline: Visualizing dysmenorrhea (menstrual pain) symptoms
         level: 3
         content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/img-chen.jpg
+                alt: Portrait of Dr. Chen X. Chen
           - component: Markdown
             data: |
+              **Sponsor:** Dr. Chen X. Chen
+
               The goals of the project are to (1) visualize the relationship between symptoms and (2) visualize subgroups/cluster of women with dysmenorrhea. Such information has implications in menstrual symptom management and treatment tailoring for subgroups.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              My team collected dysmenorrhea symptom data in two studies from a total of over 1400 female participants. Specifically, we asked questions about types of symptoms and symptom severity. We also have data on participants' demographics and clinical characteristics.
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Students are welcome to add results to their resume. Prior to publishing the results, review, and approval from me is required. In addition, I request to be a co-author for presentations and papers related to this project.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Dr. Chen’s program of research focuses on management of dysmenorrhea. Characterized by menstrual pain, dysmenorrhea is a prevalent pain condition among women of reproductive age that puts women at higher risk for developing other chronic pain conditions later in life. Dr. Chen's goals for this program of research are to support dysmenorrhea management, improve women's quality of life, and to some extent, reduce the risk for developing future pain conditions among affected women. Dr. Chen’s work on dysmenorrhea entail (1) evaluating symptom measurement tools, (2) identifying symptom-based phenotypes, (3) describing health behaviors (including health service uses, information seeking, and use of self-management strategies), and (4) exploring potential complementary alternative treatment for dysmenorrhea. These studies build toward the development and testing precision-based interventions to support dysmenorrhea management. In addition to building her program of research, Dr. Chen has been engaged in interdisciplinary collaboration and mentoring in the areas of pain and symptom science, women’s health, and complementary integrative health. Her areas of methodological expertise include advanced psychometrics, survey research, and meta-analysis.
 
-              Source: IU School of Nursing faculty profile
+              **Data:** My team collected dysmenorrhea symptom data in two studies from a total of over 1400 female participants. Specifically, we asked questions about types of symptoms and symptom severity. We also have data on participants' demographics and clinical characteristics.
+
+              **Publication notes:** Students are welcome to add results to their resume. Prior to publishing the results, review, and approval from me is required. In addition, I request to be a co-author for presentations and papers related to this project.
+
+              **About the sponsor:** Dr. Chen X. Chen researches the management of dysmenorrhea, a common pain condition that puts women at higher risk for other chronic pain later in life. Her methods expertise includes psychometrics, survey research, and meta-analysis.
+      - component: PageSection
+        tagline: Respiratory modality after pediatric extubation
+        level: 3
+        content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/img-respiratory-modality.png
+                alt: Alluvial diagram of patients moving between types of respiratory support over time
+          - component: Markdown
+            data: |
+              **Sponsor:** Samer Abu Sultaneh
+
+              Pediatric patients can be assessed for extubation using different protocols (DSBT, CPAP/PS, or no extubation readiness trial). Our goal is to assess the respiratory mobility progression (RA, NC, HFNC, NIPPV, ETT) in the first 72 hrs after extubation.
+
+              **Data:** We are preparing to publish our study, so the figures will be used for publication.
+
+              **Publication notes:** We can add acknowledgement for the student in our next publication and the student can add it to their publication. Plan to submit a manuscript in Spring.
+
+              **About the sponsor:** Dr. Samer Abu Sultaneh, of the IU School of Medicine’s pediatric critical care department, works to standardize care and improve long-term outcomes for mechanically ventilated patients. Read more in his [IU School of Medicine faculty profile](https://medicine.iu.edu/faculty/21526/abu-sultaneh-samer/).
+      - component: PageSection
+        tagline: ChaCha menopause queries
+        level: 3
+        content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/logo-chacha.png
+                alt: ChaCha logo
+          - component: Markdown
+            data: |
+              **Sponsor:** Dr. Janet S. Carpenter
+
+              The ChaCha menopause query data is the foundation for building intervention modules to improve people’s knowledge and problem solving skills related to menopause. For this project, students work with the data to identify topics that people want to know about related to menopause. My team will use the results to build intervention modules on each topic, and apply for NIH R21 funding to pilot test their impact, and then get NIH R01 funding to test their efficacy and/or effectiveness. I envision an intervention for menopausal women (ages 42-62, female) that would include modules around what their teenager, male partner/spouse, or female family members/friends might also want to know.
+
+              A secondary purpose of the project is to identify what the general public who are not women aged 42-62 (all other ages and genders) want to know about menopause, which will be reported back to the North American Menopause Society to improve their educational website materials.
+
+              **Data:** In 2015, our laboratory became the only research team in the world with access to raw data from ChaCha for the years 2009 to 2012. ChaCha was a United States-based company that let users anonymously submit questions and receive a human-guided, real-time, anonymous, and verified answer.
+
+              Between 2009 and 2012, users submitted their questions via texts or the Web. After several queries from the same user, ChaCha asked the user to provide their age, sex, and zip code, but the information was not required. ChaCha is not a social media platform and its anonymity appears to allow users to ask unusual and potentially embarrassing or stigmatizing questions.
+
+              The ChaCha database contains 1.93 billion complete questions asked between January 2009 and November, 2012 by 19.3 million users. A menopause-related subset was identified by searching for questions containing a set of key words. We started with an initial set of keywords that were expanded based on our initial review of the data and variations in spelling of terms. The final set of keywords we used can be grouped into five broad topics: (1) menopause/menopausal status; (2) hot flash symptoms; (3) medications; (4) surgery; (5) specialty provider.
+
+              Our searches using these keywords resulted in 263,363 menopause-related queries in total (user age 13+) and 5,892 queries from women aged 40 to 62 years. The ChaCha user query data is provided to students in an Excel workbook for students to use. Students working on this project will be invited to be “collaborators” for the IU Box folder.
+
+              **Learn more:** [Carpenter, J.S., Groves, D., Chen, C.X., Otte, J.L., & Miller,W.R. (2017). Menopause and big data: Word adjacency graph modeling of menopause-related ChaCha data. _Menopause_, 24 (7), 783-788. DOI: 10.1097/GME.0000000000000833.](https://www.ncbi.nlm.nih.gov/pubmed/28225431)
+
+              **Publication notes:** The project sponsor would like to be a co-author for any publications that result from student projects using the dataset provided.
+
+              **About the sponsor:** Dr. Janet S. Carpenter studies the measurement, mechanisms, and management of menopausal symptoms in cancer survivors and midlife women. Her 2017 client project led to a [journal article (PDF)](https://cns.iu.edu/docs/publications/2017-carpenter-topical-geospatial-temporal-diffusion.pdf).
+      - component: PageSection
+        tagline: Text mining of user-generated queries on menstrual pain
+        level: 3
+        content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/img-chen.jpg
+                alt: Portrait of Dr. Chen X. Chen
+          - component: Markdown
+            data: |
+              **Sponsor:** Dr. Chen X. Chen
+
+              Menstrual pain is highly prevalent among women of reproductive age. By text-mining of user-generated queries, we try to understand the public’s information needs and concerns related to menstrual pain. The insights gained from this work will be used to develop interventions to support menstrual pain management. The specific goals for this project are to: (1) visualize the text data; (2) cluster and categorize questions; (3) summarize patterns and themes.
+
+              **Data:** The data to be mined are user-generated questions (i.e., text data) from ChaCha search engine (see ChaCha Menopause Details description for more details about the data set). The ChaCha query results were analyzed to identify all queries that include questions on menstrual pain; the results were split into two subsets. The first subset contains about 507,000 menstrual pain-related queries from females; the second contains about 114,000 menstrual pain-related queries from males. Demographic information (e.g., age, gender, geographical location) is available for some users. The ChaCha user query data is provided to students in an Excel workbook for students to use. Students working on this project will be invited to be “collaborators” for the IU Box folder.
+
+              **Learn more:** [Priest, C., Knopf, A., Carpenter, J.S., Furrey, C., Krishnan, A., Miller,W.R., Otte, J.L., Palakal, M., Wiehe, S. & Wilson, J. (2016). Finding the patient’s voice using big data: Analysis of users’ health-related concerns in the ChaCha question-and-answer service (2009-2012). _Journal of Medical Internet Research_, 18 (3), e44. DOI: 10.2196/jmir.5033.](https://www.ncbi.nlm.nih.gov/pubmed/26960745)
+
+              **Publication notes:** Students are welcome to add results to their resume. Prior to publishing the results, review and approval from me is required. In addition, I request to be a co-author for presentations and papers related to this project.
+
+              **About the sponsor:** Dr. Chen X. Chen researches the management of dysmenorrhea, a common pain condition that puts women at higher risk for other chronic pain later in life. Her methods expertise includes psychometrics, survey research, and meta-analysis.
+      - component: PageSection
+        tagline: Personalized post-surgery opioid risk mitigation and teaching
+        level: 3
+        content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/logo-opd.png
+                alt: SBIRT logo made of three puzzle pieces
+          - component: Markdown
+            data: |
+              **Sponsor:** An opioid-focused surgeon
+
+              Nearly 60% of surgical patients get opioids when they leave the hospital. Of those prescribe opioids, 10% of those patients become chronic users of opioids and 1% overdose. Given that 50 million surgeries occur every year, the exposure to opioids is dramatic. Overprescribing and lack of knowledge about proper use and risk by patients are at least, in part, implicated. When these patients leave the hospital with an opioid prescription, there is no well-designed worksheet to tell them how to take their medication and the risks involved.
+
+              The goal of this project is to create a personalized, auto-generated, easily understood opioid data sheet that presents best practice as well as use and risk data by procedure. We have created a database of typical opioid requirements for patients for numerous surgical procedures. We also have a database of the misuse risks associated with refills by surgical procedure. We also have a datasheet with several of the best practices organized as a list as well as examples of previous datasheets that are clearly inadequate. Now, we want you to help us build a worksheet surgeons around the country can give their patients to inform them and protect them from opioid misuse.
+
+              **Data:**
+
+              Data for this project includes:
+
+              1. Database of typical opioid needs by patient type and surgery.
+              2. Database of risk of misuse by patient type, number of refills, and surgery.
+              3. Datasheet of best practices.
+
+              The project sponsor will share this data with the team at the beginning of the project.
+
+              **Learn more:**
+
+              - Post-surgical opioid prescription and risk of addiction - blog post from Florida Prescription Addiction Hotline
+
+              **Publication notes:** The author would like to approve the any final publication, and be included as a co-author of the work.
   - component: PageSection
-    tagline: Visualizing evolutionary computation
-    anchor: evolutionary-computation
+    tagline: Ecology, environment, and energy
+    anchor: ecology-environment-and-energy
     level: 2
     content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/img-inspyred.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsors:** Jacob Barhak & Aaron Garrett
       - component: PageSection
-        tagline: Project description
+        tagline: 'Visualizing evidence of the oldest social graph on Earth: our living ecosystems'
         level: 3
         content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/logo-globi.png
+                alt: GloBI logo
           - component: Markdown
             data: |
-              The project will visualize Inspyred Evolutionary Computational (EC) algorithm results for the Traveling salesman problem or another problem. The students will be exposed to python libraries and NP hard problems. Moreover, they will get familiar with EC optimization methods such as Genetic Algorithms. The end product of this work is visualization of progress of complex algorithms - advanced students may choose to integrate their solution in open source software.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The code and data that show the solution of the traveling salesman problem is available online as part of the archive.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              [Inspyred library reference](https://pythonhosted.org/inspyred/reference.html)
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Students can publish the project results and mention the Inspyred library. In fact students will be encouraged to make their solution available as open source software.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Source: [Jacob Barhak’s website](https://sites.google.com/site/jacobbarhak/)
-  - component: PageSection
-    tagline: The Salons Project
-    anchor: salons-project
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/img-salon.jpg
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Dr. Melanie Conroy
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The Salons Project is a part of Mapping the Republic of Letters at Stanford University. The co-editors are Melanie Conroy and Chloe Edmondson. We study gatherings in women's homes from 1700 to 1814. Our dataset consists of attendance records for the most prominent Parisian salons of the Enlightenment era. These networks were some of the key meeting places for the French Enlightenment. Questions include: how did social class, gender, nationality, and other social traits relate to philosophical and other interests, as well as to what extent salons were open to women and radical philosophers.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              No restrictions.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              [The Salons Project website](http://blogs.memphis.edu/salonsproject/)
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              No conditions so long as data source is acknowledged.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Melanie Conroy’s research explores literature, the visual, and gender studies in modern France and Europe. She is currently working on cultural histories of the aristocracy and of European salons as sites of literary production.
+              **Sponsor:** Jorrit Poelen
 
-              She received her doctorate from Stanford University in 2012. She also holds MAs from the University of Buffalo and the Université de Paris VIII. At the University of Memphis, she teaches nineteenth-century literature, French civilization, French and Francophone visual culture, and intermediate French language. She is currently the convener for the "Digital Humanities Methods" Community of Research Scholars at the University of Memphis.
-
-              While at Stanford, she was the managing editor of Republics of Letters and lab manager for the Humanities + Design lab (CESTA). She taught in two new interdisciplinary programs Education as Self-Fashioning and Thinking Matters. She has recently published articles in Poetics Today, Nineteenth-Century French Studies, Médias 19, RELIEF, Romance Notes, and The Journal of Modern History - on nineteenth- and twentieth-century French fiction, salons, visual representations, and the theory of the novel. She is the project lead on three digital humanities projects: The Salons Project (Mapping Republics of Letters), Mapping Balzac, and 19th-Century Networks. Her work has been supported by a Whiting Fellowship, as well as the College of the Arts and Sciences and the Marcus Orr Center for the Humanities at the University of Memphis.
-
-              In her current book project, Salons: A Digital History, she uses a dataset developed through "The Salons Project," a part of Mapping the Republic of Letters at Stanford University, to tell a nuanced story about the many forms that European salons took from 1700 to 1914. Featuring discussions of Germaine de Staël, Delphine de Girardin, Rachilde, and other salonnières of the period, this full-length study positions European salons as a unique lieu de mémoire. Feminine sociability invested modern poetic and literary encounters in Europe with an aesthetic of connectedness that is missing from contemporary literary life. Arguing against the masculinist narratives of Barthes and Habermas, she contends that the aesthetics of feminized mondain culture continued to mark literary production well after writing became a profession with its own norms. Her second project, The Afterlife of the French Aristocracy, 1789-1914, explores discourses of nobility in nineteenth-century French literature and to show that these discourses were not necessarily reactionary, even when they were extremely classist.
-
-              She is a moderator for the "Nineteenth-Century French Studies Friends" [Facebook group](https://www.facebook.com/groups/130048300391479/), as well as the faculty liaison for the [French Club](https://www.facebook.com/groups/596878620344149/?ref=bookmarks) at the University of Memphis. She writes reviews for the [LSE Review of Books](https://blogs.lse.ac.uk/lsereviewofbooks/) and blog posts about the digital humanities on HASTAC.
-
-              Source: [Melanie Conroy’s website](https://sites.google.com/view/melanierconroy)
-  - component: PageSection
-    tagline: 'Visualizing evidence of the oldest social graph on Earth: our living ecosystems'
-    anchor: living-ecosystems
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/logo-globi.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Jorrit Poelen
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
               Our ecosystems consist of intricate interdependent webs of interacting organisms. This ecological "social" graph of life on earth is becoming available digitally as (citizen) scientists are openly sharing their ecological datasets. Global Biotic Interactions (GloBI, https://globalbioticinteractions.org) carefully stitches together these open datasets to provide a global view of how species interact (e.g., predator-prey, pathogen-host, parasite-host, pollinator-plant). An ongoing challenge is to visualize the chain of evidence that supports an interaction claim. Traditionally, the origin, or provenance, of a claim is captured by a scientific reference. Currently, GloBI attempts to capture the authority and location of a claim. The challenge of this project is to design a visual representation of complex ecological evidence chains (e.g., Bees pollinate plants as described by ...) to help (citizen) scientists better navigate the millions of ecological claims made available through GloBI.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Global Biotic Interactions (GloBI) data captures, among other things, the scientific name, interaction type, location, time and life stage of interacting organisms. Also, GloBI data describes the authority and digital origins of the claim in the form of URLs, DOIs and human readable citations.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              [GloBI website](https://globalbioticinteractions.org)
+
+              **Data:** Global Biotic Interactions (GloBI) data captures, among other things, the scientific name, interaction type, location, time and life stage of interacting organisms. Also, GloBI data describes the authority and digital origins of the claim in the form of URLs, DOIs and human readable citations.
+
+              **Learn more:** [GloBI website](https://globalbioticinteractions.org)
 
               Jorrit H. Poelen, James D. Simons and Chris J. Mungall. (2014). Global Biotic Interactions: An open infrastructure to share and analyze species-interaction datasets. Ecological Informatics. DOI: [10.1016/j.ecoinf.2014.08.005](https://doi.org/10.1016/j.ecoinf.2014.08.005)
+
+              **Publication notes:** GloBI data can be openly accessed. Please do note that academic tradition is to cite the appropriate sources to attribute data providers and to establish a chain of trust. Also, students are expected to openly publish their results in a reliable and citable publication platform like [figshare](https://figshare.com), [Zenodo](https://zenodo.org) or [OSF](https://osf.io) to help share their insights to benefit future collaborators.
+
+              **About the sponsor:** Jorrit Poelen is an independent open source and open data developer and consultant in Oakland, CA. In 2013, Jorrit founded Global Biotic Interactions (GloBI) to share, access, and analyze species interaction datasets.
       - component: PageSection
-        tagline: Publication notes
+        tagline: Visualizing research silos in ecological interaction datasets
         level: 3
         content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/logo-globi.png
+                alt: GloBI logo
           - component: Markdown
             data: |
-              GloBI data can be openly accessed. Please do note that academic tradition is to cite the appropriate sources to attribute data providers and to establish a chain of trust. Also, students are expected to openly publish their results in a reliable and citable publication platform like [figshare](https://figshare.com), [Zenodo](https://zenodo.org) or [OSF](https://osf.io) to help share their insights to benefit future collaborators.
+              **Sponsor:** Jorrit Poelen
+
+              Open access to high quality and integrated ecological datasets is important to better understand and preserve the ecosystems that sustain life on earth. The goal of this project is to visualize and identify research Silos (or overlap) in geospatial temporal species interaction datasets (e.g., bees pollinate plants, sea otters eat crabs, and the black plague is spread by rodents). The scientific and practical value of this is to help researchers, and their funders, identify collaboration opportunities in an effort to increase the quality of datasets while avoiding duplicate work.
+
+              Even though acquiring ecological data is resource intensive and time sensitive, anecdotal evidence suggests that research efforts in ecology are siloed. These siloed research efforts might explain the sparseness (aka the “Eltonian Shortfall”) of openly available datasets that describe how organisms interact in our global ecosystems.
+
+              **Data:** GloBI mines existing datasets that describe how organisms interact. On November 2017, GloBI includes about 2M interactions across over 100,000 taxa (see [Taxon on Wikipedia](https://en.wikipedia.org/wiki/Taxon)). This makes GloBI one of the largest, openly accessible resources of species interaction records available today.
+
+              The primary dataset is provided through GloBI consists of open-access, integrated, species interaction datasets. Secondary datasets include Global Biodiversity Information Facility (GBIF), Integrated Digitized Biocollections (iDigBio), or similar open-access projects that provide additional information on where and when individual species occurred.
+
+              GloBI data records are available in tsv (tab separated values) files, n-quads, web API, R package and JavaScript libraries), among others.
+
+              **Learn more:**
+
+              - Jorrit H. Poelen, James D. Simons and Chris J. Mungall. (2014). Global Biotic Interactions: An open infrastructure to share and analyze species-interaction datasets. Ecological Informatics. DOI: [10.1016/j.ecoinf.2014.08.005](https://doi.org/10.1016/j.ecoinf.2014.08.005)
+              - [Global Biotic Interactions Project website](https://globalbioticinteractions.org/)
+              - [GloBI Blog](https://blog.globalbioticinteractions.org/)
+              - [GloBI Data](https://www.globalbioticinteractions.org/data)
+              - [GloBI Data Github Repository](https://github.com/jhpoelen/eol-globi-data)
+
+              **Publication notes:**
+
+              Students may publish the results as they please; however, the project sponsor strongly encourages open access publications. For examples of prior student publications, please see previous IVMOOC projects at:
+
+              - [Visualizing Missing Connections in GloBI](https://www.globalbioticinteractions.org/2017/06/22/missed-connections/)
+              - [Interactive Visualization Biological Interactions](https://www.globalbioticinteractions.org/2015/05/23/massive-open-online-data/)
+              - [Mapping the Food Web of the World](https://www.globalbioticinteractions.org/2014/06/06/a-food-web-map-of-the-world/)
+
+              **About the sponsor:** Jorrit Poelen is a freelance software engineer in Oakland, CA, with more than 15 years of work in neuroscience, health informatics, financial risk management, and ecological informatics. Current projects include [Global Biotic Interactions](https://globalbioticinteractions.org/) and [gimmefreshdata](https://gimmefreshdata.github.io/).
       - component: PageSection
-        tagline: About the sponsor
+        tagline: Visualizing Indiana University’s multidisciplinary network of researchers tackling the Prepared for Environmental Change Grand Challenge
         level: 3
         content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/img-environmental-resilience.png
+                alt: 'Environmental Resilience Institute graphic: more than 100 researchers and 30 funded projects, beside an illustrated map of Indiana'
           - component: Markdown
             data: |
-              Jorrit Poelen is an independent open source/data developer and consultant with over 18 years of experience in academic, industry, government and startup settings. Jorrit lives and works in Oakland, CA. Jorrit worked with collaborators associated with the University of Miami, Texas A&M Corpus Christi, University of British Columbia, Oregon State University, Smithsonian Institution, University of Washington, University of New Brunswick, UC Santa Barbara, UC Berkeley, the University of Florida, and the Vrije Universiteit Amsterdam to help better access, integrate and analyze existing biodiversity datasets at scale. In 2013, Jorrit founded Global Biotic Interactions (GloBI, [GloBI website](https://globalbioticinteractions.org)), an infrastructure to share, access and analyze existing species interaction datasets.
+              **Sponsor:** Justin P. Peters
+
+              Research at the Environmental Resilience Institute (ERI) involves more than 100 faculty, post-docs, students and organizations, partnering with business, organizations and government entities across the state. A goal of the project would be to highlight by visualization the various schools and disciplines of all affiliated researchers, leadership, advisory boards, and staff as well as their contributions to the ERI working groups.
+
+              **Data:** Spreadsheets of research affiliates can be provided with links to each faculty bio webpage as well as working group membership(s).
+
+              **Learn more:** [Environmental Resilience Institute partners](https://eri.iu.edu/who-we-work-with/index.html)
+
+              **Publication notes:** No conditions. The ability to add or remove entities to any produced visualizations as researchers, partners, and affiliates come and go would be ideal.
+
+              **About the sponsor:** Justin P. Peters is the ERI data manager and a Ph.D. student in information science at IU. Read more on [Justin Peters’s GitHub site](http://gisjustin.github.io/).
+      - component: PageSection
+        tagline: Solar performance analysis
+        level: 3
+        content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/img-solar-performance.png
+                alt: Four charts of solar power data, including battery charge and battery health over time
+          - component: Markdown
+            data: |
+              **Sponsor:** Ross Berryhill
+
+              **The problem:** Residential solar photovoltaic (PV) systems are a growing part of the energy mix, but these systems are often poorly designed, deployed, and managed. They generate a significant amount of data that could be used to help drive improvements, but this data generally is not being used effectively today.
+
+              **The project objective:** A key to improving residential solar system deployments is to enable to installers and homeowners to better visualize and understand how well their systems are performing, and how they can be improved. Some questions that could be answered with the data that is readily available include:
+
+              - How does actual performance compare to the installers estimates? What is the cause of any differences?
+              - What is the best system architecture for any given application? What utility rate structure should be selected? What potential benefits could battery storage provide, and how should it be managed?
+              - Is solar a good or bad investment - environmentally and financially - for this specific residence?
+              - How much can system performance be improved by relocating panels or obstructions?
+              - How can consumption be reduced and time-shifted to better match the solar production and utility rate structure?
+              - What is the impact of this system on the electric grid? How can the benefits be increased?
+
+              **Data:**
+
+              The primary data source for this project is time-series sample data generated by one or more local solar installations. The content and format of the data is described in the SolarEdge Cloud Monitoring Server API Documentation:
+
+              - [Sample day file (TXT)](https://solarperf.s3.amazonaws.com/zDayFileObj.txt)
+              - [Solar Performance Analysis project site](https://prezlife.github.io/SPA-Project/)
+
+              **Learn more:**
+
+              - [The SolarEdge monitoring platform](https://www.solaredge.com/us/products/pv-monitoring#/)
+              - [SCI REMC residential rate schedules](https://www.sciremc.com/rates)
+              - NREL PVWatts Calculator
+
+              **Publication notes:** No restrictions.
+
+              **About the sponsor:** Ross Berryhill develops applications that integrate learning, analytics, and optimization.
   - component: PageSection
-    tagline: Student experiments on the International Space Station
-    anchor: space-station-experiments
+    tagline: Science, computing, and engineering
+    anchor: science-computing-and-engineering
     level: 2
     content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/img-space-station.jpg
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Dan Barstow
       - component: PageSection
-        tagline: Project description
+        tagline: Visualizing evolutionary computation
         level: 3
         content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/img-inspyred.png
+                alt: 'Inspyred evolutionary computation diagram: candidate solutions pass through a generator, evaluator, selector, and variators until the best solution is found'
           - component: Markdown
             data: |
-              Our organization (a non-profit) manages the International Space Station US National Lab, including promoting large-scale use of the ISS by elementary, middle and high school students to do experiments on-orbit. Over the past five years, students have launched and operated hundreds of experiments, ranging from spiders in space, to Earth observation, on-orbit robotics and so many more. In fact, we've done so many student experiments, and have so many pathways to engage students, that now we need a better way to help students understand what is possible, inspire their imagination, support their experiments and share results with other students, educators and the public. This is a true revolution in educational access to space, and solving the challenges of this new venue will open this up to many more students.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The International Space Station is inherently global, with 18 countries supporting its overall operations, and many more accessing and using it as a platform for research, business and education. Our data set for this project has an incredible wealth, including data from NASA telemetry about the ISS, data about the 20+ programs that use the ISS for education, and results from the student experiments.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Use the link above, to explore the educational programs using the ISS - each has a wealth of data about student experiments.
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              No constraints, except that you need to cite your partnership with the ISS National Lab. We also want to include the results in our web site and public communications.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Daniel Barstow is Senior Education Manager for the International Space Station National Lab. In this role, he supports large-scale use of the ISS by students, teachers and the public. Previously, he was Director of TERC’s Center for Earth and Space Science Education, President of the Challenger Learning Center network, Development Director for the Virtual High School, and Principal Investigator for Windows on Earth, an Earth observation experiment on the ISS. His work, along with colleagues and partners, has revolutionized educational access to the ISS, enabling learners to design, build, launch and operate their own experiments on the ISS.
-  - component: PageSection
-    tagline: Respiratory modality after pediatric extubation
-    anchor: pediatric-extubation
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/img-respiratory-modality.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Samer Abu Sultaneh
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Pediatric patients can be assessed for extubation using different protocols (DSBT, CPAP/PS, or no extubation readiness trial). Our goal is to assess the respiratory mobility progression (RA, NC, HFNC, NIPPV, ETT) in the first 72 hrs after extubation.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              We are preparing to publish our study, so the figures will be used for publication.
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              We can add acknowledgement for the student in our next publication and the student can add it to their publication. Plan to submit a manuscript in Spring.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Samer Abu Sultaneh joined the IU School of Medicine faculty in 2012. Focusing on service to his patients, the university and the department, he serves as chair of the unplanned extubation committee, co-chair of the IUSM maintenance of certification QI portfolio committee and associate fellowship director in the department of pediatric critical care.
+              **Sponsors:** Jacob Barhak & Aaron Garrett
 
-              Given his passion for safe, effective and efficient care, Dr. Abu Sultaneh has a special interest in the standardizing of care and long-term outcome of mechanically ventilated patients. His efforts include investigating and standardizing the extubation readiness evaluation, decreasing the duration of mechanical ventilation and mentoring of fellows to continue work in this area.
+              The project will visualize Inspyred Evolutionary Computational (EC) algorithm results for the Traveling salesman problem or another problem. The students will be exposed to python libraries and NP hard problems. Moreover, they will get familiar with EC optimization methods such as Genetic Algorithms. The end product of this work is visualization of progress of complex algorithms - advanced students may choose to integrate their solution in open source software.
 
-              Dr. Abu Sultaneh is also very interested in the area of community outreach education, being a co-leader of the Pediatric Community Outreach Mobile Education (PCOME) initiative. The aim of PCOME is to improve the quality of patient care pre-transport to Riley Hospital for Children.
+              **Data:** The code and data that show the solution of the traveling salesman problem is available online as part of the archive.
 
-              A native of Jordan, Dr. Abu Sultaneh participates in Riley's international heart mission which aims to conduct open heart surgeries for children with complex heart disease.
+              **Learn more:** [Inspyred library reference](https://pythonhosted.org/inspyred/reference.html)
 
-              Source: [IU School of Medicine faculty profile](https://medicine.iu.edu/faculty/21526/abu-sultaneh-samer/)
-  - component: PageSection
-    tagline: Atlas of Molecular Scaffolds
-    anchor: molecular-scaffolds
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/img-atlas-molecular-scaffolds.jpg
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Barbara Zdrazil
+              **Publication notes:** Students can publish the project results and mention the Inspyred library. In fact students will be encouraged to make their solution available as open source software.
+
+              **About the sponsors:** [Jacob Barhak’s website](https://sites.google.com/site/jacobbarhak/)
       - component: PageSection
-        tagline: Project description
+        tagline: Atlas of Molecular Scaffolds
         level: 3
         content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/img-atlas-molecular-scaffolds.jpg
+                alt: Earth seen from space, with molecular structure models on its surface
           - component: Markdown
             data: |
+              **Sponsor:** Barbara Zdrazil
+
               The project aims to visualize geographical interactions of chemical research. Given a data set of molecular scaffolds (molecular frameworks) and their information about the paper in which it has been published (PubMedID, publication date, author affiliations), frequently used scaffolds per country can be visualized. In addition, collaborative chemical research can be identified via the author affiliations. Not yet identified possibilities of research collaborations can also be displayed by creating connections between institutions that are working on the same scaffolds but have not yet published together in the same paper (can be identified via PubMedID). Ultimately, changes of collaborative chemical research over time can be displayed by including the information of the publication date.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The provided data set (540,455 rows) includes information on the paper identifier ("PMID"), molecular scaffold ("Murcko scaffold"), country ("Country"), publication year ("Year"), publication month ("Month"), author affiliations ("Affiliations"), counts of different affiliations given for a paper ("Number_Affiliations").
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              In a previous paper we investigated the popularity of molecular scaffolds in the Medicinal Chemistry literature ([paper on Dropbox](https://www.dropbox.com/sh/04e1ga8gvakm3ag/AADQ1iBYe34ioHNd8_wo4yRha?dl=0)). In this study, we want to focus on the geographic distribution of molecular scaffolds and changes over time as well as identify new possibilities for collaborative research in Medicinal Chemistry.
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The project sponsor would like to be a co-author for any publications that result from student projects using the dataset provided.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              We are addressing fundamental biological and biomedical questions by integrating large-scale data analyses, bioactivity profiling, and computational modeling (both ligand- and structure-based). By applying computational molecular design techniques together with data science approaches, a timely and effective way of utilizing the available (open) data to answer the biomedical question is always part of our research strategy. Putting the question from the molecular level into a larger (data) context delivers a more comprehensive picture of the biological event.
 
-              Source: [Barbara Zdrazil’s homepage](https://homepage.univie.ac.at/barbara.zdrazil/)
-  - component: PageSection
-    tagline: Visualizing the impact of training datasets on machine learning performance
-    anchor: machine-learning-training-data
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/img-neec.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Naval Engineering Education Consortium (NEEC)
+              **Data:** The provided data set (540,455 rows) includes information on the paper identifier ("PMID"), molecular scaffold ("Murcko scaffold"), country ("Country"), publication year ("Year"), publication month ("Month"), author affiliations ("Affiliations"), counts of different affiliations given for a paper ("Number_Affiliations").
+
+              **Learn more:** In a previous paper we investigated the popularity of molecular scaffolds in the Medicinal Chemistry literature ([paper on Dropbox](https://www.dropbox.com/sh/04e1ga8gvakm3ag/AADQ1iBYe34ioHNd8_wo4yRha?dl=0)). In this study, we want to focus on the geographic distribution of molecular scaffolds and changes over time as well as identify new possibilities for collaborative research in Medicinal Chemistry.
+
+              **Publication notes:** The project sponsor would like to be a co-author for any publications that result from student projects using the dataset provided.
+
+              **About the sponsor:** Barbara Zdrazil’s research combines large-scale data analysis, bioactivity profiling, and computational modeling to answer biological and biomedical questions. Read more on [Barbara Zdrazil’s homepage](https://homepage.univie.ac.at/barbara.zdrazil/).
       - component: PageSection
-        tagline: Project description
+        tagline: Visualizing the impact of training datasets on machine learning performance
         level: 3
         content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/img-neec.png
+                alt: NEEC For Students logo
           - component: Markdown
             data: |
+              **Sponsor:** Naval Engineering Education Consortium (NEEC)
+
               The ultimate goal of the project is to develop interactive visualizations that help explain the structure, run-time dynamics, and results of different machine learning (ML) algorithms. In this project, we are interested in visualizations that help communicate the impact of training data on learning performance. Specifically, we are looking for visualizations that map high dimensional image training datasets into two-dimensional data spaces that can be readily understood and explored interactively. Different image similarity metrics should be explored and dimension reduction techniques such as PCA, t-SNE, and UMAP should be used to layout training data in two-dimensional spaces. Results should be used to estimate and communicate the decision boundaries of ML classifiers; to compare how different training datasets affect ML prediction performance, and even to see how prediction performance changes as training progresses.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
+
+              **Data:**
+
               **Plane:** The aim of this dataset is to help address the difficult task of detecting the location of airplanes in satellite images. Automating this process can be applied to many issues including monitoring airports for activity and traffic patterns, and defense intelligence. Provided is a zipped directory planesnet.zip that contains the entire dataset as .png image chips. Each individual image filename follows a specific format: `{label}__{scene id}__{longitude}_{latitude}.png`. The pixel value data for each 20x20 RGB image is stored as a list of 1200 integers within the data list. The first 400 entries contain the red channel values, the next 400 the green, and the final 400 the blue. The image is stored in row-major order so that the first 20 entries of the array are the red channel values of the first row of the image.
 
               **Ship:** The aim of this dataset is to help address the difficult task of detecting the location of large ships in satellite images. Automating this process can be applied to many issues including monitoring port activity levels and supply chain analysis. The dataset consists of image chips extracted from Planet satellite imagery collected over the San Francisco Bay and San Pedro Bay areas of California. It includes 4000 80x80 RGB images labeled with either a "ship" or "no-ship" classification. Image chips were derived from PlanetScope full-frame visual scene products, which are orthorectified to 3-meter pixel size.
@@ -392,12 +354,9 @@ content:
 
               - [Plane dataset](https://www.kaggle.com/rhammell/planesnet/download)
               - [Ship dataset](https://www.kaggle.com/rhammell/ships-in-satellite-imagery/download)
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
+
+              **Learn more:**
+
               Papers about visualization of ML:
 
               - [The Building Blocks of Interpretability](https://distill.pub/2018/building-blocks/?utm_campaign=Revue%20newsletter&utm_medium=Newsletter&utm_source=Deep%20Learning%20)
@@ -412,151 +371,132 @@ content:
               - [GANLAB](https://poloclub.github.io/ganlab/)
               - [ConvNetJS](https://cs.stanford.edu/people/karpathy/convnetjs/)
               - 3D Visualization of a Convolutional Neural Network
+
+              **Publication notes:** The project sponsor would be very happy if students get publishable results and would be happy to co-author a paper with them if they choose to do so. Students may freely mention results on resumes.
+
+              **About the sponsor:** Dr. David J. Crandall, an associate professor at the IU Luddy School of Informatics, Computing, and Engineering, directs the IU Computer Vision Lab. Dr. Crandall and Ph.D. student Yingnan Ju work on a NEEC project about visualizing machine learning.
       - component: PageSection
-        tagline: Publication notes
+        tagline: Visualizing the population modeling map
         level: 3
         content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/img-popmod.png
+                alt: The word POPMOD spelled out in colored smiley faces
           - component: Markdown
             data: |
-              The project sponsor would be very happy if students get publishable results and would be happy to co-author a paper with them if they choose to do so. Students may freely mention results on resumes.
+              **Sponsor:** Jacob Barhak
+
+              The field of population modeling is composed of many researchers that model populations of different types with overlapping methods. Recently, the population modeling working group started mapping the field to help researchers locate similar work and potentially reuse work done by other researchers in parallel fields.
+
+              Possible ideas on how to visualize the dataset better could be:
+
+              1. Showing keywords associated with population modeling sized according to how common they are and if a word is clicked, researchers who qualify for that work will be shown alongside links to their publications. For example, the word Monte Carlo or Agent Based will be very common.
+              2. Showing the modelers as icons in space and show connections among their work through links that represent a common element they use with different colors.
+
+              **Learn more:**
+
+              - See relevant links at: [population modeling working group page](https://simtk.org/projects/popmodwkgrpimag)
+
+              **Publication notes:** No special conditions. However, it would be nice if the students will report back to the mailing list and contact the researchers that contributed work to let them know about the new map. Resulting web sites or other visualization products should link to the [population modeling working group page](https://simtk.org/projects/popmodwkgrpimag)
+
+              **About the sponsor:** [Jacob Barhak’s website](https://sites.google.com/site/jacobbarhak/)
       - component: PageSection
-        tagline: About the sponsor
+        tagline: Visualizing the evolution of website design
         level: 3
         content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/img-web.jpg
+                alt: Website screenshot beside a heat map of the same page
           - component: Markdown
             data: |
-              Dr. David J. Crandall is an Associate Professor at the Luddy School of Informatics, Computing, and Engineering at Indiana University where he directs the IU Computer Vision Lab. Yingnan Ju is a Ph.D. student in ISE. Both Dr. Crandall and Yingnan are working on a NEEC project about visualization of machine learning.
+              **Sponsor:** Dr. David J. Crandall
+
+              With over 25 years of history, the web itself has become a significant cultural artifact. We are studying how website design has changed over time, and how these changes reflect changes in culture, technology, aesthetics, etc. We are studying these changes through both user studies (e.g., interviewing web designers) and through automated analysis using computer vision and machine learning. We would like help in creating visualizations to explore and discover patterns of web design changes over time.
+
+              **Data:** The dataset for this project uses screenshots from several hundred websites over a period of about 15 years. The dataset is derived from the Internet Archive’s Wayback Machine using a web scraper.
+
+              **Learn more:**
+
+              Some initial work on this project can be found here:
+
+              - [Doosti, B., Crandall, D.J., & Su, N.M. (2017). A Deep Study into the History of Web Design. In _Proceedings of the 2017 ACM on Web Science Conference. Troy: New York. (pp. 329-338). DOI: 10.1145/3091478.3091503_](https://vision.soic.indiana.edu/webdesign/) ([pdf copy](https://vision.soic.indiana.edu/papers/webdesign2017websci.pdf))
+              - [Chen, W., Crandall, D.J., & Su, N.M. (2017). Understanding the aesthetic evolution of websites: Towards a notion of design periods. In _Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems._ Denver, CO. (pp. 5976-5987). DOI: 10.1145/3025453.3025607](https://vision.soic.indiana.edu/papers/webevolution2017chi.pdf)
+
+              **Publication notes:** The project sponsor would be very happy if students get publishable results and would be happy to co-author a paper with them if they choose to do so. Students may freely mention results on resumes.
+
+              **About the sponsor:** Dr. David J. Crandall, an associate professor at the IU Luddy School of Informatics, Computing, and Engineering, directs the [IU Computer Vision Lab](https://vision.soic.indiana.edu/). Dr. Crandall’s computer vision research teaches computers to infer meaning from images.
+      - component: PageSection
+        tagline: Visualization of time-resolved electronic crystal structure relaxations
+        level: 3
+        content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/logo-den.png
+                alt: 3D rendering of a crystal structure, with atoms on an electron density surface
+          - component: Markdown
+            data: |
+              **Sponsor:** DENRelax and Institute of Experimental Physics, TU Bergakademie Freiberg
+
+              Dynamics on an electronic level play a crucial role in most mass transport mechanisms within crystals, such as ionic conduction in energy materials. Large datasets of time-resolved electron densities can be calculated for these kinds of processes by means of modern quantum-chemical modeling techniques, like density functional theory. However, an understanding of the particular interactions within the transport process (i.e. the time-resolved breaking and formation of chemical bonds) remains tedious. A detailed visualization of ionic and electronic relaxations and electron density redistribution would greatly enhance today’s capabilities of data analysis and interpretation.
+
+              **Data:** The data sets for this project comprise 10 time steps, each reflected by a scalar electron density map on a 72x72x120 data point grid for the 3D-periodic supercell and a respective list of atomic positional coordinates. Students may use the software tool Cinector GmbH, in addition to open codes such as the Python Mayavi package.
+
+              **Learn more:**
+
+              - Meutzner, F., Münchgesang, W., Leisegang, T., Schmid, R., Zschornak, M., Ureña de Vivanco, M., Shevchenko, A.P., Blatov, V.A., & Meyer, D.C. (2017). Identification of solid oxygen-containing Na-electrolytes: An assessment based on crystallographic and economic parameters. _Crystal Research and Technology_. 52, 160022.
+              - [Zschornak, M. (2015). Defect-induced local electronic structure modifications within the system SrO - SrTiO3 - TiO2: symmetry and disorder. Doctoral thesis, TU Bergakademie Freiberg.](https://nbn-resolving.de/urn:nbn:de:bsz:105-qucosa-169703)
+              - Meutzner, F., Münchgesang, W., Kabanova, N.A., Zschornak, M., Leisegang, T., Blatov, V.A., & Meyer, D.C. (2015). On the way to new possible Na-ion conductors: The Voronoi-Dirichlet approach, data mining and symmetry considerations in ternary Na oxides. _Chemistry - A European Journal_. 21, 16601-16608.
+              - Zschornak, M., Richter, C., Nentwich, M., Stöcker, H., Gemming, S., & Meyer, D.C.(2014). Probing a crystal’s short-range structure and local orbitals by Resonant X-ray Diffraction methods. _Crystal Research and Technology_. 49, 43-54.
+              - Zschornak, M., Gemming, S., Gutmann, S., Weißbach, T., Stöcker, H., Leisegang, T., Riedl, T., Tränkner, M., Gemming, T., & Meyer, D.C. (2010). Surface modeling and chemical solution deposition of SrO(SrTiO3)n Ruddlesden-Popper phases. _Acta Materialia_. 58, 4650.
+              - [Mayavi Python package documentation](https://docs.enthought.com/mayavi/mayavi/)
+              - [Mayavi Python package download](https://pypi.python.org/pypi/mayavi)
+
+              **Publication notes:** The project sponsor would like to approve the results and be a co-author on any publication; however, students may use the results of the project in their resume and portfolios.
   - component: PageSection
-    tagline: Visualizing Indiana University’s multidisciplinary network of researchers tackling the Prepared for Environmental Change Grand Challenge
-    anchor: environmental-change-researchers
+    tagline: Education and outreach
+    anchor: education-and-outreach
     level: 2
     content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/img-environmental-resilience.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Justin P. Peters
       - component: PageSection
-        tagline: Project description
+        tagline: Student experiments on the International Space Station
         level: 3
         content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/img-space-station.jpg
+                alt: The International Space Station orbiting above Earth
           - component: Markdown
             data: |
-              Research at the Environmental Resilience Institute involves more than 100 faculty, post-docs, students and organizations, partnering with business, organizations and government entities across the state. A goal of the project would be to highlight by visualization the various schools and disciplines of all affiliated researchers, leadership, advisory boards, and staff as well as their contributions to the ERI working groups.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Spreadsheets of research affiliates can be provided with links to each faculty bio webpage as well as working group membership(s).
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              [Environmental Resilience Institute partners](https://eri.iu.edu/who-we-work-with/index.html)
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              No conditions. The ability to add or remove entities to any produced visualizations as researchers, partners, and affiliates come and go would be ideal.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Justin Peters, ERI Data Manager, Ph.D. student, Information Science, School of Informatics, Computing, and Engineering at Indiana University.
+              **Sponsor:** Dan Barstow
 
-              [Github Site](http://gisjustin.github.io/)
-  - component: PageSection
-    tagline: Solar performance analysis
-    anchor: solar-performance
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/img-solar-performance.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Ross Berryhill
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              **The problem:** Residential solar photovoltaic (PV) systems are a growing part of the energy mix, but these systems are often poorly designed, deployed, and managed. They generate a significant amount of data that could be used to help drive improvements, but this data generally is not being used effectively today.
+              Our organization (a non-profit) manages the International Space Station (ISS) US National Lab, including promoting large-scale use of the ISS by elementary, middle and high school students to do experiments on-orbit. Over the past five years, students have launched and operated hundreds of experiments, ranging from spiders in space, to Earth observation, on-orbit robotics and so many more. In fact, we've done so many student experiments, and have so many pathways to engage students, that now we need a better way to help students understand what is possible, inspire their imagination, support their experiments and share results with other students, educators and the public. This is a true revolution in educational access to space, and solving the challenges of this new venue will open this up to many more students.
 
-              **The project objective:** A key to improving residential solar system deployments is to enable to installers and homeowners to better visualize and understand how well their systems are performing, and how they can be improved. Some questions that could be answered with the data that is readily available include:
+              **Data:** The International Space Station is inherently global, with 18 countries supporting its overall operations, and many more accessing and using it as a platform for research, business and education. Our data set for this project has an incredible wealth, including data from NASA telemetry about the ISS, data about the 20+ programs that use the ISS for education, and results from the student experiments.
 
-              - How does actual performance compare to the installers estimates? What is the cause of any differences?
-              - What is the best system architecture for any given application? What utility rate structure should be selected? What potential benefits could battery storage provide, and how should it be managed?
-              - Is solar a good or bad investment - environmentally and financially - for this specific residence?
-              - How much can system performance be improved by relocating panels or obstructions?
-              - How can consumption be reduced and time-shifted to better match the solar production and utility rate structure?
-              - What is the impact of this system on the electric grid? How can the benefits be increased?
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The primary data source for this project is time-series sample data generated by one or more local solar installations. The content and format of the data is described in the SolarEdge Cloud Monitoring Server API Documentation:
+              **Learn more:** Use the link above, to explore the educational programs using the ISS - each has a wealth of data about student experiments.
 
-              - [Sample day file (TXT)](https://solarperf.s3.amazonaws.com/zDayFileObj.txt)
-              - [Solar Performance Analysis project site](https://prezlife.github.io/SPA-Project/)
+              **Publication notes:** No constraints, except that you need to cite your partnership with the ISS National Lab. We also want to include the results in our web site and public communications.
+
+              **About the sponsor:** Daniel Barstow is Senior Education Manager for the ISS National Lab, where he supports large-scale use of the space station by students, teachers, and the public.
       - component: PageSection
-        tagline: Related publications and websites
+        tagline: 'Interdisciplinary training in complex networks and systems: collaboration, disciplines, and mentorship visualization'
         level: 3
         content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/img-cns-nrt.png
+                alt: CNS NRT logo
           - component: Markdown
             data: |
-              - [The SolarEdge monitoring platform](https://www.solaredge.com/us/products/pv-monitoring#/)
-              - [SCI REMC residential rate schedules](https://www.sciremc.com/rates)
-              - NREL PVWatts Calculator
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              No restrictions.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              I develop applications that integrate learning, analytics, and optimization.
-  - component: PageSection
-    tagline: 'Interdisciplinary training in complex networks and systems: collaboration, disciplines, and mentorship visualization'
-    anchor: complex-networks-training
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/img-cns-nrt.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Olga Scrivner
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
+              **Sponsor:** Olga Scrivner
+
               The Complex Networks and Systems NSF Research Traineeship (CNS-NRT) is an interdisciplinary multifaceted STEM program with a rigorous dual-PhD degree focus, emphasizing collaborative skills and workforce development. The evaluation of this program requires the examination of diverse perspectives and outcomes. In our current evaluation, we aim to understand the scope of academic progress by analyzing students’ publications: 1) are they developing collaborative network, 2) do they publish in interdisciplinary journals, 3) does their publication represent only one discipline or two disciplines (interdisciplinary in nature) based on their choice of venue, 4) do they have co-authors, 5) are they well represented in google scholar (or other academic profiles)? The second question relates to the mentoring and interdisciplinarity: 1) what is the current network between students and their mentors, 2) how well certain disciplines are represented in the program and which discipline are weak, 3) how is this network changing between Year 1, Year2, and now Year3 of the program?
 
               Data visualizations:
@@ -566,65 +506,199 @@ content:
               3. Discipline network
               4. Student-advisor network
               5. Students’ presence on academic sites (e.g., Google Scholar)
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
+
+              **Data:**
+
               Data descriptions:
 
               - Publication Data
               - GED Extracted Data (posters, conferences, presentations, research)
               - [Advisors Data -](https://iu.app.box.com/file/577628166492) Each student has two advisors. When they form their PhD committee they will have a total of 4 committee members. The discipline listed is the second PhD, the other discipline is always CNS.
+
+              **Learn more:** [Visual Analytics of STEM Graduate Education: Combining the Systems Evaluation Protocol and Data Visualizations in Support of a NSF NRT Program Evaluation](https://www.researchgate.net/publication/337311673_Visual_Analytics_of_STEM_Graduate_Education_Combining_the_Systems_Evaluation_Protocol_and_Data_Visualizations_in_Support_of_a_NSF_NRT_Program_Evaluation)
+
+              **Publication notes:** The sponsor would like to be a co-author and approve results.
+
+              **About the sponsor:** [Olga Scrivner on LinkedIn](https://www.linkedin.com/in/olgascrivner/)
       - component: PageSection
-        tagline: Related publications and websites
+        tagline: BioSimmer
         level: 3
         content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/logo-biosim.jpg
+                alt: BioSim logo
           - component: Markdown
             data: |
-              [Visual Analytics of STEM Graduate Education: Combining the Systems Evaluation Protocol and Data Visualizations in Support of a NSF NRT Program Evaluation](https://www.researchgate.net/publication/337311673_Visual_Analytics_of_STEM_Graduate_Education_Combining_the_Systems_Evaluation_Protocol_and_Data_Visualizations_in_Support_of_a_NSF_NRT_Program_Evaluation)
+              **Sponsor:** BioSim Team
+
+              BioSim is a participatory simulation where young students (grades K-3) enact the roles of ants and biological systems through the assistance of electronically-enhanced e-puppets. It is designed to enhance youths’ understanding of complex systems though novel combinations of play, reflection, interaction and exploration.
+
+              This project uses data generated by children while playing with electronic ant puppets within a defined indoor area. The visualizations should show (1) where ants travel during one game and (2) which students and teacher answer the question “where did the ants go the most?” The visualization must help school teachers to easily show and explain to young children which team of ants were searching food more efficiently and why.
+
+              **Data:**
+
+              The project will use data collected at an elementary school in Spring 2017. The data is recorded in plain JSON files. Each file captures the activity from one game, the trail/position data is stored in the “allActions” attribute with each “checkTrack” action. For more detailed explanation please contact the client directly. Data for this project is available through GitHub:
+
+              - [BioSimmer GitHub Data Repository](https://github.com/hanaldo/biosim_servers)
+              - [BioSimmer GitHub Project dataset](https://github.com/hanaldo/biosim_servers/tree/master/replays/2017%20Clear%20Creek/with_pher)
+
+              **Publication notes:** The project sponsor would like to be a co-author for any publications that result from student projects using the dataset provided.
+
+              **About the sponsor:** BioSim is a collaboration of Dr. Kylie Peppler’s [Creativity Labs](https://www.creativitylabs.com/), Dr. Joshua Danish’s Representations Activity Play and Technology lab, and Dr. Armin Moczek of the IU Department of Biology.
       - component: PageSection
-        tagline: Publication notes
+        tagline: Visualizing student book choice
         level: 3
         content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/logo-booktrust.png
+                alt: BookTrust logo
           - component: Markdown
             data: |
-              The sponsor would like to be a co-author and approve results.
+              **Sponsor:** Erika Weiss
+
+              Book Trust is a non-profit organization that serves 53,000 students across 21 US states by providing a stipend each month for the students to choose their own books out of the Scholastic catalogue. We currently receive monthly data from Scholastic that shows us the books kids are choosing, but we don’t have a way to visualize that data and act upon it.
+
+              We are interested in developing visualization products and resources to help teachers understand what books their students select and potentially make recommendations. The visualizations should be developed with Tableau dashboard software.
+
+              **Data:** We receive a txt file drop from Scholastic that is uploaded into our custom web-based application. We then upload data into Tableau for easy consumption by staff. Data will be accessed through our custom web-application that requires login for access, due to sensitive student information. Once the project team is approved, we will give students a login to access the dataset.
+
+              **Learn more:** [BookTrust organization website](https://www.booktrust.org)
+
+              **Publication notes:** The project sponsor requires approval of the results, and depending on the evolution of the project and our staff’s involvement, potentially a co-authorship on any publications.
+
+              **About the sponsor:** Erika Weiss is Vice President of Programs for BookTrust, which helps children from low-income families choose and buy their own books to build literacy and lifelong learning.
       - component: PageSection
-        tagline: About the sponsor
+        tagline: Visualizing student makerspace portfolios
         level: 3
         content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/logo-maker-ed.png
+                alt: Maker Ed logo
           - component: Markdown
             data: |
-              [Olga Scrivner on LinkedIn](https://www.linkedin.com/in/olgascrivner/)
+              **Sponsor:** Creativity Labs: Open Portfolios
+
+              The Open Portfolio Project (OPP) aims to develop a common framework for documenting, sharing, and assessing learning through portfolios. Open portfolios are openly networked, decentralized, and distributed systems of documentation, curation, and reflection, which can showcase a learner’s abilities, interests, and voice in a way that test scores and grades cannot.
+
+              Portfolios provide opportunities for students and others to recognize the skills and ideas they have to offer and contribute, especially for students who may not excel in academics or high-stakes testing. Inherent to the creation of a portfolio is the process of reflecting on one’s work, curating what is most appropriate for an intended audience, and designing an artifact to articulate that evolution of learning and making.
+
+              **Data:** This project uses survey data collected from youth-serving makerspaces across the United States, between 2014 and 2017. The data covers demographic information about youth and staff members, programs offered and how they relate to school subjects, as well as assessment approaches in makerspaces with a particular focus on open portfolio assessment.
+
+              Students working on this project might consider visualizations that show:
+
+              - Participation in Open Portfolios project over geographic space, using youth and staff demographics, the annual diversity index and comparing school and out-of-school makerspaces annually;
+              - Visualize the topics and subjects offered for school and out-of school makerspace, over time;
+              - Interactive visualizations that let users explore assessment items in school and out-of-school makerspaces, by item type and overall performance
+              - Portfolio assessment visualizations that show the impact of portfolio assessments and reasons for student portfolios that highlight the challenges of implementing, and published/not-published portfolios, comparing in-school and out-of-school makerspaces.
+
+              **Learn more:**
+
+              - [Creativity Lab](https://creativitylabs.com/)
+              - [Maker Ed Open Portfolio Project](https://makered.org/opp)
+              - [Maker Ed Publications](https://makered.org/opp/publications/)
+              - [A Practical Guide to Open Portfolios](https://makered.org/wp-content/uploads/2016/11/Maker-Ed-OPP-A-Practical-Guide-to-Open-Portfolios_final.pdf)
+
+              **Publication notes:** The project sponsor requests to approve results and share co-authorship prior to publication, and would like to use the visualizations in our reports.
+
+              **About the sponsor:** Anna Keune researches maker culture and how youth document their work at makerspaces across the US. Maker Ed is a national nonprofit that gives educators training, resources, and community for maker-centered learning.
+      - component: PageSection
+        tagline: Re-crafting mathematics education
+        level: 3
+        content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/logo-math.jpg
+                alt: Sign reading “Re-Crafting Math Education” on a geometric quilt
+          - component: Markdown
+            data: |
+              **Sponsor:** Creativity Labs
+
+              This collaborative project, titled “Re-Crafting Mathematics Education: Designing Tangible Manipulatives Rooted in Traditional Female Crafts,” is based on our prior work studying design, mathematics, and traditional female crafts, particularly when integrated with electronics in what we call “e-textiles.” As part of this new project, we plan to extend this earlier work to better understand how traditional female crafting practices can make far-reaching improvements in a range of learning outcomes in science, technology, engineering, and mathematics (STEM) education. These types of investigations will help reveal key issues underlying the underrepresentation of women and girls in lifelong STEM learning.
+
+              We are conducting a series of ethnographies of female crafting circles to better theorize the connections particularly between mathematics and traditional women’s crafts. In fact, we are coming to understand craft as a lived mathematical practice- that craft and mathematics are closely intertwined. Following our initial ethnographic field work, we’re planning to develop and test a set of new hands-on classroom manipulatives for schools and after-school programs (targeted at youth in grades 5-9).
+
+              **Data:** We generated a list of codes and coded interviews with crafters and their craft projects in relation to inherent mathematics concepts used across a range of crafts. We would like to see visualizations of the way in which math concepts are represented across crafts.
+
+              A copy of the data will be provided to students as spreadsheet after the student group forms and contacts the project sponsor.
+
+              **Learn more:**
+
+              - [Bender, S. (2015, June 11). A cosplaying learning scientist learns how to make learning more fun! Ignite Talk presented at the _Digital Media Learning Conference (DML2015): Equity by Design_. Los Angeles, CA.](https://www.youtube.com/watch?v=28Sx0Now7SM)
+              - Bender, S., and Samson, K. (2015, September 26-27). Re-crafting mathematics: Early lessons learned at the intersection of textile crafts and math. Paper presented at the _Fifth Annual FabLearn Conference: Equity and Diversity in Making_. Palo Alto, CA: Stanford University.
+
+              **Publication notes:** The project sponsor would like to discuss any co-authorship or publications at the beginning of the project.
+      - component: PageSection
+        tagline: '30 seconds of power pedaling: how much energy can be produced at what age?'
+        level: 3
+        content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/img-sec.png
+                alt: Cartoon of a person pedaling a stationary bike beside a power meter
+          - component: Markdown
+            data: |
+              **Sponsor:** Science Center Psychologist
+
+              Visitors to the Experimenta Science Center in Heilbronn Germany were asked to participate in an experiment to pedal on a stationary bike for 30 seconds. The data was collected to give people feedback on their performance in comparison to others of similar age and same sex. Data from nearly 200,000 users was collected and is now available to analyze. Students are invited to analyze and visualize physical performance compared to demographic features of participants such as age and sex. Students are welcome to develop and pursue their own ideas of what to do with the data.
+
+              **Data:** The dataset consists of about 200,000 rows each representing a visitor and seven columns with information about them including date and time, age, sex, peak power, and energy “produced”.
+
+              **Learn more:** [Experimenta Science Center website](https://www.experimenta.science/)
+
+              **Publication notes:** The project sponsor notes that students can publish approved results and add the project results to their resumes. Attribution of the data sources and associated contributors is highly encouraged.
+
+              **About the sponsor:** Dr. Katrin Hille is a psychologist at the Science Center experimenta Heilbronn, where she analyzes visitor data to run exhibits and improve the visitor experience.
   - component: PageSection
-    tagline: Livable Communities Index
-    anchor: livable-communities-index
+    tagline: Society, government, and the humanities
+    anchor: society-government-and-the-humanities
     level: 2
     content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/img-livable-communities.jpg
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** J. Eric Mathis
       - component: PageSection
-        tagline: Project description
+        tagline: The Salons Project
         level: 3
         content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/img-salon.jpg
+                alt: Painting of a crowded 18th-century salon, with guests listening to a reading
           - component: Markdown
             data: |
+              **Sponsor:** Dr. Melanie Conroy
+
+              The Salons Project is a part of Mapping the Republic of Letters at Stanford University. The co-editors are Melanie Conroy and Chloe Edmondson. We study gatherings in women's homes from 1700 to 1814. Our dataset consists of attendance records for the most prominent Parisian salons of the Enlightenment era. These networks were some of the key meeting places for the French Enlightenment. Questions include: how did social class, gender, nationality, and other social traits relate to philosophical and other interests, as well as to what extent salons were open to women and radical philosophers.
+
+              **Data:** No restrictions.
+
+              **Learn more:** [The Salons Project website](http://blogs.memphis.edu/salonsproject/)
+
+              **Publication notes:** No conditions so long as data source is acknowledged.
+
+              **About the sponsor:** Melanie Conroy researches literature, visual culture, and gender studies in modern France and Europe, including the history of European salons as sites of literary production. She teaches at the University of Memphis. Read more on [Melanie Conroy’s website](https://sites.google.com/view/melanierconroy).
+      - component: PageSection
+        tagline: Livable Communities Index
+        level: 3
+        content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/img-livable-communities.jpg
+                alt: Plate printed with “Story of the Plate” between a fork and knife
+          - component: Markdown
+            data: |
+              **Sponsor:** J. Eric Mathis
+
               In order to establish a proactive measuring tool for the establishment of the Community Resiliency Platform, the Institute for Regenerative Design & Innovation aspires to build a web based, comprehensive tool and analytics system known as the Livable Communities Index (LCI) that visually displays a variety of health and wellness indicators at a community level. Work will focus on a comprehensive assessment of the foundation required to construct a Google Maps based visualizer with adequate attention on developing specific core components of the proposed LCI. This assessment will provide a robust understanding of the proposed LCI coding architecture and will be formalized into a comprehensive specification document which will include a detailed budget for building a fully integrated and operational LCI.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The LCI design, as it applies to Winston Salem, will supply the means by which we measure the overall impacts of our unique health-based strategy thus providing a science/evidence based road map for regional transition to a healthier more vibrant Restoration Economy, specifically targeting at-risk, low-wealth communities. The primary data for the LCI will be collected and secondary sources by professional field staff, epidemiologists, and analysts. The data will then be entered into the LCI database, and will represent environmental, economic, and social indicators of livability. Information from the data clusters will be available through the LCI format and displayed within the Google Map we generate for our target region.
+
+              **Data:** The LCI design, as it applies to Winston Salem, will supply the means by which we measure the overall impacts of our unique health-based strategy thus providing a science/evidence based road map for regional transition to a healthier more vibrant Restoration Economy, specifically targeting at-risk, low-wealth communities. The primary data for the LCI will be collected and secondary sources by professional field staff, epidemiologists, and analysts. The data will then be entered into the LCI database, and will represent environmental, economic, and social indicators of livability. Information from the data clusters will be available through the LCI format and displayed within the Google Map we generate for our target region.
 
               - US Census Bureau
                  - We access this data using their API (which is easier if your students know how to code). tidycensus is a particularly helpful R package for doing this, but it can also be accessed by API here: [Census Bureau API datasets](https://www.census.gov/data/developers/data-sets.html)
@@ -641,750 +715,76 @@ content:
                  - The voter IDs are unique to each voter within the county but they repeat across counties. (E.g. Voter 102 in Forsyth County is not the same person as Voter 102 in Durham County).
                  - We've spent some time on the phone with the board of elections trying to figure out what some of the fields mean. We don't have notes for everything, but we have notes for a bit. It's a quirky (but really interesting) dataset. I'd be happy to answer student questions on anything that I can if they work with this data.
                  - We are Forsyth County (number 34). Here is a list of county codes if that helps: North Carolina county codes (PDF)
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              [Exploring the Potential Worlds of Living Architecture | J. Eric Mathis | TEDxAsheville](https://www.youtube.com/watch?time_continue=5&v=FXumceyVPa8&feature=emb_logo)
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
+
+              **Learn more:** [Exploring the Potential Worlds of Living Architecture | J. Eric Mathis | TEDxAsheville](https://www.youtube.com/watch?time_continue=5&v=FXumceyVPa8&feature=emb_logo)
+
+              **Publication notes:**
+
               LCI will be a hub for several types of users:
 
               - Community - can upload information related to their community including images, videos, as well as personal fitness information.
               - Developers - access to open-source repository such as GitHub (github.com) and can pull data, review code, and submit code improvements.
               - Researchers - have access to non-community facing data sets and graphs. Researchers can use the LCI for comparing datasets, finding correlations, submitting research for peer review, and peer reviewing submitted work.
               - Administrators - has access to all areas of the content management system, can add/edit/delete users, approve/reject research accounts, curate submitted content, create/manage community events
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Serving as the Miracle Grounds Network Coordinator, J. Eric Mathis brings a dynamic openness towards innovation that is coupled by rigorous project implementation that ensures measurable impact and most importantly strategic shifts towards building resilience across Winston Salem and beyond. During his 15+ year career in applied sustainability, Mr. Mathis has been a part of and/or spearheaded numerous national movements including launching one of the first Renewable Energy Initiatives in the U.S. (2007), playing an important role in linking coal dependent communities to the Green Jobs Movement in collaboration with former White House special advisor for Green Jobs Van Jones (2008), co-designing an award winning coal-transition model called Sustainable Williamson that was centered around linking economic/entrepreneurial development to health & wellness with a specific focus on social determinants of health (2012), and was a part of the core team that successfully legalized hemp in the U.S. where he began in KY (2014) then successfully spearheaded the co-design and implementation of both WV (2015) and NC (2017) industrial hemp pilot programs. Mr. Mathis has extensive experience with integrating gardens designs into larger urban and regional strategies that emphasis linking People, Planet and Profit under the single umbrella of Health & Wellness as described in his 2016 TED Talk entitled "Exploring the Potential Worlds of Living Architecture." Eric is a 2010 recipient of the Interstate Renewable Energy Council’s Innovation Award for Community Renewables, a 2012 White House Champion of Change for Greening our Cities and Towns and a community recipient of a 2014 Robert Wood Johnson Foundations Culture of Health Prize. As a self-described "evolutionary" and a nationally recognized practitioner of sustainability, he has been both a speaker and a moderator of numerous panels at economic/sustainability conferences as well as lectured at both MIT as part of the 2013-2014 Sloan Sustainability Speaker Series and Princeton as a part of the 2015 Woodrow Wilson School of Public & International Affairs’ Lunch Timer series. His collaborative work has been covered by or featured in Biodiesel Magazine, BBC World News, Eye Opener TV, Bloomberg, Photon Magazine, Daily Yonder, West Virginia Executive Magazine, Fast Company, Home Power Magazine, Fortune Magazine, the Bitter Southerner, PBS Newshour and most recently in 2019 Pain Magazine article entitled "Story of the Plate: How One Community is Striving to Decrease Pain and Create a Healthier City through Urban Farming & Food."
-  - component: PageSection
-    tagline: Visualizing the population modeling map
-    anchor: population-modeling-map
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/img-popmod.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Jacob Barhak
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The field of population modeling is composed of many researchers that model populations of different types with overlapping methods. Recently, the population modeling working group started mapping the field to help researchers locate similar work and potentially reuse work done by other researchers in parallel fields.
 
-              Possible ideas on how to visualize the dataset better could be:
+              **About the sponsor:** J. Eric Mathis, Miracle Grounds Network Coordinator in Winston-Salem, has worked in applied sustainability for more than 15 years. He was a 2012 White House Champion of Change for Greening our Cities and Towns.
+      - component: PageSection
+        tagline: Visualizing government meetings
+        level: 3
+        content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/logo-blm.png
+                alt: 'City of Bloomington bicentennial logo: 200 years, 1818–2018'
+          - component: Markdown
+            data: |
+              **Sponsor:** Thomas Miller
 
-              1. Showing keywords associated with population modeling sized according to how common they are and if a word is clicked, researchers who qualify for that work will be shown alongside links to their publications. For example, the word Monte Carlo or Agent Based will be very common.
-              2. Showing the modelers as icons in space and show connections among their work through links that represent a common element they use with different colors.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              - See relevant links at: [population modeling working group page](https://simtk.org/projects/popmodwkgrpimag)
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              No special conditions. However, it would be nice if the students will report back to the mailing list and contact the researchers that contributed work to let them know about the new map. Resulting web sites or other visualization products should link to the [population modeling working group page](https://simtk.org/projects/popmodwkgrpimag)
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Read the sponsor’s biography on [Jacob Barhak’s website](http://sites.google.com/site/jacobbarhak)
-  - component: PageSection
-    tagline: Visualizing the evolution of website design
-    anchor: website-design-evolution
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/img-web.jpg
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Dr. David J. Crandall
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              With over 25 years of history, the web itself has become a significant cultural artifact. We are studying how website design has changed over time, and how these changes reflect changes in culture, technology, aesthetics, etc. We are studying these changes through both user studies (e.g., interviewing web designers) and through automated analysis using computer vision and machine learning. We would like help in creating visualizations to explore and discover patterns of web design changes over time.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The dataset for this project uses screenshots from several hundred websites over a period of about 15 years. The dataset is derived from the Internet Archive’s Wayback Machine using a web scraper.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Some initial work on this project can be found here:
-
-              - [Doosti, B., Crandall, D.J., & Su, N.M. (2017). A Deep Study into the History of Web Design. In _Proceedings of the 2017 ACM on Web Science Conference. Troy: New York. (pp. 329-338). DOI: 10.1145/3091478.3091503_](https://vision.soic.indiana.edu/webdesign/) ([pdf copy](https://vision.soic.indiana.edu/papers/webdesign2017websci.pdf))
-              - [Chen, W., Crandall, D.J., & Su, N.M. (2017). Understanding the aesthetic evolution of websites: Towards a notion of design periods. In _Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems._ Denver, CO. (pp. 5976-5987). DOI: 10.1145/3025453.3025607](https://vision.soic.indiana.edu/papers/webevolution2017chi.pdf)
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The project sponsor would be very happy if students get publishable results and would be happy to co-author a paper with them if they choose to do so. Students may freely mention results on resumes.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Dr. David J. Crandall is an Associate Professor at the School of Informatics, Computing, and Engineering at Indiana University where he directs the [IU Computer Vision Lab](https://vision.soic.indiana.edu/). Dr. Crandall works in computer vision, the area of computer science concerned with automatically inferring semantic meaning from images – teaching computers to “see.”
-  - component: PageSection
-    tagline: Visualizing research silos in ecological interaction datasets
-    anchor: ecological-research-silos
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/logo-globi.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Jorrit Poelen
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Open access to high quality and integrated ecological datasets is important to better understand and preserve the ecosystems that sustain life on earth. The goal of this project is to visualize and identify research Silos (or overlap) in geospatial temporal species interaction datasets (e.g., bees pollinate plants, sea otters eat crabs, and the black plague is spread by rodents). The scientific and practical value of this is to help researchers, and their funders, identify collaboration opportunities in an effort to increase the quality of datasets while avoiding duplicate work.
-
-              Even though acquiring ecological data is resource intensive and time sensitive, anecdotal evidence suggests that research efforts in ecology are siloed. These siloed research efforts might explain the sparseness (aka the “Eltonian Shortfall”) of openly available datasets that describe how organisms interact in our global ecosystems.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              GloBI mines existing datasets that describe how organisms interact. On November 2017, GloBI includes about 2M interactions across over 100,000 taxa (see [Taxon on Wikipedia](https://en.wikipedia.org/wiki/Taxon)). This makes GloBI one of the largest, openly accessible resources of species interaction records available today.
-
-              The primary dataset is provided through GloBI consists of open-access, integrated, species interaction datasets. Secondary datasets include Global Biodiversity Information Facility (GBIF), Integrated Digitized Biocollections (iDigBio), or similar open-access projects that provide additional information on where and when individual species occurred.
-
-              GloBI data records are available in tsv (tab separated values) files, n-quads, web API, R package and JavaScript libraries), among others.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              - Jorrit H. Poelen, James D. Simons and Chris J. Mungall. (2014). Global Biotic Interactions: An open infrastructure to share and analyze species-interaction datasets. Ecological Informatics. DOI: [10.1016/j.ecoinf.2014.08.005](https://doi.org/10.1016/j.ecoinf.2014.08.005)
-              - [Global Biotic Interactions Project website](https://globalbioticinteractions.org/)
-              - [GloBI Blog](https://blog.globalbioticinteractions.org/)
-              - [GloBI Data](https://www.globalbioticinteractions.org/data)
-              - [GloBI Data Github Repository](https://github.com/jhpoelen/eol-globi-data)
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Students may publish the results as they please; however, the project sponsor strongly encourages open access publications. For examples of prior student publications, please see previous IVMOOC projects at:
-
-              - [Visualizing Missing Connections in GloBI](https://www.globalbioticinteractions.org/2017/06/22/missed-connections/)
-              - [Interactive Visualization Biological Interactions](https://www.globalbioticinteractions.org/2015/05/23/massive-open-online-data/)
-              - [Mapping the Food Web of the World](https://www.globalbioticinteractions.org/2014/06/06/a-food-web-map-of-the-world/)
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Jorrit Poelen lives and works in Oakland, CA and is a freelance software engineer. In the last 15+ years, Jorrit has been active in academic, government, corporate, and start-up settings across fields like neuroscience, health informatics, and financial risk management and, more recently, ecological informatics. Current project include [globalbioticinteractions.org](https://globalbioticinteractions.org/), effechecka.org, and [gimmefreshdata.github.io](https://gimmefreshdata.github.io/).
-  - component: PageSection
-    tagline: ChaCha menopause queries
-    anchor: chacha-menopause-queries
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/logo-chacha.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Dr. Janet S. Carpenter
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The ChaCha menopause query data is the foundation for building intervention modules to improve people’s knowledge and problem solving skills related to menopause. For this project, students work with the data to identify topics that people want to know about related to menopause. My team will use the results to build intervention modules on each topic, and apply for NIH R21 funding to pilot test their impact, and then get NIH R01 funding to test their efficacy and/or effectiveness. I envision an intervention for menopausal women (ages 42-62, female) that would include modules around what their teenager, male partner/spouse, or female family members/friends might also want to know.
-
-              A secondary purpose of the project is to identify what the general public who are not women aged 42-62 (all other ages and genders) want to know about menopause, which will be reported back to the North American Menopause Society to improve their educational website materials.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              In 2015, our laboratory became the only research team in the world with access to raw data from ChaCha for the years 2009 to 2012. ChaCha was a United States-based company that let users anonymously submit questions and receive a human-guided, real-time, anonymous, and verified answer.
-
-              Between 2009 and 2012, users submitted their questions via texts or the Web. After several queries from the same user, ChaCha asked the user to provide their age, sex, and zip code, but the information was not required. ChaCha is not a social media platform and its anonymity appears to allow users to ask unusual and potentially embarrassing or stigmatizing questions.
-
-              The ChaCha database contains 1.93 billion complete questions asked between January 2009 and November, 2012 by 19.3 million users. A menopause-related subset was identified by searching for questions containing a set of key words. We started with an initial set of keywords that were expanded based on our initial review of the data and variations in spelling of terms. The final set of keywords we used can be grouped into five broad topics: (1) menopause/menopausal status; (2) hot flash symptoms; (3) medications; (4) surgery; (5) specialty provider.
-
-              Our searches using these keywords resulted in 263,363 menopause-related queries in total (user age 13+) and 5,892 queries from women aged 40 to 62 years. The ChaCha user query data is provided to students in an Excel workbook for students to use. Students working on this project will be invited to be “collaborators” for the IU Box folder.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              - [Carpenter, J.S., Groves, D., Chen, C.X., Otte, J.L., & Miller,W.R. (2017). Menopause and big data: Word adjacency graph modeling of menopause-related ChaCha data. _Menopause_, 24 (7), 783-788. DOI: 10.1097/GME.0000000000000833.](https://www.ncbi.nlm.nih.gov/pubmed/28225431)
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The project sponsor would like to be a co-author for any publications that result from student projects using the dataset provided.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Dr. Janet Carpenter’s research has focused on oncology and women’s health, specifically the measurement, mechanisms, and management of menopausal symptoms in cancer survivors and midlife women without cancer. Dr. Carpenter has expertise in developing and testing measures (self-reported and physiological), theory-building, and the design and conduct of multi-site randomized controlled trials testing behavioral, pharmaceutical, and nutraceutical interventions. She has extensive experience in scientific writing and the review and critique of grant applications (e.g., NIH, ONS, ACS, DOD).
-
-              Her IVMOOC client project in 2017 resulted in a scholarly publication in a prominent journal, see [the 2017 publication (PDF)](https://cns.iu.edu/docs/publications/2017-carpenter-topical-geospatial-temporal-diffusion.pdf)
-  - component: PageSection
-    tagline: Text mining of user-generated queries on menstrual pain
-    anchor: menstrual-pain-queries
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/img-chen.jpg
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Dr. Chen X. Chen
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Menstrual pain is highly prevalent among women of reproductive age. By text-mining of user-generated queries, we try to understand the public’s information needs and concerns related to menstrual pain. The insights gained from this work will be used to develop interventions to support menstrual pain management. The specific goals for this project are to: (1) visualize the text data; (2) cluster and categorize questions; (3) summarize patterns and themes.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The data to be mined are user-generated questions (i.e., text data) from ChaCha search engine (see ChaCha Menopause Details description for more details about the data set). The ChaCha query results were analyzed to identify all queries that include questions on menstrual pain; the results were split into two subsets. The first subset contains about 507,000 menstrual pain-related queries from females; the second contains about 114,000 menstrual pain-related queries from males. Demographic information (e.g., age, gender, geographical location) is available for some users. The ChaCha user query data is provided to students in an Excel workbook for students to use. Students working on this project will be invited to be “collaborators” for the IU Box folder.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              - [Priest, C., Knopf, A., Carpenter, J.S., Furrey, C., Krishnan, A., Miller,W.R., Otte, J.L., Palakal, M., Wiehe, S. & Wilson, J. (2016). Finding the patient’s voice using big data: Analysis of users’ health-related concerns in the ChaCha question-and-answer service (2009-2012). _Journal of Medical Internet Research_, 18 (3), e44. DOI: 10.2196/jmir.5033.](https://www.ncbi.nlm.nih.gov/pubmed/26960745)
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Students are welcome to add results to their resume. Prior to publishing the results, review and approval from me is required. In addition, I request to be a co-author for presentations and papers related to this project.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Dr. Chen’s program of research focuses on management of dysmenorrhea. Characterized by menstrual pain, dysmenorrhea is a prevalent pain condition among women of reproductive age that puts women at higher risk for developing other chronic pain conditions later in life. Dr. Chen’s goals for this program of research are to support dysmenorrhea management, improve women’s quality of life, and to some extent, reduce the risk for developing future pain conditions among affected women. In addition to building her program of research, Dr. Chen has been engaged in interdisciplinary collaboration in the areas of pain and symptom science, women’s health, and complementary integrative health. Her areas of methodological expertise include advanced psychometrics, survey research, and meta-analysis.
-  - component: PageSection
-    tagline: BioSimmer
-    anchor: biosimmer
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/logo-biosim.jpg
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** BioSim Team
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              BioSim is a participatory simulation where young students (grades K-3) enact the roles of ants and biological systems through the assistance of electronically-enhanced e-puppets. It is designed to enhance youths’ understanding of complex systems though novel combinations of play, reflection, interaction and exploration.
-
-              This project uses data generated by children while playing with electronic ant puppets within a defined indoor area. The visualizations should show (1) where ants travel during one game and (2) which students and teacher answer the question “where did the ants go the most?” The visualization must help school teachers to easily show and explain to young children which team of ants were searching food more efficiently and why.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The project will use data collected at an elementary school in Spring 2017. The data is recorded in plain JSON files. Each file captures the activity from one game, the trail/position data is stored in the “allActions” attribute with each “checkTrack” action. For more detailed explanation please contact the client directly. Data for this project is available through GitHub:
-
-              - [BioSimmer GitHub Data Repository](https://github.com/hanaldo/biosim_servers)
-              - [BioSimmer GitHub Project dataset](https://github.com/hanaldo/biosim_servers/tree/master/replays/2017%20Clear%20Creek/with_pher)
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The project sponsor would like to be a co-author for any publications that result from student projects using the dataset provided.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The project is a collaboration of Drs. Kylie Peppler’s [Creativity Labs](https://www.creativitylabs.com/) and Joshua Danish’s Representations Activity Play and Technology (RAPT) lab, along with Dr. Armin Moczek of the Biology Department, all at Indiana University in Bloomington.
-  - component: PageSection
-    tagline: Visualizing government meetings
-    anchor: government-meetings
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/logo-blm.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Thomas Miller
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
               Currently the City of Bloomington has 33 boards and commissions, in addition to the ongoing meetings of the Bloomington City Council. Currently the only way for a person to understand what happens from meeting to meeting is to navigate our city website and read minutes.
 
               We would like to work with students from the IVMOOC to it make easier to understand Bloomington City Council meetings, which includes meeting participants, dates, topics, and the policy and legislative outcomes through information visualizations. This will have enormous value for the public by increasing government transparency and hopefully making it easier for folks to follow along with what is going on city hall and community of Bloomington.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The data for this project is publicly available through the City of Bloomington website. Each meeting record includes the type of meeting, date and a variety of documents related to these meetings. These documents may include: meeting agenda, minutes of speakers at a meeting, legislation packets, and non-public meeting memos. The documents are unstructured data provided as PDFs.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
+
+              **Data:** The data for this project is publicly available through the City of Bloomington website. Each meeting record includes the type of meeting, date and a variety of documents related to these meetings. These documents may include: meeting agenda, minutes of speakers at a meeting, legislation packets, and non-public meeting memos. The documents are unstructured data provided as PDFs.
+
+              **Learn more:**
+
               - Bloomington Revealed is a past attempt made to visualize data collected by the city using Microsoft Power BI and Tableau.
               - [Bloomington City Council Meeting Archive (2018-1998)](https://bloomington.in.gov/council/meetings) provides an archive of city council meetings, and links to the documents produced for use in the meeting or to reflect the actions taken during the meeting.
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The information is all available in the public domain, students are free to publish or present the outcomes of the project how they would like. Ideally, we would love to implement their work onto the city website site or via a public website to make the work accessible to the public.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Thomas Miller is the city's Director of Innovation, who works directly for Mayor John Hamilton; his work focuses on improving government service delivery and process.
-  - component: PageSection
-    tagline: Visualizing student book choice
-    anchor: student-book-choice
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/logo-booktrust.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Erika Weiss
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Book Trust is a non-profit organization that serves 53,000 students across 21 US states by providing a stipend each month for the students to choose their own books out of the Scholastic catalogue. We currently receive monthly data from Scholastic that shows us the books kids are choosing, but we don’t have a way to visualize that data and act upon it.
 
-              We are interested in developing visualization products and resources to help teachers understand what books their students select and potentially make recommendations. The visualizations should be developed with Tableau dashboard software.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              We receive a txt file drop from Scholastic that is uploaded into our custom web-based application. We then upload data into Tableau for easy consumption by staff. Data will be accessed through our custom web-application that requires login for access, due to sensitive student information. Once the project team is approved, we will give students a login to access the dataset.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              - [BookTrust organization website](https://www.booktrust.org)
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The project sponsor requires approval of the results, and depending on the evolution of the project and our staff’s involvement, potentially a co-authorship on any publications.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Erika Weiss is the Vice President of Programs for BookTrust, and works to empower children from low-income families to choose and buy their own books-throughout the school year-with a focus on book choice and ownership. The goal is increasing children’s literacy skills and fostering life-long learning.
-  - component: PageSection
-    tagline: Visualizing student makerspace portfolios
-    anchor: makerspace-portfolios
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/logo-maker-ed.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Creativity Labs: Open Portfolios
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The Open Portfolio Project (OPP) aims to develop a common framework for documenting, sharing, and assessing learning through portfolios. Open portfolios are openly networked, decentralized, and distributed systems of documentation, curation, and reflection, which can showcase a learner’s abilities, interests, and voice in a way that test scores and grades cannot.
+              **Publication notes:** The information is all available in the public domain, students are free to publish or present the outcomes of the project how they would like. Ideally, we would love to implement their work onto the city website site or via a public website to make the work accessible to the public.
 
-              Portfolios provide opportunities for students and others to recognize the skills and ideas they have to offer and contribute, especially for students who may not excel in academics or high-stakes testing. Inherent to the creation of a portfolio is the process of reflecting on one’s work, curating what is most appropriate for an intended audience, and designing an artifact to articulate that evolution of learning and making.
+              **About the sponsor:** Thomas Miller is the City of Bloomington’s Director of Innovation, focused on improving government service delivery and process.
       - component: PageSection
-        tagline: Data
+        tagline: Exploring patent data in the state of Indiana
         level: 3
         content:
+          - component: FlexContainer
+            content:
+              - component: Image
+                src: assets/content/information-visualization/client-projects/images/logo-mph.png
+                alt: Management Performance Hub logo
           - component: Markdown
             data: |
-              This project uses survey data collected from youth-serving makerspaces across the United States, between 2014 and 2017. The data covers demographic information about youth and staff members, programs offered and how they relate to school subjects, as well as assessment approaches in makerspaces with a particular focus on open portfolio assessment.
+              **Sponsor:** Indiana Economic Development Corporation (IEDC)
 
-              Students working on this project might consider visualizations that show:
-
-              - Participation in Open Portfolios project over geographic space, using youth and staff demographics, the annual diversity index and comparing school and out-of-school makerspaces annually;
-              - Visualize the topics and subjects offered for school and out-of school makerspace, over time;
-              - Interactive visualizations that let users explore assessment items in school and out-of-school makerspaces, by item type and overall performance
-              - Portfolio assessment visualizations that show the impact of portfolio assessments and reasons for student portfolios that highlight the challenges of implementing, and published/not-published portfolios, comparing in-school and out-of-school makerspaces.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              - [Creativity Lab](https://creativitylabs.com/)
-              - [Maker Ed Open Portfolio Project](https://makered.org/opp)
-              - [Maker Ed Publications](https://makered.org/opp/publications/)
-              - [A Practical Guide to Open Portfolios](https://makered.org/wp-content/uploads/2016/11/Maker-Ed-OPP-A-Practical-Guide-to-Open-Portfolios_final.pdf)
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The project sponsor requests to approve results and share co-authorship prior to publication, and would like to use the visualizations in our reports.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The project is sponsored by Anna Keune, with a background in participatory design of digital media learning tools in Europe and India. Anna is passionate about participatory making. Her work focuses on maker culture, documentation practices of youth at makerspaces across the US, and co-designing equitable curricular approaches for making.
-
-              Maker Ed is a national non-profit organization that provides educators and institutions with the training, resources, and community of support they need to engaging, inclusive, and motivating learning experiences through maker-centered education. We work to make it possible for every educator in America-particularly those in underserved communities-to facilitate interactive, student-driven, and open-ended learning experiences for youth.
-  - component: PageSection
-    tagline: Re-crafting mathematics education
-    anchor: recrafting-mathematics
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/logo-math.jpg
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Creativity Labs
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              This collaborative project, titled “Re-Crafting Mathematics Education: Designing Tangible Manipulatives Rooted in Traditional Female Crafts,” is based on our prior work studying design, mathematics, and traditional female crafts, particularly when integrated with electronics in what we call “e-textiles.” As part of this new project, we plan to extend this earlier work to better understand how traditional female crafting practices can make far-reaching improvements in a range of learning outcomes in science, technology, engineering, and mathematics (STEM) education. These types of investigations will help reveal key issues underlying the underrepresentation of women and girls in lifelong STEM learning.
-
-              We are conducting a series of ethnographies of female crafting circles to better theorize the connections particularly between mathematics and traditional women’s crafts. In fact, we are coming to understand craft as a lived mathematical practice- that craft and mathematics are closely intertwined. Following our initial ethnographic field work, we’re planning to develop and test a set of new hands-on classroom manipulatives for schools and after-school programs (targeted at youth in grades 5-9).
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              We generated a list of codes and coded interviews with crafters and their craft projects in relation to inherent mathematics concepts used across a range of crafts. We would like to see visualizations of the way in which math concepts are represented across crafts.
-
-              A copy of the data will be provided to students as spreadsheet after the student group forms and contacts the project sponsor.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              - [Bender, S. (2015, June 11). A cosplaying learning scientist learns how to make learning more fun! Ignite Talk presented at the _Digital Media Learning Conference (DML2015): Equity by Design_. Los Angeles, CA.](https://www.youtube.com/watch?v=28Sx0Now7SM)
-              - Bender, S., and Samson, K. (2015, September 26-27). Re-crafting mathematics: Early lessons learned at the intersection of textile crafts and math. Paper presented at the _Fifth Annual FabLearn Conference: Equity and Diversity in Making_. Palo Alto, CA: Stanford University.
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The project sponsor would like to discuss any co-authorship or publications at the beginning of the project.
-  - component: PageSection
-    tagline: Personalized post-surgery opioid risk mitigation and teaching
-    anchor: opioid-risk-mitigation
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/logo-opd.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** An Opioid-focused surgeon
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Nearly 60% of surgical patients get opioids when they leave the hospital. Of those prescribe opioids, 10% of those patients become chronic users of opioids and 1% overdose. Given that 50 million surgeries occur every year, the exposure to opioids is dramatic. Overprescribing and lack of knowledge about proper use and risk by patients are at least, in part, implicated. When these patients leave the hospital with an opioid prescription, there is no well-designed worksheet to tell them how to take their medication and the risks involved.
-
-              The goal of this project is to create a personalized, auto-generated, easily understood opioid data sheet that presents best practice as well as use and risk data by procedure. We have created a database of typical opioid requirements for patients for numerous surgical procedures. We also have a database of the misuse risks associated with refills by surgical procedure. We also have a datasheet with several of the best practices organized as a list as well as examples of previous datasheets that are clearly inadequate. Now, we want you to help us build a worksheet surgeons around the country can give their patients to inform them and protect them from opioid misuse.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Data for this project includes:
-
-              1. Database of typical opioid needs by patient type and surgery.
-              2. Database of risk of misuse by patient type, number of refills, and surgery.
-              3. Datasheet of best practices.
-
-              The project sponsor will share this data with the team at the beginning of the project.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              - Post-surgical opioid prescription and risk of addiction - blog post from Florida Prescription Addiction Hotline
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The author would like to approve the any final publication, and be included as a co-author of the work.
-  - component: PageSection
-    tagline: Visualization of time-resolved electronic crystal structure relaxations
-    anchor: crystal-structure-relaxations
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/logo-den.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** DENRelax and Institute of Experimental Physics, TU Bergakademie Freiberg
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Dynamics on an electronic level play a crucial role in most mass transport mechanisms within crystals, such as ionic conduction in energy materials. Large datasets of time-resolved electron densities can be calculated for these kinds of processes by means of modern quantum-chemical modeling techniques, like density functional theory. However, an understanding of the particular interactions within the transport process (i.e. the time-resolved breaking and formation of chemical bonds) remains tedious. A detailed visualization of ionic and electronic relaxations and electron density redistribution would greatly enhance today’s capabilities of data analysis and interpretation.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The data sets for this project comprise 10 time steps, each reflected by a scalar electron density map on a 72x72x120 data point grid for the 3D-periodic supercell and a respective list of atomic positional coordinates. Students may use the software tool Cinector GmbH, in addition to open codes such as the Python Mayavi package.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              - Meutzner, F., Münchgesang, W., Leisegang, T., Schmid, R., Zschornak, M., Ureña de Vivanco, M., Shevchenko, A.P., Blatov, V.A., & Meyer, D.C. (2017). Identification of solid oxygen-containing Na-electrolytes: An assessment based on crystallographic and economic parameters. _Crystal Research and Technology_. 52, 160022.
-              - [Zschornak, M. (2015). Defect-induced local electronic structure modifications within the system SrO - SrTiO3 - TiO2: symmetry and disorder. Doctoral thesis, TU Bergakademie Freiberg.](https://nbn-resolving.de/urn:nbn:de:bsz:105-qucosa-169703)
-              - Meutzner, F., Münchgesang, W., Kabanova, N.A., Zschornak, M., Leisegang, T., Blatov, V.A., & Meyer, D.C. (2015). On the way to new possible Na-ion conductors: The Voronoi-Dirichlet approach, data mining and symmetry considerations in ternary Na oxides. _Chemistry - A European Journal_. 21, 16601-16608.
-              - Zschornak, M., Richter, C., Nentwich, M., Stöcker, H., Gemming, S., & Meyer, D.C.(2014). Probing a crystal’s short-range structure and local orbitals by Resonant X-ray Diffraction methods. _Crystal Research and Technology_. 49, 43-54.
-              - Zschornak, M., Gemming, S., Gutmann, S., Weißbach, T., Stöcker, H., Leisegang, T., Riedl, T., Tränkner, M., Gemming, T., & Meyer, D.C. (2010). Surface modeling and chemical solution deposition of SrO(SrTiO3)n Ruddlesden-Popper phases. _Acta Materialia_. 58, 4650.
-              - [Mayavi Python package documentation](https://docs.enthought.com/mayavi/mayavi/)
-              - [Mayavi Python package download](https://pypi.python.org/pypi/mayavi)
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The project sponsor would like to approve the results and be a co-author on any publication; however, students may use the results of the project in their resume and portfolios.
-  - component: PageSection
-    tagline: '30 seconds of power pedaling: how much energy can be produced at what age?'
-    anchor: power-pedaling
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/img-sec.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Science Center Psychologist
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Visitors to the Experimenta Science Center in Heilbronn Germany were asked to participate in an experiment to pedal on a stationary bike for 30 seconds. The data was collected to give people feedback on their performance in comparison to others of similar age and same sex. Data from nearly 200,000 users was collected and is now available to analyze. Students are invited to analyze and visualize physical performance compared to demographic features of participants such as age and sex. Students are welcome to develop and pursue their own ideas of what to do with the data.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The dataset consists of about 200,000 rows each representing a visitor and seven columns with information about them including date and time, age, sex, peak power, and energy “produced”.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              - [Experimenta Science Center website](https://www.experimenta.science/)
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The project sponsor notes that students can publish approved results and add the project results to their resumes. Attribution of the data sources and associated contributors is highly encouraged.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Dr. Katrin Hille is a psychologist working for the Science Center experimenta Heilbronn. Her tasks include the collection and analyses of visitors’ data for exhibit operation and for improvement of visitor experience.
-  - component: PageSection
-    tagline: Exploring patent data in the state of Indiana
-    anchor: indiana-patent-data
-    level: 2
-    content:
-      - component: FlexContainer
-        content:
-          - component: Image
-            src: assets/content/information-visualization/client-projects/images/logo-mph.png
-            alt: ''
-      - component: Markdown
-        data: |
-          **Sponsor:** Indiana Economic Development Corporation (IEDC)
-      - component: PageSection
-        tagline: Project description
-        level: 3
-        content:
-          - component: Markdown
-            data: |
               The State of Indiana does not have consumable information around patents. The Indiana Economic Development Corporation (IEDC) is interested in visualizing patent data for the State of Indiana. The following items are of particular to IEDC in the patent data:
 
               - Patent industry alignment with IEDC target industries – Agriculture, Aerospace / Defense, Smart Transportation, Life Sciences, Energy / Materials. Advanced Manufacturing, Tech / Cyber Security/ Internet of Things
               - Patents that are available to be acted on by entrepreneurs.
 
               The IEDC would like to have a visualization that allows for dynamic interactions and slicing / dicing of data related to patents. These visualizations may presented to various stakeholders (IEDC, venture capital groups, and universities) to support efforts by IEDC policy goals and initiatives, such as linking surplus or stagnant patents with entrepreneurs and funding to spur innovation and entrepreneurship in the State of Indiana.
-      - component: PageSection
-        tagline: Data
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              Data for this project comes from the US Bureau of Labor Statistics reports on Indiana. The reports include data on: labor force, workplace injuries and illnesses, employer benefits and pay, consumer price indices, consumer spending, energy prices. Data may be accessed through reports, tabular data downloads, or through the US Bureau of Labor Statistics’ open API for economic datasets.
-      - component: PageSection
-        tagline: Related publications and websites
-        level: 3
-        content:
-          - component: Markdown
-            data: |
+
+              **Data:** Data for this project comes from the US Bureau of Labor Statistics reports on Indiana. The reports include data on: labor force, workplace injuries and illnesses, employer benefits and pay, consumer price indices, consumer spending, energy prices. Data may be accessed through reports, tabular data downloads, or through the US Bureau of Labor Statistics’ open API for economic datasets.
+
+              **Learn more:**
+
               - [US Patent Office: PatentView API](https://www.patentsview.org/api/doc.html)
               - [PatentView API FAQ](https://www.patentsview.org/api/faqs.html)
               - [PatentView API Glossary](https://www.patentsview.org/api/glossary.html)
               - [Indiana Economic Development Corporation](https://iedc.in.gov/)
               - [Indiana Management Performance Hub](https://www.in.gov/mph/)
-      - component: PageSection
-        tagline: Publication notes
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The project sponsor would like to approve any student work and results prior to publication.
-      - component: PageSection
-        tagline: About the sponsor
-        level: 3
-        content:
-          - component: Markdown
-            data: |
-              The Indiana Management Performance Hub (MPH) provides analytics solutions tailored to address complex management and policy questions enabling improved outcomes for Hoosiers. We empower our partners to leverage data in innovative ways, facilitating data-driven decision making and data-informed policy making.
+
+              **Publication notes:** The project sponsor would like to approve any student work and results prior to publication.
+
+              **About the sponsor:** The Indiana Management Performance Hub provides analytics to answer complex management and policy questions and improve outcomes for Hoosiers.
