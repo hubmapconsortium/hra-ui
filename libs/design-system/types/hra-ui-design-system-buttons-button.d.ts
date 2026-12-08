@@ -17,6 +17,7 @@ declare const ButtonSchema: z.ZodObject<{
     type: z.ZodOptional<z.ZodEnum<{
         default: "default";
         flat: "flat";
+        outlined: "outlined";
         cta: "cta";
         fab: "fab";
     }>>;
@@ -86,7 +87,7 @@ declare class ButtonComponent {
     /** Whether the link opens in a new tab. When false, relative links navigate within the app. */
     readonly external: i0.InputSignal<boolean>;
     /** Button version */
-    readonly type: i0.InputSignal<"default" | "flat" | "cta" | "fab">;
+    readonly type: i0.InputSignal<"default" | "flat" | "outlined" | "cta" | "fab">;
     /** Button color variant */
     readonly variant: i0.InputSignal<ButtonVariant>;
     /** Button size */

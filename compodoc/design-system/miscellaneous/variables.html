@@ -130,6 +130,15 @@
                 <td class="col-md-4">
                     <ul class="index-list">
                         <li>
+                            <a href="#AccordionDef" title="content-templates/accordion/src/lib/types/accordion.definition.ts" ><b>AccordionDef</b>&nbsp;&nbsp;&nbsp;(content-templates/.../accordion.definition.ts)</a>
+                        </li>
+                        <li>
+                            <a href="#AccordionPanelSchema" title="content-templates/accordion/src/lib/types/accordion.schema.ts" ><b>AccordionPanelSchema</b>&nbsp;&nbsp;&nbsp;(content-templates/.../accordion.schema.ts)</a>
+                        </li>
+                        <li>
+                            <a href="#AccordionSchema" title="content-templates/accordion/src/lib/types/accordion.schema.ts" ><b>AccordionSchema</b>&nbsp;&nbsp;&nbsp;(content-templates/.../accordion.schema.ts)</a>
+                        </li>
+                        <li>
                             <a href="#ActionCardDef" title="cards/action-card/src/lib/action-card.definition.ts" ><b>ActionCardDef</b>&nbsp;&nbsp;&nbsp;(cards/.../action-card.definition.ts)</a>
                         </li>
                         <li>
@@ -541,6 +550,122 @@
     </table>
 </section>
 
+    <h3>content-templates/accordion/src/lib/types/accordion.definition.ts</h3>
+    <section data-compodoc="block-properties">
+    <h3></h3>    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="AccordionDef"></a>
+                    <span class="name">
+                        <span ><b>AccordionDef</b></span>
+                        <a href="#AccordionDef"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>AnyContentTemplateDef</code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>{
+  component: AccordionComponent,
+  spec: AccordionSchema,
+}</code>
+                    </td>
+                </tr>
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>Accordion content template definition</p>
+</div>
+                </td>
+            </tr>
+
+        </tbody>
+    </table>
+</section>
+    <h3>content-templates/accordion/src/lib/types/accordion.schema.ts</h3>
+    <section data-compodoc="block-properties">
+    <h3></h3>    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="AccordionPanelSchema"></a>
+                    <span class="name">
+                        <span ><b>AccordionPanelSchema</b></span>
+                        <a href="#AccordionPanelSchema"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>unknown</code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>z
+  .object({
+    title: z.string(),
+    description: z.string().optional(),
+    content: ProjectedContentTemplateSchema,
+  })
+  .meta({ id: &#x27;AccordionPanel&#x27; })</code>
+                    </td>
+                </tr>
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>Schema structure of a single accordion panel</p>
+</div>
+                </td>
+            </tr>
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="AccordionSchema"></a>
+                    <span class="name">
+                        <span ><b>AccordionSchema</b></span>
+                        <a href="#AccordionSchema"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>unknown</code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>ContentTemplateSchema.extend({
+  component: z.literal(&#x27;Accordion&#x27;),
+  level: z.number().int().gte(1).lte(6).optional(),
+  divider: z.boolean().optional(),
+  panels: AccordionPanelSchema.array(),
+}).meta({ id: &#x27;Accordion&#x27; })</code>
+                    </td>
+                </tr>
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>Schema structure of an accordion</p>
+</div>
+                </td>
+            </tr>
+
+        </tbody>
+    </table>
+</section>
     <h3>cards/action-card/src/lib/action-card.definition.ts</h3>
     <section data-compodoc="block-properties">
     <h3></h3>    <table class="table table-sm table-bordered">
@@ -1256,7 +1381,7 @@
   label: z.string(),
   href: z.string(),
   external: z.boolean().optional(),
-  type: z.enum([&#x27;default&#x27;, &#x27;flat&#x27;, &#x27;cta&#x27;, &#x27;fab&#x27;]).optional(),
+  type: z.enum([&#x27;default&#x27;, &#x27;flat&#x27;, &#x27;outlined&#x27;, &#x27;cta&#x27;, &#x27;fab&#x27;]).optional(),
   variant: z.enum([&#x27;primary&#x27;, &#x27;secondary&#x27;]).optional(),
   size: z.enum([&#x27;small&#x27;, &#x27;medium&#x27;]).optional(),
   disabled: z.boolean().optional(),

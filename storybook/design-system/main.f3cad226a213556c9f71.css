@@ -869,6 +869,11 @@ html [mat-flat-button] mat-icon.mat-icon {
   height: 1.5rem;
   font-size: 1.5rem;
 }
+html [mat-stroked-button]:focus-visible {
+  --mat-button-outlined-focus-state-layer-opacity: 0;
+  outline: 2px solid var(--mat-sys-tertiary);
+  outline-offset: -2px;
+}
 html [mat-fab][extended] {
   --mat-fab-foreground-color: var(--mat-sys-on-background);
   --mat-fab-container-color: var(--mat-sys-surface-container);
