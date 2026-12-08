@@ -63,7 +63,7 @@
         },
         {
           "type": "group",
-          "label": "Knowledge Graph",
+          "label": "Knowledge Graph Explorer",
           "url": "https://lod.humanatlas.io/",
           "description": "Query, filter, and download digital objects"
         },
@@ -105,12 +105,12 @@
                 },
                 {
                   "type": "item",
-                  "label": "Cell Population Graphs",
+                  "label": "Cell Type Population Graphs",
                   "url": "https://apps.humanatlas.io/cell-population-graphs/"
                 },
                 {
                   "type": "item",
-                  "label": "Cell Population Predictor",
+                  "label": "Cell Type Population Predictor",
                   "url": "https://apps.humanatlas.io/us1/"
                 },
                 {
@@ -172,7 +172,7 @@
                 },
                 {
                   "type": "item",
-                  "label": "Knowledge Graph",
+                  "label": "Knowledge Graph Explorer",
                   "url": "https://lod.humanatlas.io/"
                 },
                 {
@@ -199,7 +199,7 @@
             {
               "type": "item",
               "label": "Visible Human Course",
-              "url": "https://expand.iu.edu/browse/sice/cns/courses/hubmap-visible-human-mooc/",
+              "url": "https://expand.iu.edu/browse/sice/cns/courses/visible-human-mooc",
               "external": true
             },
             {
@@ -211,6 +211,11 @@
               "type": "item",
               "label": "Human Atlas Stories",
               "url": "https://humanatlas.io/overview-training-outreach#human-atlas-stories"
+            },
+            {
+              "type": "item",
+              "label": "Videos",
+              "url": "https://humanatlas.io/overview-training-outreach#human-atlas-videos"
             },
             {
               "type": "item",
@@ -261,6 +266,11 @@
               "type": "item",
               "label": "Funding",
               "url": "https://humanatlas.io/about#funding"
+            },
+            {
+              "type": "item",
+              "label": "Visual Assets",
+              "url": "https://docs.humanatlas.io/visual-assets"
             }
           ]
         }

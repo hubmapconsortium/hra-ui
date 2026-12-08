@@ -34,9 +34,9 @@ content:
           - id: VersionedTableParamSync
         label: Release Version
         items:
-          - label: 10th Release (v2.4)
-            version: v2.4
-            csvUrl: assets/content/asctb-tables-page/table-data/asctb_release10.csv
+          - label: 11th Release (v2.5)
+            version: v2.5
+            csvUrl: assets/content/asctb-tables-page/table-data/asctb_release11.csv
             columns: &table_columns
               - column: Organ
                 label: Organ
@@ -130,6 +130,10 @@ content:
                 type:
                   type: numeric
                   computeTotal: true
+          - label: 10th Release (v2.4)
+            version: v2.4
+            csvUrl: assets/content/asctb-tables-page/table-data/asctb_release10.csv
+            columns: *table_columns
           - label: 9th Release (v2.3)
             version: v2.3
             csvUrl: assets/content/asctb-tables-page/table-data/asctb_release9.csv
@@ -245,8 +249,8 @@ content:
     content:
       - component: Markdown
         data: |
-          -  [SOP: Authoring Anatomical Structures, Cell Types, and Biomarkers (ASCT+B) Tables](https://zenodo.org/records/7382751)
-          -  [SOP: ASCT+B Table Communications](https://zenodo.org/records/11625313)
+          -  [SOP: Authoring Anatomical Structures, Cell Types, and Biomarkers (ASCT+B) Tables](https://doi.org/10.5281/zenodo.5746152)
+          -  [SOP: ASCT+B Table Communications](https://doi.org/10.5281/zenodo.5639622)
   - component: PageSection
     tagline: Use app to visualize ASCT+B tables
     anchor: app-visualize-asctb-tables

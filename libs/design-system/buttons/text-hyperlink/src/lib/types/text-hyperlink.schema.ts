@@ -16,4 +16,5 @@ export const TextHyperlinkSchema = ContentTemplateSchema.extend({
   icon: z.string().optional(),
   external: z.boolean().optional(),
   ariaLabel: z.string().optional(),
+  download: z.string().nullable().optional(),
 }).meta({ id: 'TextHyperlink' });

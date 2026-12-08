@@ -107,6 +107,7 @@ describe('MetadataPageComponent', () => {
           versions: ['v1.0', 'v2.0'],
           purl: 'https://example.com/purl',
           organIds: ['aaaaaa'],
+          title: 'Heart',
         },
       ],
     } as DigitalObjectsJsonLd;
@@ -116,7 +117,7 @@ describe('MetadataPageComponent', () => {
     expect(instance.tags()).toEqual([
       {
         id: 'ref-organ',
-        label: '3D Reference Objects',
+        label: '3D reference objects',
         type: 'do',
       },
       {
@@ -135,6 +136,7 @@ describe('MetadataPageComponent', () => {
           '@id': `${mirrorBase}/ref-organ/heart`,
           versions: ['v1.0', 'v2.0'],
           purl: 'https://example.com/purl',
+          title: 'Heart',
         },
       ],
     } as DigitalObjectsJsonLd;
@@ -144,7 +146,7 @@ describe('MetadataPageComponent', () => {
     expect(instance.tags()).toEqual([
       {
         id: 'ref-organ',
-        label: '3D Reference Objects',
+        label: '3D reference objects',
         type: 'do',
       },
     ]);

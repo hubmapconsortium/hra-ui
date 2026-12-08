@@ -16,6 +16,6 @@ import { ButtonsModule } from '@hra-ui/design-system/buttons';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ServerErrorPageComponent {
-  /** Link for the report issue CTA */
+  /** External link for the report issue CTA, such as the issue tracker. It opens in a new tab. */
   readonly reportIssueLink = input.required<string>();
 }

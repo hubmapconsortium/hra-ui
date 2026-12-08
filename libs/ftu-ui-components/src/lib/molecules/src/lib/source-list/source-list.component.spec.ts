@@ -45,7 +45,7 @@ describe('SourceListComponent', () => {
   it('should openFullscreen', async () => {
     const fullscreenMock = {
       fullscreentabIndex: { set: jest.fn() },
-      isFullscreen: { set: jest.fn() },
+      isFullscreen: Object.assign(() => false, { set: jest.fn() }),
     } as unknown as FtuFullScreenService;
 
     const { fixture } = await render(SourceListComponent, {
@@ -59,6 +59,35 @@ describe('SourceListComponent', () => {
 
     expect(fullscreenMock.fullscreentabIndex.set).toHaveBeenCalledWith(FullscreenTab.SourceList);
     expect(fullscreenMock.isFullscreen.set).toHaveBeenCalledWith(true);
+  });
+
+  it('should fill the available height in fullscreen', async () => {
+    const { fixture } = await render(SourceListComponent, {
+      inputs: {
+        sources: testSources,
+      },
+    });
+    const host = fixture.nativeElement as HTMLElement;
+    expect(host.classList).not.toContain('fullscreen');
+
+    fixture.componentInstance.fullscreenService.isFullscreen.set(true);
+    fixture.detectChanges();
+    expect(host.classList).toContain('fullscreen');
+  });
+
+  it('should sort age ranges by their lower bound and unknown values last', async () => {
+    const { fixture } = await render(SourceListComponent, {
+      inputs: {
+        sources: testSources,
+      },
+    });
+
+    const { datasource } = fixture.componentInstance;
+    expect(datasource.sortingDataAccessor({ ...testItem, age: '60-69' }, 'age')).toBe(60);
+    expect(datasource.sortingDataAccessor({ ...testItem, age: 7 }, 'age')).toBe(7);
+    expect(datasource.sortingDataAccessor({ ...testItem, age: 'unknown' }, 'age')).toBe(Number.MAX_SAFE_INTEGER);
+    expect(datasource.sortingDataAccessor({ ...testItem, bmi: 'unknown' }, 'bmi')).toBe(Number.MAX_SAFE_INTEGER);
+    expect(datasource.sortingDataAccessor({ ...testItem, year: 'none' }, 'year')).toBe(Number.MAX_SAFE_INTEGER);
   });
 
   it('should toggle showTable on toggleTable() method call', async () => {
@@ -200,11 +229,8 @@ describe('SourceListComponent', () => {
       }),
     ).toBeInTheDocument();
 
-    expect(
-      screen.getByText((content) => {
-        return content.includes('10.1000/test.doi');
-      }),
-    ).toBeInTheDocument();
+    const links = screen.getAllByRole('link', { name: 'Link' });
+    expect(links.map((link) => link.getAttribute('href'))).toEqual(['10.1000/test.doi', '10.1000/testdataset.doi']);
 
     expect(screen.getByText('2023')).toBeInTheDocument();
   });
