@@ -9,6 +9,7 @@ export const ButtonSchema = ContentTemplateSchema.extend({
   component: z.literal('Button'),
   label: z.string(),
   href: z.string(),
+  external: z.boolean().optional(),
   type: z.enum(['default', 'flat', 'cta', 'fab']).optional(),
   variant: z.enum(['primary', 'secondary']).optional(),
   size: z.enum(['small', 'medium']).optional(),

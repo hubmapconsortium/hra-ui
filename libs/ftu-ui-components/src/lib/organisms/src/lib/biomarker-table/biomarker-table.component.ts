@@ -448,6 +448,7 @@ export class BiomarkerTableComponent<T extends DataCell> implements OnChanges {
       tissueInfo: { id, label },
     } = this;
     const {
+      size,
       data: { cell, biomarker, meanExpression, dataset_count },
     } = row[index] as T;
 
@@ -461,6 +462,7 @@ export class BiomarkerTableComponent<T extends DataCell> implements OnChanges {
         { label: 'Cell Type Name', value: row[0] },
         { label: 'CL ID', value: cell },
         { label: 'Number of Cells', value: `${row[1]}` },
+        { label: 'Percentage of Cells', value: `${(size * 100).toFixed(2)}%` },
       ],
       [
         { label: 'Gene Name', value: this.columns[index - 2] },

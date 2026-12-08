@@ -231,6 +231,15 @@ describe('BiomarkerTableComponent', () => {
     expect(instance.getHoverData([2, data[2]])).toBeDefined();
   });
 
+  it('includes the percentage of cells encoded by the circle size in getHoverData', async () => {
+    const { instance } = await shallow.render({ bind: { columns: columns, data: data, gradient, sizes, tissueInfo } });
+    const cellTypeItems = instance.getHoverData([2, data[2]])[1];
+    expect(cellTypeItems).toContainEqual({
+      label: 'Percentage of Cells',
+      value: '62.50%',
+    });
+  });
+
   it('returns empty array from getHoverData if row not found', async () => {
     const { instance } = await shallow.render({ bind: { columns: columns, data: data, gradient, sizes, tissueInfo } });
     expect(instance.getHoverData([1, data[3]])).toEqual([]);
