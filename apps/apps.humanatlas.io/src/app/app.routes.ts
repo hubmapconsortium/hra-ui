@@ -157,6 +157,10 @@ export const appRoutes: Route[] = [
     ...createExternalRedirectRoute('https://apps.humanatlas.io/ftu-explorer'),
   },
   {
+    path: 'ftu-explorer',
+    ...createExternalRedirectRoute('https://apps.humanatlas.io/ftu-explorer'),
+  },
+  {
     path: 'kg',
     ...createExternalRedirectRoute('https://apps.humanatlas.io/kg-explorer'),
   },
@@ -177,6 +181,7 @@ export const appRoutes: Route[] = [
   {
     path: '500',
     component: ServerErrorPageComponent,
+    data: { reportIssueLink: 'https://github.com/hubmapconsortium/hra-ui/issues/new' },
   },
   {
     path: '**',

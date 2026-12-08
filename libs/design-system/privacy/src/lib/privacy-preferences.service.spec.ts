@@ -197,6 +197,7 @@ describe('PrivacyPreferencesService', () => {
       expect(mockDialog.open).toHaveBeenCalledWith(
         expect.any(Function),
         expect.objectContaining({
+          maxHeight: 'calc(100dvh - 2rem - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px))',
           data: expect.objectContaining({
             tab: 'manage',
           }),

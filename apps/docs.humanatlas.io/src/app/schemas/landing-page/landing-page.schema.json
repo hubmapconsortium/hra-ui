@@ -1,34 +1,35 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "id": "LandingPageData",
-  "type": "object",
-  "properties": {
-    "$schema": {
-      "type": "string"
-    },
-    "tagline": {
-      "type": "string"
-    },
-    "bannerUrl": {
-      "type": "string"
-    },
-    "cards": {
-      "type": "array",
-      "items": {
-        "$ref": "#/$defs/ActionCard"
-      }
-    }
-  },
-  "required": [
-    "$schema",
-    "tagline",
-    "bannerUrl",
-    "cards"
-  ],
-  "additionalProperties": false,
+  "$ref": "#/$defs/LandingPageData",
   "$defs": {
+    "LandingPageData": {
+      "type": "object",
+      "properties": {
+        "$schema": {
+          "type": "string"
+        },
+        "tagline": {
+          "type": "string"
+        },
+        "bannerUrl": {
+          "type": "string"
+        },
+        "cards": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ActionCard"
+          }
+        }
+      },
+      "required": [
+        "$schema",
+        "tagline",
+        "bannerUrl",
+        "cards"
+      ],
+      "additionalProperties": false
+    },
     "ActionCard": {
-      "id": "ActionCard",
       "type": "object",
       "properties": {
         "component": {
@@ -49,6 +50,9 @@
         },
         "variant": {
           "$ref": "#/$defs/ActionCardVariant"
+        },
+        "eyebrow": {
+          "type": "string"
         },
         "tagline": {
           "type": "string"
@@ -80,7 +84,6 @@
       "additionalProperties": false
     },
     "Classes": {
-      "id": "Classes",
       "anyOf": [
         {
           "type": "string"
@@ -101,7 +104,6 @@
       ]
     },
     "Styles": {
-      "id": "Styles",
       "anyOf": [
         {
           "type": "string"
@@ -116,7 +118,6 @@
       ]
     },
     "Controller": {
-      "id": "Controller",
       "type": "object",
       "properties": {
         "id": {
@@ -129,7 +130,6 @@
       "additionalProperties": {}
     },
     "ActionCardVariant": {
-      "id": "ActionCardVariant",
       "type": "string",
       "enum": [
         "elevated",
@@ -139,7 +139,6 @@
       ]
     },
     "IconList": {
-      "id": "IconList",
       "anyOf": [
         {
           "anyOf": [
@@ -167,7 +166,6 @@
       ]
     },
     "IconData": {
-      "id": "IconData",
       "type": "object",
       "properties": {
         "svgIcon": {
@@ -186,7 +184,6 @@
       "additionalProperties": false
     },
     "ProjectedContentTemplate": {
-      "id": "ProjectedContentTemplate",
       "anyOf": [
         {
           "$ref": "#/$defs/AnyContentTemplate"
@@ -200,11 +197,9 @@
       ]
     },
     "AnyContentTemplate": {
-      "id": "AnyContentTemplate",
       "$ref": "#/$defs/ContentTemplateWithProps"
     },
     "ContentTemplateWithProps": {
-      "id": "ContentTemplateWithProps",
       "type": "object",
       "properties": {
         "component": {

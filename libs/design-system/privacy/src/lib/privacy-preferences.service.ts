@@ -115,6 +115,7 @@ export class PrivacyPreferencesService {
           tab,
         },
         hasBackdrop: true,
+        maxHeight: 'calc(100dvh - 2rem - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px))',
         maxWidth: '46.75rem',
         minWidth: '20rem',
         panelClass: 'hra-privacy-preferences-panel',

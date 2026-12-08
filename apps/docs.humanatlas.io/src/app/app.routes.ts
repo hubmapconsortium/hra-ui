@@ -49,10 +49,7 @@ export const appRoutes: Route[] = [
   },
   {
     path: 'dev/apps',
-    component: ContentPageComponent,
-    resolve: {
-      data: createYamlSpecResolver('assets/content/apps-page/data.yaml', ContentPageDataSchema),
-    },
+    redirectTo: 'apps',
   },
   {
     path: 'dev/changelog',
@@ -101,6 +98,13 @@ export const appRoutes: Route[] = [
     component: ContentPageComponent,
     resolve: {
       data: createYamlSpecResolver('assets/content/tutorials-page/data.yaml', ContentPageDataSchema),
+    },
+  },
+  {
+    path: 'visual-assets',
+    component: ContentPageComponent,
+    resolve: {
+      data: createYamlSpecResolver('assets/content/visual-assets-page/data.yaml', ContentPageDataSchema),
     },
   },
   {

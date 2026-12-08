@@ -7,7 +7,8 @@
   background-image: linear-gradient(
     to right,
     vars.$surface-container-low 283px,
-    vars.$outline 283px,
+    vars.$outline-variant 283px,
+    vars.$outline-variant 284px,
     vars.$on-primary 284px
   );
 
@@ -84,15 +85,11 @@
     height: 100%;
     table-layout: auto;
 
-    .highlight {
+    .highlight > td {
       &:first-child,
       &:nth-child(2) {
         background-color: color-mix(in srgb, white, vars.$secondary 8%);
       }
-    }
-
-    td.type {
-      text-transform: capitalize;
     }
 
     th {
@@ -193,6 +190,16 @@
   .icon-cell {
     .icon {
       margin: auto;
+      box-shadow: 0 0 0 0 #201e3d;
+      transition: box-shadow 150ms ease-out;
+
+      @media (prefers-reduced-motion: reduce) {
+        transition: none;
+      }
+    }
+
+    &:hover .icon {
+      box-shadow: 0 0 0 2px #201e3d;
     }
   }
 }
