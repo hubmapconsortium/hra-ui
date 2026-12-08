@@ -85,6 +85,15 @@ export const FlatRound: StoryObj<CommonButtonArgs & WithSize> = {
   }),
 };
 
+export const Outlined: StoryObj<CommonButtonArgs> = {
+  render: (args) => ({
+    template: `<button mat-stroked-button disabled="${args.disabled}">
+      Click me!
+      <mat-icon>download</mat-icon>
+    </button>`,
+  }),
+};
+
 export const CallToAction: StoryObj<CommonButtonArgs & WithVariant> = {
   argTypes: {
     ...VARIANT_ARG_TYPES,

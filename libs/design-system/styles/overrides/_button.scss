@@ -199,6 +199,16 @@
     }
   }
 
+  [mat-stroked-button]:focus-visible {
+    @include mat.button-overrides(
+      (
+        outlined-focus-state-layer-opacity: 0,
+      )
+    );
+
+    @include utils.inset-outline(vars.$tertiary);
+  }
+
   [mat-fab][extended] {
     @include mat.fab-overrides(
       (
