@@ -460,8 +460,7 @@
         "tagline",
         "link"
       ],
-      "additionalProperties": false,
-      "id": "ContentButton"
+      "additionalProperties": false
     },
     "FlexContainer": {
       "type": "object",
