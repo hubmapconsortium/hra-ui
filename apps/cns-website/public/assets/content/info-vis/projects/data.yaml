@@ -27,8 +27,9 @@ content:
         level: 3
         divider: true
         panels:
-          - title: Visualizing dysmenorrhea (menstrual pain) symptoms
+          - title: Visualizing dysmenorrhea symptoms (i.e., symptoms related to menstrual pain)
             description: 'Sponsor: Dr. Chen X. Chen'
+            image: assets/content/info-vis/projects/images/chen.webp
             content:
               - component: Markdown
                 data: |
@@ -46,9 +47,12 @@ content:
 
                   #### About the sponsor
 
-                  Dr. Chen X. Chen researches the management of dysmenorrhea, a common pain condition that puts women at higher risk for other chronic pain later in life. Her methods expertise includes psychometrics, survey research, and meta-analysis.
+                  Dr. Chen’s program of research focuses on management of dysmenorrhea. Characterized by menstrual pain, dysmenorrhea is a prevalent pain condition among women of reproductive age that puts women at higher risk for developing other chronic pain conditions later in life. Dr. Chen’s goals for this program of research are to support dysmenorrhea management, improve women’s quality of life, and to some extent, reduce the risk for developing future pain conditions among affected women. Dr. Chen’s work on dysmenorrhea entails (1) evaluating symptom measurement tools, (2) identifying symptom-based phenotypes, (3) describing health behaviors (including health service uses, information seeking, and use of self-management strategies), and (4) exploring potential complementary alternative treatment for dysmenorrhea. These studies build toward the development and testing precision-based interventions to support dysmenorrhea management. In addition to building her program of research, Dr. Chen has been engaged in interdisciplinary collaboration and mentoring in the areas of pain and symptom science, women’s health, and complementary integrative health. Her areas of methodological expertise include advanced psychometrics, survey research, and meta-analysis.
+
+                  Source: [IU School of Nursing faculty profile (archived)](https://web.archive.org/web/20220519205001/https://nursing.iupui.edu/directory/profiles/faculty/chen-chen-xiao.shtml)
           - title: Respiratory modality after pediatric extubation
             description: 'Sponsor: Samer Abu Sultaneh'
+            image: assets/content/info-vis/projects/images/respiratory-modality.webp
             content:
               - component: Markdown
                 data: |
@@ -66,15 +70,24 @@ content:
 
                   #### About the sponsor
 
-                  Dr. Samer Abu Sultaneh, of the IU School of Medicine’s pediatric critical care department, works to standardize care and improve long-term outcomes for mechanically ventilated patients. Read more in his [IU School of Medicine faculty profile](https://medicine.iu.edu/faculty/21526/abu-sultaneh-samer/).
+                  Samer Abu Sultaneh joined the IU School of Medicine faculty in 2012. Focusing on service to his patients, the university and the department, he serves as chair of the unplanned extubation committee, co-chair of the IU School of Medicine maintenance of certification quality improvement portfolio committee and associate fellowship director in the department of pediatric critical care.
+
+                  Given his passion for safe, effective and efficient care, Dr. Abu Sultaneh has a special interest in the standardizing of care and long-term outcome of mechanically ventilated patients. His efforts include investigating and standardizing the extubation readiness evaluation, decreasing the duration of mechanical ventilation and mentoring of fellows to continue work in this area.
+
+                  Dr. Abu Sultaneh is also very interested in the area of community outreach education, being a co-leader of the Pediatric Community Outreach Mobile Education (PCOME) initiative. The aim of PCOME is to improve the quality of patient care pre-transport to Riley Hospital for Children.
+
+                  A native of Jordan, Dr. Abu Sultaneh participates in Riley’s international heart mission which aims to conduct open heart surgeries for children with complex heart disease.
+
+                  Source: [IU School of Medicine faculty profile](https://medicine.iu.edu/faculty/21526/abu-sultaneh-samer)
           - title: ChaCha menopause queries
             description: 'Sponsor: Dr. Janet S. Carpenter'
+            image: assets/content/info-vis/projects/images/chacha.webp
             content:
               - component: Markdown
                 data: |
                   #### Goal
 
-                  The ChaCha menopause query data is the foundation for building intervention modules to improve people’s knowledge and problem solving skills related to menopause. For this project, students work with the data to identify topics that people want to know about related to menopause. My team will use the results to build intervention modules on each topic, and apply for NIH R21 funding to pilot test their impact, and then get NIH R01 funding to test their efficacy and/or effectiveness. I envision an intervention for menopausal women (ages 42-62, female) that would include modules around what their teenager, male partner/spouse, or female family members/friends might also want to know.
+                  The ChaCha menopause query data is the foundation for building intervention modules to improve people’s knowledge and problem solving skills related to menopause. For this project, students work with the data to identify topics that people want to know about related to menopause. My team will use the results to build intervention modules on each topic, and apply for National Institutes of Health (NIH) R21 funding to pilot test their impact, and then get NIH R01 funding to test their efficacy and/or effectiveness. I envision an intervention for menopausal women (ages 42-62, female) that would include modules around what their teenager, male partner/spouse, or female family members/friends might also want to know.
 
                   A secondary purpose of the project is to identify what the general public who are not women aged 42-62 (all other ages and genders) want to know about menopause, which will be reported back to the North American Menopause Society to improve their educational website materials.
 
@@ -90,7 +103,7 @@ content:
 
                   #### Learn more
 
-                  [Carpenter, J.S., Groves, D., Chen, C.X., Otte, J.L., & Miller,W.R. (2017). Menopause and big data: Word adjacency graph modeling of menopause-related ChaCha data. _Menopause_, 24 (7), 783-788. DOI: 10.1097/GME.0000000000000833.](https://www.ncbi.nlm.nih.gov/pubmed/28225431)
+                  [Carpenter, J.S., Groves, D., Chen, C.X., Otte, J.L., & Miller,W.R. (2017). Menopause and big data: Word adjacency graph modeling of menopause-related ChaCha data. _Menopause_, 24 (7), 783-788. DOI: 10.1097/GME.0000000000000833.](https://pubmed.ncbi.nlm.nih.gov/28225431/)
 
                   #### Publication notes
 
@@ -98,9 +111,12 @@ content:
 
                   #### About the sponsor
 
-                  Dr. Janet S. Carpenter studies the measurement, mechanisms, and management of menopausal symptoms in cancer survivors and midlife women. Her 2017 client project led to a [journal article (PDF)](https://cns.iu.edu/docs/publications/2017-carpenter-topical-geospatial-temporal-diffusion.pdf).
+                  Dr. Janet Carpenter’s research has focused on oncology and women’s health, specifically the measurement, mechanisms, and management of menopausal symptoms in cancer survivors and midlife women without cancer. Dr. Carpenter has expertise in developing and testing measures (self-reported and physiological), theory-building, and the design and conduct of multi-site randomized controlled trials testing behavioral, pharmaceutical, and nutraceutical interventions. She has extensive experience in scientific writing and the review and critique of grant applications (e.g., NIH, the Oncology Nursing Society, the American Cancer Society, and the Department of Defense).
+
+                  Her Information Visualization massive open online course (IVMOOC) client project in 2017 resulted in a scholarly publication in a prominent journal, see [Carpenter et al. (2017) (PDF)](https://cns.iu.edu/docs/publications/2017-carpenter-topical-geospatial-temporal-diffusion.pdf).
           - title: Text mining of user-generated queries on menstrual pain
             description: 'Sponsor: Dr. Chen X. Chen'
+            image: assets/content/info-vis/projects/images/chen.webp
             content:
               - component: Markdown
                 data: |
@@ -114,7 +130,7 @@ content:
 
                   #### Learn more
 
-                  [Priest, C., Knopf, A., Carpenter, J.S., Furrey, C., Krishnan, A., Miller,W.R., Otte, J.L., Palakal, M., Wiehe, S. & Wilson, J. (2016). Finding the patient’s voice using big data: Analysis of users’ health-related concerns in the ChaCha question-and-answer service (2009-2012). _Journal of Medical Internet Research_, 18 (3), e44. DOI: 10.2196/jmir.5033.](https://www.ncbi.nlm.nih.gov/pubmed/26960745)
+                  [Priest, C., Knopf, A., Carpenter, J.S., Furrey, C., Krishnan, A., Miller,W.R., Otte, J.L., Palakal, M., Wiehe, S. & Wilson, J. (2016). Finding the patient’s voice using big data: Analysis of users’ health-related concerns in the ChaCha question-and-answer service (2009-2012). _Journal of Medical Internet Research_, 18 (3), e44. DOI: 10.2196/jmir.5033.](https://pubmed.ncbi.nlm.nih.gov/26960745/)
 
                   #### Publication notes
 
@@ -122,9 +138,10 @@ content:
 
                   #### About the sponsor
 
-                  Dr. Chen X. Chen researches the management of dysmenorrhea, a common pain condition that puts women at higher risk for other chronic pain later in life. Her methods expertise includes psychometrics, survey research, and meta-analysis.
+                  Dr. Chen’s program of research focuses on management of dysmenorrhea. Characterized by menstrual pain, dysmenorrhea is a prevalent pain condition among women of reproductive age that puts women at higher risk for developing other chronic pain conditions later in life. Dr. Chen’s goals for this program of research are to support dysmenorrhea management, improve women’s quality of life, and to some extent, reduce the risk for developing future pain conditions among affected women. In addition to building her program of research, Dr. Chen has been engaged in interdisciplinary collaboration in the areas of pain and symptom science, women’s health, and complementary integrative health. Her areas of methodological expertise include advanced psychometrics, survey research, and meta-analysis.
           - title: Personalized post-surgery opioid risk mitigation and teaching
             description: 'Sponsor: An opioid-focused surgeon'
+            image: assets/content/info-vis/projects/images/sbirt.webp
             content:
               - component: Markdown
                 data: |
@@ -162,6 +179,7 @@ content:
         panels:
           - title: 'Visualizing evidence of the oldest social graph on Earth: our living ecosystems'
             description: 'Sponsor: Jorrit Poelen'
+            image: assets/content/info-vis/projects/images/globi.webp
             content:
               - component: Markdown
                 data: |
@@ -175,7 +193,7 @@ content:
 
                   #### Learn more
 
-                  [GloBI website](https://globalbioticinteractions.org)
+                  [GloBI website](https://www.globalbioticinteractions.org/)
 
                   Jorrit H. Poelen, James D. Simons and Chris J. Mungall. (2014). Global Biotic Interactions: An open infrastructure to share and analyze species-interaction datasets. Ecological Informatics. DOI: [10.1016/j.ecoinf.2014.08.005](https://doi.org/10.1016/j.ecoinf.2014.08.005)
 
@@ -185,9 +203,10 @@ content:
 
                   #### About the sponsor
 
-                  Jorrit Poelen is an independent open source and open data developer and consultant in Oakland, CA. In 2013, Jorrit founded Global Biotic Interactions (GloBI) to share, access, and analyze species interaction datasets.
+                  Jorrit Poelen is an independent open source/data developer and consultant with over 18 years of experience in academic, industry, government and startup settings. Jorrit lives and works in Oakland, CA. Jorrit worked with collaborators associated with the University of Miami, Texas A&M Corpus Christi, University of British Columbia, Oregon State University, Smithsonian Institution, University of Washington, University of New Brunswick, UC Santa Barbara, UC Berkeley, the University of Florida, and the Vrije Universiteit Amsterdam to help better access, integrate and analyze existing biodiversity datasets at scale. In 2013, Jorrit founded Global Biotic Interactions ([GloBI](https://www.globalbioticinteractions.org/)), an infrastructure to share, access and analyze existing species interaction datasets.
           - title: Visualizing research silos in ecological interaction datasets
             description: 'Sponsor: Jorrit Poelen'
+            image: assets/content/info-vis/projects/images/globi.webp
             content:
               - component: Markdown
                 data: |
@@ -208,10 +227,10 @@ content:
                   #### Learn more
 
                   - Jorrit H. Poelen, James D. Simons and Chris J. Mungall. (2014). Global Biotic Interactions: An open infrastructure to share and analyze species-interaction datasets. Ecological Informatics. DOI: [10.1016/j.ecoinf.2014.08.005](https://doi.org/10.1016/j.ecoinf.2014.08.005)
-                  - [Global Biotic Interactions Project website](https://globalbioticinteractions.org/)
-                  - [GloBI Blog](https://blog.globalbioticinteractions.org/)
+                  - [Global Biotic Interactions Project website](https://www.globalbioticinteractions.org/)
+                  - [GloBI Blog](https://www.globalbioticinteractions.org/blog)
                   - [GloBI Data](https://www.globalbioticinteractions.org/data)
-                  - [GloBI Data Github Repository](https://github.com/jhpoelen/eol-globi-data)
+                  - [GloBI Data Github Repository](https://github.com/globalbioticinteractions/globalbioticinteractions)
 
                   #### Publication notes
 
@@ -223,15 +242,16 @@ content:
 
                   #### About the sponsor
 
-                  Jorrit Poelen is a freelance software engineer in Oakland, CA, with more than 15 years of work in neuroscience, health informatics, financial risk management, and ecological informatics. Current projects include [Global Biotic Interactions](https://globalbioticinteractions.org/) and [gimmefreshdata](https://gimmefreshdata.github.io/).
+                  Jorrit Poelen lives and works in Oakland, CA and is a freelance software engineer. In the last 15+ years, Jorrit has been active in academic, government, corporate, and start-up settings across fields like neuroscience, health informatics, and financial risk management and, more recently, ecological informatics. Current projects include [Global Biotic Interactions](https://www.globalbioticinteractions.org/), [Effechecka](https://github.com/jhpoelen/effechecka), and [Fresh Data](https://gimmefreshdata.github.io/).
           - title: Visualizing Indiana University’s multidisciplinary network of researchers tackling the Prepared for Environmental Change Grand Challenge
             description: 'Sponsor: Justin P. Peters'
+            image: assets/content/info-vis/projects/images/environmental-resilience.webp
             content:
               - component: Markdown
                 data: |
                   #### Goal
 
-                  Research at the Environmental Resilience Institute (ERI) involves more than 100 faculty, post-docs, students and organizations, partnering with business, organizations and government entities across the state. A goal of the project would be to highlight by visualization the various schools and disciplines of all affiliated researchers, leadership, advisory boards, and staff as well as their contributions to the ERI working groups.
+                  Research at the Environmental Resilience Institute (ERI) involves more than 100 faculty, post-docs, students and organizations, partnering with business, organizations and government entities across the state. A goal of the project would be to highlight by visualization the various schools and disciplines of all affiliated researchers, leadership, advisory boards, and staff as well as their contributions to the [ERI working groups (archived)](https://web.archive.org/web/20200113170859/https://eri.iu.edu/understand/working-groups/index.html).
 
                   #### Data
 
@@ -247,9 +267,12 @@ content:
 
                   #### About the sponsor
 
-                  Justin P. Peters is the ERI data manager and a Ph.D. student in information science at IU. Read more on [Justin Peters’s GitHub site](http://gisjustin.github.io/).
+                  Justin Peters, ERI Data Manager, Ph.D. student, Information Science, School of Informatics, Computing, and Engineering at Indiana University.
+
+                  [ERI staff page](https://eri.iu.edu/who-we-are/staff.html), [GitHub site](http://gisjustin.github.io/)
           - title: Solar performance analysis
             description: 'Sponsor: Ross Berryhill'
+            image: assets/content/info-vis/projects/images/solar-performance.webp
             content:
               - component: Markdown
                 data: |
@@ -279,7 +302,7 @@ content:
 
                   - [The SolarEdge monitoring platform](https://www.solaredge.com/us/products/pv-monitoring#/)
                   - [SCI REMC residential rate schedules](https://www.sciremc.com/rates)
-                  - NREL PVWatts Calculator
+                  - [NREL PVWatts Calculator](https://pvwatts.nlr.gov/)
 
                   #### Publication notes
 
@@ -287,7 +310,7 @@ content:
 
                   #### About the sponsor
 
-                  Ross Berryhill develops applications that integrate learning, analytics, and optimization.
+                  I develop applications that integrate learning, analytics, and optimization.
   - component: PageSection
     tagline: Science, computing, and engineering
     anchor: science-computing-and-engineering
@@ -299,6 +322,7 @@ content:
         panels:
           - title: Visualizing evolutionary computation
             description: 'Sponsors: Jacob Barhak & Aaron Garrett'
+            image: assets/content/info-vis/projects/images/inspyred.webp
             content:
               - component: Markdown
                 data: |
@@ -320,9 +344,10 @@ content:
 
                   #### About the sponsors
 
-                  [Jacob Barhak’s website](https://sites.google.com/site/jacobbarhak/)
+                  Jacob Barhak’s biography can be found on [his website](https://sites.google.com/view/jacob-barhak/home).
           - title: Atlas of Molecular Scaffolds
             description: 'Sponsor: Barbara Zdrazil'
+            image: assets/content/info-vis/projects/images/atlas-molecular-scaffolds.webp
             content:
               - component: Markdown
                 data: |
@@ -344,9 +369,12 @@ content:
 
                   #### About the sponsor
 
-                  Barbara Zdrazil’s research combines large-scale data analysis, bioactivity profiling, and computational modeling to answer biological and biomedical questions. Read more on [Barbara Zdrazil’s homepage](https://homepage.univie.ac.at/barbara.zdrazil/).
+                  We are addressing fundamental biological and biomedical questions by integrating large-scale data analyses, bioactivity profiling, and computational modeling (both ligand- and structure-based). By applying computational molecular design techniques together with data science approaches, a timely and effective way of utilizing the available (open) data to answer the biomedical question is always part of our research strategy. Putting the question from the molecular level into a larger (data) context delivers a more comprehensive picture of the biological event.
+
+                  Source: [Barbara Zdrazil’s University of Vienna homepage (archived)](https://web.archive.org/web/20220406043803/https://homepage.univie.ac.at/barbara.zdrazil/)
           - title: Visualizing the impact of training datasets on machine learning performance
             description: 'Sponsor: Naval Engineering Education Consortium (NEEC)'
+            image: assets/content/info-vis/projects/images/neec.webp
             content:
               - component: Markdown
                 data: |
@@ -382,7 +410,7 @@ content:
                   - [Examples of interactive visualization of ML system: TensorFlow Playground](http://playground.tensorflow.org/)
                   - [GANLAB](https://poloclub.github.io/ganlab/)
                   - [ConvNetJS](https://cs.stanford.edu/people/karpathy/convnetjs/)
-                  - 3D Visualization of a Convolutional Neural Network
+                  - [3D Visualization of a Convolutional Neural Network](https://adamharley.com/nn_vis/cnn/3d.html)
 
                   #### Publication notes
 
@@ -390,9 +418,10 @@ content:
 
                   #### About the sponsor
 
-                  Dr. David J. Crandall, an associate professor at the IU Luddy School of Informatics, Computing, and Engineering, directs the IU Computer Vision Lab. Dr. Crandall and Ph.D. student Yingnan Ju work on a NEEC project about visualizing machine learning.
+                  Dr. David J. Crandall is an Associate Professor at the Luddy School of Informatics, Computing, and Engineering at Indiana University where he directs the IU Computer Vision Lab. Yingnan Ju is a Ph.D. student in Intelligent Systems Engineering. Both Dr. Crandall and Yingnan are working on a NEEC project about visualization of machine learning.
           - title: Visualizing the population modeling map
             description: 'Sponsor: Jacob Barhak'
+            image: assets/content/info-vis/projects/images/popmod.webp
             content:
               - component: Markdown
                 data: |
@@ -405,9 +434,14 @@ content:
                   1. Showing keywords associated with population modeling sized according to how common they are and if a word is clicked, researchers who qualify for that work will be shown alongside links to their publications. For example, the word Monte Carlo or Agent Based will be very common.
                   2. Showing the modelers as icons in space and show connections among their work through links that represent a common element they use with different colors.
 
+                  #### Data
+
+                  The dataset consists of papers published by the working group members. Paper metadata and summaries are available as a spreadsheet that is publicly accessible.
+
                   #### Learn more
 
                   - See relevant links at: [population modeling working group page](https://simtk.org/projects/popmodwkgrpimag)
+                  - See discussions on the [mailing list archives (archived)](https://web.archive.org/web/20181214022828/https://simtk.org/pipermail/popmodwkgrpimag-news/)
 
                   #### Publication notes
 
@@ -415,9 +449,10 @@ content:
 
                   #### About the sponsor
 
-                  [Jacob Barhak’s website](https://sites.google.com/site/jacobbarhak/)
+                  The sponsor’s biography can be found here: [Jacob Barhak’s website](https://sites.google.com/view/jacob-barhak/home)
           - title: Visualizing the evolution of website design
             description: 'Sponsor: Dr. David J. Crandall'
+            image: assets/content/info-vis/projects/images/web-design.webp
             content:
               - component: Markdown
                 data: |
@@ -433,8 +468,8 @@ content:
 
                   Some initial work on this project can be found here:
 
-                  - [Doosti, B., Crandall, D.J., & Su, N.M. (2017). A Deep Study into the History of Web Design. In _Proceedings of the 2017 ACM on Web Science Conference. Troy: New York. (pp. 329-338). DOI: 10.1145/3091478.3091503_](https://vision.soic.indiana.edu/webdesign/) ([pdf copy](https://vision.soic.indiana.edu/papers/webdesign2017websci.pdf))
-                  - [Chen, W., Crandall, D.J., & Su, N.M. (2017). Understanding the aesthetic evolution of websites: Towards a notion of design periods. In _Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems._ Denver, CO. (pp. 5976-5987). DOI: 10.1145/3025453.3025607](https://vision.soic.indiana.edu/papers/webevolution2017chi.pdf)
+                  - [Doosti, B., Crandall, D.J., & Su, N.M. (2017). A Deep Study into the History of Web Design. In _Proceedings of the 2017 ACM on Web Science Conference. Troy: New York. (pp. 329-338). DOI: 10.1145/3091478.3091503_](https://bardiadoosti.github.io/Papers/webdesign/) ([pdf copy](https://aux.engineering.ucsc.edu/publications/DoostiCrandallSu-DeepWeb-WebSci17.pdf))
+                  - [Chen, W., Crandall, D.J., & Su, N.M. (2017). Understanding the aesthetic evolution of websites: Towards a notion of design periods. In _Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems._ Denver, CO. (pp. 5976-5987). DOI: 10.1145/3025453.3025607](https://doi.org/10.1145/3025453.3025607)
 
                   #### Publication notes
 
@@ -442,9 +477,10 @@ content:
 
                   #### About the sponsor
 
-                  Dr. David J. Crandall, an associate professor at the IU Luddy School of Informatics, Computing, and Engineering, directs the [IU Computer Vision Lab](https://vision.soic.indiana.edu/). Dr. Crandall’s computer vision research teaches computers to infer meaning from images.
+                  Dr. David J. Crandall is an Associate Professor at the School of Informatics, Computing, and Engineering at Indiana University where he directs the [IU Computer Vision Lab](https://vision.luddy.iu.edu/). Dr. Crandall works in computer vision, the area of computer science concerned with automatically inferring semantic meaning from images – teaching computers to “see.”
           - title: Visualization of time-resolved electronic crystal structure relaxations
             description: 'Sponsor: DENRelax and Institute of Experimental Physics, TU Bergakademie Freiberg'
+            image: assets/content/info-vis/projects/images/crystal-relaxation.webp
             content:
               - component: Markdown
                 data: |
@@ -458,13 +494,13 @@ content:
 
                   #### Learn more
 
-                  - Meutzner, F., Münchgesang, W., Leisegang, T., Schmid, R., Zschornak, M., Ureña de Vivanco, M., Shevchenko, A.P., Blatov, V.A., & Meyer, D.C. (2017). Identification of solid oxygen-containing Na-electrolytes: An assessment based on crystallographic and economic parameters. _Crystal Research and Technology_. 52, 160022.
-                  - [Zschornak, M. (2015). Defect-induced local electronic structure modifications within the system SrO - SrTiO3 - TiO2: symmetry and disorder. Doctoral thesis, TU Bergakademie Freiberg.](https://nbn-resolving.de/urn:nbn:de:bsz:105-qucosa-169703)
-                  - Meutzner, F., Münchgesang, W., Kabanova, N.A., Zschornak, M., Leisegang, T., Blatov, V.A., & Meyer, D.C. (2015). On the way to new possible Na-ion conductors: The Voronoi-Dirichlet approach, data mining and symmetry considerations in ternary Na oxides. _Chemistry - A European Journal_. 21, 16601-16608.
-                  - Zschornak, M., Richter, C., Nentwich, M., Stöcker, H., Gemming, S., & Meyer, D.C.(2014). Probing a crystal’s short-range structure and local orbitals by Resonant X-ray Diffraction methods. _Crystal Research and Technology_. 49, 43-54.
-                  - Zschornak, M., Gemming, S., Gutmann, S., Weißbach, T., Stöcker, H., Leisegang, T., Riedl, T., Tränkner, M., Gemming, T., & Meyer, D.C. (2010). Surface modeling and chemical solution deposition of SrO(SrTiO3)n Ruddlesden-Popper phases. _Acta Materialia_. 58, 4650.
+                  - [Meutzner, F., Münchgesang, W., Leisegang, T., Schmid, R., Zschornak, M., Ureña de Vivanco, M., Shevchenko, A.P., Blatov, V.A., & Meyer, D.C. (2017). Identification of solid oxygen-containing Na-electrolytes: An assessment based on crystallographic and economic parameters. _Crystal Research and Technology_. 52, 160022.](https://doi.org/10.1002/crat.201600223)
+                  - [Zschornak, M. (2015). Defect-induced local electronic structure modifications within the system SrO - SrTiO3 - TiO2: symmetry and disorder. Doctoral thesis, TU Bergakademie Freiberg.](https://nbn-resolving.org/urn:nbn:de:bsz:105-qucosa-169703)
+                  - [Meutzner, F., Münchgesang, W., Kabanova, N.A., Zschornak, M., Leisegang, T., Blatov, V.A., & Meyer, D.C. (2015). On the way to new possible Na-ion conductors: The Voronoi-Dirichlet approach, data mining and symmetry considerations in ternary Na oxides. _Chemistry - A European Journal_. 21, 16601-16608.](https://doi.org/10.1002/chem.201501975)
+                  - [Zschornak, M., Richter, C., Nentwich, M., Stöcker, H., Gemming, S., & Meyer, D.C. (2014). Probing a crystal’s short-range structure and local orbitals by Resonant X-ray Diffraction methods. _Crystal Research and Technology_. 49, 43-54.](https://doi.org/10.1002/crat.201300430)
+                  - [Zschornak, M., Gemming, S., Gutmann, S., Weißbach, T., Stöcker, H., Leisegang, T., Riedl, T., Tränkner, M., Gemming, T., & Meyer, D.C. (2010). Surface modeling and chemical solution deposition of SrO(SrTiO3)n Ruddlesden-Popper phases. _Acta Materialia_. 58, 4650.](https://doi.org/10.1016/j.actamat.2010.04.035)
                   - [Mayavi Python package documentation](https://docs.enthought.com/mayavi/mayavi/)
-                  - [Mayavi Python package download](https://pypi.python.org/pypi/mayavi)
+                  - [Mayavi Python package download](https://pypi.org/project/mayavi/)
 
                   #### Publication notes
 
@@ -480,6 +516,7 @@ content:
         panels:
           - title: Student experiments on the International Space Station
             description: 'Sponsor: Dan Barstow'
+            image: assets/content/info-vis/projects/images/space-station.webp
             content:
               - component: Markdown
                 data: |
@@ -501,9 +538,10 @@ content:
 
                   #### About the sponsor
 
-                  Daniel Barstow is Senior Education Manager for the ISS National Lab, where he supports large-scale use of the space station by students, teachers, and the public.
+                  Daniel Barstow is Senior Education Manager for the International Space Station National Lab. In this role, he supports large-scale use of the ISS by students, teachers and the public. Previously, he was Director of TERC’s Center for Earth and Space Science Education, President of the Challenger Learning Center network, Development Director for the Virtual High School, and Principal Investigator for Windows on Earth, an Earth observation experiment on the ISS. His work, along with colleagues and partners, has revolutionized educational access to the ISS, enabling learners to design, build, launch and operate their own experiments on the ISS.
           - title: 'Interdisciplinary training in complex networks and systems: collaboration, disciplines, and mentorship visualization'
             description: 'Sponsor: Olga Scrivner'
+            image: assets/content/info-vis/projects/images/cns-nrt.webp
             content:
               - component: Markdown
                 data: |
@@ -525,7 +563,7 @@ content:
 
                   - Publication Data
                   - GED Extracted Data (posters, conferences, presentations, research)
-                  - [Advisors Data -](https://iu.app.box.com/file/577628166492) Each student has two advisors. When they form their PhD committee they will have a total of 4 committee members. The discipline listed is the second PhD, the other discipline is always CNS.
+                  - Advisors Data: Each student has two advisors. When they form their PhD committee they will have a total of 4 committee members. The discipline listed is the second PhD, the other discipline is always CNS.
 
                   #### Learn more
 
@@ -540,6 +578,7 @@ content:
                   [Olga Scrivner on LinkedIn](https://www.linkedin.com/in/olgascrivner/)
           - title: BioSimmer
             description: 'Sponsor: BioSim Team'
+            image: assets/content/info-vis/projects/images/biosim.webp
             content:
               - component: Markdown
                 data: |
@@ -556,15 +595,20 @@ content:
                   - [BioSimmer GitHub Data Repository](https://github.com/hanaldo/biosim_servers)
                   - [BioSimmer GitHub Project dataset](https://github.com/hanaldo/biosim_servers/tree/master/replays/2017%20Clear%20Creek/with_pher)
 
+                  #### Learn more
+
+                  [BioSim Project website (archived)](https://web.archive.org/web/20191024125557/http://www.iu.edu/~biosim/)
+
                   #### Publication notes
 
                   The project sponsor would like to be a co-author for any publications that result from student projects using the dataset provided.
 
                   #### About the sponsor
 
-                  BioSim is a collaboration of Dr. Kylie Peppler’s [Creativity Labs](https://www.creativitylabs.com/), Dr. Joshua Danish’s Representations Activity Play and Technology lab, and Dr. Armin Moczek of the IU Department of Biology.
+                  The project is a collaboration of Drs. Kylie Peppler’s [Creativity Labs](https://creativitylabs.com/) and Joshua Danish’s Representations Activity Play and Technology (RAPT) lab, along with Dr. Armin Moczek of the Biology Department, all at Indiana University in Bloomington.
           - title: Visualizing student book choice
             description: 'Sponsor: Erika Weiss'
+            image: assets/content/info-vis/projects/images/booktrust.webp
             content:
               - component: Markdown
                 data: |
@@ -588,9 +632,10 @@ content:
 
                   #### About the sponsor
 
-                  Erika Weiss is Vice President of Programs for BookTrust, which helps children from low-income families choose and buy their own books to build literacy and lifelong learning.
+                  Erika Weiss is the Vice President of Programs for BookTrust, and works to empower children from low-income families to choose and buy their own books—throughout the school year—with a focus on book choice and ownership. The goal is increasing children’s literacy skills and fostering life-long learning.
           - title: Visualizing student makerspace portfolios
             description: 'Sponsor: Creativity Labs: Open Portfolios'
+            image: assets/content/info-vis/projects/images/maker-ed.webp
             content:
               - component: Markdown
                 data: |
@@ -624,9 +669,12 @@ content:
 
                   #### About the sponsor
 
-                  Anna Keune researches maker culture and how youth document their work at makerspaces across the US. Maker Ed is a national nonprofit that gives educators training, resources, and community for maker-centered learning.
+                  The project is sponsored by Anna Keune, with a background in participatory design of digital media learning tools in Europe and India. Anna is passionate about participatory making. Her work focuses on maker culture, documentation practices of youth at makerspaces across the US, and co-designing equitable curricular approaches for making.
+
+                  Maker Ed is a national non-profit organization that provides educators and institutions with the training, resources, and community of support they need to create engaging, inclusive, and motivating learning experiences through maker-centered education. We work to make it possible for every educator in America—particularly those in underserved communities—to facilitate interactive, student-driven, and open-ended learning experiences for youth.
           - title: Re-crafting mathematics education
             description: 'Sponsor: Creativity Labs'
+            image: assets/content/info-vis/projects/images/re-crafting-math.webp
             content:
               - component: Markdown
                 data: |
@@ -645,13 +693,14 @@ content:
                   #### Learn more
 
                   - [Bender, S. (2015, June 11). A cosplaying learning scientist learns how to make learning more fun! Ignite Talk presented at the _Digital Media Learning Conference (DML2015): Equity by Design_. Los Angeles, CA.](https://www.youtube.com/watch?v=28Sx0Now7SM)
-                  - Bender, S., and Samson, K. (2015, September 26-27). Re-crafting mathematics: Early lessons learned at the intersection of textile crafts and math. Paper presented at the _Fifth Annual FabLearn Conference: Equity and Diversity in Making_. Palo Alto, CA: Stanford University.
+                  - [Bender, S., and Samson, K. (2015, September 26-27). Re-crafting mathematics: Early lessons learned at the intersection of textile crafts and math. Paper presented at the _Fifth Annual FabLearn Conference: Equity and Diversity in Making_. Palo Alto, CA: Stanford University.](https://web.archive.org/web/20220702114729/http://www.creativitylabs.com/pubs/2015_Bender-Samson_Re-Crafting_Math_FabLearn.pdf) (archived PDF)
 
                   #### Publication notes
 
                   The project sponsor would like to discuss any co-authorship or publications at the beginning of the project.
           - title: '30 seconds of power pedaling: how much energy can be produced at what age?'
             description: 'Sponsor: Science Center Psychologist'
+            image: assets/content/info-vis/projects/images/power-pedaling.webp
             content:
               - component: Markdown
                 data: |
@@ -673,7 +722,7 @@ content:
 
                   #### About the sponsor
 
-                  Dr. Katrin Hille is a psychologist at the Science Center experimenta Heilbronn, where she analyzes visitor data to run exhibits and improve the visitor experience.
+                  Dr. Katrin Hille is a psychologist working for the Science Center experimenta Heilbronn. Her tasks include the collection and analyses of visitors’ data for exhibit operation and for improvement of visitor experience.
   - component: PageSection
     tagline: Society, government, and the humanities
     anchor: society-government-and-the-humanities
@@ -685,6 +734,7 @@ content:
         panels:
           - title: The Salons Project
             description: 'Sponsor: Dr. Melanie Conroy'
+            image: assets/content/info-vis/projects/images/salons.webp
             content:
               - component: Markdown
                 data: |
@@ -698,7 +748,7 @@ content:
 
                   #### Learn more
 
-                  [The Salons Project website](http://blogs.memphis.edu/salonsproject/)
+                  [The Salons Project website](https://blogs.memphis.edu/salonsproject/)
 
                   #### Publication notes
 
@@ -706,9 +756,20 @@ content:
 
                   #### About the sponsor
 
-                  Melanie Conroy researches literature, visual culture, and gender studies in modern France and Europe, including the history of European salons as sites of literary production. She teaches at the University of Memphis. Read more on [Melanie Conroy’s website](https://sites.google.com/view/melanierconroy).
+                  Melanie Conroy’s research explores literature, the visual, and gender studies in modern France and Europe. She is currently working on cultural histories of the aristocracy and of European salons as sites of literary production.
+
+                  She received her doctorate from Stanford University in 2012. She also holds MAs from the University of Buffalo and the Université de Paris VIII. At the University of Memphis, she teaches nineteenth-century literature, French civilization, French and Francophone visual culture, and intermediate French language. She is currently the convener for the “Digital Humanities Methods” Community of Research Scholars at the University of Memphis.
+
+                  While at Stanford, she was the managing editor of Republics of Letters and lab manager for the Humanities + Design lab (CESTA). She taught in two new interdisciplinary programs Education as Self-Fashioning and Thinking Matters. She has recently published articles in Poetics Today, Nineteenth-Century French Studies, Médias 19, RELIEF, Romance Notes, and The Journal of Modern History - on nineteenth- and twentieth-century French fiction, salons, visual representations, and the theory of the novel. She is the project lead on three digital humanities projects: The Salons Project (Mapping Republics of Letters), Mapping Balzac, and 19th-Century Networks. Her work has been supported by a Whiting Fellowship, as well as the College of the Arts and Sciences and the Marcus Orr Center for the Humanities at the University of Memphis.
+
+                  In her current book project, _Salons: A Digital History_, she uses a dataset developed through “The Salons Project,” a part of Mapping the Republic of Letters at Stanford University, to tell a nuanced story about the many forms that European salons took from 1700 to 1914. Featuring discussions of Germaine de Staël, Delphine de Girardin, Rachilde, and other salonnières of the period, this full-length study positions European salons as a unique _lieu de mémoire_. Feminine sociability invested modern poetic and literary encounters in Europe with an aesthetic of connectedness that is missing from contemporary literary life. Arguing against the masculinist narratives of Barthes and Habermas, she contends that the aesthetics of feminized mondain culture continued to mark literary production well after writing became a profession with its own norms. Her second project, _The Afterlife of the French Aristocracy, 1789-1914_, explores discourses of nobility in nineteenth-century French literature and to show that these discourses were not necessarily reactionary, even when they were extremely classist.
+
+                  She is a moderator for the “Nineteenth-Century French Studies Friends” [Facebook group](https://www.facebook.com/groups/130048300391479/), as well as the faculty liaison for the [French Club](https://www.facebook.com/groups/596878620344149/) at the University of Memphis. She writes reviews for the [LSE Review of Books](https://blogs.lse.ac.uk/lsereviewofbooks/) and blog posts about the digital humanities on [HASTAC (archived)](https://web.archive.org/web/20221002004724/https://www.hastac.org/u/mrconroy).
+
+                  Source: [Melanie Conroy’s website](https://sites.google.com/view/melanierconroy)
           - title: Livable Communities Index
             description: 'Sponsor: J. Eric Mathis'
+            image: assets/content/info-vis/projects/images/livable-communities.webp
             content:
               - component: Markdown
                 data: |
@@ -734,7 +795,7 @@ content:
                      - The history files show the voting history of every person currently registered to vote in that county for each election they participated in. It is organized by the county where they currently reside, but it indicates in which county the historical ballot was cast. The trick for looking at historical data for any one county is that you have to pull all of the residents who have voted in that county from all of the county files.
                      - The voter IDs are unique to each voter within the county but they repeat across counties. (E.g. Voter 102 in Forsyth County is not the same person as Voter 102 in Durham County).
                      - We've spent some time on the phone with the board of elections trying to figure out what some of the fields mean. We don't have notes for everything, but we have notes for a bit. It's a quirky (but really interesting) dataset. I'd be happy to answer student questions on anything that I can if they work with this data.
-                     - We are Forsyth County (number 34). Here is a list of county codes if that helps: North Carolina county codes (PDF)
+                     - We are Forsyth County (number 34). Here is a list of county codes if that helps: [North Carolina county codes (PDF)](https://slph.dph.ncdhhs.gov/doc/NorthCarolinaCountyCodes.pdf)
 
                   #### Learn more
 
@@ -751,9 +812,10 @@ content:
 
                   #### About the sponsor
 
-                  J. Eric Mathis, Miracle Grounds Network Coordinator in Winston-Salem, has worked in applied sustainability for more than 15 years. He was a 2012 White House Champion of Change for Greening our Cities and Towns.
+                  Serving as the Miracle Grounds Network Coordinator, J. Eric Mathis brings a dynamic openness towards innovation that is coupled by rigorous project implementation that ensures measurable impact and most importantly strategic shifts towards building resilience across Winston Salem and beyond. During his 15+ year career in applied sustainability, Mr. Mathis has been a part of and/or spearheaded numerous national movements including launching one of the first Renewable Energy Initiatives in the U.S. (2007), playing an important role in linking coal dependent communities to the Green Jobs Movement in collaboration with former White House special advisor for Green Jobs Van Jones (2008), co-designing an award winning coal-transition model called Sustainable Williamson that was centered around linking economic/entrepreneurial development to health & wellness with a specific focus on social determinants of health (2012), and was a part of the core team that successfully legalized hemp in the U.S. where he began in KY (2014) then successfully spearheaded the co-design and implementation of both WV (2015) and NC (2017) industrial hemp pilot programs. Mr. Mathis has extensive experience with integrating gardens designs into larger urban and regional strategies that emphasis linking People, Planet and Profit under the single umbrella of Health & Wellness as described in his 2016 TED Talk entitled “Exploring the Potential Worlds of Living Architecture.” Eric is a 2010 recipient of the Interstate Renewable Energy Council’s Innovation Award for Community Renewables, a 2012 White House Champion of Change for Greening our Cities and Towns and a community recipient of a 2014 Robert Wood Johnson Foundations Culture of Health Prize. As a self-described “evolutionary” and a nationally recognized practitioner of sustainability, he has been both a speaker and a moderator of numerous panels at economic/sustainability conferences as well as lectured at both the Massachusetts Institute of Technology as part of the 2013-2014 Sloan Sustainability Speaker Series and Princeton as a part of the 2015 Woodrow Wilson School of Public & International Affairs’ Lunch Timer series. His collaborative work has been covered by or featured in Biodiesel Magazine, BBC World News, Eye Opener TV, Bloomberg, Photon Magazine, Daily Yonder, West Virginia Executive Magazine, Fast Company, Home Power Magazine, Fortune Magazine, the Bitter Southerner, PBS Newshour and most recently in 2019 Pain Magazine article entitled “Story of the Plate: How One Community is Striving to Decrease Pain and Create a Healthier City through Urban Farming & Food.”
           - title: Visualizing government meetings
             description: 'Sponsor: Thomas Miller'
+            image: assets/content/info-vis/projects/images/bloomington-bicentennial.webp
             content:
               - component: Markdown
                 data: |
@@ -769,7 +831,7 @@ content:
 
                   #### Learn more
 
-                  - Bloomington Revealed is a past attempt made to visualize data collected by the city using Microsoft Power BI and Tableau.
+                  - [Bloomington Revealed (archived)](https://web.archive.org/web/20190203120256/http://bloomingtonrevealed.com/) is a past attempt made to visualize data collected by the city using Microsoft Power BI and Tableau.
                   - [Bloomington City Council Meeting Archive (2018-1998)](https://bloomington.in.gov/council/meetings) provides an archive of city council meetings, and links to the documents produced for use in the meeting or to reflect the actions taken during the meeting.
 
                   #### Publication notes
@@ -778,9 +840,10 @@ content:
 
                   #### About the sponsor
 
-                  Thomas Miller is the City of Bloomington’s Director of Innovation, focused on improving government service delivery and process.
+                  Thomas Miller is the city’s Director of Innovation, who works directly for Mayor John Hamilton; his work focuses on improving government service delivery and process.
           - title: Exploring patent data in the state of Indiana
             description: 'Sponsor: Indiana Economic Development Corporation (IEDC)'
+            image: assets/content/info-vis/projects/images/mph.webp
             content:
               - component: Markdown
                 data: |
@@ -799,9 +862,9 @@ content:
 
                   #### Learn more
 
-                  - [US Patent Office: PatentView API](https://www.patentsview.org/api/doc.html)
-                  - [PatentView API FAQ](https://www.patentsview.org/api/faqs.html)
-                  - [PatentView API Glossary](https://www.patentsview.org/api/glossary.html)
+                  - [US Patent Office: PatentsView transition guide](https://data.uspto.gov/support/transition-guide/patentsview)
+                  - [PatentView API FAQ (archived)](https://web.archive.org/web/20191205152616/https://www.patentsview.org/api/faqs.html)
+                  - [PatentView API Glossary (archived)](https://web.archive.org/web/20191205155147/https://www.patentsview.org/api/glossary.html)
                   - [Indiana Economic Development Corporation](https://iedc.in.gov/)
                   - [Indiana Management Performance Hub](https://www.in.gov/mph/)
 
@@ -811,4 +874,4 @@ content:
 
                   #### About the sponsor
 
-                  The Indiana Management Performance Hub provides analytics to answer complex management and policy questions and improve outcomes for Hoosiers.
+                  The Indiana Management Performance Hub (MPH) provides analytics solutions tailored to address complex management and policy questions enabling improved outcomes for Hoosiers. We empower our partners to leverage data in innovative ways, facilitating data-driven decision making and data-informed policy making.
