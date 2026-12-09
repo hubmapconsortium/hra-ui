@@ -19,7 +19,7 @@
       header-headline-font: vars.$label-small-font,
       header-headline-size: vars.$label-small-size,
       header-headline-weight: vars.$label-small-weight,
-      row-item-container-height: 1.75rem,
+      row-item-container-height: 2rem,
       row-item-label-text-color: vars.$primary,
       row-item-label-text-font: vars.$label-small-font,
       row-item-label-text-size: vars.$label-small-size,
@@ -113,8 +113,8 @@
 
     td {
       border-bottom: none;
-      max-width: 28px;
-      min-width: 28px;
+      max-width: 32px;
+      min-width: 32px;
       padding: 0;
     }
 
@@ -145,14 +145,14 @@
   }
 
   .type {
-    height: 1.75rem;
+    height: 2rem;
     max-width: 164px;
     white-space: nowrap;
     padding: 0 0.5rem 0 1rem;
   }
 
   .count {
-    height: 1.75rem;
+    height: 2rem;
     min-width: 4.25rem;
     max-width: 120px;
     border-right: 1px solid vars.$outline-variant;
@@ -175,7 +175,7 @@
 
   .icon-header {
     .header-column-text {
-      max-width: 28px;
+      max-width: 32px;
       writing-mode: vertical-rl;
       transform: rotate(180deg);
       white-space: nowrap;
