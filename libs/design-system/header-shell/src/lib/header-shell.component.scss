@@ -1,0 +1,206 @@
+@use '@angular/material' as mat;
+@use '../../../styles/vars';
+@use './header-shell-tokens' as tokens;
+
+$medium: 960px;
+
+:host {
+  @include tokens.atlasng-text-styles();
+
+  @include mat.icon-button-overrides(
+    (
+      icon-color: tokens.slot(icon-button-color),
+      state-layer-color: tokens.slot(icon-button-color),
+    )
+  );
+
+  @include mat.button-overrides(
+    (
+      text-container-height: 3rem,
+      text-horizontal-padding: 0.5rem,
+      text-with-icon-horizontal-padding: 0.5rem,
+      text-icon-spacing: 0.125rem,
+      text-label-text-color: tokens.slot(label-color),
+      text-label-text-font: tokens.slot(label-font),
+      text-label-text-size: tokens.slot(label-font-size),
+      text-label-text-weight: tokens.slot(label-font-weight),
+      text-label-text-tracking: tokens.slot(label-letter-spacing),
+      text-state-layer-color: transparent,
+    )
+  );
+
+  @include mat.divider-overrides(
+    (
+      color: tokens.slot(divider-color),
+    )
+  );
+
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  width: 100%;
+  background-color: tokens.slot(container-color);
+  backdrop-filter: blur(10rem);
+
+  .hra-header-shell--bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    height: var(--hra-header-height, 3.5rem);
+    min-width: 20rem;
+    padding: 0 0.25rem;
+  }
+
+  .hra-header-shell--left,
+  .hra-header-shell--right,
+  .hra-header-shell--actions {
+    display: flex;
+    align-items: center;
+  }
+
+  .hra-header-shell--right {
+    flex-shrink: 0;
+  }
+
+  .hra-header-shell--menu-button {
+    margin: 0.25rem;
+  }
+
+  .hra-header-shell--logo {
+    display: block;
+    height: 2.5rem;
+    margin: 0 0.25rem;
+    border-radius: vars.$corner-small;
+    color: tokens.slot(label-color);
+
+    ::ng-deep svg {
+      display: block;
+      width: auto;
+      height: 100%;
+    }
+  }
+
+  .hra-header-shell--divider {
+    display: none;
+    height: 2.5rem;
+    margin: 0 1.25rem;
+  }
+
+  .hra-header-shell--desktop-nav {
+    display: none;
+  }
+
+  .hra-header-shell--navigation-button .hra-header-shell--chevron {
+    width: 1.25rem;
+    height: 1.25rem;
+    font-size: 1.25rem;
+    transition: transform 150ms ease;
+  }
+
+  .hra-header-shell--navigation-button[aria-expanded='true'] .hra-header-shell--chevron {
+    transform: rotate(180deg);
+  }
+
+  :is(
+      .hra-header-shell--navigation-button:hover,
+      .hra-header-shell--navigation-button:focus-visible,
+      .hra-header-shell--navigation-button[aria-expanded='true']
+    )
+    .hra-header-shell--navigation-text {
+    text-decoration: underline;
+    text-underline-offset: 0.25rem;
+    text-decoration-thickness: 0.125rem;
+    text-decoration-color: tokens.slot(underline-color);
+  }
+
+  :is(
+    .hra-header-shell--navigation-button,
+    .hra-header-shell--icon-button,
+    .hra-header-shell--menu-button,
+    .hra-header-shell--logo
+  ):focus-visible {
+    outline: solid 0.125rem tokens.slot(focus-outline-color);
+  }
+
+  .hra-header-shell--breadcrumbs {
+    display: flex;
+    align-items: center;
+    padding: 0 0.75rem;
+    border-top: 1px solid vars.$outline-variant;
+  }
+
+  .hra-header-shell--progress-bar {
+    position: absolute;
+    --mat-progress-bar-active-indicator-color: #{vars.$tertiary};
+  }
+
+  @media (min-width: $medium) {
+    .hra-header-shell--bar {
+      padding: 0 0.5rem;
+    }
+
+    .hra-header-shell--menu-button {
+      display: none;
+    }
+
+    .hra-header-shell--divider {
+      display: block;
+    }
+
+    .hra-header-shell--desktop-nav {
+      display: flex;
+      flex: 1;
+      align-items: center;
+      min-width: 0;
+    }
+  }
+}
+
+// Overlay content renders outside the host, so these rules sit at the top level
+.hra-header-shell--overlay {
+  @include tokens.atlasng-text-styles();
+
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.hra-header-shell--scrim {
+  position: absolute;
+  inset: 0;
+  background-color: tokens.slot(scrim-color);
+}
+
+.hra-header-shell--drawer {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 20rem;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 0 solid tokens.slot(drawer-border-color);
+
+  nav {
+    height: 100%;
+
+    &:focus {
+      outline: none;
+    }
+  }
+}
+
+.hra-header-shell--drawer-start {
+  left: 0;
+  border-right-width: 1px;
+  background-color: tokens.slot(menu-container-color);
+}
+
+.hra-header-shell--drawer-end {
+  right: 0;
+  border-left-width: 1px;
+  background-color: tokens.slot(menu-container-color-right);
+}

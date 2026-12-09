@@ -1,0 +1,53 @@
+@use 'sass:map';
+@use 'sass:string';
+@use '@angular/material' as mat;
+@use '../../../styles/atlasng-hra/typography';
+@use '../../../styles/utils';
+@use '../../../styles/vars';
+
+// Header shell tokens, named like AtlasNG's (libs/design-system/src/sass/tokens/_header-shell.scss),
+// so moving the shell to AtlasNG means renaming --hra-header-shell-* to --ang-header-shell-*.
+$tokens: (
+  container-color: utils.with-alpha(vars.$surface-variant, 80%),
+  label-color: vars.$on-surface,
+  label-font: vars.$title-medium-font,
+  label-font-size: vars.$title-medium-size,
+  label-font-weight: vars.$title-medium-weight,
+  label-letter-spacing: vars.$title-medium-tracking,
+  focus-outline-color: vars.$on-surface,
+  icon-button-color: vars.$on-surface-variant,
+  underline-color: vars.$tertiary,
+  divider-color: vars.$outline,
+  icon-color: vars.$on-surface-variant,
+  menu-container-color: vars.$surface-container,
+  menu-container-color-right: vars.$surface-variant,
+  drawer-border-color: vars.$outline,
+  menu-button-text-color: vars.$on-surface,
+  menu-state-layer-color: vars.$on-surface,
+  menu-divider-color: vars.$outline,
+  scrim-color: utils.with-alpha(vars.$neutral-variant20, 40%),
+);
+
+// Returns a CSS variable for a header shell token that falls back to its default,
+// e.g. slot(label-color) => var(--hra-header-shell-label-color, var(--mat-sys-on-surface))
+@function slot($token) {
+  @if not map.has-key($tokens, $token) {
+    @error "Header shell token '#{$token}' does not exist. Known tokens are: #{map.keys($tokens)}";
+  }
+
+  @return var(--hra-header-shell-#{$token}, #{map.get($tokens, $token)});
+}
+
+// hra-ui sets title and label roles in Metropolis. The shell and its overlays swap in AtlasNG HRA's title,
+// label and body roles, so every Material component and shared component inside uses AtlasNG text styles.
+@mixin atlasng-text-styles() {
+  $text-styles: ();
+
+  @each $key, $value in typography.$typography-overrides {
+    @if not string.index($key, 'display') and not string.index($key, 'headline') {
+      $text-styles: map.set($text-styles, $key, $value);
+    }
+  }
+
+  @include mat.theme-overrides($text-styles);
+}

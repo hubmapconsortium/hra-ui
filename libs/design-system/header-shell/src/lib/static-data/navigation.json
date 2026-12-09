@@ -1,0 +1,250 @@
+{
+  "$schema": "../types/navigation.schema.json",
+  "items": [
+    {
+      "id": "data",
+      "label": "Data",
+      "featured": {
+        "label": "Data Overview",
+        "url": "https://humanatlas.io/overview-data/"
+      },
+      "groups": [
+        {
+          "items": [
+            {
+              "label": "3D Reference Objects",
+              "url": "https://humanatlas.io/3d-reference-library/"
+            },
+            {
+              "label": "Anatomical Structures, Cell Types, and Biomarkers (ASCT+B) Tables",
+              "url": "https://humanatlas.io/asctb-tables/"
+            },
+            {
+              "label": "Cell Type Annotation Crosswalks",
+              "url": "https://humanatlas.io/cell-type-annotations/"
+            },
+            {
+              "label": "Functional Tissue Unit Illustrations",
+              "url": "https://humanatlas.io/2d-ftu-illustrations/"
+            },
+            {
+              "label": "Millitomes",
+              "url": "https://humanatlas.io/millitome/"
+            },
+            {
+              "label": "Organ Mapping Antibody Panels",
+              "url": "https://humanatlas.io/omap/"
+            },
+            {
+              "label": "Vasculature Common Coordinate Framework",
+              "url": "https://humanatlas.io/vccf/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "featured": {
+        "label": "About the HRA",
+        "url": "https://humanatlas.io/about/"
+      },
+      "groups": [
+        {
+          "items": [
+            {
+              "label": "Editorial Board",
+              "url": "https://humanatlas.io/about#editorial-board"
+            },
+            {
+              "label": "Publications",
+              "url": "https://humanatlas.io/publications"
+            },
+            {
+              "label": "Funding",
+              "url": "https://humanatlas.io/about#funding"
+            },
+            {
+              "label": "Visual Assets",
+              "url": "https://docs.humanatlas.io/visual-assets"
+            },
+            {
+              "label": "Join the HRA Working Group",
+              "url": "https://iu.co1.qualtrics.com/jfe/form/SV_bpaBhIr8XfdiNRH",
+              "external": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "label": "Training",
+      "featured": {
+        "label": "Training Overview",
+        "url": "https://humanatlas.io/overview-training-outreach/"
+      },
+      "groups": [
+        {
+          "items": [
+            {
+              "label": "Visible Human Course",
+              "url": "https://expand.iu.edu/browse/sice/cns/courses/visible-human-mooc",
+              "external": true
+            },
+            {
+              "label": "Standard Operating Procedures",
+              "url": "https://humanatlas.io/standard-operating-procedures/"
+            },
+            {
+              "label": "Human Atlas Stories",
+              "url": "https://humanatlas.io/overview-training-outreach#human-atlas-stories"
+            },
+            {
+              "label": "Videos",
+              "url": "https://humanatlas.io/overview-training-outreach#human-atlas-videos"
+            },
+            {
+              "label": "Kaggle Competitions",
+              "url": "https://humanatlas.io/overview-training-outreach#kaggle-competitions"
+            },
+            {
+              "label": "Release Notes",
+              "url": "https://humanatlas.io/release-notes"
+            },
+            {
+              "label": "Previews",
+              "url": "https://humanatlas.io/overview-training-outreach#previews"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Help & Documentation",
+      "url": "https://docs.humanatlas.io/"
+    }
+  ],
+  "apps": [
+    {
+      "id": "hra-apps",
+      "label": "HRA apps",
+      "expanded": true,
+      "items": [
+        {
+          "label": "APIs",
+          "url": "https://apps.humanatlas.io/api/"
+        },
+        {
+          "label": "App Library",
+          "url": "https://apps.humanatlas.io/"
+        },
+        {
+          "label": "ASCT+B Reporter",
+          "url": "https://apps.humanatlas.io/asctb-reporter/"
+        },
+        {
+          "label": "Cell Distance Explorer",
+          "url": "https://apps.humanatlas.io/cde/"
+        },
+        {
+          "label": "Cell Type Population Graphs",
+          "url": "https://apps.humanatlas.io/cell-population-graphs/"
+        },
+        {
+          "label": "Cell Type Population Predictor",
+          "url": "https://apps.humanatlas.io/us1/"
+        },
+        {
+          "label": "Dashboard",
+          "url": "https://apps.humanatlas.io/dashboard/"
+        },
+        {
+          "label": "Exploration User Interface",
+          "url": "https://apps.humanatlas.io/eui/"
+        },
+        {
+          "label": "Functional Tissue Unit Explorer",
+          "url": "https://apps.humanatlas.io/ftu-explorer/"
+        },
+        {
+          "label": "HRA Organ Gallery",
+          "url": "https://humanatlas.io/hra-organ-gallery"
+        },
+        {
+          "label": "HRApop Visualizer",
+          "url": "https://apps.humanatlas.io/hra-pop-visualizer"
+        },
+        {
+          "label": "Knowledge Graph Explorer",
+          "url": "https://lod.humanatlas.io/"
+        },
+        {
+          "label": "Registration User Interface",
+          "url": "https://apps.humanatlas.io/rui/"
+        },
+        {
+          "label": "Tissue Origin Predictor",
+          "url": "https://apps.humanatlas.io/us2/"
+        },
+        {
+          "label": "Web Components",
+          "url": "https://apps.humanatlas.io/us6/"
+        }
+      ]
+    },
+    {
+      "id": "data-portals",
+      "label": "Data portals",
+      "items": [
+        {
+          "label": "HuBMAP Data Portal",
+          "url": "https://portal.hubmapconsortium.org/",
+          "external": true
+        },
+        {
+          "label": "Multiscale Human Data Showcase",
+          "url": "https://multiscalehuman.github.io/",
+          "external": true
+        },
+        {
+          "label": "SenNet Data Portal",
+          "url": "https://data.sennetconsortium.org/search/",
+          "external": true
+        },
+        {
+          "label": "Whole Person Physiome Portal",
+          "url": "https://www.wholepersonphysiome.org/",
+          "external": true
+        }
+      ]
+    },
+    {
+      "id": "hubmap-apps",
+      "label": "HuBMAP apps",
+      "items": [
+        {
+          "label": "Antibody Validation Reports",
+          "url": "https://avr.xconsortia.org/",
+          "external": true
+        },
+        {
+          "label": "Azimuth",
+          "url": "https://azimuth.hubmapconsortium.org/",
+          "external": true
+        },
+        {
+          "label": "Data Portal Workspaces",
+          "url": "https://portal.hubmapconsortium.org/workspaces",
+          "external": true
+        },
+        {
+          "label": "FUSION",
+          "url": "http://fusion.hubmapconsortium.org/?utm_source=hubmap",
+          "external": true
+        }
+      ]
+    }
+  ]
+}

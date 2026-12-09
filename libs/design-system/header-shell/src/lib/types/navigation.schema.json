@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$ref": "#/$defs/HeaderShellNavigation",
+  "$defs": {
+    "HeaderShellNavigation": {
+      "type": "object",
+      "properties": {
+        "$schema": {
+          "type": "string"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/HeaderShellNavigationItem"
+          }
+        },
+        "apps": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/HeaderShellSection"
+          }
+        }
+      },
+      "required": [
+        "$schema",
+        "items",
+        "apps"
+      ],
+      "additionalProperties": false
+    },
+    "HeaderShellNavigationItem": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/HeaderShellMenu"
+        },
+        {
+          "$ref": "#/$defs/HeaderShellLink"
+        }
+      ]
+    },
+    "HeaderShellMenu": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "featured": {
+          "$ref": "#/$defs/HeaderShellLink"
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/HeaderShellLinkGroup"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "label",
+        "groups"
+      ],
+      "additionalProperties": false
+    },
+    "HeaderShellLink": {
+      "type": "object",
+      "properties": {
+        "label": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "external": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "label",
+        "url"
+      ],
+      "additionalProperties": false
+    },
+    "HeaderShellLinkGroup": {
+      "type": "object",
+      "properties": {
+        "label": {
+          "type": "string"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/HeaderShellLink"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ],
+      "additionalProperties": false
+    },
+    "HeaderShellSection": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "expanded": {
+          "type": "boolean"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/HeaderShellLink"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "label",
+        "items"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

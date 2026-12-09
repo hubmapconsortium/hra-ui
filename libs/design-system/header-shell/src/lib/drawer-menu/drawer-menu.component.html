@@ -1,0 +1,50 @@
+<mat-accordion class="hra-header-shell-drawer-menu--accordion" displayMode="flat">
+  @for (item of items(); track item.label) {
+    @if (!$first) {
+      <mat-divider class="hra-header-shell-drawer-menu--divider" />
+    }
+
+    @if ('items' in item) {
+      <mat-expansion-panel
+        class="hra-header-shell-drawer-menu--section"
+        [hraFeature]="item.id"
+        [expanded]="item.expanded ?? false"
+      >
+        <mat-expansion-panel-header class="hra-header-shell-drawer-menu--section-header">
+          <mat-panel-title>{{ item.label }}</mat-panel-title>
+        </mat-expansion-panel-header>
+
+        <div class="hra-header-shell-drawer-menu--links">
+          @for (link of item.items; track link.url) {
+            <ng-container *ngTemplateOutlet="linkTemplate; context: { $implicit: link }" />
+          }
+        </div>
+      </mat-expansion-panel>
+    } @else {
+      <div class="hra-header-shell-drawer-menu--links hra-header-shell-drawer-menu--top-level">
+        <ng-container *ngTemplateOutlet="linkTemplate; context: { $implicit: item }" />
+      </div>
+    }
+  }
+</mat-accordion>
+
+<ng-template let-link #linkTemplate>
+  <!-- eslint-disable-next-line @angular-eslint/template/click-events-have-key-events, @angular-eslint/template/interactive-supports-focus -- hraLink sets href, so the link is focusable and Enter fires click -->
+  <a
+    matButton
+    hraClickEvent
+    class="hra-header-shell-drawer-menu--link"
+    [hraFeature]="link.label | slugify"
+    [hraLink]="link.url"
+    [hraLinkExternal]="link.external ?? false"
+    (click)="linkClick.emit(link)"
+  >
+    @if (link.external) {
+      <mat-icon class="hra-header-shell-drawer-menu--icon" fontIcon="open_in_new" />
+    }
+    <span class="hra-header-shell-drawer-menu--label">{{ link.label }}</span>
+    @if (link.external) {
+      <span class="cdk-visually-hidden">(opens in a new tab)</span>
+    }
+  </a>
+</ng-template>

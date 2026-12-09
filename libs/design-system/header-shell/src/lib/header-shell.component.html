@@ -1,0 +1,152 @@
+@let ctaConfig = cta();
+@if (ctaConfig && !ctaDismissed()) {
+  <hra-cta-bar
+    hraFeature="cta-bar"
+    [action]="ctaConfig.action"
+    [description]="ctaConfig.description"
+    [url]="ctaConfig.url"
+    (closeClick)="ctaDismissed.set(true)"
+  />
+}
+
+<header
+  hraFeature="header"
+  class="hra-header-shell--bar"
+  cdkOverlayOrigin
+  data-testid="header-shell-bar"
+  #barOrigin="cdkOverlayOrigin"
+>
+  <div class="hra-header-shell--left">
+    <button
+      matIconButton
+      hraFeature="local-navigation"
+      hraClickEvent
+      type="button"
+      class="hra-header-shell--menu-button"
+      matTooltip="Menu"
+      aria-label="Menu"
+      [attr.aria-expanded]="localNavigationExpanded()"
+      [attr.aria-controls]="localNavigationId"
+      (click)="toggleLocalNavigation()"
+    >
+      <mat-icon fontIcon="menu" />
+    </button>
+
+    <a
+      hraFeature="logo"
+      hraClickEvent
+      class="hra-header-shell--logo"
+      matTooltip="Homepage"
+      aria-label="Human Reference Atlas homepage"
+      [hraLink]="logoLink()"
+      [inlineSVG]="logoSrc() | assetUrl"
+      [evalScripts]="NEVER_EVAL_SCRIPTS"
+    ></a>
+
+    <mat-divider vertical class="hra-header-shell--divider" />
+  </div>
+
+  <nav class="hra-header-shell--desktop-nav" aria-label="Main">
+    @for (item of navigationItems(); track item.label) {
+      @if ('groups' in item) {
+        <button
+          matButton
+          hraClickEvent
+          type="button"
+          class="hra-header-shell--navigation-button"
+          disableRipple
+          [hraFeature]="item.id"
+          [attr.aria-expanded]="activeMenuId() === item.id"
+          (click)="toggleMenu(item.id)"
+        >
+          <span class="hra-header-shell--navigation-text">{{ item.label }}</span>
+          <mat-icon class="hra-header-shell--chevron" iconPositionEnd fontIcon="keyboard_arrow_down" />
+        </button>
+      } @else {
+        <a
+          matButton
+          hraClickEvent
+          class="hra-header-shell--navigation-button"
+          disableRipple
+          [hraFeature]="item.label | slugify"
+          [hraLink]="item.url"
+          [hraLinkExternal]="item.external ?? false"
+        >
+          <span class="hra-header-shell--navigation-text">{{ item.label }}</span>
+        </a>
+      }
+    }
+  </nav>
+
+  <div class="hra-header-shell--right">
+    <div class="hra-header-shell--actions">
+      <ng-content />
+    </div>
+
+    <button
+      matIconButton
+      hraFeature="apps-menu"
+      hraClickEvent
+      type="button"
+      class="hra-header-shell--icon-button"
+      matTooltip="Apps"
+      aria-label="Apps"
+      [attr.aria-expanded]="appsMenuExpanded()"
+      [attr.aria-controls]="appsMenuId"
+      (click)="toggleAppsMenu()"
+    >
+      <mat-icon fontIcon="apps" />
+    </button>
+  </div>
+</header>
+
+@if (breadcrumbs(); as crumbs) {
+  <div hraFeature="breadcrumbs" class="hra-header-shell--breadcrumbs">
+    <hra-breadcrumbs [crumbs]="crumbs" />
+  </div>
+}
+
+@if (progress() !== false) {
+  <mat-progress-bar
+    hraFeature="progress-bar"
+    class="hra-header-shell--progress-bar"
+    [mode]="progressMode()"
+    [value]="progress()"
+  />
+}
+
+<ng-template
+  cdkConnectedOverlay
+  cdkConnectedOverlayFlexibleDimensions
+  cdkConnectedOverlayLockPosition
+  cdkConnectedOverlayWidth="100%"
+  cdkConnectedOverlayHeight="100%"
+  [cdkConnectedOverlayOpen]="localNavigationExpanded() || appsMenuExpanded()"
+  [cdkConnectedOverlayOrigin]="barOrigin"
+  [cdkConnectedOverlayPositions]="drawerPositions"
+  [cdkConnectedOverlayScrollStrategy]="drawerScrollStrategy"
+  (detach)="closeAll()"
+>
+  <div class="hra-header-shell--overlay">
+    <!-- eslint-disable-next-line @angular-eslint/template/click-events-have-key-events, @angular-eslint/template/interactive-supports-focus -- Escape closes the drawers -->
+    <div class="hra-header-shell--scrim" data-testid="header-shell-scrim" (click)="closeAll()"></div>
+
+    @if (localNavigationExpanded()) {
+      <div class="hra-header-shell--drawer hra-header-shell--drawer-start" cdkTrapFocus cdkTrapFocusAutoCapture>
+        <nav aria-label="Menu" tabindex="-1" cdkFocusInitial [id]="localNavigationId">
+          <hra-header-shell-drawer-menu
+            hraFeature="local-navigation-menu"
+            [items]="localNavigationItems()"
+            (linkClick)="closeAll()"
+          />
+        </nav>
+      </div>
+    } @else {
+      <div class="hra-header-shell--drawer hra-header-shell--drawer-end" cdkTrapFocus cdkTrapFocusAutoCapture>
+        <nav aria-label="Apps" tabindex="-1" cdkFocusInitial [id]="appsMenuId">
+          <hra-header-shell-drawer-menu hraFeature="apps-menu-list" [items]="sortedApps()" (linkClick)="closeAll()" />
+        </nav>
+      </div>
+    }
+  </div>
+</ng-template>
