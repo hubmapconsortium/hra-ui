@@ -1,4 +1,4 @@
-$schema: ../../../app/schemas/content-page/content-page.schema.json
+$schema: ../../../../src/app/schemas/content-page/content-page.schema.json
 title: 30-Year Exhibit
 subtitle: |
   Explore the *Places & Spaces* (2005-2024) and *Envisioning Intelligences* exhibits (2025-2034).
