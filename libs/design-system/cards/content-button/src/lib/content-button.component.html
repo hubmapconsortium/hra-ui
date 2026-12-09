@@ -4,12 +4,12 @@
   </div>
 
   <div class="content">
-    <span class="date">{{ date() | date }}</span>
+    @if (date(); as date) {
+      <span class="date">{{ date | date }}</span>
+    }
     <span class="tagline">{{ tagline() }}</span>
-    <mat-chip-set class="tags" role="list" aria-label="Tags">
-      @for (tag of tags(); track $index) {
-        <mat-chip class="tag" role="listitem">{{ tag }}</mat-chip>
-      }
-    </mat-chip-set>
+    @if (tags()?.length) {
+      <span class="tags">{{ tags()?.join(' · ') }}</span>
+    }
   </div>
 </a>
