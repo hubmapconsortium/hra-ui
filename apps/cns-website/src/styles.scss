@@ -230,6 +230,7 @@
   hra-accordion {
     @include mat.expansion-overrides(
       (
+        container-background-color: vars.$surface-bright,
         header-text-font: vars.$title-large-font,
         header-text-line-height: vars.$title-large-line-height,
         header-text-size: 1.25rem,
