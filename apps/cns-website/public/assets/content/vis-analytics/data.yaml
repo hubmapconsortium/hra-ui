@@ -14,11 +14,11 @@ headerContent:
     content:
       - component: Button
         label: View flyer
-        href: assets/content/visual-analytics-certificate/visual-analytics-certificate-flyer.pdf
+        href: assets/content/vis-analytics/vis-analytics-flyer.pdf
         type: cta
       - component: Button
         label: Frequently asked questions
-        href: assets/content/visual-analytics-certificate/visual-analytics-certificate-faq.pdf
+        href: assets/content/vis-analytics/vis-analytics-faq.pdf
         type: cta
         variant: secondary
 content:
@@ -65,7 +65,7 @@ content:
               flex: 3 1 0
               min-width: 12rem
               max-width: 30rem
-            src: assets/content/visual-analytics-certificate/images/certificate-sample.webp
+            src: assets/content/vis-analytics/images/certificate-sample.webp
             alt: Sample Visual Analytics Certificate letter of accomplishment
 
   - component: PageSection
@@ -99,7 +99,7 @@ content:
         content:
           - component: ActionCard
             variant: outlined
-            image: assets/content/visual-analytics-certificate/images/case-study-science-forecasts.jpg
+            image: assets/content/vis-analytics/images/case-study-science-forecasts.jpg
             tagline: Monitor science and technology developments
             content:
               - component: Markdown
@@ -107,7 +107,7 @@ content:
                   Sharpen competitiveness by using large-scale datasets to identify emerging areas of research and track development of ideas and products around the globe.
           - component: ActionCard
             variant: outlined
-            image: assets/content/visual-analytics-certificate/images/case-study-cooccurrence.jpg
+            image: assets/content/vis-analytics/images/case-study-cooccurrence.jpg
             tagline: Manage communication flows
             content:
               - component: Markdown
@@ -115,7 +115,7 @@ content:
                   Learn to optimize communication strategies for higher return on investment by using advanced data mining and visualization techniques to understand who generates and consumes what media.
           - component: ActionCard
             variant: outlined
-            image: assets/content/visual-analytics-certificate/images/case-study-ship-traffic.jpg
+            image: assets/content/vis-analytics/images/case-study-ship-traffic.jpg
             tagline: Optimize traffic flows
             content:
               - component: Markdown
@@ -123,7 +123,7 @@ content:
                   Solve supply chain challenges through large-scale analysis and visualization of data that captures the movements of products and experts in minute detail.
           - component: ActionCard
             variant: outlined
-            image: assets/content/visual-analytics-certificate/images/case-study-smelly-maps.jpg
+            image: assets/content/vis-analytics/images/case-study-smelly-maps.jpg
             tagline: Manage customer feedback
             content:
               - component: Markdown
@@ -131,7 +131,7 @@ content:
                   Gain insights into customer opinions about products across geographic regions using geospatial maps and make more informed strategic decisions in feature prioritization and marketing.
           - component: ActionCard
             variant: outlined
-            image: assets/content/visual-analytics-certificate/images/case-study-megaregions.jpg
+            image: assets/content/vis-analytics/images/case-study-megaregions.jpg
             tagline: Develop the workforce
             content:
               - component: Markdown
@@ -160,28 +160,28 @@ content:
       - component: GridContainer
         content:
           - component: ContentButton
-            imageSrc: assets/content/visual-analytics-certificate/images/atlas-of-macroscopes.jpg
+            imageSrc: assets/content/vis-analytics/images/atlas-of-macroscopes.jpg
             tagline: 'Atlas of Macroscopes: Interactive Data Visualizations'
             link: https://www.amazon.com/dp/0262049929
             tags:
               - The MIT Press
               - '2025'
           - component: ContentButton
-            imageSrc: assets/content/visual-analytics-certificate/images/atlas-of-forecasts.jpg
+            imageSrc: assets/content/vis-analytics/images/atlas-of-forecasts.jpg
             tagline: 'Atlas of Forecasts: Modeling and Mapping Desirable Futures'
             link: https://www.amazon.com/dp/0262045958
             tags:
               - The MIT Press
               - '2021'
           - component: ContentButton
-            imageSrc: assets/content/visual-analytics-certificate/images/atlas-of-knowledge.jpg
+            imageSrc: assets/content/vis-analytics/images/atlas-of-knowledge.jpg
             tagline: 'Atlas of Knowledge: Anyone Can Map'
             link: https://www.amazon.com/dp/0262028816
             tags:
               - The MIT Press
               - '2015'
           - component: ContentButton
-            imageSrc: assets/content/visual-analytics-certificate/images/atlas-of-science.jpg
+            imageSrc: assets/content/vis-analytics/images/atlas-of-science.jpg
             tagline: 'Atlas of Science: Visualizing What We Know'
             link: https://www.amazon.com/dp/0262014459
             tags:

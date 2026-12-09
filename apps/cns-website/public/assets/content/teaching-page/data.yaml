@@ -15,7 +15,7 @@ content:
         content:
           - component: ActionCard
             variant: outlined
-            image: assets/content/teaching-page/images/information-visualization.jpg
+            image: assets/content/teaching-page/images/info-vis.jpg
             tagline: Information Visualization (E483 & E583)
             content:
               - component: Markdown
@@ -27,7 +27,7 @@ content:
               component: Button
               type: flat
               label: View course details
-              href: teaching/information-visualization
+              href: teaching/info-vis
               external: false
               icon: arrow_right_alt
           - component: ActionCard
@@ -48,7 +48,7 @@ content:
               icon: open_in_new
           - component: ActionCard
             variant: outlined
-            image: assets/content/visual-analytics-certificate/images/hero.jpg
+            image: assets/content/teaching-page/images/vis-analytics.jpg
             tagline: Visual Analytics Certificate
             content:
               - component: Markdown
@@ -60,7 +60,7 @@ content:
               component: Button
               type: flat
               label: View certificate details
-              href: teaching/visual-analytics-certificate
+              href: teaching/vis-analytics
               external: false
               icon: arrow_right_alt
 

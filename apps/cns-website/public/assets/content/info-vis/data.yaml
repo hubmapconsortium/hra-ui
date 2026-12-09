@@ -52,7 +52,7 @@ content:
               In the second half of the course, students collaborate on real-world projects for a variety of clients. Selected results also appear in the _Visual Insights_ textbook.
           - component: Button
             label: View past client projects
-            href: teaching/information-visualization/client-projects
+            href: teaching/info-vis/projects
             external: false
             type: flat
             icon: arrow_right_alt
@@ -101,7 +101,7 @@ content:
           - IU disability accommodation policies
       - component: Button
         label: View syllabus
-        href: assets/content/information-visualization/e483-e583-course-syllabus.pdf
+        href: assets/content/info-vis/e483-e583-course-syllabus.pdf
         type: outlined
         icon: open_in_new
 

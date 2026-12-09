@@ -220,27 +220,24 @@ export const appRoutes: Route[] = [
         },
       },
       {
-        path: 'information-visualization',
+        path: 'info-vis',
         loadComponent: loadContentComponent,
         resolve: {
-          data: createYamlSpecResolver('assets/content/information-visualization/data.yaml', ContentPageDataSchema),
+          data: createYamlSpecResolver('assets/content/info-vis/data.yaml', ContentPageDataSchema),
         },
       },
       {
-        path: 'information-visualization/client-projects',
+        path: 'info-vis/projects',
         loadComponent: loadContentComponent,
         resolve: {
-          data: createYamlSpecResolver(
-            'assets/content/information-visualization/client-projects/data.yaml',
-            ContentPageDataSchema,
-          ),
+          data: createYamlSpecResolver('assets/content/info-vis/projects/data.yaml', ContentPageDataSchema),
         },
       },
       {
-        path: 'visual-analytics-certificate',
+        path: 'vis-analytics',
         loadComponent: loadContentComponent,
         resolve: {
-          data: createYamlSpecResolver('assets/content/visual-analytics-certificate/data.yaml', ContentPageDataSchema),
+          data: createYamlSpecResolver('assets/content/vis-analytics/data.yaml', ContentPageDataSchema),
         },
       },
     ],
