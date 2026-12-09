@@ -149,7 +149,7 @@ content:
       - component: Button
         label: Submit a case study
         href: https://docs.google.com/forms/d/e/1FAIpQLScymltI35yg_SjGD-34-fgiRRQPgTKVZ1Pg1hEj73P1qmKL3w/viewform
-        type: flat
+        type: outlined
         icon: open_in_new
 
   - component: PageSection
