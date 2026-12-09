@@ -24,6 +24,7 @@
 // Material's fixed header height clips titles that wrap
 .mat-expansion-panel-header {
   box-sizing: border-box;
+  gap: 1rem;
   min-height: 3rem;
   padding-block: 0.75rem;
 
