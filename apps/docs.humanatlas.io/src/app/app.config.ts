@@ -11,6 +11,7 @@ import { TextHyperlinkDef } from '@hra-ui/design-system/buttons/text-hyperlink';
 import { ActionCardDef } from '@hra-ui/design-system/cards/action-card';
 import { ProfileCardDef } from '@hra-ui/design-system/cards/profile-card';
 import { CodeBlockDef } from '@hra-ui/design-system/code-block';
+import { AccordionDef } from '@hra-ui/design-system/content-templates/accordion';
 import { ApiCommandDef } from '@hra-ui/design-system/content-templates/api-command';
 import { FlexContainerDef } from '@hra-ui/design-system/content-templates/flex-container';
 import { GridContainerDef } from '@hra-ui/design-system/content-templates/grid-container';
@@ -35,6 +36,7 @@ export const appConfig: ApplicationConfig = {
     }),
     provideAnalytics(withRouterEvents(), withErrorHandler()),
     provideContentTemplateDefs([
+      AccordionDef,
       ActionCardDef,
       ApiCommandDef,
       ButtonDef,

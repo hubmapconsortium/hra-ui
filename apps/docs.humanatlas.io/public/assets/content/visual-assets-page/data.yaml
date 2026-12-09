@@ -177,7 +177,7 @@ content:
             actionsLeft:
               component: TextHyperlink
               text: Download
-              url: assets/content/visual-assets-page/downloads/hra-logos-SVG.zip
+              url: assets/content/visual-assets-page/downloads/hra-logos-svg.zip
               download: ''
           - component: ActionCard
             variant: outlined

@@ -1,0 +1,57 @@
+@use '@angular/material' as mat;
+@use '../../../../styles/utils';
+@use '../../../../styles/vars';
+
+:host {
+  display: block;
+
+  @include mat.expansion-overrides(
+    (
+      header-collapsed-state-height: auto,
+      header-expanded-state-height: auto,
+      header-text-font: vars.$body-large-font,
+      header-text-weight: 500,
+    )
+  );
+
+  @include mat.divider-overrides(
+    (
+      color: vars.$outline-variant,
+    )
+  );
+}
+
+// Material's fixed header height clips titles that wrap
+.mat-expansion-panel-header {
+  box-sizing: border-box;
+  min-height: 3rem;
+  padding-block: 0.75rem;
+
+  &.mat-expanded {
+    min-height: 4rem;
+  }
+
+  ::ng-deep .mat-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.mat-expansion-panel-header-title,
+.mat-expansion-panel-header-description {
+  margin: 0;
+}
+
+.mat-expansion-panel-header-description {
+  @include utils.use-font(body, large);
+}
+
+.divider {
+  margin-bottom: 1rem;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
