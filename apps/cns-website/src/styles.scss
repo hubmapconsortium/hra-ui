@@ -219,6 +219,34 @@
     color: vars.$on-surface-variant !important;
   }
 
+  hra-markdown h4 {
+    margin: 1.5rem 0 0.25rem;
+
+    + * {
+      margin-top: 0;
+    }
+  }
+
+  hra-accordion {
+    @include mat.expansion-overrides(
+      (
+        header-text-font: vars.$title-large-font,
+        header-text-line-height: vars.$title-large-line-height,
+        header-text-size: 1.25rem,
+        header-text-tracking: vars.$title-large-tracking,
+        header-text-weight: vars.$title-large-weight,
+      )
+    );
+
+    .mat-expansion-panel-header {
+      gap: 1rem;
+    }
+
+    .mat-expansion-panel:not(.mat-expanded) + .mat-expansion-panel:not(.mat-expanded) {
+      border-top: 1px solid vars.$outline-variant;
+    }
+  }
+
   a.hra-text-hyperlink {
     color: vars.$on-surface !important;
 
