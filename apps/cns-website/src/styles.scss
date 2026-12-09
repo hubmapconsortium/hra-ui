@@ -240,10 +240,6 @@
       )
     );
 
-    .mat-expansion-panel-header {
-      gap: 1rem;
-    }
-
     .mat-expansion-panel:not(.mat-expanded) + .mat-expansion-panel:not(.mat-expanded) {
       border-top: 1px solid vars.$outline-variant;
     }
