@@ -220,10 +220,11 @@
   }
 
   hra-markdown h4 {
-    margin: 1.5rem 0 0.25rem;
+    margin: 1.5rem 0 0.5rem;
 
+    // The markdown component's paragraph margin is more specific
     + * {
-      margin-top: 0;
+      margin-top: 0 !important;
     }
   }
 
