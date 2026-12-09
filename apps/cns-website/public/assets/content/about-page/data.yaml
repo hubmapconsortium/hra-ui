@@ -1,4 +1,4 @@
-$schema: ../../../app/schemas/content-page/content-page.schema.json
+$schema: ../../../../src/app/schemas/content-page/content-page.schema.json
 title: About the Cyberinfrastructure for Network Science Center
 subtitle: |
   We are atlas builders and system integrators with a core focus on data visualization literacy.

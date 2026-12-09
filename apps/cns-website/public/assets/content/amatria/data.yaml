@@ -1,4 +1,4 @@
-$schema: ../../../app/schemas/content-page/content-page.schema.json
+$schema: ../../../../src/app/schemas/content-page/content-page.schema.json
 title: 'Amatria: Sentient Architecture'
 subtitle: 'Amatria is a living sculpture that responds to her environment through light, sound, and movement.'
 breadcrumbs:

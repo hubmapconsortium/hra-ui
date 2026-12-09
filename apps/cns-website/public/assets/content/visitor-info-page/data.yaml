@@ -1,4 +1,4 @@
-$schema: ../../../app/schemas/content-page/content-page.schema.json
+$schema: ../../../../src/app/schemas/content-page/content-page.schema.json
 title: Visitor Info
 subtitle: |
   Information for your visit to Indiana University’s Cyberinfrastructure for Network Science Center.
