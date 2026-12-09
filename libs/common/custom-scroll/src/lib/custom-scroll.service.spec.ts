@@ -52,9 +52,12 @@ describe('CustomScrollService', () => {
     expect(scroller.scrollToPosition).toHaveBeenCalledWith([0, 120], undefined);
   });
 
-  it('should scroll to anchors', () => {
+  it('should scroll to anchors after the next render', () => {
     setup();
     navigate('/gallery', null, 'featured-studies');
+    expect(scroller.scrollToAnchor).not.toHaveBeenCalled();
+
+    TestBed.tick();
     expect(scroller.scrollToAnchor).toHaveBeenCalledWith('featured-studies');
   });
 

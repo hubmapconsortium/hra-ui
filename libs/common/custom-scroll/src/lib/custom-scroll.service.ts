@@ -1,5 +1,5 @@
 import { ViewportScroller } from '@angular/common';
-import { inject, Injectable, InjectionToken, Provider } from '@angular/core';
+import { afterNextRender, inject, Injectable, InjectionToken, Injector, Provider } from '@angular/core';
 import { Event, NavigationEnd, NavigationSkipped, Router, RouterEvent, Scroll } from '@angular/router';
 import { filter, pairwise, startWith } from 'rxjs/operators';
 
@@ -48,6 +48,9 @@ export class CustomScrollService {
     ? { behavior: 'instant' }
     : undefined;
 
+  /** Injector reference */
+  private readonly injector = inject(Injector);
+
   /**
    * CustomScrollService constructor
    * @param router The Angular Router instance to listen for navigation events
@@ -79,7 +82,9 @@ export class CustomScrollService {
         if (current.position) {
           this.viewportScroller.scrollToPosition(current.position, this.navigationScrollOptions);
         } else if (current.anchor) {
-          this.viewportScroller.scrollToAnchor(current.anchor);
+          const { anchor } = current;
+          // Use afterNextRender to ensure the layout is stable before attempting to scroll to the anchor
+          afterNextRender({ write: () => this.viewportScroller.scrollToAnchor(anchor) }, { injector: this.injector });
         } else {
           const previousUrl = this.getUrlFromRouterEvent(previous.routerEvent);
           const currentUrl = this.getUrlFromRouterEvent(current.routerEvent);

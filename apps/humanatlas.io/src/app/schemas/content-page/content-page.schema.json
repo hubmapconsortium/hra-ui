@@ -17,6 +17,12 @@
         "icons": {
           "$ref": "#/$defs/IconList"
         },
+        "breadcrumbs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/BreadcrumbItem"
+          }
+        },
         "action": {
           "type": "object",
           "properties": {
@@ -93,6 +99,21 @@
       },
       "additionalProperties": false
     },
+    "BreadcrumbItem": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "route": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "additionalProperties": false
+    },
     "ProjectedContentTemplate": {
       "anyOf": [
         {
@@ -108,6 +129,9 @@
     },
     "AnyContentTemplate": {
       "oneOf": [
+        {
+          "$ref": "#/$defs/Accordion"
+        },
         {
           "$ref": "#/$defs/ActionCard"
         },
@@ -164,6 +188,111 @@
         }
       ]
     },
+    "Accordion": {
+      "type": "object",
+      "properties": {
+        "component": {
+          "type": "string",
+          "const": "Accordion"
+        },
+        "classes": {
+          "$ref": "#/$defs/Classes"
+        },
+        "styles": {
+          "$ref": "#/$defs/Styles"
+        },
+        "controllers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Controller"
+          }
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "divider": {
+          "type": "boolean"
+        },
+        "panels": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/AccordionPanel"
+          }
+        }
+      },
+      "required": [
+        "component",
+        "panels"
+      ],
+      "additionalProperties": false
+    },
+    "Classes": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {}
+        }
+      ]
+    },
+    "Styles": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "propertyNames": {
+            "type": "string"
+          },
+          "additionalProperties": {}
+        }
+      ]
+    },
+    "Controller": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": {}
+    },
+    "AccordionPanel": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "content": {
+          "$ref": "#/$defs/ProjectedContentTemplate"
+        }
+      },
+      "required": [
+        "title",
+        "content"
+      ],
+      "additionalProperties": false
+    },
     "ActionCard": {
       "type": "object",
       "properties": {
@@ -217,52 +346,6 @@
         "tagline"
       ],
       "additionalProperties": false
-    },
-    "Classes": {
-      "anyOf": [
-        {
-          "type": "string"
-        },
-        {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
-        {
-          "type": "object",
-          "propertyNames": {
-            "type": "string"
-          },
-          "additionalProperties": {}
-        }
-      ]
-    },
-    "Styles": {
-      "anyOf": [
-        {
-          "type": "string"
-        },
-        {
-          "type": "object",
-          "propertyNames": {
-            "type": "string"
-          },
-          "additionalProperties": {}
-        }
-      ]
-    },
-    "Controller": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string"
-        }
-      },
-      "required": [
-        "id"
-      ],
-      "additionalProperties": {}
     },
     "ActionCardVariant": {
       "type": "string",
@@ -366,6 +449,7 @@
           "enum": [
             "default",
             "flat",
+            "outlined",
             "cta",
             "fab"
           ]
@@ -810,6 +894,12 @@
         "anchor": {
           "type": "string"
         },
+        "breadcrumbs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/BreadcrumbItem"
+          }
+        },
         "content": {
           "$ref": "#/$defs/ProjectedContentTemplate"
         }
@@ -893,6 +983,10 @@
                 },
                 {
                   "type": "string",
+                  "const": "date"
+                },
+                {
+                  "type": "string",
                   "const": "numeric"
                 },
                 {
@@ -917,6 +1011,9 @@
               "anyOf": [
                 {
                   "$ref": "#/$defs/TextColumnType"
+                },
+                {
+                  "$ref": "#/$defs/DateColumnType"
                 },
                 {
                   "$ref": "#/$defs/NumericColumnType"
@@ -954,6 +1051,19 @@
         "type": {
           "type": "string",
           "const": "text"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "additionalProperties": false
+    },
+    "DateColumnType": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "const": "date"
         }
       },
       "required": [
@@ -1249,6 +1359,9 @@
         "external": {
           "type": "boolean"
         },
+        "ariaLabel": {
+          "type": "string"
+        },
         "download": {
           "type": [
             "string",
@@ -1286,6 +1399,12 @@
           "type": "array",
           "items": {
             "$ref": "#/$defs/TableColumn"
+          }
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TableRow"
           }
         },
         "variant": {

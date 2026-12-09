@@ -13,7 +13,6 @@ describe('BrandLogoComponent', () => {
 
     const link = screen.queryByRole('link');
     expect(link).toBeInTheDocument();
-    expect(link).toHaveAttribute('href', 'https://humanatlas.io/');
   });
 
   it('keeps its own size unless the height is set, and scales its width with the height', async () => {

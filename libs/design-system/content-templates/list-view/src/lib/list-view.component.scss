@@ -17,11 +17,22 @@
   }
 
   .content {
-    @include utils.use-font(body, xl);
+    overflow-wrap: break-word;
     color: vars.$primary;
 
     ::ng-deep p {
       margin-bottom: 0;
+
+      &:not(:only-of-type) {
+        &:first-child {
+          @include utils.use-font(title, medium);
+        }
+
+        + p {
+          @include utils.use-font(body, medium);
+          margin-top: 0.25rem;
+        }
+      }
     }
   }
 }

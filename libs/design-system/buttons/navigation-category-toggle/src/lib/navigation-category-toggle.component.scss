@@ -12,15 +12,15 @@
   );
 
   .toggle {
-    color: var(--hra-navigation-category-toggle-text-color, #{vars.$secondary});
+    color: var(--hra-navigation-category-toggle-text-color, #{vars.$on-surface});
     border: none;
     border-radius: 0.25rem;
 
     .text {
       display: inline-block;
       margin-right: 0.125rem;
-      font: var(--hra-navigation-category-toggle-text-font, #{vars.$label-large});
-      letter-spacing: var(--hra-navigation-category-toggle-text-tracking, #{vars.$label-large-tracking});
+      font: var(--hra-navigation-category-toggle-text-font, #{vars.$title-medium});
+      letter-spacing: var(--hra-navigation-category-toggle-text-tracking, #{vars.$title-medium-tracking});
     }
 
     .icon {

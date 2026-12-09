@@ -54,4 +54,31 @@ describe('ButtonComponent', () => {
 
     expect(getByRole('link', { name: /Click Me/ })).not.toHaveAttribute('target');
   });
+
+  it('should render an outlined button', async () => {
+    const { getByRole } = await render(ButtonComponent, {
+      componentInputs: {
+        label: 'Click Me',
+        href: 'https://example.com',
+        type: 'outlined',
+      },
+    });
+
+    const link = getByRole('link', { name: 'Click Me' });
+    expect(link).toHaveClass('mat-mdc-outlined-button');
+    expect(link.querySelector('mat-icon')).toBeNull();
+  });
+
+  it('should render an icon in an outlined button when given', async () => {
+    const { getByRole } = await render(ButtonComponent, {
+      componentInputs: {
+        label: 'Click Me',
+        href: 'https://example.com',
+        type: 'outlined',
+        icon: 'open_in_new',
+      },
+    });
+
+    expect(getByRole('link', { name: /Click Me/ }).querySelector('mat-icon')).toHaveTextContent('open_in_new');
+  });
 });

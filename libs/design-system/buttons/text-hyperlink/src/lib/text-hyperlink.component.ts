@@ -37,6 +37,11 @@ export class TextHyperlinkComponent {
   readonly external = input<boolean>(false);
 
   /**
+   * Aria label of text hyperlink component
+   */
+  readonly ariaLabel = input<string>();
+
+  /**
    * Suggested filename for the downloaded resource, or `null` for a normal link.
    */
   readonly download = input<string | null>(null);

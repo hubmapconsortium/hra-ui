@@ -1,0 +1,101 @@
+@use '@angular/material' as mat;
+@use 'utils';
+@use 'vars';
+
+:host {
+  display: block;
+  height: calc(100dvh - 3.5rem);
+
+  .container {
+    height: 100%;
+
+    @include mat.sidenav-overrides(
+      (
+        container-background-color: vars.$surface-bright,
+        container-divider-color: vars.$outline,
+        container-shape: vars.$corner-none,
+        container-width: calc(20rem + env(safe-area-inset-left)),
+        content-background-color: vars.$background,
+      )
+    );
+  }
+
+  .sidebar {
+    padding-left: env(safe-area-inset-left);
+  }
+
+  mat-sidenav-content {
+    display: flex;
+    flex-direction: column;
+    height: calc(100dvh - 3.5rem);
+    align-items: center;
+  }
+
+  hra-search-filter,
+  .content > *:not(cns-footer) {
+    max-width: 101.25rem;
+    width: calc(100% - max(1.25rem, env(safe-area-inset-left)) - max(1.25rem, env(safe-area-inset-right)));
+
+    @media (min-width: 640px) {
+      width: calc(100% - max(2.5rem, env(safe-area-inset-left)) - max(2.5rem, env(safe-area-inset-right)));
+    }
+  }
+
+  hra-search-filter {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    margin-top: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  ng-scrollbar {
+    width: 100%;
+
+    ::ng-deep ng-scroll-content {
+      width: 100%;
+    }
+  }
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: calc(100dvh - 10.5rem);
+
+    .title {
+      margin-bottom: 2rem;
+    }
+
+    .gallery-view {
+      display: flex;
+      flex-direction: column;
+      gap: 3rem;
+
+      .gallery-group .group-title {
+        margin-bottom: 1rem;
+
+        @include mat.divider-overrides(
+          (
+            color: vars.$outline,
+          )
+        );
+      }
+    }
+
+    .page-end {
+      padding-bottom: 2.5rem;
+      margin-bottom: auto;
+
+      mat-divider {
+        margin-top: 2rem;
+        margin-bottom: 2.5rem;
+      }
+    }
+
+    hra-end-of-results-indicator {
+      padding: 0;
+      flex-direction: row;
+    }
+  }
+}

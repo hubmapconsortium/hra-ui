@@ -1,7 +1,7 @@
 :host {
   display: flex;
   flex-direction: row;
-  margin: 2.5rem 1rem;
+  margin: 2.5rem max(1rem, env(safe-area-inset-right)) 2.5rem max(1rem, env(safe-area-inset-left));
 
   .content-container {
     display: flex;
@@ -11,7 +11,7 @@
   }
 
   @media (min-width: 640px) {
-    margin: 2.5rem;
+    margin: 2.5rem max(2.5rem, env(safe-area-inset-right)) 2.5rem max(2.5rem, env(safe-area-inset-left));
   }
 
   // Side column layout, from the side column query (1100px and up by default)
