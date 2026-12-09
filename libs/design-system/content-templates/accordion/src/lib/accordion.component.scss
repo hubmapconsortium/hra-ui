@@ -53,11 +53,20 @@
   }
 }
 
+// The image spans both text rows; anchoring the rows to the middle keeps the title and description together
+.with-image .mat-expansion-panel-header-title {
+  align-self: end;
+}
+
+.with-image .mat-expansion-panel-header-description {
+  align-self: start;
+}
+
 .image {
   grid-row: 1 / span 2;
   align-self: start;
-  width: 3.5rem;
-  height: 3.5rem;
+  width: 4.5rem;
+  height: 4.5rem;
   object-fit: cover;
   border-radius: vars.$corner-extra-small;
 
