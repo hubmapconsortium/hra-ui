@@ -54,7 +54,8 @@ content:
             label: View past client projects
             href: teaching/information-visualization/client-projects
             external: false
-            type: cta
+            type: flat
+            icon: arrow_right_alt
 
   - component: PageSection
     tagline: Taking the course
@@ -101,8 +102,8 @@ content:
       - component: Button
         label: View syllabus
         href: assets/content/information-visualization/e483-e583-course-syllabus.pdf
-        type: cta
-        variant: secondary
+        type: outlined
+        icon: open_in_new
 
   - component: PageSection
     tagline: Grading
