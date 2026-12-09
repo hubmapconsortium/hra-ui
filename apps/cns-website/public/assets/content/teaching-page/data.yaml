@@ -73,7 +73,7 @@ content:
         data: |
           Courses taught previously at Indiana University.
       - component: PageSection
-        tagline: S601 Readings in Library and Information Science
+        tagline: Readings in Library and Information Science (S601)
         anchor: s601
         level: 3
         content:
@@ -81,7 +81,7 @@ content:
           data: |
             Readings and study in any area of library or information science having an extensive literature.
       - component: PageSection
-        tagline: S604 & L597 Structural Data Mining and Modeling
+        tagline: Structural Data Mining and Modeling (S604 & L597)
         anchor: s604-l597
         level: 3
         content:
@@ -89,7 +89,7 @@ content:
           data: |
             This course introduces students to major methods, theories, and applications of structural data mining and modeling. It covers elementary graph theory and matrix algebra, data collection, structural data mining, data modeling, and applications.
       - component: PageSection
-        tagline: L578 User Interface Design for Information Systems
+        tagline: User Interface Design for Information Systems (L578)
         anchor: l578
         level: 3
         content:
@@ -97,7 +97,7 @@ content:
           data: |
             The explosion of digitally available information is driving the need for more effective, efficient, and natural user interfaces to intelligently support access to information, applications, and people. This course provides an overview of the state of the art in text-based, 2D, and 3D (collaborative) interface design. It will cover task and user analysis, interface goals and interface design methods, empirical evaluation, and conclude with a discussion of remaining fundamental issues in the field.
       - component: PageSection
-        tagline: L542 Introduction to Human Computer Interaction
+        tagline: Introduction to Human Computer Interaction (L542)
         anchor: l542
         level: 3
         content:
