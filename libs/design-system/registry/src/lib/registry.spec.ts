@@ -47,6 +47,11 @@ describe('registry', () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
+  it('lists entries in id order', () => {
+    const ids = REGISTRY_ENTRIES.map(({ id }) => id);
+    expect(ids).toEqual([...ids].sort());
+  });
+
   it('has unique entry ids', () => {
     const ids = REGISTRY_ENTRIES.map((entry) => entry.id);
     expect(new Set(ids).size).toBe(ids.length);
