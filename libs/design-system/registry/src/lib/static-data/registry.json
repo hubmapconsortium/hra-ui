@@ -121,7 +121,8 @@
     {
       "id": "asct-b",
       "type": "digital-object",
-      "label": "ASCT+B Tables",
+      "label": "Anatomical Structures, Cell Types, and Biomarkers Tables",
+      "shortLabel": "ASCT+B Tables",
       "description": "Explore tables of anatomical structures, cell types, and biomarkers (ASCT+B) that link to ontology vocabularies.",
       "longDescription": "Anatomical structures, cell types and biomarkers (ASCT+B) tables are authored by multiple experts across many consortia. Tables capture the partonomy of anatomical structures, cell types, and major biomarkers (e.g., gene, protein, lipid, or metabolic markers). Cellular identity is supported by scientific evidence and linked to ontologies.",
       "link": "https://humanatlas.io/asctb-tables",
