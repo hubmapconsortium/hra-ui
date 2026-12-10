@@ -21,6 +21,13 @@ describe('registry', () => {
     expect(mismatched.map(({ id }) => id)).toEqual([]);
   });
 
+  it('starts the ids of standard operating procedures and their overviews with sop-', () => {
+    const mismatched = REGISTRY_ENTRIES.filter(
+      ({ id, type }) => (type === 'sop' || type === 'sop-overview') !== id.startsWith('sop-'),
+    );
+    expect(mismatched.map(({ id }) => id)).toEqual([]);
+  });
+
   it('accepts only DOI links as publications', () => {
     const entry = { id: 'test', type: 'page', label: 'Test', link: 'https://humanatlas.io' };
     const parse = (publication: string) => RegistryEntrySchema.safeParse({ ...entry, publications: [publication] });

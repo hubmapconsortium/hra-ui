@@ -1029,6 +1029,457 @@
       "external": true,
       "status": "preview",
       "restricted": true
+    },
+    {
+      "id": "sop-hra-overview",
+      "type": "sop-overview",
+      "label": "Standard Operating Procedures Overview",
+      "description": "Learn how the Human Reference Atlas is constructed and used, and how its Standard Operating Procedures are organized.",
+      "link": "https://docs.google.com/document/d/1oMPWB454auN-FTe7XVtxWk7SbJgWFtcS6LvOjgN89wA/edit",
+      "external": true
+    },
+    {
+      "id": "sop-introduction-overview",
+      "type": "sop-overview",
+      "label": "Introduction to Standard Operating Procedures",
+      "description": "Learn how Standard Operating Procedures are developed for constructing and using the Human Reference Atlas.",
+      "link": "https://docs.google.com/document/d/1bHi61R2T2GqwgRGH2OtlimWtz2HL_5KyH5tQpzzH898/edit",
+      "external": true
+    },
+    {
+      "id": "sop-managing-sops",
+      "type": "sop",
+      "label": "Managing SOPs",
+      "description": "Draft, approve, and update Standard Operating Procedures using the versioning process and document storage structure.",
+      "link": "https://docs.google.com/document/d/1FNERIQqn8sZVfIaqtg5VKjoTfogmLAVNYIR5mM-4TjE/edit",
+      "external": true
+    },
+    {
+      "id": "sop-section-overview-template",
+      "type": "sop",
+      "label": "Section Overview Template",
+      "description": "Define a section's purpose, objectives, relationship to the Human Reference Atlas, and intended audience.",
+      "link": "https://docs.google.com/document/d/18c9OZ8glq7Avgef9yuf5bzSMQ_p12EuxmPr0vW01Wck/edit",
+      "external": true
+    },
+    {
+      "id": "sop-template",
+      "type": "sop",
+      "label": "SOP Template",
+      "description": "Use the template and directions for recommended content and format when writing Human Reference Atlas procedures.",
+      "link": "https://doi.org/10.5281/zenodo.20040620",
+      "external": true
+    },
+    {
+      "id": "sop-glossary",
+      "type": "sop",
+      "label": "Glossary",
+      "description": "Consult specialized terms used in Human Reference Atlas Standard Operating Procedures.",
+      "link": "https://doi.org/10.5281/zenodo.17664992",
+      "external": true
+    },
+    {
+      "id": "sop-design-style-guide",
+      "type": "sop",
+      "label": "Human Reference Atlas Design Style Guide",
+      "description": "Apply consistent logo, color, typography, iconography, and imagery across Human Reference Atlas products.",
+      "link": "https://doi.org/10.5281/zenodo.14343078",
+      "external": true
+    },
+    {
+      "id": "sop-prose-editorial-style-guide",
+      "type": "sop",
+      "label": "Human Reference Atlas Prose and Editorial Style Guide",
+      "description": "Apply a consistent voice and format when writing and reviewing Human Reference Atlas procedures.",
+      "link": "https://doi.org/10.5281/zenodo.14347049",
+      "external": true
+    },
+    {
+      "id": "sop-3d-tissue-registration-overview",
+      "type": "sop-overview",
+      "label": "3D Tissue Registration",
+      "description": "Learn how tissue blocks are registered, verified, and prepared for Human Reference Atlas construction and use.",
+      "link": "https://docs.google.com/document/d/1l20H7brenvTh4Vomrns4SPZbqQxRnrnO7sOF3BtN2b4/edit",
+      "related": ["rui", "eui", "millitome", "ref-organ"],
+      "external": true
+    },
+    {
+      "id": "sop-managing-hra-registrations",
+      "type": "sop",
+      "label": "Managing Human Reference Atlas Registrations",
+      "description": "Create, publish, and organize tissue block registrations made with the Registration User Interface.",
+      "link": "https://doi.org/10.5281/zenodo.10359228",
+      "related": ["rui", "eui"],
+      "external": true
+    },
+    {
+      "id": "sop-standalone-rui",
+      "type": "sop",
+      "label": "Using the Standalone Registration User Interface",
+      "description": "Register tissue blocks from sources without an integrated interface using the standalone Registration User Interface.",
+      "link": "https://doi.org/10.5281/zenodo.14346542",
+      "related": ["rui"],
+      "external": true
+    },
+    {
+      "id": "sop-embedded-rui",
+      "type": "sop",
+      "label": "Using the Embedded Registration User Interface",
+      "description": "Register tissue blocks through consortium ingest portals using the embedded Registration User Interface.",
+      "link": "https://doi.org/10.5281/zenodo.14346341",
+      "related": ["rui"],
+      "external": true
+    },
+    {
+      "id": "sop-constructing-millitome",
+      "type": "sop",
+      "label": "Constructing a Millitome and Generating Virtual Tissue Blocks",
+      "description": "Construct a millitome to cut organs into uniform tissue blocks matching the Human Reference Atlas reference objects.",
+      "link": "https://doi.org/10.5281/zenodo.7901004",
+      "related": ["millitome", "ref-organ"],
+      "external": true
+    },
+    {
+      "id": "sop-using-millitome",
+      "type": "sop",
+      "label": "Using a Millitome",
+      "description": "Use a physical or illustrated millitome to partition an organ and locate tissue samples in the Exploration User Interface.",
+      "link": "https://doi.org/10.5281/zenodo.7382703",
+      "related": ["millitome", "eui"],
+      "external": true
+    },
+    {
+      "id": "sop-mapping-virtual-millitomes",
+      "type": "sop",
+      "label": "Mapping Virtual Millitomes to Reference Organs",
+      "description": "Map millitome extraction sites to the three-dimensional reference system for scaling up tissue registration.",
+      "link": "https://doi.org/10.5281/zenodo.20039935",
+      "related": ["millitome", "ref-organ"],
+      "external": true
+    },
+    {
+      "id": "sop-manual-segmentation-tissue",
+      "type": "sop",
+      "label": "Manual Segmentation of Tissue",
+      "description": "Download tissue images, segment functional tissue units and other structures by hand, and upload the results.",
+      "link": "https://doi.org/10.5281/zenodo.5565027",
+      "related": ["2d-ftu"],
+      "external": true
+    },
+    {
+      "id": "sop-running-kaggle-competition",
+      "type": "sop",
+      "label": "Running a Kaggle Competition",
+      "description": "Organize a code development competition on Kaggle to engage a global community in developing solutions.",
+      "link": "https://doi.org/10.5281/zenodo.10019549",
+      "related": ["kaggle-competitions"],
+      "external": true
+    },
+    {
+      "id": "sop-vccf-overview",
+      "type": "sop-overview",
+      "label": "Vasculature Common Coordinate Framework",
+      "description": "Learn how the Vasculature Common Coordinate Framework describes cell locations relative to nearby blood vessels.",
+      "link": "https://docs.google.com/document/d/1ORM4FJ1eoMCOpHkj0aig30iXqzIRWbFvojlxcdnkwnA/edit",
+      "related": ["vccf", "vascular-geometry"],
+      "external": true
+    },
+    {
+      "id": "sop-authoring-pathway-organ-crosswalks",
+      "type": "sop",
+      "label": "Authoring the Pathway Organ Crosswalk Tables",
+      "description": "Create pathway organ crosswalk tables that relate vasculature and nervous system pathways to organs.",
+      "link": "https://doi.org/10.5281/zenodo.11623744",
+      "related": ["vccf"],
+      "external": true
+    },
+    {
+      "id": "sop-vasculature-crosswalk-diagrams",
+      "type": "sop",
+      "label": "Constructing Blood Vasculature-Organ Crosswalk Diagrams",
+      "description": "Create diagrams to visualize, review, and discuss blood vasculature-organ crosswalks for the framework.",
+      "link": "https://doi.org/10.5281/zenodo.11623897",
+      "related": ["vccf"],
+      "external": true
+    },
+    {
+      "id": "sop-authoring-pathway-crosswalk",
+      "type": "sop",
+      "label": "Authoring the Pathway Crosswalk Table",
+      "description": "Create and extend the pathway crosswalk table for adjacent and connected vasculature and nervous system pathways.",
+      "link": "https://doi.org/10.5281/zenodo.11623414",
+      "related": ["vccf"],
+      "external": true
+    },
+    {
+      "id": "sop-authoring-blood-vasculature-geometry",
+      "type": "sop",
+      "label": "Authoring the Blood Vasculature Geometry Table",
+      "description": "Create a blood vasculature geometry table with vessel measurements that support specimen alignment to the framework.",
+      "link": "https://doi.org/10.5281/zenodo.11623222",
+      "related": ["vccf", "vascular-geometry"],
+      "external": true
+    },
+    {
+      "id": "sop-computing-cell-vasculature-distances",
+      "type": "sop",
+      "label": "Computing Cell Type to Vasculature Distance Distributions",
+      "description": "Compute distances from cell type centroids to nearby vasculature and deploy the resulting visualizations.",
+      "link": "https://doi.org/10.5281/zenodo.10371472",
+      "related": ["vccf", "vascular-geometry"],
+      "external": true
+    },
+    {
+      "id": "sop-asct-b-overview",
+      "type": "sop-overview",
+      "label": "Anatomical Structures, Cell Types, Plus Biomarkers (ASCT+B) Tables",
+      "description": "Learn how experts harmonize table nomenclature and map tables to other Human Reference Atlas digital objects.",
+      "link": "https://docs.google.com/document/d/1oppBW06hfCUifii7LAI2MpaFED78atMx-r6ezyzPTqw/edit",
+      "related": ["asct-b", "omap", "asctb-reporter"],
+      "external": true
+    },
+    {
+      "id": "sop-authoring-asct-b-tables",
+      "type": "sop",
+      "label": "Authoring ASCT+B Tables",
+      "description": "Author and review Anatomical Structures, Cell Types and Biomarkers tables for the evolving Human Reference Atlas.",
+      "link": "https://doi.org/10.5281/zenodo.5746152",
+      "related": ["asct-b", "asctb-reporter"],
+      "external": true
+    },
+    {
+      "id": "sop-construction-omaps",
+      "type": "sop",
+      "label": "Construction of Organ Mapping Antibody Panels (OMAPs)",
+      "description": "Construct organ mapping antibody panels for multiplexed antibody-based imaging of human tissues.",
+      "link": "https://doi.org/10.5281/zenodo.5749882",
+      "related": ["omap", "antibody-validation-reports"],
+      "external": true
+    },
+    {
+      "id": "omap-faq",
+      "type": "page",
+      "label": "Frequently Asked Questions for Organ Mapping Antibody Panels",
+      "shortLabel": "OMAP FAQ",
+      "description": "Find answers to frequently asked questions about Organ Mapping Antibody Panels.",
+      "link": "https://humanatlas.io/faq/omap",
+      "related": ["omap"]
+    },
+    {
+      "id": "sop-constructing-avrs",
+      "type": "sop",
+      "label": "Constructing Antibody Validation Reports (AVRs)",
+      "description": "Create antibody validation reports describing antibody characterization and assay details.",
+      "link": "https://doi.org/10.5281/zenodo.7418623",
+      "related": ["antibody-validation-reports"],
+      "external": true
+    },
+    {
+      "id": "avr-faq",
+      "type": "page",
+      "label": "Frequently Asked Questions for Antibody Validation Reports",
+      "shortLabel": "AVR FAQ",
+      "description": "Find answers to frequently asked questions about Antibody Validation Reports.",
+      "link": "https://docs.hubmapconsortium.org/avr/avr-faq.html",
+      "related": ["antibody-validation-reports"],
+      "external": true
+    },
+    {
+      "id": "sop-3d-reference-objects-overview",
+      "type": "sop-overview",
+      "label": "3D Reference Object Library",
+      "description": "Learn how three-dimensional organ models support tissue registration, data exploration, and training.",
+      "link": "https://docs.google.com/document/d/1NOY6PsjGr1GDa39PZaTxoSvr0Ee4L8rW6lyYqNgyBC0/edit",
+      "related": ["ref-organ", "rui", "eui", "organ-gallery"],
+      "external": true
+    },
+    {
+      "id": "sop-creating-3d-models-datasets",
+      "type": "sop",
+      "label": "Creating 3D Models from Datasets",
+      "description": "Create 3D organ models from datasets using segmentation, model editing, alignment, metadata, and export steps.",
+      "link": "https://doi.org/10.5281/zenodo.7384275",
+      "related": ["ref-organ"],
+      "external": true
+    },
+    {
+      "id": "sop-3d-reference-object-approval",
+      "type": "sop",
+      "label": "3D Reference Object Approval",
+      "description": "Design and revise 3D reference objects, select subject matter experts, and guide their review and approval.",
+      "link": "https://doi.org/10.5281/zenodo.5944196",
+      "related": ["ref-organ", "rui", "eui"],
+      "external": true
+    },
+    {
+      "id": "sop-adding-3d-reference-objects",
+      "type": "sop",
+      "label": "Adding 3D Reference Objects to the Human Reference Atlas",
+      "description": "Integrate published 3D reference organ objects into the Human Reference Atlas portal.",
+      "link": "https://doi.org/10.5281/zenodo.5639651",
+      "related": ["ref-organ"],
+      "external": true
+    },
+    {
+      "id": "sop-creating-2d-ftu-illustrations",
+      "type": "sop",
+      "label": "Creating 2D Illustrations of Functional Tissue Units",
+      "description": "Design and create 2D illustrations of functional tissue units for the Human Reference Atlas and related projects.",
+      "link": "https://doi.org/10.5281/zenodo.6703107",
+      "related": ["2d-ftu"],
+      "external": true
+    },
+    {
+      "id": "sop-2d-ftu-illustration-style-guide",
+      "type": "sop",
+      "label": "Human Reference Atlas 2D Functional Tissue Unit Illustration Style Guide",
+      "description": "Apply shared design standards when creating functional tissue unit illustrations for print and digital media.",
+      "link": "https://doi.org/10.5281/zenodo.6703376",
+      "related": ["2d-ftu"],
+      "external": true
+    },
+    {
+      "id": "sop-authoring-ftu-asct-b-crosswalks",
+      "type": "sop",
+      "label": "Authoring Crosswalk Tables Between Functional Tissue Unit Illustrations and ASCT+B Tables",
+      "description": "Link 2D functional tissue unit illustrations to Anatomical Structures, Cell Types, and Biomarkers tables.",
+      "link": "https://doi.org/10.5281/zenodo.5748154",
+      "related": ["2d-ftu", "asct-b"],
+      "external": true
+    },
+    {
+      "id": "sop-cell-type-populations-overview",
+      "type": "sop-overview",
+      "label": "Cell Type Populations for Transcriptomics and Spatial Omics Data",
+      "description": "Learn how single-cell data and registered tissue blocks yield cell type populations for anatomical structures.",
+      "link": "https://docs.google.com/document/d/1QdM6neW2zAaQGY9CalGQkQh9ZURfiZM10eyPpoaWfAg/edit",
+      "related": ["hrapop", "asct-b", "cell-population-predictor", "tissue-origin-predictor"],
+      "external": true
+    },
+    {
+      "id": "sop-cell-annotation-crosswalks",
+      "type": "sop",
+      "label": "Authoring Cell Type Annotation Crosswalks",
+      "description": "Create crosswalks that reconcile diverse cell type labels and annotation methods.",
+      "link": "https://doi.org/10.5281/zenodo.17873777",
+      "related": ["ctann", "asct-b"],
+      "external": true
+    },
+    {
+      "id": "sop-cell-type-population-predictor",
+      "type": "sop",
+      "label": "Using the Cell Type Population Predictor",
+      "description": "Predict cell type populations for a 3D tissue extraction site, since cell types vary across anatomical structures.",
+      "link": "https://doi.org/10.5281/zenodo.20040289",
+      "related": ["cell-population-predictor"],
+      "external": true
+    },
+    {
+      "id": "sop-tissue-origin-predictor",
+      "type": "sop",
+      "label": "Using the Tissue Origin Predictor",
+      "description": "Upload a cell type population to predict the 3D location in the body where a tissue sample was extracted.",
+      "link": "https://doi.org/10.5281/zenodo.20543106",
+      "related": ["tissue-origin-predictor", "ref-organ"],
+      "external": true
+    },
+    {
+      "id": "sop-generating-3d-cells",
+      "type": "sop",
+      "label": "Generating 3D Cells Inside Anatomical Structures",
+      "description": "Identify high-quality single-cell datasets and compute cell type annotations to represent cells in 3D structures.",
+      "link": "https://doi.org/10.5281/zenodo.20040793",
+      "related": ["hrapop", "asct-b"],
+      "external": true
+    },
+    {
+      "id": "sop-validation-and-publication-overview",
+      "type": "sop-overview",
+      "label": "Human Reference Atlas Validation and Publication",
+      "description": "Learn how human reviewers and algorithms validate Human Reference Atlas digital objects for each six-month release.",
+      "link": "https://docs.google.com/document/d/1zT_BTZ3v31juq0hhRMG2Ya36DdZp_9P5muyxWFdOyIU/edit",
+      "related": ["release-notes", "editorial-board", "asct-b", "ref-organ", "omap", "2d-ftu", "ctann"],
+      "external": true
+    },
+    {
+      "id": "sop-editorial-board-procedures",
+      "type": "sop",
+      "label": "Human Reference Atlas Editorial Board Procedures",
+      "description": "Learn how the Human Reference Atlas editorial board works, selects members, and ensures data quality.",
+      "link": "https://doi.org/10.5281/zenodo.7577520",
+      "related": ["editorial-board"],
+      "external": true
+    },
+    {
+      "id": "sop-hra-release-process",
+      "type": "sop",
+      "label": "Human Reference Atlas Release Process",
+      "description": "Coordinate the release of Human Reference Atlas digital objects, including reference objects, tables, and crosswalks.",
+      "link": "https://doi.org/10.5281/zenodo.17884703",
+      "related": ["release-notes"],
+      "external": true
+    },
+    {
+      "id": "sop-lead-organ-contact",
+      "type": "sop",
+      "label": "Serving as a Lead Organ Contact",
+      "description": "Coordinate lead organ contact tasks during Human Reference Atlas authoring, validation, and release.",
+      "link": "https://doi.org/10.5281/zenodo.15977281",
+      "related": ["release-notes"],
+      "external": true
+    },
+    {
+      "id": "sop-working-group-communications",
+      "type": "sop",
+      "label": "Human Reference Atlas Working Group Communications",
+      "description": "Coordinate communications, timing, tools, and processes for the Human Reference Atlas Open Working Group.",
+      "link": "https://doi.org/10.5281/zenodo.5639622",
+      "related": ["editorial-board", "asct-b"],
+      "external": true
+    },
+    {
+      "id": "sop-registering-dois",
+      "type": "sop",
+      "label": "Registering Digital Object Identifiers",
+      "description": "Prepare metadata and data links to register Digital Object Identifiers for digital objects with DataCite.",
+      "link": "https://doi.org/10.5281/zenodo.7384461",
+      "related": ["release-notes"],
+      "external": true
+    },
+    {
+      "id": "sop-organ-gallery-datasets",
+      "type": "sop",
+      "label": "Adding New Datasets to the Human Reference Atlas Organ Gallery",
+      "description": "Submit datasets for harmonization and visualization in the Human Reference Atlas Organ Gallery.",
+      "link": "https://doi.org/10.5281/zenodo.20027446",
+      "related": ["organ-gallery"],
+      "external": true
+    },
+    {
+      "id": "sop-setting-up-mirror-site",
+      "type": "sop",
+      "label": "Setting Up a Mirror Site for the Human Reference Atlas",
+      "description": "Set up a mirror site to make Human Reference Atlas data and code useful to experts and practitioners.",
+      "link": "https://doi.org/10.5281/zenodo.17873664",
+      "external": true
+    },
+    {
+      "id": "sop-nih-bioart-source-assets",
+      "type": "sop",
+      "label": "Adding and Updating Assets in NIH BioArt Source",
+      "description": "Update Human Reference Atlas assets in NIH BioArt Source as part of the six-month release process.",
+      "link": "https://doi.org/10.5281/zenodo.17873834",
+      "related": ["release-notes"],
+      "external": true
+    },
+    {
+      "id": "sop-nih3d-reference-objects",
+      "type": "sop",
+      "label": "Adding and Updating 3D Reference Objects in the NIH3D Portal",
+      "description": "Add and update Human Reference Atlas 3D reference objects in the NIH 3D repository.",
+      "link": "https://doi.org/10.5281/zenodo.17873902",
+      "related": ["ref-organ", "release-notes"],
+      "external": true
     }
   ]
 }
