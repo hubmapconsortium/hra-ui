@@ -66,6 +66,14 @@ export const RegistryEntrySchema = z
     screenshot: z.string().optional(),
     logo: z.string().optional().describe("Collaborator's logo"),
     external: z.boolean().optional().describe('Whether the link leaves the HRA sites'),
+    status: z
+      .enum(['preview', 'archived'])
+      .optional()
+      .describe(
+        'preview: a pilot or prototype, removed when released; archived: a past preview kept as a historical snapshot',
+      ),
+    supersededBy: RegistryIdSchema.optional().describe('Id of the current entry that replaced this archived entry'),
+    restricted: z.boolean().optional().describe('Whether the link needs a password or sign-in'),
   })
   .meta({ id: 'RegistryEntry' });
 

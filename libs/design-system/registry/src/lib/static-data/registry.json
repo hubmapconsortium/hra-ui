@@ -868,6 +868,139 @@
       "icon": "antibody-validation-reports",
       "logo": "assets/logo/antibody-validation-reports.svg",
       "external": true
+    },
+    {
+      "id": "asctb-reporter-comparison",
+      "type": "app",
+      "label": "ASCT+B Reporter Comparison",
+      "description": "Compare experimental skin data with the anatomical structures, cell types, and biomarkers in the skin reference table.",
+      "link": "https://hubmapconsortium.github.io/hra-previews/pilots/pilot1.html",
+      "related": ["asct-b"],
+      "category": "apps",
+      "external": true,
+      "status": "archived",
+      "supersededBy": "asctb-reporter"
+    },
+    {
+      "id": "asctb-azimuth",
+      "type": "dataset",
+      "label": "ASCT+B Cell-Types Data from Azimuth Reference Data with Summaries",
+      "description": "Compare cell types and cell-by-gene relationships across Azimuth reference datasets and Human Reference Atlas tables.",
+      "link": "https://humanatlas.io/asctb-azimuth",
+      "related": ["azimuth", "asct-b", "asctb-reporter"],
+      "category": "data",
+      "status": "preview"
+    },
+    {
+      "id": "mesh-level-collision-detection",
+      "type": "page",
+      "label": "CCF Tissue Block Annotation: Mesh-Level Collision Detection",
+      "description": "Learn how mesh-level collision detection assigns anatomical structure tags to tissue blocks in the atlas.",
+      "link": "https://hubmapconsortium.github.io/hra-previews/pilots/pilot7.html",
+      "publications": ["https://doi.org/10.1038/s41597-026-06642-4"],
+      "related": ["rui", "ref-organ"],
+      "category": "development",
+      "external": true,
+      "status": "archived"
+    },
+    {
+      "id": "ccf-ontology",
+      "type": "page",
+      "label": "Common Coordinate Framework Ontology",
+      "description": "Explore standard terms and data structures for describing specimens, anatomy, and the spatial positions of tissue blocks.",
+      "link": "https://humanatlas.io/ccf-ontology",
+      "related": ["vocab", "kg-explorer"],
+      "category": "data",
+      "status": "preview"
+    },
+    {
+      "id": "tabula-sapiens-comparison",
+      "type": "page",
+      "label": "Comparing Tabula Sapiens to the Human Reference Atlas",
+      "description": "See how Tabula Sapiens data compares with the Human Reference Atlas in anatomical structures, cell types, and biomarkers.",
+      "link": "https://hubmapconsortium.github.io/hra-previews/pilots/pilot5.html",
+      "related": ["asct-b", "asctb-reporter"],
+      "category": "data",
+      "external": true,
+      "status": "archived"
+    },
+    {
+      "id": "biomarker-expressions",
+      "type": "page",
+      "label": "Explore Biomarker Expressions for Cell Types",
+      "description": "Explore biomarker expression across cell types and organs with the Exploration User Interface.",
+      "link": "https://humanatlas.io/user-story/3",
+      "category": "apps",
+      "status": "archived",
+      "supersededBy": "eui"
+    },
+    {
+      "id": "ftu-segmentation",
+      "type": "page",
+      "label": "Functional Tissue Unit Segmentation",
+      "description": "Learn how results from a Kaggle competition help develop machine learning models that segment functional tissue units.",
+      "link": "https://hubmapconsortium.github.io/hra-previews/pilots/pilot6.html",
+      "related": ["kaggle-competitions", "2d-ftu"],
+      "category": "development",
+      "external": true,
+      "status": "archived"
+    },
+    {
+      "id": "hra-vs-experimental-data",
+      "type": "app",
+      "label": "HRA vs. Experimental Data",
+      "description": "Compare kidney cell type populations from the Human Reference Atlas and Azimuth with counts from experimental tissue blocks.",
+      "link": "https://hubmapconsortium.github.io/hra-previews/pilots/pilot3.html",
+      "related": ["azimuth", "asct-b", "rui", "cell-population-graphs"],
+      "category": "apps",
+      "external": true,
+      "status": "archived",
+      "supersededBy": "hra-pop-visualizer"
+    },
+    {
+      "id": "human-atlas-stories-pilot",
+      "type": "page",
+      "label": "Human Atlas Stories",
+      "description": "Explore the Human Reference Atlas through animated essays that introduce its main topics and tools to a general audience.",
+      "link": "https://hubmapconsortium.github.io/hra-previews/pilots/pilot4.html",
+      "category": "getting-started",
+      "external": true,
+      "status": "archived",
+      "supersededBy": "human-atlas-stories"
+    },
+    {
+      "id": "vccf-visualization",
+      "type": "app",
+      "label": "Vasculature CCF Visualization",
+      "description": "Visualize distances from immune cells to the nearest blood vessels in three-dimensional reconstructions of skin biopsies.",
+      "link": "https://hubmapconsortium.github.io/hra-previews/pilots/pilot2.html",
+      "related": ["vccf"],
+      "category": "apps",
+      "external": true,
+      "status": "archived",
+      "supersededBy": "cde"
+    },
+    {
+      "id": "supertree",
+      "type": "app",
+      "label": "Cell Type Annotation Supertree",
+      "shortLabel": "CTann Supertree",
+      "description": "Compare how cell type annotation tools label lung cells against a supertree built from 10 Human Reference Atlas crosswalks.",
+      "link": "https://cns-iu.github.io/lung-azimuth-comparison/",
+      "related": ["ctann", "azimuth"],
+      "category": "apps",
+      "external": true,
+      "status": "preview"
+    },
+    {
+      "id": "senotype-explorer",
+      "type": "app",
+      "label": "Senotype Explorer",
+      "link": "https://demo.cns.iu.edu/client/senotype-vis-phase2/",
+      "category": "apps",
+      "external": true,
+      "status": "preview",
+      "restricted": true
     }
   ]
 }

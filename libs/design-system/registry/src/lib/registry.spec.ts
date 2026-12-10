@@ -61,6 +61,15 @@ describe('registry', () => {
     }
   });
 
+  it('supersedes only archived entries, by current entries', () => {
+    for (const { status, supersededBy } of REGISTRY_ENTRIES) {
+      if (supersededBy) {
+        expect(status).toBe('archived');
+        expect(getRegistryEntry(supersededBy).status).not.toBe('archived');
+      }
+    }
+  });
+
   it('gets entries and categories by id', () => {
     expect(getRegistryEntry('ftu-explorer').shortLabel).toBe('FTU Explorer');
     expect(getRegistryCategory('apps').label).toBe('Apps');
