@@ -34,6 +34,20 @@ export const appRoutes: Route[] = [
     },
   },
   {
+    path: 'data/hralit',
+    component: ContentPageComponent,
+    resolve: {
+      data: createYamlSpecResolver('assets/content/hralit-page/data.yaml', ContentPageDataSchema),
+    },
+  },
+  {
+    path: 'data/hrapop',
+    component: ContentPageComponent,
+    resolve: {
+      data: createYamlSpecResolver('assets/content/hrapop-page/data.yaml', ContentPageDataSchema),
+    },
+  },
+  {
     path: 'dev',
     component: ContentPageComponent,
     resolve: {
