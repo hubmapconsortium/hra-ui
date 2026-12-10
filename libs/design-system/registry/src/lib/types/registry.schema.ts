@@ -16,6 +16,25 @@ export const RegistryCategorySchema = z
   })
   .meta({ id: 'RegistryCategory' });
 
+/** What kind of thing a registry entry is */
+export type RegistryEntryType = z.infer<typeof RegistryEntryTypeSchema>;
+
+/** Schema for a registry entry type */
+export const RegistryEntryTypeSchema = z
+  .enum(['page', 'app', 'web-component', 'digital-object', 'dataset', 'website'])
+  .meta({ id: 'RegistryEntryType' });
+
+/** A link to a GitHub repository, folder, or file */
+export type RegistryGithubLink = z.infer<typeof RegistryGithubLinkSchema>;
+
+/** Schema for a GitHub link */
+export const RegistryGithubLinkSchema = z
+  .object({
+    label: z.string().describe('Link text, such as "Source code" or "Embedding guide"'),
+    url: z.url(),
+  })
+  .meta({ id: 'RegistryGithubLink' });
+
 /** An HRA page or app */
 export type RegistryEntry = z.infer<typeof RegistryEntrySchema>;
 
@@ -23,12 +42,18 @@ export type RegistryEntry = z.infer<typeof RegistryEntrySchema>;
 export const RegistryEntrySchema = z
   .object({
     id: RegistryIdSchema,
+    type: RegistryEntryTypeSchema,
     label: z.string(),
     shortLabel: z.string().optional().describe('Shorter label for tight spaces, such as "FTU Explorer"'),
-    description: z.string().optional(),
+    description: z
+      .string()
+      .max(125)
+      .optional()
+      .describe('One sentence of 125 characters or fewer for menus, cards, tables, and page metadata'),
+    longDescription: z.string().optional().describe('Verbatim tooltip text from the Knowledge Graph Explorer'),
     link: z.url().describe("The page, or the app's own URL"),
     docsLink: z.url().optional().describe("The app's documentation page"),
-    githubLink: z.url().optional().describe('Source code on GitHub'),
+    githubLinks: RegistryGithubLinkSchema.array().optional(),
     publications: z
       .string()
       .regex(/^https:\/\/doi\.org\/\S+$/)
@@ -36,7 +61,7 @@ export const RegistryEntrySchema = z
       .optional()
       .describe('DOI links to publications, such as https://doi.org/10.1038/s41592-024-02563-5'),
     related: RegistryIdSchema.array().optional().describe('Ids of related entries, such as the app a page documents'),
-    category: RegistryIdSchema.optional().describe('Id of the main category'),
+    category: RegistryIdSchema.optional().describe('Id of the main category, for HRA entries only'),
     icon: z.string().optional(),
     screenshot: z.string().optional(),
     logo: z.string().optional().describe("Collaborator's logo"),

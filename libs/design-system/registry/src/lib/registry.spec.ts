@@ -8,11 +8,26 @@ describe('registry', () => {
     expect(() => RegistrySchema.parse(registry)).not.toThrow();
   });
 
+  it('has a long description for every digital object', () => {
+    for (const { type, longDescription } of REGISTRY_ENTRIES) {
+      if (type === 'digital-object') {
+        expect(longDescription).toEqual(expect.any(String));
+      }
+    }
+  });
+
   it('accepts only DOI links as publications', () => {
-    const entry = { id: 'test', label: 'Test', link: 'https://humanatlas.io' };
+    const entry = { id: 'test', type: 'page', label: 'Test', link: 'https://humanatlas.io' };
     const parse = (publication: string) => RegistryEntrySchema.safeParse({ ...entry, publications: [publication] });
     expect(parse('https://doi.org/10.1038/s41592-024-02563-5').success).toBe(true);
     expect(parse('https://humanatlas.io/publications').success).toBe(false);
+  });
+
+  it('limits short descriptions to 125 characters', () => {
+    const entry = { id: 'test', type: 'page', label: 'Test', link: 'https://humanatlas.io' };
+    const parse = (description: string) => RegistryEntrySchema.safeParse({ ...entry, description });
+    expect(parse('a'.repeat(125)).success).toBe(true);
+    expect(parse('a'.repeat(126)).success).toBe(false);
   });
 
   it('has unique category ids', () => {

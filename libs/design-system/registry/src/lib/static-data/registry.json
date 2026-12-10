@@ -1,248 +1,839 @@
 {
   "$schema": "../types/registry.schema.json",
   "categories": [
-    { "id": "getting-started", "label": "Getting Started", "icon": "info" },
-    { "id": "apps", "label": "Apps", "icon": "apps" },
-    { "id": "data", "label": "Data", "icon": "database" },
-    { "id": "development", "label": "Development", "icon": "code" }
+    {
+      "id": "getting-started",
+      "label": "Getting Started",
+      "icon": "info"
+    },
+    {
+      "id": "apps",
+      "label": "Apps",
+      "icon": "apps"
+    },
+    {
+      "id": "data",
+      "label": "Data",
+      "icon": "database"
+    },
+    {
+      "id": "development",
+      "label": "Development",
+      "icon": "code"
+    }
   ],
   "entries": [
     {
       "id": "hra-introduction",
+      "type": "page",
       "label": "Introduction to the Human Reference Atlas",
       "link": "https://humanatlas.io/overview-training-outreach#introduction",
       "category": "getting-started"
     },
     {
       "id": "about",
+      "type": "page",
       "label": "About the Human Reference Atlas",
       "link": "https://humanatlas.io/about",
       "category": "getting-started"
     },
     {
       "id": "apps-overview",
+      "type": "page",
       "label": "Apps Overview",
       "link": "https://docs.humanatlas.io/apps",
       "category": "apps"
     },
     {
       "id": "api",
+      "type": "app",
       "label": "API",
+      "description": "Query and interact with the Human Reference Atlas using Python, JavaScript, SPARQL, REST, and more.",
       "link": "https://apps.humanatlas.io/api/",
       "docsLink": "https://humanatlas.io/api",
-      "category": "apps"
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/apps.humanatlas.io/src/app/pages/api"
+        }
+      ],
+      "category": "apps",
+      "icon": "product:api",
+      "screenshot": "assets/ui-images/api.png"
     },
     {
       "id": "asctb-reporter",
+      "type": "app",
       "label": "ASCT+B Reporter",
+      "description": "Explore relationships between anatomical structures, cell types, and biomarkers.",
       "link": "https://apps.humanatlas.io/asctb-reporter/",
       "docsLink": "https://humanatlas.io/asctb-reporter",
-      "category": "apps"
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/asctb-reporter"
+        }
+      ],
+      "category": "apps",
+      "icon": "product:asctb-reporter",
+      "screenshot": "assets/ui-images/asctb-reporter.png"
     },
     {
       "id": "cde",
+      "type": "app",
       "label": "Cell Distance Explorer",
+      "shortLabel": "CDE",
+      "description": "Compute, visualize, and explore distance distributions between different cells, cell types, anatomical structures, and more.",
       "link": "https://apps.humanatlas.io/cde/",
       "docsLink": "https://humanatlas.io/user-story/5",
-      "category": "apps"
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/cde-ui"
+        }
+      ],
+      "publications": ["https://doi.org/10.1101/2025.09.23.678129"],
+      "category": "apps",
+      "icon": "product:cde",
+      "screenshot": "assets/ui-images/CDE.png"
     },
     {
       "id": "cell-population-graphs",
+      "type": "app",
       "label": "Cell Type Population Graphs",
+      "description": "Explore organ-specific datasets from publications and data portals.",
       "link": "https://apps.humanatlas.io/cell-population-graphs/",
       "docsLink": "https://humanatlas.io/cell-population-graphs",
-      "category": "apps"
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/apps.humanatlas.io/src/app/pages/cell-population-graph"
+        }
+      ],
+      "category": "apps",
+      "icon": "product:cell-population-graphs",
+      "screenshot": "assets/ui-images/cell_population_graphs.png"
     },
     {
       "id": "cell-population-predictor",
+      "type": "app",
       "label": "Cell Type Population Predictor",
+      "description": "Select a 3D tissue extraction site to predict cell type populations for that site.",
       "link": "https://apps.humanatlas.io/us1/",
       "docsLink": "https://humanatlas.io/user-story/1",
-      "category": "apps"
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/apps.humanatlas.io/src/app/pages/us1"
+        }
+      ],
+      "category": "apps",
+      "icon": "product:cell-population-predictor",
+      "screenshot": "assets/ui-images/cell_population_predictor.png"
     },
     {
       "id": "dashboard",
+      "type": "app",
       "label": "Dashboard",
+      "description": "Explore Human Reference Atlas data size, usage over time, publications, experimental data, and collaborators.",
       "link": "https://apps.humanatlas.io/dashboard/",
       "docsLink": "https://humanatlas.io/user-story/7",
-      "category": "apps"
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/dashboard-ui"
+        }
+      ],
+      "category": "apps",
+      "icon": "product:dashboard",
+      "screenshot": "assets/ui-images/dashboard.png"
     },
     {
       "id": "eui",
+      "type": "app",
       "label": "Exploration User Interface",
+      "shortLabel": "EUI",
+      "description": "Explore and validate spatially registered single-cell datasets in 3D organs.",
       "link": "https://apps.humanatlas.io/eui/",
       "docsLink": "https://humanatlas.io/exploration-user-interface",
-      "category": "apps"
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/ccf-eui"
+        },
+        {
+          "label": "Embedding guide",
+          "url": "https://github.com/hubmapconsortium/hra-ui/blob/main/apps/ccf-eui/EMBEDDING.md"
+        }
+      ],
+      "category": "apps",
+      "icon": "product:eui",
+      "screenshot": "assets/ui-images/eui.png"
     },
     {
       "id": "ftu-explorer",
+      "type": "app",
       "label": "Functional Tissue Unit Explorer",
       "shortLabel": "FTU Explorer",
+      "description": "Examine cell type populations and biomarker expression values for functional tissue units (FTUs).",
       "link": "https://apps.humanatlas.io/ftu-explorer/",
       "docsLink": "https://humanatlas.io/user-story/4",
-      "category": "apps"
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/ftu-ui"
+        },
+        {
+          "label": "Embedding guide",
+          "url": "https://github.com/hubmapconsortium/hra-ui/blob/main/apps/ftu-ui/EMBEDDING.md"
+        }
+      ],
+      "publications": ["https://doi.org/10.1038/s41467-024-54591-6"],
+      "category": "apps",
+      "icon": "product:ftu",
+      "screenshot": "assets/ui-images/FTU_explorer.png"
     },
     {
       "id": "organ-gallery",
+      "type": "app",
       "label": "HRA Organ Gallery",
+      "description": "An immersive application to explore organs, donor data, tissue blocks, datasets, and cells across scales in virtual reality.",
       "link": "https://www.meta.com/experiences/hra-organ-gallery/5696814507101529/",
       "docsLink": "https://humanatlas.io/hra-organ-gallery",
+      "publications": ["https://doi.org/10.3389/fbinf.2023.1162723", "https://doi.org/10.64898/2026.07.07.737090"],
       "category": "apps",
+      "icon": "product:organ-gallery",
+      "screenshot": "assets/ui-images/organ_gallery.png",
       "external": true
     },
     {
       "id": "kg-explorer",
+      "type": "app",
       "label": "Knowledge Graph Explorer",
+      "shortLabel": "KG Explorer",
+      "description": "Filter, query, and download Human Reference Atlas digital object data.",
       "link": "https://lod.humanatlas.io/",
       "docsLink": "https://docs.humanatlas.io/apps/kg",
-      "category": "apps"
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/kg-explorer"
+        }
+      ],
+      "publications": ["https://doi.org/10.1038/s41597-025-05183-6"],
+      "related": ["kg-for-developers"],
+      "category": "apps",
+      "icon": "product:knowledge-graph",
+      "screenshot": "assets/ui-images/knowledge-graph-metadata.png"
     },
     {
       "id": "rui",
+      "type": "app",
       "label": "Registration User Interface",
+      "shortLabel": "RUI",
+      "description": "Spatially register human tissue blocks to a 3D organ model.",
       "link": "https://apps.humanatlas.io/rui/",
       "docsLink": "https://humanatlas.io/registration-user-interface",
-      "category": "apps"
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/ccf-rui"
+        },
+        {
+          "label": "Embedding guide",
+          "url": "https://github.com/hubmapconsortium/hra-ui/blob/main/apps/ccf-rui/EMBEDDING.md"
+        }
+      ],
+      "category": "apps",
+      "icon": "product:rui",
+      "screenshot": "assets/ui-images/rui.png"
     },
     {
       "id": "tissue-origin-predictor",
+      "type": "app",
       "label": "Tissue Origin Predictor",
+      "description": "Upload a cell type population file to predict 3D tissue origin.",
       "link": "https://apps.humanatlas.io/us2/",
       "docsLink": "https://humanatlas.io/user-story/2",
-      "category": "apps"
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/apps.humanatlas.io/src/app/pages/us2"
+        }
+      ],
+      "category": "apps",
+      "icon": "product:tissue-origin-predictor",
+      "screenshot": "assets/ui-images/tissue_origin_predictor.png"
     },
     {
       "id": "web-components",
+      "type": "app",
       "label": "Web Components",
+      "description": "Explore, use, and share web components to improve Human Reference Atlas data access and analysis.",
       "link": "https://apps.humanatlas.io/us6/",
       "docsLink": "https://humanatlas.io/user-story/6",
-      "category": "apps"
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/apps.humanatlas.io/src/app/pages/us6"
+        }
+      ],
+      "related": ["embedding-web-components"],
+      "category": "apps",
+      "icon": "product:web-components",
+      "screenshot": "assets/ui-images/web_components.png"
     },
     {
       "id": "data-overview",
+      "type": "page",
       "label": "Data Overview",
+      "description": "Learn about digital objects, the data structures that make up the Human Reference Atlas.",
       "link": "https://humanatlas.io/overview-data",
       "category": "data"
     },
     {
       "id": "ref-organ",
+      "type": "digital-object",
       "label": "3D Reference Objects",
+      "description": "Explore 3D reference organ models linked to related tissues, dataset graphs, millitomes, and landmarks.",
+      "longDescription": "3D models of human organ structures, complete with accurate size and position data, to support the creation of a comprehensive 3D model of the human body, with each 3D model object carefully annotated with a proper label and an identifier from the Uberon and FMA ontologies.",
       "link": "https://humanatlas.io/3d-reference-library",
-      "category": "data"
+      "docsLink": "https://humanatlas.io/3d-reference-library",
+      "related": ["asct-b", "ds-graph", "millitome", "landmark"],
+      "category": "data",
+      "icon": "product:3d-organ"
     },
     {
       "id": "asct-b",
+      "type": "digital-object",
       "label": "ASCT+B Tables",
+      "description": "Explore tables of anatomical structures, cell types, and biomarkers (ASCT+B) that link to ontology vocabularies.",
+      "longDescription": "Anatomical structures, cell types and biomarkers (ASCT+B) tables are authored by multiple experts across many consortia. Tables capture the partonomy of anatomical structures, cell types, and major biomarkers (e.g., gene, protein, lipid, or metabolic markers). Cellular identity is supported by scientific evidence and linked to ontologies.",
       "link": "https://humanatlas.io/asctb-tables",
-      "category": "data"
+      "docsLink": "https://humanatlas.io/asctb-tables",
+      "related": ["ref-organ", "ctann", "2d-ftu", "landmark", "vocab", "asctb-reporter"],
+      "category": "data",
+      "icon": "product:asctb-reporter"
     },
     {
       "id": "ctann",
+      "type": "digital-object",
       "label": "Cell Type Annotation Crosswalks",
+      "description": "Cell type annotation objects record how sc/snRNA-seq data have been labeled, and how those labels connect to ontology IDs.",
+      "longDescription": "Azimuth and other cell type annotation tools are used to assign cell types to cells from sc/snRNA-seq studies. Manually compiled crosswalks are used to assign ontology IDs to cell types.",
       "link": "https://humanatlas.io/cell-type-annotations",
-      "category": "data"
+      "docsLink": "https://humanatlas.io/cell-type-annotations",
+      "related": ["asct-b", "vocab", "azimuth"],
+      "category": "data",
+      "icon": "product:cell-type-annotations"
     },
     {
       "id": "2d-ftu",
+      "type": "digital-object",
       "label": "Functional Tissue Unit Illustrations",
+      "description": "Explore medical illustrations of functional tissue units, such as the nephron, linked to ASCT+B tables and vocabularies.",
+      "longDescription": "A functional tissue unit is the smallest tissue organization, i.e. a set of cells, that performs a unique physiologic function and is replicated multiple times in a whole organ. Functional tissue unit (FTU) illustrations are linked to ASCT+B tables.",
       "link": "https://humanatlas.io/2d-ftu-illustrations",
-      "category": "data"
+      "docsLink": "https://humanatlas.io/2d-ftu-illustrations",
+      "publications": ["https://doi.org/10.1038/s41467-024-54591-6"],
+      "related": ["asct-b", "vocab", "ftu-explorer"],
+      "category": "data",
+      "icon": "product:ftu"
     },
     {
       "id": "millitome",
+      "type": "digital-object",
       "label": "Millitomes",
+      "description": "Millitomes capture how tissue is physically cut and mapped into 3D reference space.",
+      "longDescription": "Data for cutting tissue samples using a millitome device. A digital data package that includes an STL file and a spreadsheet for assigning spatial locations to HuBMAP IDs and gathering metadata with information about the size, dimensions, donor sex, and laterality of the reference organ for which the millitome is fitted.",
       "link": "https://humanatlas.io/millitome",
-      "category": "data"
+      "docsLink": "https://humanatlas.io/millitome",
+      "related": ["ref-organ"],
+      "category": "data",
+      "icon": "product:millitome"
     },
     {
       "id": "omap",
+      "type": "digital-object",
       "label": "Organ Mapping Antibody Panels",
+      "shortLabel": "OMAPs",
+      "description": "These objects describe curated antibody panels designed for spatial mapping.",
+      "longDescription": "Collections of antibodies spatially mapping anatomical structures and cell types.",
       "link": "https://humanatlas.io/omap",
-      "category": "data"
+      "docsLink": "https://humanatlas.io/omap",
+      "related": ["asct-b", "vocab"],
+      "category": "data",
+      "icon": "product:omaps"
     },
     {
       "id": "vccf",
+      "type": "dataset",
       "label": "Vasculature Common Coordinate Framework",
       "link": "https://humanatlas.io/vccf",
       "category": "data"
     },
     {
       "id": "development-overview",
+      "type": "page",
       "label": "Development Overview",
       "link": "https://docs.humanatlas.io/dev",
       "category": "development"
     },
     {
       "id": "api-reference",
+      "type": "page",
       "label": "API Reference",
       "link": "https://docs.humanatlas.io/dev/api",
       "category": "development"
     },
     {
       "id": "changelog",
+      "type": "page",
       "label": "Change Log",
       "link": "https://docs.humanatlas.io/dev/changelog",
       "category": "development"
     },
     {
       "id": "design-system",
+      "type": "page",
       "label": "Design System",
       "link": "https://docs.humanatlas.io/dev/design-system",
       "category": "development"
     },
     {
       "id": "digital-objects",
+      "type": "page",
       "label": "Digital Objects",
       "link": "https://docs.humanatlas.io/dev/digital-objects",
       "category": "development"
     },
     {
       "id": "embedding-web-components",
+      "type": "page",
       "label": "Embedding Web Components",
       "link": "https://docs.humanatlas.io/dev/web-components",
+      "related": ["web-components"],
       "category": "development"
     },
     {
       "id": "faq",
+      "type": "page",
       "label": "FAQs",
       "link": "https://docs.humanatlas.io/dev/faq",
       "category": "development"
     },
     {
       "id": "kg-for-developers",
+      "type": "page",
       "label": "Knowledge Graph for Developers",
       "link": "https://docs.humanatlas.io/dev/kg",
       "category": "development"
     },
     {
       "id": "support",
+      "type": "page",
       "label": "Support",
       "link": "https://docs.humanatlas.io/dev/support",
       "category": "development"
     },
     {
       "id": "tutorials",
+      "type": "page",
       "label": "Tutorials",
       "link": "https://docs.humanatlas.io/dev/tutorials",
       "category": "development"
     },
     {
       "id": "release-notes",
+      "type": "page",
       "label": "Release Notes",
       "link": "https://humanatlas.io/release-notes",
       "icon": "news"
     },
     {
       "id": "sops",
+      "type": "page",
       "label": "Standard Operating Procedures",
       "link": "https://humanatlas.io/standard-operating-procedures",
       "icon": "checklist"
     },
     {
       "id": "visual-assets",
+      "type": "page",
       "label": "Visual Assets",
       "link": "https://docs.humanatlas.io/visual-assets",
       "icon": "image"
+    },
+    {
+      "id": "hra-pop-visualizer",
+      "type": "app",
+      "label": "HRApop Visualizer",
+      "description": "Explore cell type populations.",
+      "link": "https://apps.humanatlas.io/hra-pop-visualizer",
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/apps.humanatlas.io/src/app/pages/hra-pop-visualizer"
+        }
+      ],
+      "publications": ["https://doi.org/10.1101/2025.08.14.670406"],
+      "category": "apps",
+      "icon": "product:hra-pop",
+      "screenshot": "assets/ui-images/hra-pop-visualizer.png"
+    },
+    {
+      "id": "collection",
+      "type": "digital-object",
+      "label": "Collections",
+      "description": "Find related digital objects grouped into packages, such as a Human Reference Atlas release, for reuse and reference.",
+      "longDescription": "Multiple digital objects that create a collection of data.",
+      "link": "https://lod.humanatlas.io/?do=collection",
+      "category": "data",
+      "icon": "product:collections"
+    },
+    {
+      "id": "ds-graph",
+      "type": "digital-object",
+      "label": "Dataset Graphs",
+      "description": "Dataset graphs connect anatomical context (where a sample came from in 3D space) to downstream assay results.",
+      "longDescription": "Sample registration information submitted by consortium members in HuBMAP or other efforts, including accurate sample sizes and positions. When combined with 3D Organ data, this information helps create 3D visual tissue sample placements. Additionally, the sample information is linked to datasets from researchers' assay analyses that offer deeper insights into the tissue samples.",
+      "link": "https://lod.humanatlas.io/?do=ds-graph",
+      "related": ["ref-organ"],
+      "category": "data",
+      "icon": "product:dataset-graphs"
+    },
+    {
+      "id": "3d-ftu",
+      "type": "digital-object",
+      "label": "3D Functional Tissue Unit Illustrations",
+      "longDescription": "A functional tissue unit is the smallest tissue organization, i.e. a set of cells, that performs a unique physiologic function and is replicated multiple times in a whole organ. Functional tissue unit (FTU) illustrations are linked to ASCT+B tables.",
+      "link": "https://lod.humanatlas.io/?do=3d-ftu",
+      "docsLink": "https://humanatlas.io/2d-ftu-illustrations",
+      "related": ["asct-b"],
+      "category": "data",
+      "icon": "product:3d-ftu"
+    },
+    {
+      "id": "graph",
+      "type": "digital-object",
+      "label": "Graphs",
+      "description": "Find externally created graph data, such as cell type populations, linked to the Human Reference Atlas Knowledge Graph.",
+      "longDescription": "Externally created RDF graph data.",
+      "link": "https://lod.humanatlas.io/?do=graph",
+      "category": "data",
+      "icon": "product:graphs"
+    },
+    {
+      "id": "landmark",
+      "type": "digital-object",
+      "label": "Landmarks",
+      "description": "Landmark objects are 3D reference shapes near organs (like nearby bones or vessels) that help orient tissue registration.",
+      "longDescription": "3D model shapes representing features near organs of interest (e.g., an artery or pelvis bone near a kidney) to help experts accurately orient themselves when registering tissue blocks into a 3D reference object.",
+      "link": "https://lod.humanatlas.io/?do=landmark",
+      "related": ["asct-b", "ref-organ", "millitome"],
+      "category": "data",
+      "icon": "product:landmark"
+    },
+    {
+      "id": "schema",
+      "type": "digital-object",
+      "label": "Schemas",
+      "description": "Schema objects define the structure of normalized data types and shared concepts.",
+      "longDescription": "Describes the structure, i.e., the schema, of the normalized form of a single data type, its metadata, or shared concepts between data types.",
+      "link": "https://lod.humanatlas.io/?do=schema",
+      "category": "data",
+      "icon": "product:schema"
+    },
+    {
+      "id": "vascular-geometry",
+      "type": "digital-object",
+      "label": "Vascular Geometry",
+      "description": "Vascular geometry objects capture the geometry and attributes of the human blood vascular system.",
+      "longDescription": "Geometry information on the human blood vascular system capturing key attributes of different vessels, such as diameter and length, population, sample size, and reference to the source of data.",
+      "link": "https://lod.humanatlas.io/?do=vascular-geometry",
+      "category": "data",
+      "icon": "product:vascular-geometry"
+    },
+    {
+      "id": "vocab",
+      "type": "digital-object",
+      "label": "Vocabulary",
+      "description": "Vocabulary objects represent the ontologies and controlled vocabularies that give the HRA its shared language.",
+      "longDescription": "Various reference ontologies and vocabularies that hold standard concepts and relationships used to construct data components. Vocabularies are typically external biomedical ontologies, like CL and Uberon, and they provide a convenient mechanism for querying reference ontologies alongside HRA-curated data.",
+      "link": "https://lod.humanatlas.io/?do=vocab",
+      "category": "data",
+      "icon": "product:vocabulary"
+    },
+    {
+      "id": "wpp",
+      "type": "digital-object",
+      "label": "Whole Person Physiome Tables",
+      "longDescription": "Whole Person Physiome (WPP) tables",
+      "link": "https://lod.humanatlas.io/?do=wpp",
+      "category": "data",
+      "icon": "product:asctb-reporter"
+    },
+    {
+      "id": "eui-organ-information",
+      "type": "web-component",
+      "label": "EUI Organ Information",
+      "description": "View data registered to the Human Reference Atlas for a specific organ.",
+      "link": "https://apps.humanatlas.io/us6/",
+      "docsLink": "https://docs.humanatlas.io/dev/web-components#eui-organ-information",
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/ccf-organ-info"
+        }
+      ],
+      "related": ["eui", "web-components"],
+      "category": "apps",
+      "screenshot": "assets/ui-images/eui-organ-information.png"
+    },
+    {
+      "id": "eui-3d-organ-viewer",
+      "type": "web-component",
+      "label": "EUI 3D Organ Viewer",
+      "description": "Interact with a 3D scene constructed from extraction sites registered to the Human Reference Atlas.",
+      "link": "https://apps.humanatlas.io/us6/",
+      "docsLink": "https://docs.humanatlas.io/dev/web-components#eui-3d-organ-viewer",
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/ccf-body-ui-wc"
+        },
+        {
+          "label": "Embedding guide",
+          "url": "https://github.com/hubmapconsortium/hra-ui/blob/main/apps/ccf-body-ui-wc/README.md"
+        }
+      ],
+      "related": ["eui", "web-components"],
+      "category": "apps",
+      "screenshot": "assets/ui-images/eui-3d-organ-viewer.png"
+    },
+    {
+      "id": "ftu-ui-small",
+      "type": "web-component",
+      "label": "FTU Explorer - Small Web Component",
+      "description": "Analyze functional tissue units by cell types and biomarkers with a small web component.",
+      "link": "https://apps.humanatlas.io/us6/",
+      "docsLink": "https://docs.humanatlas.io/dev/web-components#ftu-explorer-swc",
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/ftu-ui-small-wc"
+        },
+        {
+          "label": "Embedding guide",
+          "url": "https://github.com/hubmapconsortium/hra-ui/blob/main/apps/ftu-ui-small-wc/EMBEDDING.md"
+        }
+      ],
+      "related": ["ftu-explorer", "web-components"],
+      "category": "apps",
+      "screenshot": "assets/ui-images/ftu-small-web-component.png"
+    },
+    {
+      "id": "ftu-medical-illustration",
+      "type": "web-component",
+      "label": "FTU Explorer - Illustration Viewer",
+      "description": "Interact with functional tissue unit medical illustrations in a small web component.",
+      "link": "https://apps.humanatlas.io/us6/",
+      "docsLink": "https://docs.humanatlas.io/dev/web-components#ftu-explorer-illustration-viewer",
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/medical-illustration"
+        },
+        {
+          "label": "Embedding guide",
+          "url": "https://github.com/hubmapconsortium/hra-ui/blob/main/apps/medical-illustration/EMBEDDING.md"
+        }
+      ],
+      "related": ["ftu-explorer", "web-components"],
+      "category": "apps",
+      "screenshot": "assets/ui-images/ftu-medical-illustration-viewer.png"
+    },
+    {
+      "id": "app-library",
+      "type": "page",
+      "label": "App Library",
+      "link": "https://apps.humanatlas.io/",
+      "githubLinks": [
+        {
+          "label": "Source code",
+          "url": "https://github.com/hubmapconsortium/hra-ui/tree/main/apps/apps.humanatlas.io"
+        }
+      ],
+      "category": "apps"
+    },
+    {
+      "id": "training-overview",
+      "type": "page",
+      "label": "Training Overview",
+      "link": "https://humanatlas.io/overview-training-outreach/",
+      "category": "getting-started"
+    },
+    {
+      "id": "visible-human-course",
+      "type": "page",
+      "label": "Visible Human Course",
+      "link": "https://expand.iu.edu/browse/sice/cns/courses/visible-human-mooc",
+      "category": "getting-started",
+      "external": true
+    },
+    {
+      "id": "human-atlas-stories",
+      "type": "page",
+      "label": "Human Atlas Stories",
+      "link": "https://humanatlas.io/overview-training-outreach#human-atlas-stories",
+      "category": "getting-started"
+    },
+    {
+      "id": "videos",
+      "type": "page",
+      "label": "Videos",
+      "link": "https://humanatlas.io/overview-training-outreach#human-atlas-videos",
+      "category": "getting-started"
+    },
+    {
+      "id": "kaggle-competitions",
+      "type": "page",
+      "label": "Kaggle Competitions",
+      "link": "https://humanatlas.io/overview-training-outreach#kaggle-competitions",
+      "category": "getting-started"
+    },
+    {
+      "id": "previews",
+      "type": "page",
+      "label": "Previews",
+      "link": "https://humanatlas.io/overview-training-outreach#previews",
+      "category": "getting-started"
+    },
+    {
+      "id": "editorial-board",
+      "type": "page",
+      "label": "Editorial Board",
+      "link": "https://humanatlas.io/about#editorial-board",
+      "category": "getting-started"
+    },
+    {
+      "id": "publications",
+      "type": "page",
+      "label": "Publications",
+      "link": "https://humanatlas.io/publications",
+      "category": "getting-started"
+    },
+    {
+      "id": "funding",
+      "type": "page",
+      "label": "Funding",
+      "link": "https://humanatlas.io/about#funding",
+      "category": "getting-started"
+    },
+    {
+      "id": "join-working-group",
+      "type": "page",
+      "label": "Join the HRA Working Group",
+      "link": "https://iu.co1.qualtrics.com/jfe/form/SV_bpaBhIr8XfdiNRH",
+      "category": "getting-started",
+      "external": true
+    },
+    {
+      "id": "help-and-documentation",
+      "type": "page",
+      "label": "Help & Documentation",
+      "link": "https://docs.humanatlas.io/",
+      "category": "getting-started"
+    },
+    {
+      "id": "sennet-data-portal",
+      "type": "website",
+      "label": "SenNet Data Portal",
+      "link": "https://data.sennetconsortium.org/search/",
+      "external": true
+    },
+    {
+      "id": "multiscale-human-data-showcase",
+      "type": "website",
+      "label": "Multiscale Human Data Showcase",
+      "link": "https://multiscalehuman.github.io/",
+      "external": true
+    },
+    {
+      "id": "whole-person-physiome-portal",
+      "type": "website",
+      "label": "Whole Person Physiome Portal",
+      "link": "https://www.wholepersonphysiome.org/",
+      "external": true
+    },
+    {
+      "id": "hubmap-consortium",
+      "type": "website",
+      "label": "HuBMAP Consortium",
+      "description": "Learn about the Human BioMolecular Atlas Program (HuBMAP), including its policies, data, tools, and collaborations.",
+      "link": "https://hubmapconsortium.org/",
+      "icon": "hubmap-consortium",
+      "logo": "assets/logo/hubmap.svg",
+      "external": true
+    },
+    {
+      "id": "hubmap-data-portal",
+      "type": "website",
+      "label": "HuBMAP Data Portal",
+      "description": "Explore, visualize, and download spatial and single-cell data from the Human BioMolecular Atlas Program (HuBMAP).",
+      "link": "https://portal.hubmapconsortium.org/",
+      "icon": "hubmap-data-portal",
+      "logo": "assets/logo/data_portal.svg",
+      "external": true
+    },
+    {
+      "id": "data-portal-workspaces",
+      "type": "app",
+      "label": "Data Portal Workspaces",
+      "description": "Access data from the Human BioMolecular Atlas Program (HuBMAP) and perform analyses directly within the portal.",
+      "link": "https://portal.hubmapconsortium.org/workspaces",
+      "icon": "hubmap-data-portal",
+      "logo": "assets/logo/data_portal.svg",
+      "external": true
+    },
+    {
+      "id": "human-reference-atlas",
+      "type": "website",
+      "label": "Human Reference Atlas",
+      "description": "Use the Human Reference Atlas portal to access data, explore tools, and contribute to the atlas.",
+      "link": "https://humanatlas.io/",
+      "category": "getting-started",
+      "logo": "assets/logo/hra_small.svg"
+    },
+    {
+      "id": "azimuth",
+      "type": "app",
+      "label": "Azimuth",
+      "description": "Use reference datasets to analyze and interpret single-cell RNA sequencing and chromatin accessibility (ATAC-seq) data.",
+      "link": "https://azimuth.hubmapconsortium.org/",
+      "icon": "azimuth",
+      "logo": "assets/logo/azimuth.svg",
+      "external": true
+    },
+    {
+      "id": "fusion",
+      "type": "app",
+      "label": "FUSION",
+      "description": "Navigate whole-slide images and identify functional unit states with Functional Unit State Identification and Navigation.",
+      "link": "https://fusion.hubmapconsortium.org/",
+      "icon": "fusion",
+      "logo": "assets/logo/fusion.svg",
+      "external": true
+    },
+    {
+      "id": "antibody-validation-reports",
+      "type": "app",
+      "label": "Antibody Validation Reports",
+      "description": "Find antibody details for multiplex imaging assays and collect data requested by journals for manuscript submission.",
+      "link": "https://avr.xconsortia.org/",
+      "icon": "antibody-validation-reports",
+      "logo": "assets/logo/antibody-validation-reports.svg",
+      "external": true
     }
   ]
 }
