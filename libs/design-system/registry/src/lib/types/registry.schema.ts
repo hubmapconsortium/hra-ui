@@ -28,7 +28,9 @@ export const RegistryEntryTypeSchema = z
     'web-component',
     'digital-object',
     'dataset',
+    'data-package',
     'website',
+    'mirror',
     'sop',
     'sop-overview',
     'video',
@@ -65,7 +67,7 @@ export const RegistryEntrySchema = z
     link: z
       .url()
       .describe(
-        "The page, the section's anchor link, the app's own URL, the document's DOI or link, or the video's YouTube watch page",
+        "The page, the section's anchor link, the app's own URL, the mirror's home page, the document's DOI or link, or the video's YouTube watch page",
       ),
     docsLink: z.url().optional().describe("The app's documentation page"),
     githubLinks: RegistryGithubLinkSchema.array().optional(),

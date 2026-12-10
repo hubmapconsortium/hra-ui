@@ -37,6 +37,11 @@ describe('registry', () => {
     expect(mismatched.map(({ id }) => id)).toEqual([]);
   });
 
+  it('starts the ids of data mirrors with mirror-', () => {
+    const mismatched = REGISTRY_ENTRIES.filter(({ id, type }) => (type === 'mirror') !== id.startsWith('mirror-'));
+    expect(mismatched.map(({ id }) => id)).toEqual([]);
+  });
+
   it('accepts only DOI links as publications', () => {
     const entry = { id: 'test', type: 'page', label: 'Test', link: 'https://humanatlas.io' };
     const parse = (publication: string) => RegistryEntrySchema.safeParse({ ...entry, publications: [publication] });

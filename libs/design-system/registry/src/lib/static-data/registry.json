@@ -604,6 +604,18 @@
       "screenshot": "assets/ui-images/hra-pop-visualizer.png"
     },
     {
+      "id": "hra-time-capsule",
+      "type": "data-package",
+      "label": "Human Reference Atlas Time Capsule",
+      "shortLabel": "HRA Time Capsule",
+      "description": "Download a versioned, citable snapshot of the Human Reference Atlas Knowledge Graph for local use or custom deployments.",
+      "link": "https://doi.org/10.5281/zenodo.15323983",
+      "publications": ["https://doi.org/10.1038/s41597-025-05183-6"],
+      "related": ["kg-explorer", "kg-for-developers", "sop-setting-up-mirror-site"],
+      "category": "data",
+      "external": true
+    },
+    {
       "id": "hra-vs-experimental-data",
       "type": "app",
       "label": "HRA vs. Experimental Data",
@@ -774,6 +786,24 @@
       "related": ["ref-organ"],
       "category": "data",
       "icon": "product:millitome"
+    },
+    {
+      "id": "mirror-berlin",
+      "type": "mirror",
+      "label": "Berlin Data Mirror",
+      "description": "Browse a copy of the Human Reference Atlas Knowledge Graph through a mirror hosted in Berlin, Germany.",
+      "link": "https://humanatlas.bihealth.org/mirror/",
+      "related": ["kg-explorer", "hra-time-capsule", "sop-setting-up-mirror-site"],
+      "external": true
+    },
+    {
+      "id": "mirror-shanghai",
+      "type": "mirror",
+      "label": "Shanghai Data Mirror",
+      "description": "Browse a copy of the Human Reference Atlas Knowledge Graph through a mirror hosted in Shanghai, China.",
+      "link": "https://msdc.fudan.edu.cn/humanatlas-mirror/",
+      "related": ["kg-explorer", "hra-time-capsule", "sop-setting-up-mirror-site"],
+      "external": true
     },
     {
       "id": "multiscale-human-data-showcase",
