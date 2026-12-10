@@ -54,7 +54,7 @@ describe('HeaderShellComponent', () => {
     const links = within(drawer)
       .getAllByRole('link')
       .map((el) => el.textContent?.trim());
-    expect(links.slice(0, 3)).toEqual(['APIs', 'App Library', 'ASCT+B Reporter']);
+    expect(links.slice(0, 3)).toEqual(['API', 'App Library', 'ASCT+B Reporter']);
 
     await userEvent.click(apps);
     expect(screen.queryByRole('navigation', { name: 'Apps' })).not.toBeInTheDocument();

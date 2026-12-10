@@ -16,7 +16,7 @@
               "url": "https://humanatlas.io/3d-reference-library/"
             },
             {
-              "label": "Anatomical Structures, Cell Types, and Biomarkers (ASCT+B) Tables",
+              "label": "Anatomical Structures, Cell Types, and Biomarkers Tables",
               "url": "https://humanatlas.io/asctb-tables/"
             },
             {
@@ -47,7 +47,7 @@
       "id": "about",
       "label": "About",
       "featured": {
-        "label": "About the HRA",
+        "label": "About the Human Reference Atlas",
         "url": "https://humanatlas.io/about/"
       },
       "groups": [
@@ -133,7 +133,7 @@
       "expanded": true,
       "items": [
         {
-          "label": "APIs",
+          "label": "API",
           "url": "https://apps.humanatlas.io/api/"
         },
         {
@@ -241,7 +241,7 @@
         },
         {
           "label": "FUSION",
-          "url": "http://fusion.hubmapconsortium.org/?utm_source=hubmap",
+          "url": "https://fusion.hubmapconsortium.org/",
           "external": true
         }
       ]
