@@ -1,0 +1,53 @@
+import { getRegistryCategory, getRegistryEntry } from './registry';
+import { REGISTRY_CATEGORIES, REGISTRY_ENTRIES } from './static-data/parsed';
+import registry from './static-data/registry.json';
+import { RegistryEntrySchema, RegistrySchema } from './types/registry.schema';
+
+describe('registry', () => {
+  it('matches the schema', () => {
+    expect(() => RegistrySchema.parse(registry)).not.toThrow();
+  });
+
+  it('accepts only DOI links as publications', () => {
+    const entry = { id: 'test', label: 'Test', link: 'https://humanatlas.io' };
+    const parse = (publication: string) => RegistryEntrySchema.safeParse({ ...entry, publications: [publication] });
+    expect(parse('https://doi.org/10.1038/s41592-024-02563-5').success).toBe(true);
+    expect(parse('https://humanatlas.io/publications').success).toBe(false);
+  });
+
+  it('has unique category ids', () => {
+    const ids = REGISTRY_CATEGORIES.map((category) => category.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  it('has unique entry ids', () => {
+    const ids = REGISTRY_ENTRIES.map((entry) => entry.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  it('has a category for every entry category id', () => {
+    for (const { category } of REGISTRY_ENTRIES) {
+      if (category) {
+        expect(() => getRegistryCategory(category)).not.toThrow();
+      }
+    }
+  });
+
+  it('has an entry for every related id', () => {
+    for (const { related = [] } of REGISTRY_ENTRIES) {
+      for (const id of related) {
+        expect(() => getRegistryEntry(id)).not.toThrow();
+      }
+    }
+  });
+
+  it('gets entries and categories by id', () => {
+    expect(getRegistryEntry('ftu-explorer').shortLabel).toBe('FTU Explorer');
+    expect(getRegistryCategory('apps').label).toBe('Apps');
+  });
+
+  it('throws for unknown ids', () => {
+    expect(() => getRegistryEntry('unknown')).toThrow("Unknown registry entry 'unknown'");
+    expect(() => getRegistryCategory('unknown')).toThrow("Unknown registry category 'unknown'");
+  });
+});

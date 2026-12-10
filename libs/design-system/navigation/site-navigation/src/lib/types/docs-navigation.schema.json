@@ -9,7 +9,17 @@
           "type": "string"
         },
         "menuItems": {
-          "$ref": "#/$defs/DocsMenuItems"
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/DocsNavigationCategoryRef"
+              },
+              {
+                "$ref": "#/$defs/DocsNavigationItemRef"
+              }
+            ]
+          }
         }
       },
       "required": [
@@ -18,67 +28,47 @@
       ],
       "additionalProperties": false
     },
-    "DocsMenuItems": {
-      "type": "array",
-      "items": {
-        "anyOf": [
-          {
-            "$ref": "#/$defs/DocsNavigationCategory"
-          },
-          {
-            "$ref": "#/$defs/DocsNavigationItem"
-          }
-        ]
-      }
-    },
-    "DocsNavigationCategory": {
+    "DocsNavigationCategoryRef": {
       "type": "object",
       "properties": {
         "type": {
           "type": "string",
           "const": "category"
         },
-        "label": {
-          "type": "string"
-        },
-        "icon": {
-          "type": "string"
+        "id": {
+          "type": "string",
+          "description": "Registry category id"
         },
         "children": {
           "type": "array",
           "items": {
-            "$ref": "#/$defs/DocsNavigationItem"
-          }
+            "type": "string"
+          },
+          "description": "Registry entry ids"
         }
       },
       "required": [
-        "label",
-        "icon",
+        "type",
+        "id",
         "children"
       ],
       "additionalProperties": false
     },
-    "DocsNavigationItem": {
+    "DocsNavigationItemRef": {
       "type": "object",
       "properties": {
         "type": {
           "type": "string",
           "const": "item"
         },
-        "label": {
-          "type": "string"
-        },
-        "icon": {
-          "type": "string"
-        },
-        "url": {
-          "type": "string"
+        "id": {
+          "type": "string",
+          "description": "Registry entry id"
         }
       },
       "required": [
         "type",
-        "label",
-        "url"
+        "id"
       ],
       "additionalProperties": false
     }

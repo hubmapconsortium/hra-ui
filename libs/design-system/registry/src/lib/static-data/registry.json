@@ -1,0 +1,248 @@
+{
+  "$schema": "../types/registry.schema.json",
+  "categories": [
+    { "id": "getting-started", "label": "Getting Started", "icon": "info" },
+    { "id": "apps", "label": "Apps", "icon": "apps" },
+    { "id": "data", "label": "Data", "icon": "database" },
+    { "id": "development", "label": "Development", "icon": "code" }
+  ],
+  "entries": [
+    {
+      "id": "hra-introduction",
+      "label": "Introduction to the Human Reference Atlas",
+      "link": "https://humanatlas.io/overview-training-outreach#introduction",
+      "category": "getting-started"
+    },
+    {
+      "id": "about",
+      "label": "About the Human Reference Atlas",
+      "link": "https://humanatlas.io/about",
+      "category": "getting-started"
+    },
+    {
+      "id": "apps-overview",
+      "label": "Apps Overview",
+      "link": "https://docs.humanatlas.io/apps",
+      "category": "apps"
+    },
+    {
+      "id": "api",
+      "label": "API",
+      "link": "https://apps.humanatlas.io/api/",
+      "docsLink": "https://humanatlas.io/api",
+      "category": "apps"
+    },
+    {
+      "id": "asctb-reporter",
+      "label": "ASCT+B Reporter",
+      "link": "https://apps.humanatlas.io/asctb-reporter/",
+      "docsLink": "https://humanatlas.io/asctb-reporter",
+      "category": "apps"
+    },
+    {
+      "id": "cde",
+      "label": "Cell Distance Explorer",
+      "link": "https://apps.humanatlas.io/cde/",
+      "docsLink": "https://humanatlas.io/user-story/5",
+      "category": "apps"
+    },
+    {
+      "id": "cell-population-graphs",
+      "label": "Cell Type Population Graphs",
+      "link": "https://apps.humanatlas.io/cell-population-graphs/",
+      "docsLink": "https://humanatlas.io/cell-population-graphs",
+      "category": "apps"
+    },
+    {
+      "id": "cell-population-predictor",
+      "label": "Cell Type Population Predictor",
+      "link": "https://apps.humanatlas.io/us1/",
+      "docsLink": "https://humanatlas.io/user-story/1",
+      "category": "apps"
+    },
+    {
+      "id": "dashboard",
+      "label": "Dashboard",
+      "link": "https://apps.humanatlas.io/dashboard/",
+      "docsLink": "https://humanatlas.io/user-story/7",
+      "category": "apps"
+    },
+    {
+      "id": "eui",
+      "label": "Exploration User Interface",
+      "link": "https://apps.humanatlas.io/eui/",
+      "docsLink": "https://humanatlas.io/exploration-user-interface",
+      "category": "apps"
+    },
+    {
+      "id": "ftu-explorer",
+      "label": "Functional Tissue Unit Explorer",
+      "shortLabel": "FTU Explorer",
+      "link": "https://apps.humanatlas.io/ftu-explorer/",
+      "docsLink": "https://humanatlas.io/user-story/4",
+      "category": "apps"
+    },
+    {
+      "id": "organ-gallery",
+      "label": "HRA Organ Gallery",
+      "link": "https://www.meta.com/experiences/hra-organ-gallery/5696814507101529/",
+      "docsLink": "https://humanatlas.io/hra-organ-gallery",
+      "category": "apps",
+      "external": true
+    },
+    {
+      "id": "kg-explorer",
+      "label": "Knowledge Graph Explorer",
+      "link": "https://lod.humanatlas.io/",
+      "docsLink": "https://docs.humanatlas.io/apps/kg",
+      "category": "apps"
+    },
+    {
+      "id": "rui",
+      "label": "Registration User Interface",
+      "link": "https://apps.humanatlas.io/rui/",
+      "docsLink": "https://humanatlas.io/registration-user-interface",
+      "category": "apps"
+    },
+    {
+      "id": "tissue-origin-predictor",
+      "label": "Tissue Origin Predictor",
+      "link": "https://apps.humanatlas.io/us2/",
+      "docsLink": "https://humanatlas.io/user-story/2",
+      "category": "apps"
+    },
+    {
+      "id": "web-components",
+      "label": "Web Components",
+      "link": "https://apps.humanatlas.io/us6/",
+      "docsLink": "https://humanatlas.io/user-story/6",
+      "category": "apps"
+    },
+    {
+      "id": "data-overview",
+      "label": "Data Overview",
+      "link": "https://humanatlas.io/overview-data",
+      "category": "data"
+    },
+    {
+      "id": "3d-reference-objects",
+      "label": "3D Reference Objects",
+      "link": "https://humanatlas.io/3d-reference-library",
+      "category": "data"
+    },
+    {
+      "id": "asctb-tables",
+      "label": "ASCT+B Tables",
+      "link": "https://humanatlas.io/asctb-tables",
+      "category": "data"
+    },
+    {
+      "id": "cell-type-annotations",
+      "label": "Cell Type Annotation Crosswalks",
+      "link": "https://humanatlas.io/cell-type-annotations",
+      "category": "data"
+    },
+    {
+      "id": "ftu-illustrations",
+      "label": "Functional Tissue Unit Illustrations",
+      "link": "https://humanatlas.io/2d-ftu-illustrations",
+      "category": "data"
+    },
+    {
+      "id": "millitomes",
+      "label": "Millitomes",
+      "link": "https://humanatlas.io/millitome",
+      "category": "data"
+    },
+    {
+      "id": "omap",
+      "label": "Organ Mapping Antibody Panels",
+      "link": "https://humanatlas.io/omap",
+      "category": "data"
+    },
+    {
+      "id": "vccf",
+      "label": "Vasculature Common Coordinate Framework",
+      "link": "https://humanatlas.io/vccf",
+      "category": "data"
+    },
+    {
+      "id": "development-overview",
+      "label": "Development Overview",
+      "link": "https://docs.humanatlas.io/dev",
+      "category": "development"
+    },
+    {
+      "id": "api-reference",
+      "label": "API Reference",
+      "link": "https://docs.humanatlas.io/dev/api",
+      "category": "development"
+    },
+    {
+      "id": "changelog",
+      "label": "Change Log",
+      "link": "https://docs.humanatlas.io/dev/changelog",
+      "category": "development"
+    },
+    {
+      "id": "design-system",
+      "label": "Design System",
+      "link": "https://docs.humanatlas.io/dev/design-system",
+      "category": "development"
+    },
+    {
+      "id": "digital-objects",
+      "label": "Digital Objects",
+      "link": "https://docs.humanatlas.io/dev/digital-objects",
+      "category": "development"
+    },
+    {
+      "id": "embedding-web-components",
+      "label": "Embedding Web Components",
+      "link": "https://docs.humanatlas.io/dev/web-components",
+      "category": "development"
+    },
+    {
+      "id": "faq",
+      "label": "FAQs",
+      "link": "https://docs.humanatlas.io/dev/faq",
+      "category": "development"
+    },
+    {
+      "id": "kg-for-developers",
+      "label": "Knowledge Graph for Developers",
+      "link": "https://docs.humanatlas.io/dev/kg",
+      "category": "development"
+    },
+    {
+      "id": "support",
+      "label": "Support",
+      "link": "https://docs.humanatlas.io/dev/support",
+      "category": "development"
+    },
+    {
+      "id": "tutorials",
+      "label": "Tutorials",
+      "link": "https://docs.humanatlas.io/dev/tutorials",
+      "category": "development"
+    },
+    {
+      "id": "release-notes",
+      "label": "Release Notes",
+      "link": "https://humanatlas.io/release-notes",
+      "icon": "news"
+    },
+    {
+      "id": "sops",
+      "label": "Standard Operating Procedures",
+      "link": "https://humanatlas.io/standard-operating-procedures",
+      "icon": "checklist"
+    },
+    {
+      "id": "visual-assets",
+      "label": "Visual Assets",
+      "link": "https://docs.humanatlas.io/visual-assets",
+      "icon": "image"
+    }
+  ]
+}
