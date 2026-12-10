@@ -25,16 +25,7 @@
     {
       "type": "category",
       "id": "data",
-      "children": [
-        "data-overview",
-        "3d-reference-objects",
-        "asctb-tables",
-        "cell-type-annotations",
-        "ftu-illustrations",
-        "millitomes",
-        "omap",
-        "vccf"
-      ]
+      "children": ["data-overview", "ref-organ", "asct-b", "ctann", "2d-ftu", "millitome", "omap", "vccf"]
     },
     {
       "type": "category",

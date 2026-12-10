@@ -125,31 +125,31 @@
       "category": "data"
     },
     {
-      "id": "3d-reference-objects",
+      "id": "ref-organ",
       "label": "3D Reference Objects",
       "link": "https://humanatlas.io/3d-reference-library",
       "category": "data"
     },
     {
-      "id": "asctb-tables",
+      "id": "asct-b",
       "label": "ASCT+B Tables",
       "link": "https://humanatlas.io/asctb-tables",
       "category": "data"
     },
     {
-      "id": "cell-type-annotations",
+      "id": "ctann",
       "label": "Cell Type Annotation Crosswalks",
       "link": "https://humanatlas.io/cell-type-annotations",
       "category": "data"
     },
     {
-      "id": "ftu-illustrations",
+      "id": "2d-ftu",
       "label": "Functional Tissue Unit Illustrations",
       "link": "https://humanatlas.io/2d-ftu-illustrations",
       "category": "data"
     },
     {
-      "id": "millitomes",
+      "id": "millitome",
       "label": "Millitomes",
       "link": "https://humanatlas.io/millitome",
       "category": "data"
