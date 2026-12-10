@@ -1,0 +1,155 @@
+@use '@angular/material' as mat;
+@use '../../../../styles/vars';
+@use '../header-shell-tokens' as tokens;
+
+:host {
+  @include tokens.atlasng-text-styles();
+
+  @include mat.button-overrides(
+    (
+      text-container-height: 2.5rem,
+      text-container-shape: vars.$corner-full,
+      text-horizontal-padding: 0.75rem,
+      text-with-icon-horizontal-padding: 0.75rem,
+      text-icon-spacing: 1rem,
+      text-icon-offset: 0,
+      text-label-text-color: tokens.slot(menu-button-text-color),
+      text-state-layer-color: tokens.slot(menu-state-layer-color),
+    )
+  );
+
+  @include mat.icon-overrides(
+    (
+      color: tokens.slot(icon-color),
+    )
+  );
+
+  @include mat.divider-overrides(
+    (
+      color: tokens.slot(menu-divider-color),
+    )
+  );
+
+  @include mat.expansion-overrides(
+    (
+      container-background-color: transparent,
+      container-shape: 0,
+      container-text-color: tokens.slot(menu-button-text-color),
+      header-collapsed-state-height: 3rem,
+      header-expanded-state-height: 3rem,
+      header-text-color: tokens.slot(menu-button-text-color),
+      header-text-font: vars.$title-medium-font,
+      header-text-size: vars.$title-medium-size,
+      header-text-weight: vars.$title-medium-weight,
+      header-text-line-height: vars.$title-medium-line-height,
+      header-text-tracking: vars.$title-medium-tracking,
+      header-indicator-color: tokens.slot(icon-color),
+    )
+  );
+
+  display: block;
+  box-sizing: border-box;
+  height: 100%;
+  padding-block: 1rem;
+
+  .hra-header-shell-drawer-menu--section {
+    box-shadow: none;
+  }
+
+  .hra-header-shell-drawer-menu--section-header {
+    margin: 0 1rem;
+    padding: 0 0.75rem;
+    border-radius: vars.$corner-full;
+
+    &:focus-visible {
+      outline: solid 0.125rem tokens.slot(focus-outline-color);
+    }
+  }
+
+  .hra-header-shell-drawer-menu--section ::ng-deep .mat-expansion-panel-body {
+    padding: 0.25rem 0;
+  }
+
+  // Keep every section header in view: the open section takes the space left over and scrolls on its own.
+  // Short windows scroll the whole drawer instead, so the open list never shrinks to a sliver.
+  @media (min-height: 30rem) {
+    .hra-header-shell-drawer-menu--accordion {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .hra-header-shell-drawer-menu--accordion > * {
+      flex: none;
+    }
+
+    .hra-header-shell-drawer-menu--accordion > .hra-header-shell-drawer-menu--section {
+      display: flex;
+      flex: 0 1 auto;
+      flex-direction: column;
+      min-height: 0;
+
+      ::ng-deep .mat-expansion-panel-content-wrapper {
+        min-height: 0;
+      }
+
+      ::ng-deep .mat-expansion-panel-body {
+        min-height: 0;
+        overflow-y: hidden;
+        overscroll-behavior: contain;
+      }
+
+      // Scroll only once the open animation (225ms) ends, so the scrollbar doesn't flash while the section grows
+      &.mat-expanded ::ng-deep .mat-expansion-panel-body {
+        overflow-y: auto;
+        transition: overflow-y 0s 225ms allow-discrete;
+      }
+    }
+  }
+
+  .hra-header-shell-drawer-menu--divider {
+    margin: 0.5rem 1rem;
+  }
+
+  .hra-header-shell-drawer-menu--links {
+    display: flex;
+    flex-direction: column;
+    padding: 0 1rem;
+  }
+
+  .hra-header-shell-drawer-menu--top-level {
+    @include mat.button-overrides(
+      (
+        text-container-height: 3rem,
+        text-label-text-font: vars.$title-medium-font,
+        text-label-text-size: vars.$title-medium-size,
+        text-label-text-weight: vars.$title-medium-weight,
+        text-label-text-tracking: vars.$title-medium-tracking,
+      )
+    );
+
+    .hra-header-shell-drawer-menu--link {
+      min-height: 3rem;
+    }
+  }
+
+  .hra-header-shell-drawer-menu--link {
+    width: 100%;
+    height: auto;
+    min-height: 2.5rem;
+    padding-block: 0.5rem;
+    justify-content: flex-start;
+    text-align: start;
+
+    &:focus-visible {
+      outline: solid 0.125rem tokens.slot(focus-outline-color);
+    }
+  }
+
+  .hra-header-shell-drawer-menu--icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+  }
+}
