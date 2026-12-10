@@ -21,7 +21,18 @@ export type RegistryEntryType = z.infer<typeof RegistryEntryTypeSchema>;
 
 /** Schema for a registry entry type */
 export const RegistryEntryTypeSchema = z
-  .enum(['page', 'section', 'app', 'web-component', 'digital-object', 'dataset', 'website', 'sop', 'sop-overview'])
+  .enum([
+    'page',
+    'section',
+    'app',
+    'web-component',
+    'digital-object',
+    'dataset',
+    'website',
+    'sop',
+    'sop-overview',
+    'video',
+  ])
   .meta({ id: 'RegistryEntryType' });
 
 /** A link to a GitHub repository, folder, or file */
@@ -51,7 +62,11 @@ export const RegistryEntrySchema = z
       .optional()
       .describe('One sentence of 125 characters or fewer for menus, cards, tables, and page metadata'),
     longDescription: z.string().optional().describe('Verbatim tooltip text from the Knowledge Graph Explorer'),
-    link: z.url().describe("The page, the section's anchor link, the app's own URL, or the document's DOI or link"),
+    link: z
+      .url()
+      .describe(
+        "The page, the section's anchor link, the app's own URL, the document's DOI or link, or the video's YouTube watch page",
+      ),
     docsLink: z.url().optional().describe("The app's documentation page"),
     githubLinks: RegistryGithubLinkSchema.array().optional(),
     publications: z
@@ -70,7 +85,7 @@ export const RegistryEntrySchema = z
       .enum(['preview', 'archived'])
       .optional()
       .describe(
-        'preview: a pilot or prototype, removed when released; archived: a past preview kept as a historical snapshot',
+        'preview: a pilot or prototype, removed when released; archived: a past preview, or a re-recorded video that release notes name, kept as a historical snapshot',
       ),
     supersededBy: RegistryIdSchema.optional().describe('Id of the current entry that replaced this archived entry'),
     restricted: z.boolean().optional().describe('Whether the link needs a password or sign-in'),

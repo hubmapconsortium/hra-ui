@@ -28,6 +28,15 @@ describe('registry', () => {
     expect(mismatched.map(({ id }) => id)).toEqual([]);
   });
 
+  it('starts the ids of videos with video- and links them to YouTube watch pages', () => {
+    const mismatched = REGISTRY_ENTRIES.filter(
+      ({ id, type, link }) =>
+        (type === 'video') !== id.startsWith('video-') ||
+        (type === 'video') !== link.startsWith('https://www.youtube.com/watch?v='),
+    );
+    expect(mismatched.map(({ id }) => id)).toEqual([]);
+  });
+
   it('accepts only DOI links as publications', () => {
     const entry = { id: 'test', type: 'page', label: 'Test', link: 'https://humanatlas.io' };
     const parse = (publication: string) => RegistryEntrySchema.safeParse({ ...entry, publications: [publication] });

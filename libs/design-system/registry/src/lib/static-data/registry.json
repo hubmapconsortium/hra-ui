@@ -1439,6 +1439,148 @@
       "supersededBy": "cde"
     },
     {
+      "id": "video-api",
+      "type": "video",
+      "label": "Tutorial: HRA API (HRA v2.3)",
+      "description": "Watch a tutorial on querying Human Reference Atlas data through its application programming interface (API).",
+      "link": "https://www.youtube.com/watch?v=O-STi0Jyupw",
+      "related": ["api"],
+      "external": true
+    },
+    {
+      "id": "video-asctb-reporter",
+      "type": "video",
+      "label": "ASCT+B Reporter Demo (December 2021)",
+      "description": "Watch a demo of the ASCT+B Reporter, which shows relationships between anatomical structures, cell types, and biomarkers.",
+      "link": "https://www.youtube.com/watch?v=pzUFmDhQEO8",
+      "related": ["asctb-reporter"],
+      "external": true
+    },
+    {
+      "id": "video-cde",
+      "type": "video",
+      "label": "Tutorial: HRA Cell Distance Explorer (December 2024)",
+      "description": "Watch a tutorial on computing and exploring distances between cells and cell types in the Cell Distance Explorer.",
+      "link": "https://www.youtube.com/watch?v=onJB6Ee3nLw",
+      "related": ["cde"],
+      "external": true
+    },
+    {
+      "id": "video-cell-population-predictor",
+      "type": "video",
+      "label": "Tutorial: Cell Population Predictor (HRA v2.3)",
+      "description": "Watch a tutorial on selecting a 3D tissue extraction site and predicting its cell type populations.",
+      "link": "https://www.youtube.com/watch?v=lYRNWAPxyqM",
+      "related": ["cell-population-predictor"],
+      "external": true
+    },
+    {
+      "id": "video-eui",
+      "type": "video",
+      "label": "Tutorial: Exploration User Interface (HRA v2.3)",
+      "description": "Watch a tutorial on exploring spatially registered single-cell datasets in 3D organs with the Exploration User Interface.",
+      "link": "https://www.youtube.com/watch?v=OQ0N8pZS4Rc",
+      "related": ["eui"],
+      "external": true
+    },
+    {
+      "id": "video-eui-check-rui-registration",
+      "type": "video",
+      "label": "How to double-check a RUI registration with the EUI",
+      "description": "See how to check a Registration User Interface (RUI) tissue registration in the Exploration User Interface (EUI).",
+      "link": "https://www.youtube.com/watch?v=UloDIG0S64w",
+      "related": ["eui", "rui"],
+      "external": true
+    },
+    {
+      "id": "video-eui-gtex-portal",
+      "type": "video",
+      "label": "Tutorial: Using the Exploration User Interface (EUI) on the GTEx Portal",
+      "description": "Learn to use the Exploration User Interface (EUI) on the Genotype-Tissue Expression (GTEx) Portal.",
+      "link": "https://www.youtube.com/watch?v=CWCGORb2zZ4",
+      "related": ["eui", "gtex-portal"],
+      "external": true
+    },
+    {
+      "id": "video-eui-spatial-search",
+      "type": "video",
+      "label": "Spatial Search in the CCF Exploration User Interface",
+      "description": "See how spatial search in the Exploration User Interface (EUI) finds tissue blocks within a 3D region of an organ.",
+      "link": "https://www.youtube.com/watch?v=UfxMpzatowE",
+      "related": ["eui"],
+      "external": true
+    },
+    {
+      "id": "video-hra-pop-visualizer",
+      "type": "video",
+      "label": "Visualizing HRA Cell Type Populations",
+      "description": "Watch a tutorial on visualizing cell type populations by organ, sex, and annotation tool in the HRApop Visualizer.",
+      "link": "https://www.youtube.com/watch?v=Ueei7BOctzY",
+      "related": ["hra-pop-visualizer"],
+      "external": true
+    },
+    {
+      "id": "video-hubmap-overview",
+      "type": "video",
+      "label": "HuBMAP Overview",
+      "description": "Learn how the Human BioMolecular Atlas Program (HuBMAP) works across consortia to build a 3D map of the healthy human body.",
+      "link": "https://www.youtube.com/watch?v=yCh4XnD7rEE",
+      "related": ["hubmap-consortium"],
+      "external": true
+    },
+    {
+      "id": "video-human-gut-atlas-story",
+      "type": "video",
+      "label": "Human Reference Atlas: Define Yourself—The Human Gut Atlas Story",
+      "description": "See how researchers use Human Reference Atlas data to map cell neighborhoods in the human gut and gain insights into health.",
+      "link": "https://www.youtube.com/watch?v=_H3S5HeFFPE",
+      "external": true
+    },
+    {
+      "id": "video-kg-explorer",
+      "type": "video",
+      "label": "HRA Knowledge Graph Explorer Tutorial",
+      "description": "Watch a tutorial on searching, filtering, and downloading digital objects in the Knowledge Graph Explorer.",
+      "link": "https://www.youtube.com/watch?v=KFIVSO5F8aE",
+      "related": ["kg-explorer"],
+      "external": true
+    },
+    {
+      "id": "video-multiscale-voyage",
+      "type": "video",
+      "label": "10^10 — A Multiscale Voyage through the Human Body",
+      "description": "Journey through the body from organs and tissues to cells and molecules as the Human Reference Atlas maps it across scales.",
+      "link": "https://www.youtube.com/watch?v=-YNP5XdnLPA",
+      "external": true
+    },
+    {
+      "id": "video-rui",
+      "type": "video",
+      "label": "Tutorial: HRA Registration User Interface (December 2024)",
+      "description": "Watch a tutorial on spatially registering human tissue blocks to a 3D organ model in the Registration User Interface.",
+      "link": "https://www.youtube.com/watch?v=18imQj068Iw",
+      "related": ["rui"],
+      "external": true
+    },
+    {
+      "id": "video-tissue-origin-predictor",
+      "type": "video",
+      "label": "Tutorial: Tissue Origin Predictor (HRA v2.3)",
+      "description": "Watch a tutorial on uploading a cell type population file to predict where in the body a tissue sample came from.",
+      "link": "https://www.youtube.com/watch?v=MH66GvXyUu0",
+      "related": ["tissue-origin-predictor"],
+      "external": true
+    },
+    {
+      "id": "video-vccf",
+      "type": "video",
+      "label": "Human Reference Atlas: Vasculature Common Coordinate Framework (VCCF)",
+      "description": "See how the Vasculature Common Coordinate Framework (VCCF) maps blood vessels and links them to cells and structures.",
+      "link": "https://www.youtube.com/watch?v=zQeMgxo8n_U",
+      "related": ["vccf"],
+      "external": true
+    },
+    {
       "id": "videos",
       "type": "section",
       "label": "Videos",
