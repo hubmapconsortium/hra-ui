@@ -552,6 +552,24 @@
       "icon": "product:graphs"
     },
     {
+      "id": "gtex-portal",
+      "type": "website",
+      "label": "Genotype-Tissue Expression Portal",
+      "shortLabel": "GTEx Portal",
+      "description": "Explore gene expression and its genetic regulation across human tissues in the Genotype-Tissue Expression (GTEx) Portal.",
+      "link": "https://www.gtexportal.org/home/",
+      "external": true
+    },
+    {
+      "id": "gudmap-database",
+      "type": "website",
+      "label": "GenitoUrinary Development Molecular Anatomy Project Database",
+      "shortLabel": "GUDMAP Database",
+      "description": "Explore data and tools on urogenital development from the GenitoUrinary Development Molecular Anatomy Project (GUDMAP).",
+      "link": "https://strandlab.net/GUDMAP/",
+      "external": true
+    },
+    {
       "id": "help-and-documentation",
       "type": "page",
       "label": "Help & Documentation",
@@ -711,6 +729,15 @@
       "description": "Query the Human Reference Atlas Knowledge Graph to explore links among anatomical structures, cell types, and biomarkers.",
       "link": "https://docs.humanatlas.io/dev/kg",
       "category": "development"
+    },
+    {
+      "id": "kpmp-data-portal",
+      "type": "website",
+      "label": "Kidney Precision Medicine Project Data Portal",
+      "shortLabel": "KPMP Data Portal",
+      "description": "Explore data from the Kidney Precision Medicine Project (KPMP) on chronic kidney disease and acute kidney injury.",
+      "link": "https://www.kpmp.org/",
+      "external": true
     },
     {
       "id": "landmark",
