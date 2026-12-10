@@ -70,7 +70,24 @@
           "url": "https://humanatlas.io/2d-ftu-illustrations"
         },
         { "type": "item", "label": "Millitomes", "url": "https://humanatlas.io/millitome" },
-        { "type": "item", "label": "Organ Mapping Antibody Panels", "url": "https://humanatlas.io/omap" },
+        { "type": "item", "label": "Organ Mapping Antibody Panels", "url": "https://humanatlas.io/omap" }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "Data Foundations",
+      "icon": "stacks",
+      "children": [
+        {
+          "type": "item",
+          "label": "Human Reference Atlas Cell Type Populations",
+          "url": "https://docs.humanatlas.io/data/hrapop"
+        },
+        {
+          "type": "item",
+          "label": "Human Reference Atlas Literature",
+          "url": "https://docs.humanatlas.io/data/hralit"
+        },
         { "type": "item", "label": "Vasculature Common Coordinate Framework", "url": "https://humanatlas.io/vccf" }
       ]
     },
