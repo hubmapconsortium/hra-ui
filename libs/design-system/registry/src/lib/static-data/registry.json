@@ -25,8 +25,9 @@
   "entries": [
     {
       "id": "hra-introduction",
-      "type": "page",
+      "type": "section",
       "label": "Introduction to the Human Reference Atlas",
+      "description": "Learn the basics of the Human Reference Atlas through stories, videos, and events for general audiences.",
       "link": "https://humanatlas.io/overview-training-outreach#introduction",
       "category": "getting-started"
     },
@@ -34,6 +35,7 @@
       "id": "about",
       "type": "page",
       "label": "About the Human Reference Atlas",
+      "description": "Discover how the Human Reference Atlas maps anatomical structures, cells, and biomarkers in the healthy adult body.",
       "link": "https://humanatlas.io/about",
       "category": "getting-started"
     },
@@ -41,6 +43,7 @@
       "id": "apps-overview",
       "type": "page",
       "label": "Apps Overview",
+      "description": "Learn about web apps for building the Human Reference Atlas and for exploring and visualizing its data.",
       "link": "https://docs.humanatlas.io/apps",
       "category": "apps"
     },
@@ -369,6 +372,7 @@
       "id": "vccf",
       "type": "dataset",
       "label": "Vasculature Common Coordinate Framework",
+      "description": "Explore an open database of adult human blood vessels, including how they branch and which structures they supply.",
       "link": "https://humanatlas.io/vccf",
       "category": "data"
     },
@@ -376,6 +380,7 @@
       "id": "development-overview",
       "type": "page",
       "label": "Development Overview",
+      "description": "Learn to build with the Human Reference Atlas, from integrating spatial data to visualizing organs in three dimensions.",
       "link": "https://docs.humanatlas.io/dev",
       "category": "development"
     },
@@ -383,6 +388,7 @@
       "id": "api-reference",
       "type": "page",
       "label": "API Reference",
+      "description": "Use the Human Reference Atlas application programming interface (API) to query anatomical structures and spatial data.",
       "link": "https://docs.humanatlas.io/dev/api",
       "category": "development"
     },
@@ -390,6 +396,7 @@
       "id": "changelog",
       "type": "page",
       "label": "Change Log",
+      "description": "Track updates and fixes to the apps and user interfaces that make up the Human Reference Atlas.",
       "link": "https://docs.humanatlas.io/dev/changelog",
       "category": "development"
     },
@@ -397,6 +404,7 @@
       "id": "design-system",
       "type": "page",
       "label": "Design System",
+      "description": "Use shared styles, components, and interaction patterns to design consistent Human Reference Atlas apps.",
       "link": "https://docs.humanatlas.io/dev/design-system",
       "category": "development"
     },
@@ -404,6 +412,7 @@
       "id": "digital-objects",
       "type": "page",
       "label": "Digital Objects",
+      "description": "Find Human Reference Atlas data downloads and coordinate frameworks in formats such as GLB, JSON, and CSV.",
       "link": "https://docs.humanatlas.io/dev/digital-objects",
       "category": "development"
     },
@@ -411,6 +420,7 @@
       "id": "embedding-web-components",
       "type": "page",
       "label": "Embedding Web Components",
+      "description": "Embed reusable web components to visualize Human Reference Atlas organ models, tissue blocks, and cell type mappings.",
       "link": "https://docs.humanatlas.io/dev/web-components",
       "related": ["web-components"],
       "category": "development"
@@ -419,6 +429,7 @@
       "id": "faq",
       "type": "page",
       "label": "FAQs",
+      "description": "Find answers to common questions about using the Human Reference Atlas, integrating its data, and contributing to it.",
       "link": "https://docs.humanatlas.io/dev/faq",
       "category": "development"
     },
@@ -426,6 +437,7 @@
       "id": "kg-for-developers",
       "type": "page",
       "label": "Knowledge Graph for Developers",
+      "description": "Query the Human Reference Atlas Knowledge Graph to explore links among anatomical structures, cell types, and biomarkers.",
       "link": "https://docs.humanatlas.io/dev/kg",
       "category": "development"
     },
@@ -433,6 +445,7 @@
       "id": "support",
       "type": "page",
       "label": "Support",
+      "description": "Get developer help with connecting to atlas services, embedding web components, and contributing tools or datasets.",
       "link": "https://docs.humanatlas.io/dev/support",
       "category": "development"
     },
@@ -440,6 +453,7 @@
       "id": "tutorials",
       "type": "page",
       "label": "Tutorials",
+      "description": "Work through Jupyter notebooks to access, explore, and integrate Human Reference Atlas data and tools with Python.",
       "link": "https://docs.humanatlas.io/dev/tutorials",
       "category": "development"
     },
@@ -447,6 +461,7 @@
       "id": "release-notes",
       "type": "page",
       "label": "Release Notes",
+      "description": "See what is new in Human Reference Atlas data, code, and apps in release notes published every six months.",
       "link": "https://humanatlas.io/release-notes",
       "icon": "news"
     },
@@ -454,6 +469,7 @@
       "id": "sops",
       "type": "page",
       "label": "Standard Operating Procedures",
+      "description": "Follow standard operating procedures for building, visualizing, and using the Human Reference Atlas.",
       "link": "https://humanatlas.io/standard-operating-procedures",
       "icon": "checklist"
     },
@@ -461,6 +477,7 @@
       "id": "visual-assets",
       "type": "page",
       "label": "Visual Assets",
+      "description": "Download open-source Human Reference Atlas icons, logos, and illustrations for use in other projects.",
       "link": "https://docs.humanatlas.io/visual-assets",
       "icon": "image"
     },
@@ -506,6 +523,7 @@
       "id": "3d-ftu",
       "type": "digital-object",
       "label": "3D Functional Tissue Unit Illustrations",
+      "description": "Explore three-dimensional illustrations of cell groups that perform specific functions and recur within an organ.",
       "longDescription": "A functional tissue unit is the smallest tissue organization, i.e. a set of cells, that performs a unique physiologic function and is replicated multiple times in a whole organ. Functional tissue unit (FTU) illustrations are linked to ASCT+B tables.",
       "link": "https://lod.humanatlas.io/?do=3d-ftu",
       "docsLink": "https://humanatlas.io/2d-ftu-illustrations",
@@ -568,6 +586,7 @@
       "id": "wpp",
       "type": "digital-object",
       "label": "Whole Person Physiome Tables",
+      "description": "Find Whole Person Physiome tables in the Human Reference Atlas Knowledge Graph and browse available versions.",
       "longDescription": "Whole Person Physiome (WPP) tables",
       "link": "https://lod.humanatlas.io/?do=wpp",
       "category": "data",
@@ -657,6 +676,7 @@
       "id": "app-library",
       "type": "page",
       "label": "App Library",
+      "description": "Find and launch Human Reference Atlas apps for constructing, using, and visualizing atlas data.",
       "link": "https://apps.humanatlas.io/",
       "githubLinks": [
         {
@@ -670,6 +690,7 @@
       "id": "training-overview",
       "type": "page",
       "label": "Training Overview",
+      "description": "Build skills for exploring, using, and understanding the Human Reference Atlas through courses, stories, and videos.",
       "link": "https://humanatlas.io/overview-training-outreach/",
       "category": "getting-started"
     },
@@ -677,42 +698,48 @@
       "id": "visible-human-course",
       "type": "page",
       "label": "Visible Human Course",
+      "description": "Learn about Human Reference Atlas data and see single-cell analysis and mapping techniques in a 20-hour online course.",
       "link": "https://expand.iu.edu/browse/sice/cns/courses/visible-human-mooc",
       "category": "getting-started",
       "external": true
     },
     {
       "id": "human-atlas-stories",
-      "type": "page",
+      "type": "section",
       "label": "Human Atlas Stories",
+      "description": "Explore the Human Reference Atlas through animated essays that introduce its ideas to general audiences.",
       "link": "https://humanatlas.io/overview-training-outreach#human-atlas-stories",
       "category": "getting-started"
     },
     {
       "id": "videos",
-      "type": "page",
+      "type": "section",
       "label": "Videos",
+      "description": "Learn key Human Reference Atlas concepts through short videos, animations, and examples from research.",
       "link": "https://humanatlas.io/overview-training-outreach#human-atlas-videos",
       "category": "getting-started"
     },
     {
       "id": "kaggle-competitions",
-      "type": "page",
+      "type": "section",
       "label": "Kaggle Competitions",
+      "description": "Explore Kaggle challenges that bring teams together to develop algorithms for building the Human Reference Atlas.",
       "link": "https://humanatlas.io/overview-training-outreach#kaggle-competitions",
       "category": "getting-started"
     },
     {
       "id": "previews",
-      "type": "page",
+      "type": "section",
       "label": "Previews",
+      "description": "Try pilot tools and see examples of what current and past Human Reference Atlas projects can do.",
       "link": "https://humanatlas.io/overview-training-outreach#previews",
       "category": "getting-started"
     },
     {
       "id": "editorial-board",
-      "type": "page",
+      "type": "section",
       "label": "Editorial Board",
+      "description": "Meet the experts in pathology, surgery, and single-cell research who advise the Human Reference Atlas.",
       "link": "https://humanatlas.io/about#editorial-board",
       "category": "getting-started"
     },
@@ -720,13 +747,15 @@
       "id": "publications",
       "type": "page",
       "label": "Publications",
+      "description": "Browse Human Reference Atlas publications by year to find research on building, using, and extending the atlas.",
       "link": "https://humanatlas.io/publications",
       "category": "getting-started"
     },
     {
       "id": "funding",
-      "type": "page",
+      "type": "section",
       "label": "Funding",
+      "description": "See which organizations and grants support research and development for the Human Reference Atlas.",
       "link": "https://humanatlas.io/about#funding",
       "category": "getting-started"
     },
@@ -734,6 +763,7 @@
       "id": "join-working-group",
       "type": "page",
       "label": "Join the HRA Working Group",
+      "description": "Register for information and meeting invitations from the Human Reference Atlas Working Group.",
       "link": "https://iu.co1.qualtrics.com/jfe/form/SV_bpaBhIr8XfdiNRH",
       "category": "getting-started",
       "external": true
@@ -742,6 +772,7 @@
       "id": "help-and-documentation",
       "type": "page",
       "label": "Help & Documentation",
+      "description": "Find Human Reference Atlas documentation for getting started, using apps and data, and building with the atlas.",
       "link": "https://docs.humanatlas.io/",
       "category": "getting-started"
     },
@@ -749,6 +780,7 @@
       "id": "sennet-data-portal",
       "type": "website",
       "label": "SenNet Data Portal",
+      "description": "Search Cellular Senescence Network (SenNet) data on senescent cells across human and model organism tissues.",
       "link": "https://data.sennetconsortium.org/search/",
       "external": true
     },
@@ -756,6 +788,7 @@
       "id": "multiscale-human-data-showcase",
       "type": "website",
       "label": "Multiscale Human Data Showcase",
+      "description": "Compare experimental datasets from international teams by physical scale, donor age, and organ.",
       "link": "https://multiscalehuman.github.io/",
       "external": true
     },
@@ -763,6 +796,7 @@
       "id": "whole-person-physiome-portal",
       "type": "website",
       "label": "Whole Person Physiome Portal",
+      "description": "Explore data, models, and tools from the Whole Person Physiome project to study how the human body works.",
       "link": "https://www.wholepersonphysiome.org/",
       "external": true
     },

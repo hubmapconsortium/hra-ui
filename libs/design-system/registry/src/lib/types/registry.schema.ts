@@ -21,7 +21,7 @@ export type RegistryEntryType = z.infer<typeof RegistryEntryTypeSchema>;
 
 /** Schema for a registry entry type */
 export const RegistryEntryTypeSchema = z
-  .enum(['page', 'app', 'web-component', 'digital-object', 'dataset', 'website'])
+  .enum(['page', 'section', 'app', 'web-component', 'digital-object', 'dataset', 'website'])
   .meta({ id: 'RegistryEntryType' });
 
 /** A link to a GitHub repository, folder, or file */
@@ -51,7 +51,7 @@ export const RegistryEntrySchema = z
       .optional()
       .describe('One sentence of 125 characters or fewer for menus, cards, tables, and page metadata'),
     longDescription: z.string().optional().describe('Verbatim tooltip text from the Knowledge Graph Explorer'),
-    link: z.url().describe("The page, or the app's own URL"),
+    link: z.url().describe("The page, the section's anchor link, or the app's own URL"),
     docsLink: z.url().optional().describe("The app's documentation page"),
     githubLinks: RegistryGithubLinkSchema.array().optional(),
     publications: z

@@ -16,6 +16,11 @@ describe('registry', () => {
     }
   });
 
+  it('types entries that link to a page section as sections', () => {
+    const mismatched = REGISTRY_ENTRIES.filter(({ type, link }) => (type === 'section') !== link.includes('#'));
+    expect(mismatched.map(({ id }) => id)).toEqual([]);
+  });
+
   it('accepts only DOI links as publications', () => {
     const entry = { id: 'test', type: 'page', label: 'Test', link: 'https://humanatlas.io' };
     const parse = (publication: string) => RegistryEntrySchema.safeParse({ ...entry, publications: [publication] });
