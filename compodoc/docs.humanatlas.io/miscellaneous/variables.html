@@ -303,6 +303,20 @@
     },
   },
   {
+    path: &#x27;data/hralit&#x27;,
+    component: ContentPageComponent,
+    resolve: {
+      data: createYamlSpecResolver(&#x27;assets/content/hralit-page/data.yaml&#x27;, ContentPageDataSchema),
+    },
+  },
+  {
+    path: &#x27;data/hrapop&#x27;,
+    component: ContentPageComponent,
+    resolve: {
+      data: createYamlSpecResolver(&#x27;assets/content/hrapop-page/data.yaml&#x27;, ContentPageDataSchema),
+    },
+  },
+  {
     path: &#x27;dev&#x27;,
     component: ContentPageComponent,
     resolve: {

@@ -1,0 +1,86 @@
+$schema: ../../../../src/app/schemas/content-page/content-page.schema.json
+title: Human Reference Atlas Cell Type Populations
+subtitle: Cell counts per cell type and biomarker expression values for anatomical structures, extraction sites, and datasets.
+icons: product:hra-pop
+headerContent:
+  component: FlexContainer
+  columnGap: 2rem
+  content:
+    - component: Button
+      label: Get data
+      href: https://lod.humanatlas.io/graph/hra-pop/latest/
+      type: cta
+    - component: Button
+      label: Read publication
+      href: https://doi.org/10.1038/s41597-026-06642-4
+      type: cta
+      variant: secondary
+content:
+  - component: PageSection
+    tagline: Overview
+    anchor: overview
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          Human Reference Atlas Cell Type Populations (HRApop) brings together counts of cells and biomarker expression values for each cell type, along with donor information and 3D tissue locations, for anatomical structures, extraction sites, and datasets in the healthy adult human body. Two releases exist: HRApop v1.1 and HRApop v1.0. Both were computed to help researchers compare healthy reference tissue with aging or diseased tissue. The collection includes donor information, cell type labels linked to the Cell Ontology (CL), and the top 10 biomarkers per cell type for each single-cell transcriptomics dataset.
+
+      - component: Image
+        src: assets/content/hrapop-page/hrakg-relationships.webp
+        alt: Diagram of how HRApop data flows into the HRA Knowledge Graph alongside digital objects and experimental data, and how HRA applications, data portals, and repositories use the graph
+
+  - component: PageSection
+    tagline: Summary statistics
+    anchor: summary-statistics
+    level: 2
+    content:
+      - component: PageSection
+        tagline: HRApop v1.1
+        anchor: hrapop-v1-1
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              - Cells: 55,773,642 (11,832,850 from single-cell transcriptomics; 43,940,792 from single-cell proteomics)
+              - Datasets: 807 (648 single-cell transcriptomics; 159 single-cell proteomics)
+              - Anatomical structures: 103 (147 when counted separately for males and females)
+              - Organs: 23 (40 when counted separately for males and females)
+              - Cell type annotation tools: Azimuth, CellTypist, popV, FR-Match, and Pan-human Azimuth (PAZ)
+              - Data access: [Human Reference Atlas (HRA) Knowledge Graph](https://lod.humanatlas.io/graph/hra-pop/v1.1/) and [HRA application programming interface (API)](https://apps.humanatlas.io/api)
+
+      - component: PageSection
+        tagline: HRApop v1.0
+        anchor: hrapop-v1-0
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              - Cells: 27,619,613 (11,042,750 from single-cell transcriptomics; 16,576,863 from single-cell proteomics)
+              - Datasets: 662 (558 single-cell transcriptomics; 104 single-cell proteomics)
+              - Anatomical structures: 73 (112 when counted separately for males and females)
+              - Organs: 17 (31 when counted separately for males and females)
+              - Cell type annotation tools: Azimuth, CellTypist, and popV
+              - Data access: [HRA Knowledge Graph](https://lod.humanatlas.io/graph/hra-pop/v1.0/) and [HRA API](https://apps.humanatlas.io/api)
+
+  - component: PageSection
+    tagline: Standard operating procedures (SOPs)
+    anchor: sops
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          - Section overview: [Cell Type Populations for Transcriptomics and Spatial Omics Data](https://docs.google.com/document/d/1QdM6neW2zAaQGY9CalGQkQh9ZURfiZM10eyPpoaWfAg/edit)
+          - [Authoring Cell Type Annotation Crosswalks](https://doi.org/10.5281/zenodo.17873777)
+          - [Using the Cell Type Population Predictor](https://doi.org/10.5281/zenodo.20040289)
+          - [Using the Tissue Origin Predictor](https://doi.org/10.5281/zenodo.20543106)
+          - [Generating 3D Cells Inside Anatomical Structures](https://doi.org/10.5281/zenodo.20040793)
+
+  - component: PageSection
+    tagline: References
+    anchor: references
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          - Bueckle, Andreas, Bruce W. Herr II, Lu Chen, Daniel Bolin, Danial Qaurooni, Michael Ginda, Yashvardhan Jain, et al. “Cell Type Populations for 3D Anatomical Structures of the Human Reference Atlas.” *Scientific Data* 13 (2026): 716. [https://doi.org/10.1038/s41597-026-06642-4](https://doi.org/10.1038/s41597-026-06642-4).
+          - Bueckle, Andreas, Bruce W. Herr II, Josef Hardi, Ellen M. Quardokus, Mark A. Musen, and Katy Börner. “Construction, Deployment, and Usage of the Human Reference Atlas Knowledge Graph.” *Scientific Data* 12 (2025): 1100. [https://doi.org/10.1038/s41597-025-05183-6](https://doi.org/10.1038/s41597-025-05183-6).
