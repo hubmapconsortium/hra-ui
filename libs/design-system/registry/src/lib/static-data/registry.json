@@ -4,6 +4,7 @@
     { "id": "getting-started", "label": "Getting Started", "icon": "info" },
     { "id": "apps", "label": "Apps", "icon": "apps" },
     { "id": "data", "label": "Data", "icon": "database" },
+    { "id": "supporting-datasets", "label": "Supporting Datasets", "icon": "stacks" },
     { "id": "development", "label": "Development", "icon": "code" }
   ],
   "entries": [
@@ -161,10 +162,24 @@
       "category": "data"
     },
     {
+      "id": "hrapop",
+      "label": "Human Reference Atlas Cell Type Populations",
+      "shortLabel": "HRApop",
+      "link": "https://docs.humanatlas.io/data/hrapop",
+      "category": "supporting-datasets"
+    },
+    {
+      "id": "hralit",
+      "label": "Human Reference Atlas Literature",
+      "shortLabel": "HRAlit",
+      "link": "https://docs.humanatlas.io/data/hralit",
+      "category": "supporting-datasets"
+    },
+    {
       "id": "vccf",
       "label": "Vasculature Common Coordinate Framework",
       "link": "https://humanatlas.io/vccf",
-      "category": "data"
+      "category": "supporting-datasets"
     },
     {
       "id": "development-overview",
