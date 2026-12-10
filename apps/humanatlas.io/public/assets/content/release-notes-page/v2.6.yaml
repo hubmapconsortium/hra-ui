@@ -205,7 +205,9 @@ content:
               7. [Functional Tissue Unit Explorer](https://apps.humanatlas.io/ftu-explorer/): Added new data
               8. [Help & Documentation](https://docs.humanatlas.io/): Added new data and updated content
                  * New [Visual Assets](https://docs.humanatlas.io/visual-assets) page for downloading open-source HRA logos and icons
-              9. [HRA Organ Gallery](https://humanatlas.io/hra-organ-gallery): Added new data, now in v2.5.2. Documented in a [*bioRxiv* preprint](https://www.biorxiv.org/content/10.64898/2026.07.07.737090) and available to install from the [Meta Horizon Store](https://www.meta.com/experiences/5696814507101529/).
+                 * New pages for supporting datasets: [HRA Literature](https://docs.humanatlas.io/hralit) and [HRA Cell Type Populations](https://docs.humanatlas.io/hrapop)
+              9. [HRA Organ Gallery](https://humanatlas.io/hra-organ-gallery): Added new data, now in v2.5.2
+                 * Documented in a [*bioRxiv* preprint](https://www.biorxiv.org/content/10.64898/2026.07.07.737090) and available to install from the [Meta Horizon Store](https://www.meta.com/experiences/5696814507101529/)
               10. [Knowledge Graph Explorer](https://apps.humanatlas.io/kg-explorer): Added new data
               11. [Registration User Interface](https://apps.humanatlas.io/rui/): Added new data
               12. [Tissue Origin Predictor](https://apps.humanatlas.io/us2): Added new data
@@ -218,24 +220,23 @@ content:
         content:
           - component: Markdown
             data: |
-              * [Supertree vis](https://cns-iu.github.io/lung-azimuth-comparison/)
+              * [Supertree](https://cns-iu.github.io/lung-azimuth-comparison/): Compare how cell type annotation tools label lung cells against a supertree built from 10 Human Reference Atlas crosswalks.
               * Senotype Explorer
 
       - component: PageSection
-        tagline: Human Reference Atlas Time Capsule
+        tagline: HRA Time Capsule
         anchor: hra-time-capsule
         level: 3
         content:
           - component: Markdown
             data: |
-              The Human Reference Atlas (HRA) Time Capsule is a downloadable, citable snapshot of the HRA Knowledge Graph
+              The HRA Time Capsule is a downloadable, citable snapshot of the HRA Knowledge Graph
               that preserves each release for long-term access and use. Developers can use it to create local installations,
               mirror sites, and custom deployments without depending on external infrastructure.
           - component: Button
             label: Get code
             href: https://doi.org/10.5281/zenodo.15323983
             type: cta
-            variant: secondary
 
   - component: PageSection
     tagline: Other updates
