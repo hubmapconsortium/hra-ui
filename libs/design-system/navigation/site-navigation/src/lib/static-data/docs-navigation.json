@@ -75,7 +75,7 @@
     },
     {
       "type": "category",
-      "label": "Data Foundations",
+      "label": "Supporting Datasets",
       "icon": "stacks",
       "children": [
         {
