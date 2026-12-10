@@ -17,6 +17,11 @@
       "icon": "database"
     },
     {
+      "id": "supporting-datasets",
+      "label": "Supporting Datasets",
+      "icon": "stacks"
+    },
+    {
       "id": "development",
       "label": "Development",
       "icon": "code"
@@ -369,12 +374,35 @@
       "icon": "product:omaps"
     },
     {
+      "id": "hrapop",
+      "type": "dataset",
+      "label": "Human Reference Atlas Cell Type Populations",
+      "shortLabel": "HRApop",
+      "description": "Explore cell counts and biomarker expression values per cell type for anatomical structures, extraction sites, and datasets.",
+      "link": "https://docs.humanatlas.io/data/hrapop",
+      "publications": ["https://doi.org/10.1038/s41597-026-06642-4"],
+      "related": ["hra-pop-visualizer", "api"],
+      "category": "supporting-datasets",
+      "icon": "product:hra-pop"
+    },
+    {
+      "id": "hralit",
+      "type": "dataset",
+      "label": "Human Reference Atlas Literature",
+      "shortLabel": "HRAlit",
+      "description": "Explore a database that links publications, experts, funding, and experimental datasets to the Human Reference Atlas.",
+      "link": "https://docs.humanatlas.io/data/hralit",
+      "publications": ["https://doi.org/10.1038/s41597-024-03416-8"],
+      "category": "supporting-datasets",
+      "icon": "misc:publications"
+    },
+    {
       "id": "vccf",
       "type": "dataset",
       "label": "Vasculature Common Coordinate Framework",
       "description": "Explore an open database of adult human blood vessels, including how they branch and which structures they supply.",
       "link": "https://humanatlas.io/vccf",
-      "category": "data"
+      "category": "supporting-datasets"
     },
     {
       "id": "development-overview",

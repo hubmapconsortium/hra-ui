@@ -25,8 +25,9 @@
     {
       "type": "category",
       "id": "data",
-      "children": ["data-overview", "ref-organ", "asct-b", "ctann", "2d-ftu", "millitome", "omap", "vccf"]
+      "children": ["data-overview", "ref-organ", "asct-b", "ctann", "2d-ftu", "millitome", "omap"]
     },
+    { "type": "category", "id": "supporting-datasets", "children": ["hrapop", "hralit", "vccf"] },
     {
       "type": "category",
       "id": "development",
