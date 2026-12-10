@@ -1,7 +1,7 @@
 import * as z from 'zod';
 
 /** Schema for a registry id: lowercase words separated by hyphens */
-const RegistryIdSchema = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
+export const RegistryIdSchema = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
 
 /** A category that groups registry entries */
 export type RegistryCategory = z.infer<typeof RegistryCategorySchema>;

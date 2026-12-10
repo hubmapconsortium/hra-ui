@@ -1,0 +1,1130 @@
+{
+  "$schema": "../types/glossary.schema.json",
+  "source": {
+    "entry": "sop-glossary",
+    "version": "2.1.0",
+    "link": "https://doi.org/10.5281/zenodo.19928596",
+    "published": "2026-04-24",
+    "license": "CC BY 4.0",
+    "licenseLink": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": "Record, Elizabeth. 2026. Human Reference Atlas Standard Operating Procedures Glossary. Version 2.1.0. Zenodo. https://doi.org/10.5281/zenodo.19928596."
+  },
+  "terms": [
+    {
+      "id": "3d-collision",
+      "term": "3D collision",
+      "definition": "The intersection of 2D or 3D bounding-box volumes or surface polygon meshes."
+    },
+    {
+      "id": "3d-model",
+      "term": "3D model",
+      "definition": "Digital object with a shape and size defined by polygon meshes (vertices and edges) that can be used to represent the real-world form of anatomical structures, cells, or proteins in 3D."
+    },
+    {
+      "id": "3d-printing-or-additive-manufacturing",
+      "term": "3D printing (or additive manufacturing)",
+      "definition": "The construction of a three-dimensional object from a CAD model or a digital 3D model. The term \"3D printing\" can refer to a variety of processes in which material is deposited, joined or solidified under computer control to create a three-dimensional object, with material being added together (such as plastics, liquids or powder grains being fused together), typically layer by layer."
+    },
+    {
+      "id": "3d-reference-object",
+      "term": "3D reference object",
+      "definition": "Polygon mesh of 3D spatial objects (for example, anatomical structures), their object node hierarchy, materials, and surface color and texture. They are created by medical illustrators with the involvement of subject matter experts following standard operating procedures.",
+      "related": ["ref-organ"]
+    },
+    {
+      "id": "anatomical-structure",
+      "term": "anatomical structure",
+      "abbreviation": "AS",
+      "definition": "An anatomical structure is a distinct biological entity with a 3D volume and shape, for example, an organ, functional tissue unit, or cell."
+    },
+    {
+      "id": "anatomical-structure-cell-type-populations",
+      "term": "Anatomical Structure Cell Type Populations",
+      "abbreviation": "ASpop",
+      "definition": "A collection of cell type annotations for a specific anatomical structure, which captures the number of cells per cell type. Metadata includes an ontology ID, donor sex, anatomical structure label, the cell type annotation tool used to assign cell types, and a list of datasets from which the data was sourced."
+    },
+    {
+      "id": "angiosome",
+      "term": "angiosome",
+      "definition": "An angiosome is a region of muscle, skin, or bone supplied by a primary artery."
+    },
+    {
+      "id": "antibody-reproducibility",
+      "term": "antibody reproducibility",
+      "definition": "Consistent performance of an antibody across lots or batches."
+    },
+    {
+      "id": "antibody-sensitivity",
+      "term": "antibody sensitivity",
+      "definition": "The ability of an antibody to detect target antigens of varying abundance. This can be influenced by assay specific factors such as the formulation and concentration of the antigen, antigen retrieval, temperature, and time."
+    },
+    {
+      "id": "antibody-specificity",
+      "term": "antibody specificity",
+      "definition": "The ability of an antibody to recognize and bind to its intended epitope and not bind to other off-target epitopes. This can be determined with appropriate positive and negative controls."
+    },
+    {
+      "id": "antibody-validation-report",
+      "term": "antibody validation report",
+      "abbreviation": "AVR",
+      "definition": "Document providing details on the characterization of individual antibodies for multiplexed antibody-based imaging assays. These details include target protein information (e.g., target name, UniProt accession number), and antibody information (e.g., RRID, host organism, vendor, catalog number, lot number). AVRs also provide details on controls used for antibody characterization and validation (positive and negative tissues, cell lines, isotype controls, etc), exemplar imaging data, and information on other antibodies tested.",
+      "related": ["antibody-validation-reports", "avr-faq"]
+    },
+    {
+      "id": "application-programming-interface",
+      "term": "application programming interface",
+      "abbreviation": "API",
+      "definition": "Software that allows two applications to communicate with each other.",
+      "related": ["api", "api-reference"]
+    },
+    {
+      "id": "approved-documents",
+      "term": "approved documents",
+      "definition": "Once an SOP is approved by the PI and any additional approvers, it is in full force and the procedures should be followed as described until such time as the SOP is superseded with a newer version or marked obsolete."
+    },
+    {
+      "id": "asct-b-master-table",
+      "term": "ASCT+B MASTER table",
+      "definition": "The first ASCT+B table for an organ system to which other ASCT+B-like information may be compared, using the ASCT+B Reporter compare feature.",
+      "related": ["asct-b"]
+    },
+    {
+      "id": "asct-b-reporter",
+      "term": "ASCT+B Reporter",
+      "definition": "The ASCT+B Reporter is a visualization tool for displaying anatomical structures, cell types and biomarkers (ASCT+B) tables for different human organs developed by domain experts. The tables are used to develop a common coordinate framework (CCF) of the healthy human body, https://hubmapconsortium.github.io/ccf-asct-reporter.",
+      "related": ["asctb-reporter"]
+    },
+    {
+      "id": "asct-b-tables",
+      "term": "ASCT+B tables",
+      "definition": "Anatomical Structures, Cell Types and Biomarkers (ASCT+B) Tables are authored by multiple experts across many consortia. Tables capture the partonomy of anatomical structures, cell types, and major biomarkers (such as gene, protein, lipid, or metabolic markers). Cellular identity is supported by scientific evidence and linked to ontologies.",
+      "related": ["asct-b"]
+    },
+    {
+      "id": "assay-metadata",
+      "term": "assay metadata",
+      "definition": "Assay specifications for a given dataset such as instrument settings, reagent providers, lot numbers and reagent/sample concentrations."
+    },
+    {
+      "id": "atlas-enriched-dataset-graph",
+      "term": "Atlas enriched dataset graph",
+      "definition": "A graph for highest quality datasets used for Human Reference Atlas construction (it has an extraction site, cell type population, and publication or provenance on a major atlas portal), enriched with additional metadata, computed by HRApop."
+    },
+    {
+      "id": "automated-alignment-and-projection",
+      "term": "AutoMated Alignment and Projection",
+      "abbreviation": "AMAP",
+      "definition": "This acronym refers to the process of aligning two mesh-based 3D models and projecting the underlying data between human atlas systems for data and code interoperability. In the HRA this is used to project registered tissue blocks from a specific source organ to a reference organ."
+    },
+    {
+      "id": "avr-document",
+      "term": "AVR document",
+      "definition": "The AVR document (saved as a PDF) is completed by the AVR author and provides detailed information on antibody characterization. One AVR document is submitted per protein target.",
+      "related": ["antibody-validation-reports"]
+    },
+    {
+      "id": "azimuth",
+      "term": "Azimuth",
+      "definition": "Azimuth is a web application that uses an annotated reference dataset to automate the processing, analysis, and interpretation of a new single-cell RNA-seq or ATAC-seq experiment. See https://azimuth.hubmapconsortium.org.",
+      "related": ["azimuth"]
+    },
+    {
+      "id": "bimodal-network",
+      "term": "bimodal network",
+      "definition": "A network involving two node types and the relationships between them."
+    },
+    {
+      "id": "biomarkers",
+      "term": "biomarkers",
+      "definition": "Molecular, histological, morphological, radiological, physiological or anatomical features that help to characterize the biological state of the body. HRA biomarkers can be measured to characterize or identify a cell type. They include genes (BG), proteins (BP), metabolites (BM), proteoforms (BF), and lipids (BL)."
+    },
+    {
+      "id": "blender",
+      "term": "Blender",
+      "definition": "Blender is an open-source 3D computer graphics suite of software tools. It supports the full 3D creation pipeline."
+    },
+    {
+      "id": "block-array",
+      "term": "block array",
+      "definition": "A set of blocks dissecting the virtual organ sample into a specific, user-requested grid. The individual blocks are arranged in columns and rows, and are separated by cutting slots. Unlike the full millitome, block arrays are only for use in virtual environments."
+    },
+    {
+      "id": "blood-vasculature-geometry-table",
+      "term": "Blood Vasculature Geometry Table",
+      "definition": "A table that lists geometric properties, such as length and diameter, of selected blood vessels.",
+      "related": ["vascular-geometry"]
+    },
+    {
+      "id": "blood-vasculature-organ-crosswalk-diagram",
+      "term": "Blood Vasculature-Organ Crosswalk Diagram",
+      "definition": "This crosswalk table is an essential part of the Human Reference Atlas’s goal to build a Vasculature Common Coordinate Framework (VCCF), which uses vascular pathways to describe the location of cells throughout the body. The diagram enables domain experts to visualize and discuss the crosswalks, review them for accuracy, and suggest corrections."
+    },
+    {
+      "id": "boolean-operation",
+      "term": "boolean operation",
+      "definition": "In a 3D editor two 3D objects can interact in a boolean operation to create a new object, cutting away everything of object A where it intersects with object B (A minus B), or only the area where both objects intersect is kept (A AND B)."
+    },
+    {
+      "id": "ccf-tools",
+      "term": "CCF tools",
+      "definition": "Scripts written to test the part/is_a relationships implicit in the ASCT+B tables for validity against ontology databases such as Uberon and Cell Ontology. See this GitHub repository (https://github.com/hubmapconsortium/ccf-validation-tools) for detailed workflow."
+    },
+    {
+      "id": "cell-distance-metrics",
+      "term": "cell distance metrics",
+      "definition": "Measurement that represents the proximity between cell centroid and the outer boundary of vasculature cells.",
+      "related": ["cde"]
+    },
+    {
+      "id": "cell-dive",
+      "term": "Cell DIVE",
+      "definition": "The Cell DIVE multiplexed imaging solution is an integrated system for imaging 60+ biomarkers from one tissue sample at the single-cell level. The tissue-preserving staining and dye inactivation workflow and advanced image processing enables a more comprehensive understanding of the tissue microenvironment than has been available with traditional chromogenic- or fluorescence-based imaging (Gerdes et al. 2013)."
+    },
+    {
+      "id": "cell-suspension",
+      "term": "cell suspension",
+      "definition": "Single cells or nuclei isolated from a tissue (e.g., using enzymes or mechanical means) for single cell assays, for example, before sc/snRNA-seq assay is run."
+    },
+    {
+      "id": "cell-type",
+      "term": "cell type",
+      "definition": "Mammalian cells are biological units with a defined function that typically have a nucleus and cytoplasm surrounded by a membrane. Each cell type may have broad common functions across organs and specialized functions or morphological or molecular features within each organ or region. Tissue is composed of different (resident and transitory) cell types that are characterized or identified via biomarkers."
+    },
+    {
+      "id": "cell-type-annotation",
+      "term": "cell type annotation",
+      "abbreviation": "CTann",
+      "definition": "The process of identifying and labeling distinct cells. Azimuth and other tools are used to assign cell types to cells from sc/snRNA-seq studies. In the Human Reference Atlas, manually compiled crosswalks are used to assign ontology IDs to these cell types.",
+      "related": ["ctann"]
+    },
+    {
+      "id": "cell-type-annotation-crosswalks",
+      "term": "cell type annotation crosswalks",
+      "definition": "A collection of CSV files that link cell type labels generated using cell type annotation tools to Cell Ontology or Provisional Cell Ontology IDs. This harmonizes cell types across ASCT+B tables and other digital objects that are part of the Human Reference Atlas.",
+      "related": ["ctann"]
+    },
+    {
+      "id": "cell-type-population",
+      "term": "cell type population",
+      "definition": "A list of the cell types included in a collection of cell at different scales, such as an anatomical structure, extraction site, or dataset. Currently in the Human Reference Atlas, cell type populations consist of a listing of unique cell types, the number of cells per cell type, and mean biomarker expression values per cell type."
+    },
+    {
+      "id": "cellular-senescence-network",
+      "term": "Cellular Senescence Network",
+      "abbreviation": "SenNet",
+      "definition": "The Cellular Senescence Network Program was established and funded by the Common Fund at the National Institutes of Health to comprehensively identify and characterize the differences in aging cells across the body, across various states of human health, and across the lifespan. SenNet will provide publicly accessible atlases of senescence using data collected from multiple human and model organism tissues.",
+      "related": ["sennet-data-portal"]
+    },
+    {
+      "id": "centroid",
+      "term": "centroid",
+      "definition": "The geometric center of an object or shape, in this case, the geometric center of a cell nucleus."
+    },
+    {
+      "id": "co-detection-by-indexing",
+      "term": "CO-Detection by indEXing",
+      "abbreviation": "CODEX",
+      "definition": "See PhenoCycler.",
+      "seeAlso": ["phenocycler"]
+    },
+    {
+      "id": "comma-separated-values",
+      "term": "comma-separated values",
+      "abbreviation": "CSV",
+      "definition": "This is a text file that has a specific format which allows data to be saved in a table structure."
+    },
+    {
+      "id": "common-coordinate-framework",
+      "term": "common coordinate framework",
+      "abbreviation": "CCF",
+      "definition": "As used in the Human Reference Atlas, this consists of ontologies and reference object libraries, computer software (e.g., user interfaces) and training materials that (1) enable biomedical experts to semantically annotate tissue samples and to precisely describe their locations in the human body (“registration”), (2) align multi-modal tissue data extracted from different individuals to a reference coordinate system (“mapping”), and to (3) provide tools for searching and browsing data at multiple levels from the whole body down to single cells (“exploration”). See also https://hubmapconsortium.github.io/ccf/."
+    },
+    {
+      "id": "competition-dataset",
+      "term": "competition dataset",
+      "definition": "The final dataset that is provided to the participating teams and is made available on the competition webpage of Kaggle’s competition platform. The dataset comprises a publicly available training dataset, a public test set which is not directly available to the participating teams but is used to score their solutions which are visible to the participating teams, and a private test set which is not accessible, directly or indirectly, to the participating teams."
+    },
+    {
+      "id": "competition-metric",
+      "term": "competition metric",
+      "definition": "A machine learning and/or data science metric used to score Kaggle competition solutions against gold standard dataset labels."
+    },
+    {
+      "id": "conjugate",
+      "term": "conjugate",
+      "definition": "Fluorescent dye, oligonucleotide, metal or enzyme covalently attached to a primary or secondary antibody that is used for downstream detection of the antibody bound to its target in/on a cell."
+    },
+    {
+      "id": "cosine-similarity",
+      "term": "cosine similarity",
+      "definition": "Measures the cosine of the angle between two vectors, with 1 indicating identical vector directions and 0 indicating no similarity."
+    },
+    {
+      "id": "creator",
+      "term": "creator",
+      "definition": "The creator(s) of specific digital object versions."
+    },
+    {
+      "id": "crosswalk",
+      "term": "crosswalk",
+      "definition": "An ontological mapping of terms in the Human Reference Atlas digital objects (such as, for example, 2/3D reference objects, OMAPs, Azimuth references) to ontology terms in the ASCT+B tables."
+    },
+    {
+      "id": "cyberinfrastructure-for-network-science-center",
+      "term": "Cyberinfrastructure for Network Science Center",
+      "abbreviation": "CNS",
+      "definition": "The Cyberinfrastructure for Network Science Center is a research center in the Intelligent Systems Engineering Department of the Luddy School of Informatics, Computing, and Engineering at the University of Indiana Bloomington."
+    },
+    {
+      "id": "cyclic-immunofluorescence",
+      "term": "cyclic immunofluorescence",
+      "abbreviation": "CycIF",
+      "definition": "A public-domain method for performing highly multiplexed immunofluorescence imaging using a conventional epifluorescence microscope. It uses simple reagents and existing antibodies to construct images with up to 30 channels by sequential 4- to 6-channel imaging followed by fluorophore inactivation."
+    },
+    {
+      "id": "cytokit",
+      "term": "cytokit",
+      "definition": "An open-source software package for quantifying and analyzing spatial, morphological and other properties of individual cells in large fluorescent microscopy datasets."
+    },
+    {
+      "id": "data-mirror",
+      "term": "data mirror",
+      "definition": "Replicating data wholesale from one site to another site. This can mitigate the risk of loss of data and provides a periodically updated backup of the original data."
+    },
+    {
+      "id": "datacite",
+      "term": "DataCite",
+      "definition": "A leading global non-profit organization that provides persistent digital object identifiers (DOIs) for research data and other research outputs."
+    },
+    {
+      "id": "dataset",
+      "term": "dataset",
+      "definition": "A collection of experimental data."
+    },
+    {
+      "id": "dataset-graph",
+      "term": "dataset graph",
+      "definition": "A JSON-LD file containing a graph of RUI-registration, donor, experimental (e.g., links to cell by biomarker [CxB] H5AD files or CTpop), literature, and provenance data.",
+      "related": ["ds-graph"]
+    },
+    {
+      "id": "digital-content-creation-software",
+      "term": "digital content creation software",
+      "definition": "Software used to create and edit digital media, including images, video, audio, 3D models, animations, and more. Blender is one example used frequently in the Human Reference Atlas."
+    },
+    {
+      "id": "digital-object",
+      "term": "digital object",
+      "abbreviation": "DO",
+      "definition": "Human Reference Atlas digital objects are the data components for generating the HRA knowledge graph. ASCT+B tables, 3D reference objects, and OMAPs are examples of HRA digital objects. Digital objects are often connected to specific ontologies via crosswalk tables.",
+      "related": ["digital-objects"]
+    },
+    {
+      "id": "digital-object-identifier",
+      "term": "digital object identifier",
+      "abbreviation": "DOI",
+      "definition": "Centrally registered identifier composed of a string of numbers, letters and symbols used to uniquely identify an article or document with a permanent web address or Uniform Resource Locator (URL)."
+    },
+    {
+      "id": "distance-calculation",
+      "term": "distance calculation",
+      "definition": "A mathematical computation to determine the shortest path between two given points. In 2D and in 3D space, we use the Pythagorean theorem; for 3D it is (x₁-x₂)² + (y₁-y₂)² + (z₁-z₂)² = distance², where x, y, and z are the coordinates of two cells."
+    },
+    {
+      "id": "donor",
+      "term": "donor",
+      "definition": "An individual from whom tissue was obtained."
+    },
+    {
+      "id": "draft-document",
+      "term": "draft document",
+      "definition": "A document in progress and not yet approved. This might be a revision of an existing SOP or a new document. It is important to note that a document is in draft form rather than in force. This is indicated with a red DRAFT added just after the title in the header of the document."
+    },
+    {
+      "id": "enrichment-code",
+      "term": "enrichment code",
+      "definition": "An umbrella term for scripts executed towards the end of an HRA code pipeline. The purpose is harmonizing or adding existing metadata, e.g., for HRA digital objects during HRA knowledge graph construction and for dataset graphs during HRApop construction."
+    },
+    {
+      "id": "exploration-user-interface",
+      "term": "Exploration User Interface",
+      "abbreviation": "EUI",
+      "definition": "An interface developed by MC-IU to explore tissue, see https://portal.hubmapconsortium.org/ccf-eui.",
+      "related": ["eui"]
+    },
+    {
+      "id": "extraction-site",
+      "term": "extraction site",
+      "definition": "Digital, 3D representation of a tissue block. If the Registration User Interface is used to register tissue, then each site has a unique ID; data on size, location, and rotation in 3D in relation to an Human Reference Atlas reference organ; a listing of all anatomical structures that the cuboid intersects with (bounding-box collision by default); and metadata on who registered it."
+    },
+    {
+      "id": "filmbox-file-format",
+      "term": "Filmbox file format",
+      "abbreviation": "FBX",
+      "definition": "A proprietary file format (.fbx) developed by Kaydara and owned by Autodesk since 2006. It is used to provide interoperability between digital content creation applications."
+    },
+    {
+      "id": "findable-accessible-interoperable-and-reusable-principles",
+      "term": "Findable, Accessible, Interoperable, and Reusable principles",
+      "abbreviation": "FAIR",
+      "definition": "A way of sharing data to maximize its utility, as described in https://www.nature.com/articles/sdata201618."
+    },
+    {
+      "id": "fixed-frozen",
+      "term": "fixed frozen",
+      "definition": "Method of tissue preservation where samples are placed in fixative (e.g., formalin), cryoprotected with sucrose, frozen in molds with optimal cutting temperature (OCT) media, and stored at -80C."
+    },
+    {
+      "id": "flattened-data-table",
+      "term": "flattened data table",
+      "definition": "A database that stores data in a plain text file where each row of the spreadsheet file holds one record, with fields separated in columns."
+    },
+    {
+      "id": "flow-cytometry",
+      "term": "flow cytometry",
+      "definition": "Similar to FACS without sorting cells into containers, visually represents cell populations based on fluorescent marker presence or absence."
+    },
+    {
+      "id": "fluorescence-activated-cell-sorting",
+      "term": "fluorescence-activated cell sorting",
+      "abbreviation": "FACS",
+      "definition": "Fluorescence-activated cell sorting uses fluorescently tagged antibodies to cell surface markers most commonly to sort populations of cells into different containers based on markers present."
+    },
+    {
+      "id": "formalin-fixed-paraffin-embedded",
+      "term": "formalin fixed paraffin embedded",
+      "abbreviation": "FFPE",
+      "definition": "Most common form of tissue preservation where tissues have undergone chemical fixation by saturating them with formalin followed by embedding in paraffin wax to enhance preservation and facilitate sectioning of the tissue. Samples are stored at room temperature."
+    },
+    {
+      "id": "fresh-frozen",
+      "term": "fresh frozen",
+      "abbreviation": "FF",
+      "definition": "Method of tissue preservation where samples are frozen at ultralow temperature without fixative (fresh), immobilized in cryosafe media (e.g., OCT, carboxymethyl cellulose), and stored at -80C."
+    },
+    {
+      "id": "functional-tissue-unit",
+      "term": "functional tissue unit",
+      "abbreviation": "FTU",
+      "definition": "A functional tissue unit is the smallest tissue organization, i.e. a set of cells, that performs a unique physiologic function and is replicated multiple times in a whole organ. FTUs can be hierarchically nested.",
+      "related": ["2d-ftu", "3d-ftu", "ftu-explorer"]
+    },
+    {
+      "id": "geometric-property",
+      "term": "geometric property",
+      "definition": "A physical characteristic of a blood vessel, such as length, luminal diameter, and outer diameter. It may be recorded as a single value if measured from an individual vessel or as a mean, standard deviation, or range if measured across multiple specimens."
+    },
+    {
+      "id": "github",
+      "term": "GitHub",
+      "definition": "An online service for version control and code-sharing."
+    },
+    {
+      "id": "glb-file-format",
+      "term": "GLB file format",
+      "definition": "Also called GL Transmission Format Binary file (.glb), this is a 3D file format specification, see https://docs.fileformat.com/3d/glb."
+    },
+    {
+      "id": "globus",
+      "term": "Globus",
+      "definition": "Globus is software-as-a-service for research data management, used by hundreds of research institutions and HPC facilities worldwide for secure, reliable file transfer, sharing and publication."
+    },
+    {
+      "id": "groups-io",
+      "term": "Groups.io",
+      "definition": "Groups.io is an email groups service that enables users to find and start groups, sync members, and archive conversations with hashtags."
+    },
+    {
+      "id": "healthy-tissue",
+      "term": "healthy tissue",
+      "definition": "Pathologically unremarkable tissue that can be used to derive the function of healthy cells. What counts as healthy is influenced by normal aging, underlying comorbidities and medical interventions before tissue donation."
+    },
+    {
+      "id": "hematoxylin-and-eosin-stain",
+      "term": "hematoxylin and eosin stain",
+      "abbreviation": "H&E",
+      "definition": "Histology stain that is widely used as a gold standard for pathological evaluation of tissue sections."
+    },
+    {
+      "id": "histogram",
+      "term": "histogram",
+      "definition": "A graphical representation of the distribution of a dataset."
+    },
+    {
+      "id": "hive",
+      "term": "HIVE",
+      "definition": "Integration, visualization and engagement teams which are part of the Human BioMolecular Atlas Program."
+    },
+    {
+      "id": "hive-processed-data",
+      "term": "HIVE processed data",
+      "definition": "Experimental data that has been normalized, transformed, filtered or otherwise processed by the HIVE to facilitate interpretation."
+    },
+    {
+      "id": "hubmap",
+      "term": "HuBMAP",
+      "definition": "The Human BioMolecular Atlas Program is a consortium composed of diverse research teams funded by the Common Fund at the National Institutes of Health. HuBMAP is developing the tools to create an open, global atlas of the human body at the cellular level. These tools and maps will be used to accelerate understanding of the relationships between cell and tissue organization and function and human health.",
+      "related": ["hubmap-consortium"]
+    },
+    {
+      "id": "hubmap-ingest-portal",
+      "term": "HuBMAP Ingest Portal",
+      "definition": "The HuBMAP Ingest Portal is where HuBMAP members generate HuBMAP IDs."
+    },
+    {
+      "id": "human-reference-atlas",
+      "term": "Human Reference Atlas",
+      "abbreviation": "HRA",
+      "definition": "The Human Reference Atlas is a comprehensive, high-resolution, three-dimensional, multiscale atlas of all the cells in the healthy human body. The Human Reference Atlas provides standard terminologies and data structures for describing specimens, biological structures, and spatial positions linked to existing ontologies.",
+      "related": ["about"]
+    },
+    {
+      "id": "human-reference-atlas-cell-type-populations",
+      "term": "Human Reference Atlas Cell Type Populations",
+      "abbreviation": "HRApop",
+      "definition": "HRApop is a standardized 3D dataset linking high-quality experimental data to Human Reference Atlas digital objects. HRApop quantifies the number of cells per cell type within anatomical structures, extraction sites, and datasets while harmonizing cell type annotations using crosswalks to common ontologies. HRApop is published as versioned releases and serves as a healthy reference for researchers aiming to clarify mechanisms underlying cellular interactions as well as cellular and tissue level disease progression.",
+      "related": ["hrapop", "hra-pop-visualizer"]
+    },
+    {
+      "id": "human-reference-atlas-knowledge-graph",
+      "term": "Human Reference Atlas Knowledge Graph",
+      "abbreviation": "HRA KG",
+      "definition": "The HRA Knowledge Graph (KG) defines and provides the core data structures that are used to store, link, and query HRA data.",
+      "related": ["kg-explorer", "kg-for-developers"]
+    },
+    {
+      "id": "human-reference-atlas-literature",
+      "term": "Human Reference Atlas Literature",
+      "abbreviation": "HRAlit",
+      "definition": "Scholarly publications linked to Human Reference Atlas digital objects to provide scholarly evidence.",
+      "related": ["hralit"]
+    },
+    {
+      "id": "human-reference-atlas-release-version",
+      "term": "Human Reference Atlas release version",
+      "definition": "New and updated data is released twice a year on June 15 and December 15. The HRA uses semantic versioning to differentiate these bi-annual updates.",
+      "related": ["release-notes"]
+    },
+    {
+      "id": "icalendar-file",
+      "term": "iCalendar file",
+      "abbreviation": "ICS",
+      "definition": "An ICS file is a calendar file saved in a universal calendar format used by several email and calendar programs, including Microsoft Outlook, Google Calendar, and Apple Calendar. It enables users to publish and share calendar information on the web and over email."
+    },
+    {
+      "id": "image-pyramid",
+      "term": "image pyramid",
+      "definition": "A collection of images at different resolutions which facilitates “zooming” depth when viewing."
+    },
+    {
+      "id": "image-segmentation",
+      "term": "image segmentation",
+      "definition": "A process in digital image processing that divides an image into multiple segments or sets of pixels. Each segment corresponds to different parts or objects present in the image. In a medical context, it often refers to differentiating and labeling distinct structures or regions within a scan or microscopy image. It can also be used to isolate anatomical structures such as nuclei, cellular membranes, cells, or functional tissue units in 2D or 3D."
+    },
+    {
+      "id": "imaging-mass-cytometry",
+      "term": "imaging mass cytometry",
+      "abbreviation": "IMC",
+      "definition": "Multiplexed imaging method that employs metal-conjugated antibodies applied in a single master mix to tissues. Target-specific antibodies are detected using laser ablation coupled to mass cytometry (Giesen et al. 2014)."
+    },
+    {
+      "id": "immunofluorescence",
+      "term": "immunofluorescence",
+      "abbreviation": "IF",
+      "definition": "Laboratory technique used to visualize proteins in cells or tissues using specific primary antibodies conjugated to fluorescent dyes."
+    },
+    {
+      "id": "immunohistochemistry",
+      "term": "immunohistochemistry",
+      "abbreviation": "IHC",
+      "definition": "Laboratory technique used to visualize proteins in cells or tissues using specific primary antibodies conjugated to chromogens."
+    },
+    {
+      "id": "immunostaining-with-signal-amplification-by-exchange-reaction",
+      "term": "Immunostaining with Signal Amplification by Exchange Reaction",
+      "abbreviation": "Immuno-SABER",
+      "definition": "A highly multiplexed and signal amplification method free of in situ enzymatic reactions that utilizes oligonucleotide-conjugated antibodies and complementary fluorescent imagers (Saka et al. 2019)."
+    },
+    {
+      "id": "interactive-visualization",
+      "term": "interactive visualization",
+      "definition": "Graphical representations that allow users to engage with and manipulate the displayed data, typically in real-time."
+    },
+    {
+      "id": "international-standard-book-number",
+      "term": "International Standard Book Number",
+      "abbreviation": "ISBN",
+      "definition": "A 13-digit number that is used as a unique identifier for a specific book, a book edition, or any other book-like products. An ISBN number can be used to identify the book's code digits, language, publisher, book title, edition, and format."
+    },
+    {
+      "id": "iterative-bleaching-extends-multiplexity",
+      "term": "Iterative Bleaching Extends Multiplexity",
+      "abbreviation": "IBEX",
+      "definition": "An open source iterative immunolabeling and chemical bleaching method for high-content imaging of diverse tissues (Radtke, Chu, et al. 2022; Radtke et al. 2020)."
+    },
+    {
+      "id": "iterative-indirect-immunofluorescence-imaging",
+      "term": "iterative indirect immunofluorescence imaging",
+      "abbreviation": "4i",
+      "definition": "A cyclic high-content imaging method for visualizing cellular and subcellular structures in situ (Gut et al. 2018)."
+    },
+    {
+      "id": "lab-processed-data",
+      "term": "lab processed data",
+      "definition": "Experimental data that has been normalized, transformed, filtered or otherwise processed by the data provider to facilitate interpretation."
+    },
+    {
+      "id": "linked-open-data",
+      "term": "Linked Open Data",
+      "abbreviation": "LOD",
+      "definition": "A method for sharing data in standard, non-proprietary formats, and deeply interlinked with other data resources."
+    },
+    {
+      "id": "lipid",
+      "term": "lipid",
+      "definition": "Lipids are molecules that contain hydrocarbons and make up the building blocks of the structure and function of living cells. Examples of lipids include fats, oils, waxes, certain vitamins (such as A, D, E and K), hormones and most of the cell membrane that is not made up of protein."
+    },
+    {
+      "id": "lookup-table",
+      "term": "lookup table",
+      "definition": "A tabular mapping of one entity to another, e.g., a phone book (name to number). The millitome lookup table links identification numbers in one system (e.g., Millitome IDs) to corresponding identification numbers in another system (HuBMAP IDs)."
+    },
+    {
+      "id": "macsima-imaging-cyclic-staining",
+      "term": "MACSima Imaging Cyclic Staining",
+      "abbreviation": "MICS",
+      "definition": "Immunofluorescent imaging method for hundreds of protein targets across a single specimen at subcellular resolution based on cycles of staining, imaging, and erasure. This method uses photobleaching of fluorescent labels of recombinant antibodies (REAfinity Antibodies) or release of antibodies (REAlease Antibodies) or their labels (REAdye_lease Antibodies). The commercial platform (MACSima Imaging System) is a fully automated instrument based on fluorescence microscopy, recombinant ready-to-use antibody-fluorochrome conjugates, sample carriers and a MACS iQ View Analysis Software for data analysis (Kinkhabwala et al. 2022; Schäfer et al. 2021)."
+    },
+    {
+      "id": "mapping-component-indiana-university",
+      "term": "Mapping Component-Indiana University",
+      "abbreviation": "MC-IU",
+      "definition": "The Indiana University team is one of two teams in the HuBMAP consortium tasked with building an atlas of tissue maps. These two teams are identified as mapping components, as opposed to components or teams that develop tools or provide infrastructure support."
+    },
+    {
+      "id": "maya-embedded-language",
+      "term": "Maya Embedded Language",
+      "abbreviation": "MEL",
+      "definition": "Maya Embedded Language is a scripting language used in Maya."
+    },
+    {
+      "id": "metabolite",
+      "term": "metabolite",
+      "definition": "A substance made or used when the body breaks down food, drugs or chemicals, or its own tissue (for example, fat or muscle tissue)."
+    },
+    {
+      "id": "millitome",
+      "term": "millitome",
+      "definition": "Millitomes provide guidance on how to partition an organ, often a complete organ. Millitomes can include either a 3-dimensional mold that physically holds an organ for partitioning, or a drawing of an organ that is used as a guide by a surgeon when they partition an organ free hand, or both. Using a millitome ensures that tissue sample locations show correctly in the Exploration User Interface.",
+      "related": ["millitome"]
+    },
+    {
+      "id": "modal",
+      "term": "modal",
+      "definition": "A modal is an overlay that appears in an application interface above all other content, that usurps control or focus from the parent content, and typically prompts the user to perform an action (e.g. entering login credentials) or providing the user with information (e.g. help text or video)."
+    },
+    {
+      "id": "multiplexed-ion-beam-imaging",
+      "term": "multiplexed ion beam imaging",
+      "abbreviation": "MIBI",
+      "definition": "Multiplexed imaging method that employs metal-conjugated antibodies applied in a single master mix to tissues and an ion beam for tag ionization (Angelo et al. 2014; Lomeli et al. 2021)."
+    },
+    {
+      "id": "nucleus",
+      "term": "nucleus",
+      "definition": "The cell nucleus (plural nuclei) is a membrane-bound organelle found in eukaryotic cells that contains most of the cell's genetic material."
+    },
+    {
+      "id": "obj-file-format",
+      "term": "OBJ file format",
+      "definition": "Also called Wavefront Object file (.obj), this is a widely used, open-standard 3D file format that stores the geometry of 3D models—including vertex positions, faces, texture mapping coordinates, and normals—in a human-readable text format. OBJ files are compatible with most 3D modeling, printing, and visualization tools, and can reference material and texture data stored in associated .mtl files, but do not contain animation information."
+    },
+    {
+      "id": "object-file-format",
+      "term": "Object File Format",
+      "abbreviation": "OFF",
+      "definition": "Used to represent 3D geometry through polygons of the model surface with any number of vertices. You can see an example of an OFF file at https://shape.cs.princeton.edu/benchmark/documentation/off_format.html."
+    },
+    {
+      "id": "obsolete-documents",
+      "term": "obsolete documents",
+      "definition": "When a document is tagged as being obsolete, it means that it is no longer appropriate for the purpose it was created for. For example, a very old procedure that is no longer applicable to the current process due to advancements in technology would be considered obsolete. As such, a new SOP would reflect the current process and typically a new SOP would have a different number and reference the obsolete SOP as the predecessor."
+    },
+    {
+      "id": "omap-description-document",
+      "term": "OMAP Description Document",
+      "definition": "File required for all contributed OMAPs. The text file provides a short description (< 300 words) of the OMAP with details on the tissue preservation method, multiplexed imaging method, fiducial (e.g., DAPI), antigen retrieval conditions, and total number of antibodies used. This document also lists cell types and structures not covered by the OMAP and names of contributors (authors and reviewers), and funding sources.",
+      "related": ["omap"]
+    },
+    {
+      "id": "omap-table",
+      "term": "OMAP table",
+      "definition": "File required for all contributed OMAPs. The file is created in a shareable Google sheet that summarizes all antibodies and reagents used in the OMAP and provides details on the successful use and rationale for selected antibodies. The published DOI’d versions exist as both .csv and Excel.",
+      "related": ["omap"]
+    },
+    {
+      "id": "ontology",
+      "term": "ontology",
+      "definition": "A set of subject area concepts (here, anatomical structures, cell types and biomarkers), their properties and the relationships between them. Ontologies used in the Human Reference Atlas include Uberon and Cell Ontology (CL)."
+    },
+    {
+      "id": "open-researcher-and-contributor-id",
+      "term": "Open Researcher and Contributor ID",
+      "abbreviation": "ORCiD",
+      "definition": "Unique identifier number researchers own and control that connects the ID with professional information — affiliations, grants, publications, etc. and can be used during the publication process. See https://orcid.org."
+    },
+    {
+      "id": "optical-coherence-tomography",
+      "term": "optical coherence tomography",
+      "abbreviation": "OCT",
+      "definition": "Optical Coherence Tomography is an imaging technology that employs long wavelength, near-infrared light to obtain sub-surface images of translucent or opaque materials. OCT is primarily used for detecting eye diseases like macular degeneration. The imaging technology differs from conventional CT."
+    },
+    {
+      "id": "optimal-cutting-temperature-compound",
+      "term": "optimal cutting temperature compound",
+      "abbreviation": "OCTcompound",
+      "definition": "Optimal cutting temperature compound (OCTcompound) is used to embed tissue samples prior to frozen sectioning on a microtome-cryostat."
+    },
+    {
+      "id": "organ-mapping-antibody-panel",
+      "term": "Organ Mapping Antibody Panel",
+      "abbreviation": "OMAP",
+      "definition": "A comprehensive panel of curated antibodies that identifies the major anatomical structures and cell types in a specific organ. The selected antibodies are optimized for a tissue preservation method (i.e., fixed, frozen) and multiplexed imaging modality (e.g., CODEX, Cell DIVE) through published protocols (protocols.io) and AVR.",
+      "related": ["omap", "omap-faq"]
+    },
+    {
+      "id": "organ-mold",
+      "term": "organ mold",
+      "definition": "This refers to the organ-shaped cavity in the middle of the millitome. It is designed to hold the organ tightly in place while being cut.",
+      "related": ["millitome"]
+    },
+    {
+      "id": "partonomy",
+      "term": "partonomy",
+      "definition": "A classification hierarchy that represents part–whole relationships."
+    },
+    {
+      "id": "pathway",
+      "term": "pathway",
+      "definition": "The paths through the body formed by blood vasculature, lymph vasculature, and PNS."
+    },
+    {
+      "id": "persistent-uniform-resource-locators",
+      "term": "Persistent Uniform Resource Locators",
+      "abbreviation": "PURL",
+      "definition": "A uniform resource locator (URL), i.e., location-based uniform resource identifier or URI, that is used to redirect to the location of the requested web resource. PURLs redirect HTTP clients using HTTP status codes."
+    },
+    {
+      "id": "phenocycler",
+      "term": "PhenoCycler",
+      "definition": "This multiparameter imaging method, formerly known as CO-Detection by indEXing (CODEX), relies on oligonucleotide-conjugated antibodies and the cyclic addition and removal of complementary fluorescently labeled oligonucleotide probes. The commercial fluidics and high-plex image acquisition platform (Akoya Biosciences, Marlborough, MA) for this method enables whole slide imaging of up to 100 biomarkers on tissue samples in situ (Black et al. 2021; Goltsev et al. 2018; Kennedy-Darling et al. 2021)."
+    },
+    {
+      "id": "polyclonal-antibody",
+      "term": "polyclonal antibody",
+      "definition": "A mixture of antibodies derived from distinct B-lymphocyte populations that detect multiple epitopes within the same immunogen. Production of polyclonal antibodies typically involves the collection of blood from the immunized animal, isolation of the immunoglobulin fraction, and affinity purification to remove non-specific antibody populations.These antibodies can be used for research purposes to detect the corresponding antigen in or on cells in a tissue. An antibody binds to an antigen or protein target directly. Primary antibodies are most often conjugated covalently to a fluorescent dye, oligonucleotide, metal or enzyme for downstream detection methods. Note that polyclonal antibodies can exhibit significant lot-to-lot variability, which can impact their performance in experiments. This variability arises from differences in immunization protocols, host animals, and conditions during production."
+    },
+    {
+      "id": "polygon-mesh",
+      "term": "polygon mesh",
+      "definition": "A collection of vertices, edges and faces defining the shape of a polyhedral object, e.g., tissue block cuboids or reference objects denoting anatomical structures."
+    },
+    {
+      "id": "primary-antibody",
+      "term": "primary antibody",
+      "definition": "An immunoglobulin made in response to a specific antigen (often a protein) that causes an immune response in an animal. These antibodies can be used for research purposes to detect the corresponding antigen in or on cells in a tissue. An antibody binds to an antigen or protein target directly. Primary antibodies are most often conjugated covalently to a fluorescent dye, oligonucleotide, metal or enzyme for downstream detection methods."
+    },
+    {
+      "id": "principal-investigator",
+      "term": "principal investigator",
+      "abbreviation": "PI",
+      "definition": "Person who is responsible for the overall conduct of the research at a given site."
+    },
+    {
+      "id": "prioritized-omap-target",
+      "term": "Prioritized OMAP Target",
+      "definition": "A protein target that defines major anatomical structures and/or cell types within an OMAP. OMAP authors and reviewers can designate up to 25 biomarkers in their OMAP as Prioritized OMAP Targets in the rationale section of their OMAP Table. All core markers should be designated as Prioritized OMAP Targets.",
+      "related": ["omap"]
+    },
+    {
+      "id": "private-leaderboard",
+      "term": "private leaderboard",
+      "definition": "The leaderboard used for the final rankings of a Kaggle competition, where teams are ranked on their final two selected entries. This leaderboard is not visible to the participating teams during the competition. It uses a private test dataset for calculating the scores."
+    },
+    {
+      "id": "procedure",
+      "term": "procedure",
+      "definition": "A step by step description of how to accomplish a set of related tasks. Procedures usually describe a specific way of undertaking a process in a detailed way."
+    },
+    {
+      "id": "process",
+      "term": "process",
+      "definition": "A process is a series of tasks that produce an outcome. Process can be thought of as the “what are we doing” rather than the “how we are doing it.”"
+    },
+    {
+      "id": "protege",
+      "term": "Protégé",
+      "definition": "An ontology editor, see https://protege.stanford.edu."
+    },
+    {
+      "id": "proteoform",
+      "term": "proteoform",
+      "definition": "All of the different molecular forms of a protein product from a single gene that can be found, including changes due to genetic variations, alternatively spliced RNA transcripts and post-translational modifications."
+    },
+    {
+      "id": "provenance",
+      "term": "provenance",
+      "definition": "A record of the chain of sample custody, sectioning and processing."
+    },
+    {
+      "id": "public-leaderboard",
+      "term": "public leaderboard",
+      "definition": "The leaderboard used for team rankings during a Kaggle competition based on their best scoring entry. This leaderboard is visible to the participating teams during the competition. It uses the public test dataset for calculating the scores."
+    },
+    {
+      "id": "pubmed-central-reference-number",
+      "term": "PubMed Central reference number",
+      "abbreviation": "PMCID",
+      "definition": "This unique identifier links to full-text papers in PubMed Central, a free full-text archive of biomedical and life sciences journal literature at the U.S. National Institutes of Health's National Library of Medicine (NIH/NLM)."
+    },
+    {
+      "id": "pubmed-reference-number",
+      "term": "PubMed reference number",
+      "abbreviation": "PMID",
+      "definition": "Links to abstracts in PubMed, which comprises more than 34 million citations for biomedical literature from MEDLINE, life science journals, and online books."
+    },
+    {
+      "id": "qa-qc-metrics",
+      "term": "QA/QC metrics",
+      "definition": "Quality assurance metrics are used to determine if the quality of assay results meets the required standards (eg: signal:noise thresholds). A Quality control is used to test the assay components like reagents & instruments to confirm they meet quality requirements (eg: testing positive/negative controls). Quality controls are part of quality assurance."
+    },
+    {
+      "id": "qupath",
+      "term": "QuPath",
+      "definition": "QuPath is open source software for bioimage analysis. QuPath is often used for digital pathology applications because it offers a powerful set of tools for working with whole slide images, but it can be applied to many other kinds of image as well."
+    },
+    {
+      "id": "raw-data",
+      "term": "raw data",
+      "definition": "Experimental data that requires processing for interpretation."
+    },
+    {
+      "id": "registration",
+      "term": "registration",
+      "definition": "The process of mapping tissue samples into reference anatomical bodies. It combines spatial alignment (positioning samples relative to the reference) with semantic annotation (linking sample regions to defined anatomical structures) to enable comparison and integration across datasets."
+    },
+    {
+      "id": "registration-set",
+      "term": "registration set",
+      "definition": "Grouping of tissue blocks by the study or paper in which they were published. Each set has a human-readable registration set name, a machine readable Internationalized Resource Identifier (IRI), and it links to a paper DOI and tissue block IDs.",
+      "seeAlso": ["dataset-graph"]
+    },
+    {
+      "id": "registration-user-interface",
+      "term": "Registration User Interface",
+      "abbreviation": "RUI",
+      "definition": "Registration user interface developed by MC-IU, available via HuBMAP Data Ingest Portal and at https://apps.humanatlas.io/rui.",
+      "related": ["rui"]
+    },
+    {
+      "id": "research-resource-identifiers",
+      "term": "Research Resource Identifiers",
+      "abbreviation": "RRIDs",
+      "definition": "Unique identifiers for referencing a biomedical reagent or resource. See https://www.rrids.org."
+    },
+    {
+      "id": "resource-description-framework-schema-label",
+      "term": "Resource Description Framework schema label",
+      "abbreviation": "Rdfs:label",
+      "definition": "A human-readable version of a resource's name and is a standard for data interchange, developed and agreed upon by World Wide Web Consortium (W3C) and used for the preferred name in an ontology."
+    },
+    {
+      "id": "reviewer",
+      "term": "reviewer",
+      "definition": "Subject matter expert who reviews digital objects for accuracy."
+    },
+    {
+      "id": "robot",
+      "term": "ROBOT",
+      "definition": "An ontology tool for automating ontology workflows, see http://robot.obolibrary.org."
+    },
+    {
+      "id": "role",
+      "term": "role",
+      "definition": "One’s position on a team."
+    },
+    {
+      "id": "rui-registered",
+      "term": "RUI-registered",
+      "definition": "Tissue spatially and semantically registered to the Human Reference Atlas using the Registration User Interface (RUI).",
+      "related": ["rui"]
+    },
+    {
+      "id": "sample",
+      "term": "sample",
+      "definition": "An organ, tissue, or section thereof obtained from a donor."
+    },
+    {
+      "id": "sample-id",
+      "term": "sample ID",
+      "definition": "An ID that uniquely identifies a tissue block, and links it to donor and other metadata. In the HuBMAP consortium, this is referred to as the sample ID."
+    },
+    {
+      "id": "scalable-vector-graphics",
+      "term": "Scalable Vector Graphics",
+      "abbreviation": "SVG",
+      "definition": "A web-friendly vector file format. As opposed to pixel-based raster files like JPEGs, vector files store images via mathematical formulas based on points and lines on a grid."
+    },
+    {
+      "id": "scrnaseq",
+      "term": "scRNAseq",
+      "definition": "Single cell RNA sequencing, an assay that measures polyadenylated RNA molecules in an individual cell."
+    },
+    {
+      "id": "secondary-antibody",
+      "term": "secondary antibody",
+      "definition": "An antibody that is used to indirectly visualize a primary antibody. Secondary antibodies are made by immunizing a host animal with antibodies of a different species (e.g., goat anti-rabbit secondary antibodies derived from goat immunized with rabbit IgG) and are used to detect species- and isotype-specific primary antibodies (e.g., goat anti-rabbit IgG paired with primary antibody made in rabbit). Secondary antibodies are most often conjugated covalently to a fluorescent dye, oligonucleotide, metal or enzyme for downstream detection methods and are sometimes used to amplify the signal of the antigen-bound primary antibody."
+    },
+    {
+      "id": "secondary-ion-mass-spectrometry",
+      "term": "secondary ion mass spectrometry",
+      "abbreviation": "SIMS",
+      "definition": "A technique capable of imaging tissues, single cells, and microbes revealing chemical species with sub-micrometer spatial resolution (Anderton and Gamble 2016). SIMS is used as a multiplexed imaging method by detecting metal-conjugated antibodies where an ion beam generates ejected ions detected with a mass spectrometer."
+    },
+    {
+      "id": "semantic-annotation",
+      "term": "semantic annotation",
+      "definition": "The semantic annotation ontology term associated with a 3D object that can be used as an object name and to search for or filter the object."
+    },
+    {
+      "id": "single-cell-proteomic-data",
+      "term": "single cell proteomic data",
+      "definition": "Data from single cell studies using CODEX, Cell DIVE, Ibex, CycIF, or other assays that detect proteins in situ in a tissue, consequently enabling protein expression quantification."
+    },
+    {
+      "id": "single-cell-transcriptomic-data",
+      "term": "single cell transcriptomic data",
+      "definition": "Data from single cell or single nucleus (sc/sn), high-throughput suspension-based studies that measure polyadenylated ribonucleic acid (RNA) molecules in an individual cell."
+    },
+    {
+      "id": "single-nucleus-chromatin-accessibility-and-polyadenylated-rna-expression",
+      "term": "single nucleus chromatin accessibility and polyadenylated RNA expression",
+      "abbreviation": "SNARE",
+      "definition": "This assay generates sequence data on both transposase-accessible chromosomal DNA and polyadenylated RNA in the nucleus of the same cell."
+    },
+    {
+      "id": "skos-exactmatch",
+      "term": "skos:exactMatch",
+      "definition": "Indicates that two concepts are semantically equivalent across different vocabularies or ontologies. Used when the annotated cell type and the referenced Cell Ontology term refer to the same biological entity."
+    },
+    {
+      "id": "skos-narrowmatch",
+      "term": "skos:narrowMatch",
+      "definition": "Indicates that the source concept is more specific than the target concept. Used when the annotated cell type represents a subtype or specific grouping not fully captured by the broader Cell Ontology term."
+    },
+    {
+      "id": "slack-channel",
+      "term": "Slack channel",
+      "definition": "Channels are spaces for all the people, tools, and files you need to get work done in Slack. You can create channels for different teams, topics, and projects to bring order and clarity to work."
+    },
+    {
+      "id": "slack-workspace",
+      "term": "Slack workspace",
+      "definition": "Every Slack team has its own workspace. A Slack workspace is a space that brings together all the channels and chats of a company, where all communication, file sharing, and conference calls take place."
+    },
+    {
+      "id": "snatac-seq",
+      "term": "snATAC-seq",
+      "definition": "Single nucleus ATAC (Assay for Transposase Accessible Chromatin) sequencing, an assay that sequences exposed surfaces of open chromatin in an individual nucleus."
+    },
+    {
+      "id": "snrna-seq",
+      "term": "snRNA-seq",
+      "definition": "Single nucleus RNA sequencing, an assay that measures polyadenylated RNA molecules in an individual nucleus."
+    },
+    {
+      "id": "snrna-seq-snatac-seq",
+      "term": "snRNA-seq/snATAC-seq",
+      "definition": "An assay simultaneously measuring both RNA and open chromatin in an individual nucleus."
+    },
+    {
+      "id": "spatial",
+      "term": "spatial",
+      "definition": "Residing in 2 or 3 dimensional spatial coordinates."
+    },
+    {
+      "id": "spatial-process-and-relationship-modeling",
+      "term": "spatial process and relationship modeling",
+      "abbreviation": "SPRM",
+      "definition": "SPRM is a statistical modeling program for microscopy that performs cell clustering & segmentation based on pixel intensities across multiple channels."
+    },
+    {
+      "id": "standard-operating-procedures",
+      "term": "standard operating procedures",
+      "abbreviation": "SOPs",
+      "definition": "SOPs are issued to specifically instruct team members in areas of responsibility, procedural steps, appropriate specifications and required records. SOPs outline procedures, which must be followed to support the reproducibility of scientific research. Procedures can take the form of a narrative, a flow chart, a process map, computer screen printouts or combination of all or any other suitable form, however must be written in appropriate, effective grammatical style (e.g., plain English).",
+      "related": ["sops"]
+    },
+    {
+      "id": "step",
+      "term": "step",
+      "definition": "One action in a series of actions."
+    },
+    {
+      "id": "stereolithography",
+      "term": "stereolithography",
+      "abbreviation": "STL",
+      "definition": "STL is a file format commonly used for 3D printing and computer-aided design (CAD). STL is also sometimes also referred to as Standard Triangle Language or Standard Tessellation Language. Each file is made up of a series of linked triangles that describe the surface geometry of a 3D model or object. The more complex the design, the more triangles used, and the higher the resolution."
+    },
+    {
+      "id": "stitching",
+      "term": "stitching",
+      "definition": "Image stitching aligns overlapping edges of multiple image “tiles” captured across a tissue sample to produce a single, large image."
+    },
+    {
+      "id": "subject-matter-expert",
+      "term": "subject matter expert",
+      "abbreviation": "SME",
+      "definition": "A person with extensive knowledge about a given topic. With regards to the Human Reference Atlas, an SME may have substantial experience with one, or all, aspects related to the cellular composition of human tissues, tissue preservation methods, multiplexed imaging techniques, integration with ASCT+B Reporter, and affinity reagents such as longitudinally stable antibodies."
+    },
+    {
+      "id": "superseded-documents",
+      "term": "superseded documents",
+      "definition": "Superseded documents are those that have been subjected to minor and perhaps some major revisions, but the scope and intent of the document remains the same. Process changes are typical in some types of documents such as standard operating procedures (SOP). When changes occur the SOP is updated to the next revision number and the previous version is tagged as superseded."
+    },
+    {
+      "id": "tagged-image-file-format",
+      "term": "Tagged Image File Format",
+      "abbreviation": "TIFF",
+      "definition": "A flexible and widely supported raster image file format used for storing high-quality graphics, photographs, and scanned documents, often retaining rich color depth and lossless compression."
+    },
+    {
+      "id": "task",
+      "term": "task",
+      "definition": "A piece of work, usually undertaken as part of a larger project."
+    },
+    {
+      "id": "tissue-based-cyclic-immunofluorescence",
+      "term": "tissue-based cyclic immunofluorescence",
+      "abbreviation": "t-CyCIF",
+      "definition": "A cyclic high-content imaging method employing commercial antibodies and diverse microscope configurations, based on the approach of chemically inactivating fluorophores after iterative rounds of immunofluorescence (Lin et al. 2015, 2018; Black et al. 2021). See https://www.cycif.org."
+    },
+    {
+      "id": "tissue-block",
+      "term": "tissue block",
+      "definition": "A sample or specimen derived from an organ or tissue including subsections thereof obtained from a donor that has a unique ID and links to donor, organ extraction site, processing, preservation and other metadata. The locations of tissue blocks are registered using the Registration User Interface."
+    },
+    {
+      "id": "tissue-block-id",
+      "term": "tissue block ID",
+      "definition": "The ID that uniquely identifies a tissue block and links it to the relevant metadata such as donor data. In HuBMAP, this is the Sample ID."
+    },
+    {
+      "id": "tissue-mapping-center",
+      "term": "tissue mapping center",
+      "abbreviation": "TMC",
+      "definition": "A type of HuBMAP project that generates and contributes data to the consortium."
+    },
+    {
+      "id": "tissue-section",
+      "term": "tissue section",
+      "definition": "A thin (several microns) section of a tissue block usually obtained using a cryotome or microtome. Tissue sections inherit the location and rotation of their parent tissue block. The thickness and number of tissue sections is captured in an input field inside the RUI."
+    },
+    {
+      "id": "tissue-suspension",
+      "term": "tissue suspension",
+      "definition": "A tissue prepared for bulk analysis."
+    },
+    {
+      "id": "typology",
+      "term": "typology",
+      "definition": "A classification that represents general types, e.g., cell types or biomarker types."
+    },
+    {
+      "id": "uberon",
+      "term": "Uberon",
+      "definition": "Uberon is an integrated cross-species anatomy ontology covering animals and bridging multiple species-specific ontologies."
+    },
+    {
+      "id": "uniform-resource-identifier",
+      "term": "Uniform Resource Identifier",
+      "abbreviation": "URI",
+      "definition": "Identifies a resource and differentiates it from others by using a name, location, or both and contains components like a scheme, authority, path, and query."
+    },
+    {
+      "id": "uniform-resource-locator",
+      "term": "Uniform Resource Locator",
+      "abbreviation": "URL",
+      "definition": "Identifies the web address or location of a unique resource; however, its authority consists of a domain name and port."
+    },
+    {
+      "id": "united-file",
+      "term": "united file",
+      "definition": "The united file is a GLB 3D object that contains all the modeled organs in the Human Reference Atlas.",
+      "related": ["ref-organ"]
+    },
+    {
+      "id": "unity",
+      "term": "Unity",
+      "definition": "A suite of software tools used to create interactive three-dimensional, two-dimensional, virtual reality, and augmented reality experiences."
+    },
+    {
+      "id": "vascular-common-coordinate-framework",
+      "term": "Vascular Common Coordinate Framework",
+      "abbreviation": "VCCF",
+      "definition": "A proposed approach to use vasculature as a coordinate system to map all the cells in the human body.",
+      "related": ["vccf"]
+    },
+    {
+      "id": "violin-plots",
+      "term": "violin plots",
+      "definition": "Visual representations combining aspects of box plots and density plots to display data distributions."
+    },
+    {
+      "id": "virtual-reality",
+      "term": "virtual reality",
+      "abbreviation": "VR",
+      "definition": "A simulated three-dimensional environment that users can interact with in a seemingly physical and immersive way using specialized electronic equipment."
+    },
+    {
+      "id": "visible-human",
+      "term": "Visible Human",
+      "abbreviation": "VH",
+      "definition": "The Visible Human Male and Visible Human Project datasets are provided by the National Library of Medicine.",
+      "related": ["visible-human-course"]
+    },
+    {
+      "id": "web-ontology-language-file-format",
+      "term": "Web Ontology Language file format",
+      "abbreviation": "OWL",
+      "definition": "The World Wide Web Consortium (W3C) Web Ontology Language is a Semantic Web language documented at https://www.w3.org/OWL."
+    },
+    {
+      "id": "working-group",
+      "term": "working group",
+      "abbreviation": "WG",
+      "definition": "A committee or group formed to study and report on a particular question and make recommendations based on its findings. Open working groups encourage participation from people working in other consortia rather than just those working on HuBMAP.",
+      "related": ["join-working-group"]
+    },
+    {
+      "id": "yaml-file",
+      "term": "YAML file",
+      "definition": "YAML is a human-readable data serialization language typically used for writing configuration files."
+    },
+    {
+      "id": "youtube",
+      "term": "YouTube",
+      "definition": "A free online video-sharing platform."
+    },
+    {
+      "id": "zenodo",
+      "term": "Zenodo",
+      "definition": "Zenodo is an open-access repository, see https://about.zenodo.org."
+    },
+    {
+      "id": "zotero",
+      "term": "Zotero",
+      "definition": "Zotero is a bibliographic management tool for collecting,organizing, citing, and sharing research, see https://www.zotero.org."
+    }
+  ]
+}
