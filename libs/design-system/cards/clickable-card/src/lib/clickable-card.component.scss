@@ -1,0 +1,104 @@
+@use '@angular/material' as mat;
+@use '../../../../styles/atlasng-text-colors';
+@use '../../../../styles/utils';
+@use '../../../../styles/vars';
+
+:host {
+  @include atlasng-text-colors.overrides();
+
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: vars.$corner-medium;
+  @include utils.use-font(body, medium);
+  color: vars.$on-surface-variant;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background-color: vars.$on-surface;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  &:hover::before {
+    opacity: var(--mat-sys-hover-state-layer-opacity);
+  }
+
+  &:has(.link:active)::before {
+    opacity: var(--mat-sys-pressed-state-layer-opacity);
+  }
+
+  &:has(.link:focus-visible) {
+    @include utils.inset-outline(vars.$on-surface);
+  }
+
+  &.hra-clickable-card-appearance-outlined {
+    background-color: vars.$surface-bright;
+    border: 1px solid vars.$outline-variant;
+  }
+
+  &.hra-clickable-card-appearance-elevated {
+    background-color: vars.$surface-container-low;
+    box-shadow: var(--mat-sys-level1);
+  }
+
+  &.hra-clickable-card-appearance-filled {
+    background-color: vars.$surface-container-highest;
+  }
+}
+
+.media:empty,
+.free-content:empty {
+  display: none;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 0.5rem;
+}
+
+.eyebrow {
+  @include utils.use-font(body, small);
+  font-weight: 600;
+  text-transform: uppercase;
+  color: vars.$on-primary-container;
+}
+
+.label {
+  @include utils.use-font(title, small);
+  font-family: vars.$body-large-font;
+  color: vars.$on-surface;
+}
+
+.link {
+  color: inherit;
+  text-decoration: none;
+  outline: none;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+}
+
+.description {
+  margin: 0;
+}
+
+.tags mat-chip {
+  @include mat.chips-overrides(
+    (
+      label-text-font: vars.$body-medium-font,
+    )
+  );
+}
