@@ -1,0 +1,11 @@
+@use '@angular/material' as mat;
+
+// AtlasNG HRA's text colors, until hra-ui moves to its theme
+@mixin overrides() {
+  @include mat.theme-overrides(
+    (
+      on-surface: light-dark(#1a1c1e, #e2e7ef),
+      on-surface-variant: light-dark(#414751, #c1c7d4),
+    )
+  );
+}
