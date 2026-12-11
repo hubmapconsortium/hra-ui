@@ -3,11 +3,11 @@
 :host {
   display: flex;
   flex-direction: column;
-  color: vars.$primary;
 
   .title {
     margin-bottom: 0.5rem;
     font: vars.$label-medium;
+    font-family: vars.$body-medium-font;
     letter-spacing: vars.$label-medium-tracking;
   }
 
