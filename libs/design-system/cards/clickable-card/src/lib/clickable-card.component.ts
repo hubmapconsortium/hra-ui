@@ -7,7 +7,8 @@ import { ClickableCardAppearance } from './clickable-card.schema';
 /**
  * Card that is one link, named by its label.
  * Optional slots, in order: media (`[hraClickableCardMedia]`), eyebrow, label, description and free content.
- * An optional trailing icon sits in the bottom-right corner and moves right on hover and focus.
+ * An optional trailing icon sits in the bottom-right corner and moves right on hover and focus,
+ * and media images zoom in slightly.
  * Slots must not hold links, buttons or other controls.
  */
 @Component({

@@ -73,7 +73,7 @@ export const ImageMedia: Story = {
     props: args,
     styles: [
       ':host { display: block; max-width: 25.5rem; }',
-      'img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 0.5rem; }',
+      'img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }',
     ],
     template: `<hra-clickable-card
       [appearance]="appearance"

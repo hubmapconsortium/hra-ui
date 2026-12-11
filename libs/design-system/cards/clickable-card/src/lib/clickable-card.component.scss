@@ -64,6 +64,24 @@
   display: none;
 }
 
+.media:has(img) {
+  overflow: hidden;
+  border-radius: vars.$corner-small;
+}
+
+.media ::ng-deep img {
+  display: block;
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: transform 200ms cubic-bezier(0.2, 0, 0, 1);
+
+    :host(:hover) &,
+    :host(:has(.link:focus-visible)) & {
+      transform: scale(1.05);
+    }
+  }
+}
+
 .content {
   display: flex;
   flex-direction: column;
