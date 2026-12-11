@@ -1,6 +1,7 @@
 import {
   ChangeDetectionStrategy,
   Component,
+  computed,
   DestroyRef,
   ElementRef,
   inject,
@@ -31,6 +32,12 @@ export class PageSectionComponent implements PageSectionInstance {
 
   /** Level of <hx> element to use for the header */
   readonly level = input(1, { transform: numberAttribute });
+
+  /** Whether the header has a divider below it, as levels 3 to 6 don't */
+  protected readonly underlined = computed(() => {
+    const level = this.level();
+    return level < 3 || level > 6;
+  });
 
   /** Icons to display as part of the label */
   readonly icons = input<IconList>();

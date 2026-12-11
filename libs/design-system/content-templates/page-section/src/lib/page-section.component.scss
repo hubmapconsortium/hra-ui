@@ -7,9 +7,22 @@
   .content {
     @include utils.use-font(body, xl);
     color: vars.$primary;
-    margin-top: 1rem;
+    margin-top: 0.25rem;
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
+
+    &.underlined {
+      margin-top: 0.75rem;
+    }
+
+    // Text's line height adds visible space below the header; other content makes up for it
+    > ::ng-deep :first-child:not(hra-markdown, hra-text-hyperlink, hra-page-section, p) {
+      margin-top: 0.25rem;
+    }
+
+    > ::ng-deep hra-page-section:not(:first-child) {
+      margin-top: 1rem;
+    }
   }
 }
