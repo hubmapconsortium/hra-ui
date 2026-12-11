@@ -69,7 +69,8 @@
       hraFeature="menu-toggle"
       mat-icon-button
       cdkOverlayOrigin
-      aria-label="Open the main navigation menu"
+      [attr.aria-label]="isMobile() ? 'Open the main navigation menu' : 'Apps'"
+      [hraPlainTooltip]="isMobile() || isMenuActive('main') ? '' : 'Apps'"
       [hraClickEvent]="{ action: 'toggle-menu', isMobile: isMobile(), currentState: isMenuActive('main') }"
       (click)="toggleMenu('main')"
       #mainMenuOrigin="cdkOverlayOrigin"

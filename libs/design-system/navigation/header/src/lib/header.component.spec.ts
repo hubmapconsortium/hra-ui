@@ -33,7 +33,9 @@ describe('HeaderComponent', () => {
     await render(HeaderComponent, { providers });
 
     // Open the menu
-    const button = screen.getByRole('button', { name: /main navigation/i });
+    const button = screen
+      .getAllByRole('button', { name: 'Apps' })
+      .find((element) => element.matches('[mat-icon-button]')) as HTMLElement;
     await userEvent.click(button);
     expect(screen.queryByText(group.label)).toBeDefined();
 

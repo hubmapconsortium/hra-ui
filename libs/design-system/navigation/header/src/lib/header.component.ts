@@ -22,6 +22,7 @@ import { BrandModule } from '@hra-ui/design-system/brand';
 import { ButtonsModule } from '@hra-ui/design-system/buttons';
 import { BreadcrumbItem } from '@hra-ui/design-system/buttons/breadcrumbs';
 import { CtaBarComponent } from '@hra-ui/design-system/navigation/cta-bar';
+import { PlainTooltipDirective } from '@hra-ui/design-system/tooltips/plain-tooltip';
 import { explicitEffect } from 'ngxtension/explicit-effect';
 import { filter } from 'rxjs';
 import { DesktopMenuComponent } from './desktop-menu/desktop-menu.component';
@@ -67,6 +68,7 @@ const DESKTOP_MENU_POSITIONS: ConnectedPosition[] = [
     CtaBarComponent,
     DesktopMenuComponent,
     MobileMenuComponent,
+    PlainTooltipDirective,
   ],
   templateUrl: './header.component.html',
   styleUrl: './header.component.scss',

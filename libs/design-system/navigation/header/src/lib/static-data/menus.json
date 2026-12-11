@@ -19,7 +19,7 @@
             },
             {
               "type": "item",
-              "label": "Anatomical Structures, Cell Types, and Biomarkers (ASCT+B) Tables",
+              "label": "Anatomical Structures, Cell Types, and Biomarkers Tables",
               "url": "https://humanatlas.io/asctb-tables/"
             },
             {
@@ -82,15 +82,8 @@
         },
         {
           "type": "group",
-          "label": "HuBMAP Data Portal",
-          "url": "https://portal.hubmapconsortium.org/",
-          "external": true
-        },
-        {
-          "type": "group",
-          "label": "SenNet Data Portal",
-          "url": "https://data.sennetconsortium.org/search/",
-          "external": true
+          "label": "Collaborator Data Portals",
+          "url": "https://humanatlas.io/overview-data#collaborator-data-portals"
         }
       ]
     },
