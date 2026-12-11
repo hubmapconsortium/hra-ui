@@ -1,4 +1,5 @@
 @use '@angular/material' as mat;
+@use '../../../../../../libs/design-system/styles/atlasng-text-colors';
 @use '../../../../../../libs/design-system/styles/utils' as utils;
 @use '../../../../../../libs/design-system/styles/vars' as vars;
 
@@ -9,7 +10,10 @@ $_fluid-space: clamp(1.5rem, 1rem + 2.5vw, 2.5rem);
   flex-direction: column;
   padding: $_fluid-space 2.5rem;
   background-color: vars.$surface-bright;
+  color: vars.$on-surface-variant;
   align-items: center;
+
+  @include atlasng-text-colors.overrides();
 
   > * {
     width: 100%;
@@ -23,6 +27,7 @@ $_fluid-space: clamp(1.5rem, 1rem + 2.5vw, 2.5rem);
     flex-wrap: wrap;
     gap: $_fluid-space;
     font: vars.$label-medium;
+    font-family: vars.$body-medium-font;
     letter-spacing: vars.$label-medium-tracking;
     margin-bottom: $_fluid-space;
 
@@ -44,6 +49,7 @@ $_fluid-space: clamp(1.5rem, 1rem + 2.5vw, 2.5rem);
     flex-wrap: wrap;
     align-items: center;
     font: vars.$label-medium;
+    font-family: vars.$body-medium-font;
     margin-top: $_fluid-space;
     gap: $_fluid-space;
 

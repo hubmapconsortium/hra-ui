@@ -102,10 +102,10 @@ $overrides: (
 @mixin custom-variants() {
   & {
     // Body XL
-    --mat-sys-body-xl: 400 1.125rem / 1.6875rem #{$_plain};
+    --mat-sys-body-xl: 400 1.0625rem / 1.5 #{$_plain};
     --mat-sys-body-xl-font: #{$_plain};
-    --mat-sys-body-xl-line-height: 1.6875rem;
-    --mat-sys-body-xl-size: 1.125rem;
+    --mat-sys-body-xl-line-height: 1.5;
+    --mat-sys-body-xl-size: 1.0625rem;
     --mat-sys-body-xl-tracking: 0rem;
     --mat-sys-body-xl-weight: 400;
 

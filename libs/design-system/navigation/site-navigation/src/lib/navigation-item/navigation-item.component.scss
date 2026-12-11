@@ -33,6 +33,7 @@
       // Beats the global [matListItemTitle] line-height !important
       line-height: vars.$body-medium-line-height !important;
       white-space: normal;
+      text-wrap: balance;
     }
   }
 }
