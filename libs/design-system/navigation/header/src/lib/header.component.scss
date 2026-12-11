@@ -1,4 +1,5 @@
 @use '@angular/material' as mat;
+@use '../../../../styles/atlasng-text-colors';
 @use '../../../../styles/utils';
 @use '../../../../styles/vars';
 
@@ -28,8 +29,35 @@
       height: 4.5rem;
     }
 
+    .link {
+      flex-shrink: 0;
+      white-space: nowrap;
+      @include atlasng-text-colors.overrides();
+      @include mat.button-overrides(
+        (
+          text-container-shape: vars.$corner-extra-small,
+          text-horizontal-padding: 0.5rem,
+          text-label-text-color: vars.$on-surface,
+          text-label-text-font: vars.$body-large-font,
+          text-label-text-size: vars.$body-large-size,
+          text-label-text-tracking: vars.$body-large-tracking,
+          text-label-text-weight: 600,
+          text-state-layer-color: transparent,
+        )
+      );
+
+      &:is(:hover, :focus-visible) .link-text {
+        text-decoration: underline 0.125rem vars.$tertiary;
+        text-underline-offset: 0.25rem;
+      }
+
+      &:focus-visible {
+        @include utils.inset-outline(vars.$on-surface);
+      }
+    }
+
     &.mobile-menu-open {
-      background-color: vars.$surface-dim;
+      background-color: vars.$surface-container-low;
       backdrop-filter: none;
     }
 

@@ -33,7 +33,9 @@ describe('HeaderComponent', () => {
     await render(HeaderComponent, { providers });
 
     // Open the menu
-    const button = screen.getByRole('button', { name: /main navigation/i });
+    const button = screen
+      .getAllByRole('button', { name: 'Apps' })
+      .find((element) => element.matches('[mat-icon-button]')) as HTMLElement;
     await userEvent.click(button);
     expect(screen.queryByText(group.label)).toBeDefined();
 
@@ -59,6 +61,13 @@ describe('HeaderComponent', () => {
     const button = screen.getByRole('button', { name: /main navigation/i });
     await userEvent.click(button);
     expect(screen.queryAllByText(menu.label).length).toBeGreaterThan(0);
+  });
+
+  it('should render top-level links in the bar', async () => {
+    const link = MENUS.find((menu) => menu.type === 'link');
+    await render(HeaderComponent, { providers });
+
+    expect(screen.getByRole('link', { name: link?.label })).toHaveAttribute('href', link?.url);
   });
 
   it('should show an indeterminate progress bar when `progress === true`', async () => {

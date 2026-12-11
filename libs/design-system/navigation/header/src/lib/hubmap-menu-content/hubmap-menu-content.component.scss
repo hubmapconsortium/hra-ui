@@ -4,17 +4,14 @@
 :host {
   display: flex;
   flex-direction: column;
-  @include utils.use-font(label, medium);
 
-  $item-height: 2.5rem;
-  $padding: 1.5rem;
+  $padding: 1rem;
 
   .group-label {
-    height: $item-height;
-    min-height: $item-height;
-    padding: 0 $padding;
-    align-content: center;
-    color: vars.$on-primary-fixed;
+    padding: 0.5rem $padding 0.25rem;
+    color: vars.$on-surface-variant;
+    @include utils.use-font(body, small);
+    font-weight: 600;
   }
 
   .group-items {
@@ -22,7 +19,7 @@
   }
 
   .group-items + .group-label {
-    margin-top: 0.75rem;
+    margin-top: 0.5rem;
   }
 
   .item-button {

@@ -24,31 +24,44 @@
 
     @if (!isMobile()) {
       @for (menu of menus(); track menu.id) {
-        <hra-navigation-category-toggle
-          hraClickEvent
-          hraHoverEvent
-          cdkOverlayOrigin
-          [hraFeature]="menu.id | slugify"
-          [toggled]="isMenuActive(menu)"
-          (toggledChange)="toggleMenu(menu)"
-          #navigationCategoryMenuOrigin="cdkOverlayOrigin"
-        >
-          {{ menu.label }}
-        </hra-navigation-category-toggle>
+        @if (menu.type === 'link') {
+          <a
+            mat-button
+            class="link"
+            hraClickEvent
+            [hraFeature]="menu.id | slugify"
+            [hraLink]="menu.url"
+            [hraLinkExternal]="menu.external"
+          >
+            <span class="link-text">{{ menu.label }}</span>
+          </a>
+        } @else {
+          <hra-navigation-category-toggle
+            hraClickEvent
+            hraHoverEvent
+            cdkOverlayOrigin
+            [hraFeature]="menu.id | slugify"
+            [toggled]="isMenuActive(menu)"
+            (toggledChange)="toggleMenu(menu)"
+            #navigationCategoryMenuOrigin="cdkOverlayOrigin"
+          >
+            {{ menu.label }}
+          </hra-navigation-category-toggle>
 
-        <ng-template
-          cdkConnectedOverlay
-          cdkConnectedOverlayHasBackdrop="false"
-          cdkConnectedOverlayLockPosition="true"
-          cdkConnectedOverlayPush="true"
-          [cdkConnectedOverlayOpen]="isMenuActive(menu)"
-          [cdkConnectedOverlayOrigin]="navigationCategoryMenuOrigin"
-          [cdkConnectedOverlayPositions]="desktopMenuPositions"
-          (overlayOutsideClick)="closeMenu(menu)"
-          (detach)="closeMenu(menu)"
-        >
-          <hra-desktop-menu hraFeature="desktop-menu" [menu]="menu" [style.max-height]="desktopMenuMaxHeight()" />
-        </ng-template>
+          <ng-template
+            cdkConnectedOverlay
+            cdkConnectedOverlayHasBackdrop="false"
+            cdkConnectedOverlayLockPosition="true"
+            cdkConnectedOverlayPush="true"
+            [cdkConnectedOverlayOpen]="isMenuActive(menu)"
+            [cdkConnectedOverlayOrigin]="navigationCategoryMenuOrigin"
+            [cdkConnectedOverlayPositions]="desktopMenuPositions"
+            (overlayOutsideClick)="closeMenu(menu)"
+            (detach)="closeMenu(menu)"
+          >
+            <hra-desktop-menu hraFeature="desktop-menu" [menu]="menu" [style.max-height]="desktopMenuMaxHeight()" />
+          </ng-template>
+        }
       }
     }
 
@@ -56,7 +69,8 @@
       hraFeature="menu-toggle"
       mat-icon-button
       cdkOverlayOrigin
-      aria-label="Open the main navigation menu"
+      [attr.aria-label]="isMobile() ? 'Open the main navigation menu' : 'Apps'"
+      [hraPlainTooltip]="isMobile() || isMenuActive('main') ? '' : 'Apps'"
       [hraClickEvent]="{ action: 'toggle-menu', isMobile: isMobile(), currentState: isMenuActive('main') }"
       (click)="toggleMenu('main')"
       #mainMenuOrigin="cdkOverlayOrigin"

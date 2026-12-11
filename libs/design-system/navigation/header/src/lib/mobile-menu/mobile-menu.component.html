@@ -2,16 +2,28 @@
 <ng-scrollbar>
   <mat-accordion displayMode="flat" multi="false">
     @for (menu of menus(); track $index) {
-      <mat-expansion-panel class="panel" hideToggle>
-        <mat-expansion-panel-header class="header">
-          <mat-panel-title>
-            {{ menu.label }}
-            <mat-icon class="toggle-icon" />
-          </mat-panel-title>
-        </mat-expansion-panel-header>
+      @if (menu.type === 'link') {
+        <a
+          class="link"
+          hraClickEvent
+          [hraFeature]="menu.id | slugify"
+          [hraLink]="menu.url"
+          [hraLinkExternal]="menu.external"
+        >
+          {{ menu.label }}
+        </a>
+      } @else {
+        <mat-expansion-panel class="panel" hideToggle>
+          <mat-expansion-panel-header class="header">
+            <mat-panel-title>
+              {{ menu.label }}
+              <mat-icon class="toggle-icon" />
+            </mat-panel-title>
+          </mat-expansion-panel-header>
 
-        <hra-menu-content class="content" variant="mobile" [menu]="menu" />
-      </mat-expansion-panel>
+          <hra-menu-content class="content" variant="mobile" [menu]="menu" />
+        </mat-expansion-panel>
+      }
 
       <mat-divider />
     }

@@ -1,25 +1,30 @@
 @use '@angular/material' as mat;
+@use '../../../../../styles/atlasng-text-colors';
 @use '../../../../../styles/utils';
 @use '../../../../../styles/vars';
 
 :host {
   display: block;
   width: 100%;
-  background-color: vars.$surface-dim;
+  background-color: vars.$surface-container-low;
+  @include atlasng-text-colors.overrides();
 
   $header-height: 4rem;
 
   @include mat.expansion-overrides(
     (
       container-shape: vars.$corner-none,
-      container-background-color: vars.$surface-dim,
+      container-background-color: vars.$surface-container-low,
+      container-text-color: vars.$on-surface,
       header-collapsed-state-height: $header-height,
       header-expanded-state-height: $header-height,
-      header-text-font: vars.$label-large-font,
-      header-text-size: vars.$label-large-size,
-      header-text-weight: vars.$label-large-weight,
-      header-text-line-height: vars.$label-large-line-height,
-      header-text-tracking: vars.$label-large-tracking,
+      header-focus-state-layer-color: transparent,
+      header-text-color: vars.$on-surface,
+      header-text-font: vars.$body-large-font,
+      header-text-size: vars.$body-large-size,
+      header-text-weight: 600,
+      header-text-line-height: vars.$body-large-line-height,
+      header-text-tracking: vars.$body-large-tracking,
     )
   );
 
@@ -33,33 +38,52 @@
     box-shadow: none;
   }
 
-  .header {
+  .header,
+  .link {
     padding: 0 1rem;
 
-    .toggle-icon {
-      margin-left: 0.125rem;
+    &:focus-visible {
+      @include utils.inset-outline(vars.$on-surface);
+    }
+  }
 
-      &,
-      &::after {
-        width: 1.25rem;
-        height: 1.25rem;
-        font-size: 1.25rem;
-        line-height: 1.25rem;
-      }
+  .header .toggle-icon {
+    margin-left: 0.125rem;
 
-      &::after {
-        display: block;
-        content: 'keyboard_arrow_down';
-      }
+    &,
+    &::after {
+      width: 1.25rem;
+      height: 1.25rem;
+      font-size: 1.25rem;
+      line-height: 1.25rem;
+    }
+
+    &::after {
+      display: block;
+      content: 'keyboard_arrow_down';
     }
   }
 
   .mat-expanded .header {
     text-decoration: underline 0.125rem vars.$tertiary;
-    text-underline-offset: 0.375rem;
+    text-underline-offset: 0.25rem;
 
     .toggle-icon::after {
       content: 'keyboard_arrow_up';
+    }
+  }
+
+  .link {
+    display: flex;
+    align-items: center;
+    height: $header-height;
+    color: vars.$on-surface;
+    text-decoration: none;
+    @include utils.use-font(body, large);
+    font-weight: 600;
+
+    &:hover {
+      background-color: utils.with-alpha(vars.$on-surface, 8%);
     }
   }
 

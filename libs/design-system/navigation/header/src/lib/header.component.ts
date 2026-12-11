@@ -16,12 +16,13 @@ import { MatDividerModule } from '@angular/material/divider';
 import { MatIconModule } from '@angular/material/icon';
 import { MatProgressBarModule, ProgressBarMode } from '@angular/material/progress-bar';
 import { EventType } from '@angular/router';
-import { Breakpoints, watchBreakpoint } from '@hra-ui/cdk/breakpoints';
-import { injectRouter } from '@hra-ui/common/router-ext';
+import { watchBreakpoint } from '@hra-ui/cdk/breakpoints';
+import { injectRouter, LinkDirective } from '@hra-ui/common/router-ext';
 import { BrandModule } from '@hra-ui/design-system/brand';
 import { ButtonsModule } from '@hra-ui/design-system/buttons';
 import { BreadcrumbItem } from '@hra-ui/design-system/buttons/breadcrumbs';
 import { CtaBarComponent } from '@hra-ui/design-system/navigation/cta-bar';
+import { PlainTooltipDirective } from '@hra-ui/design-system/tooltips/plain-tooltip';
 import { explicitEffect } from 'ngxtension/explicit-effect';
 import { filter } from 'rxjs';
 import { DesktopMenuComponent } from './desktop-menu/desktop-menu.component';
@@ -57,6 +58,7 @@ const DESKTOP_MENU_POSITIONS: ConnectedPosition[] = [
   selector: 'hra-header',
   imports: [
     HraCommonModule,
+    LinkDirective,
     OverlayModule,
     MatDividerModule,
     MatIconModule,
@@ -66,6 +68,7 @@ const DESKTOP_MENU_POSITIONS: ConnectedPosition[] = [
     CtaBarComponent,
     DesktopMenuComponent,
     MobileMenuComponent,
+    PlainTooltipDirective,
   ],
   templateUrl: './header.component.html',
   styleUrl: './header.component.scss',
@@ -96,8 +99,8 @@ export class HeaderComponent {
     return typeof this.progress() === 'boolean' ? 'indeterminate' : 'determinate';
   });
 
-  /** Whether the screen is currently mobile sized */
-  protected readonly isMobile = watchBreakpoint(Breakpoints.Mobile);
+  /** Whether the screen is too narrow for the desktop menus (below Material's medium breakpoint) */
+  protected readonly isMobile = watchBreakpoint('(max-width: 959.98px)');
   /** Reference to this component's html element */
   private readonly elementRef = inject<ElementRef<Element>>(ElementRef);
 

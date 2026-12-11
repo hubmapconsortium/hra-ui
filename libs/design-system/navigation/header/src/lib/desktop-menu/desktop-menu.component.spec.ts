@@ -1,6 +1,7 @@
 import { render } from '@testing-library/angular';
 import { screen } from '@testing-library/dom';
 import { HUBMAP_MENU, MENUS } from '../static-data/parsed';
+import { Menu } from '../types/menus.schema';
 import { DesktopMenuComponent } from './desktop-menu.component';
 
 describe('DesktopMenuComponent', () => {
@@ -14,11 +15,12 @@ describe('DesktopMenuComponent', () => {
   });
 
   it('should render a menu', async () => {
+    const menu = MENUS[0] as Menu;
     await render(DesktopMenuComponent, {
-      inputs: { menu: MENUS[0] },
+      inputs: { menu },
     });
 
-    const group = MENUS[0].items?.find((item) => item.type === 'group');
+    const group = menu.items.find((item) => item.type === 'group');
     screen.getByText(group?.label ?? '');
   });
 });
