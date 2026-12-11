@@ -61,6 +61,13 @@ describe('HeaderComponent', () => {
     expect(screen.queryAllByText(menu.label).length).toBeGreaterThan(0);
   });
 
+  it('should render top-level links in the bar', async () => {
+    const link = MENUS.find((menu) => menu.type === 'link');
+    await render(HeaderComponent, { providers });
+
+    expect(screen.getByRole('link', { name: link?.label })).toHaveAttribute('href', link?.url);
+  });
+
   it('should show an indeterminate progress bar when `progress === true`', async () => {
     await render(HeaderComponent, { providers, inputs: { progress: true } });
 

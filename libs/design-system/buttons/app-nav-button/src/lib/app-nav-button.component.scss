@@ -14,19 +14,19 @@
     align-items: center;
     max-width: 38rem;
     padding: var(--hra-app-nav-button-padding, 0.5rem);
-    border-radius: 0.5rem;
+    border-radius: vars.$corner-large;
     text-decoration: none;
 
     &:hover {
-      background: utils.with-alpha(vars.$secondary, 8%);
+      background: utils.with-alpha(vars.$on-surface, 8%);
     }
 
     &:active {
-      background: utils.with-alpha(vars.$secondary, 16%);
+      background: utils.with-alpha(vars.$on-surface, 10%);
     }
 
     &:focus-visible {
-      @include utils.inset-outline(vars.$tertiary);
+      @include utils.inset-outline(vars.$on-surface);
     }
 
     .icon {
@@ -37,14 +37,15 @@
 
     .tagline {
       grid-area: tagline;
-      color: vars.$secondary;
-      @include utils.use-font('label', 'large');
+      color: vars.$on-surface;
+      @include utils.use-font(body, medium);
+      font-weight: 600;
     }
 
     .description {
       grid-area: description;
-      color: vars.$inverse-surface;
-      @include utils.use-font('label', 'medium');
+      color: vars.$on-surface-variant;
+      @include utils.use-font(body, small);
     }
   }
 }

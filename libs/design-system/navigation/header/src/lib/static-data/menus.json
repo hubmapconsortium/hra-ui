@@ -275,6 +275,12 @@
           ]
         }
       ]
+    },
+    {
+      "type": "link",
+      "id": "help",
+      "label": "Help & Documentation",
+      "url": "https://docs.humanatlas.io/"
     }
   ]
 }
