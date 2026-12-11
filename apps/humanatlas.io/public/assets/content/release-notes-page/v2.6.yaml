@@ -138,7 +138,7 @@ content:
         content:
           - component: Markdown
             data: |
-              Currently, existing ontologies present only a subset of all healthy anatomical structures and cell types. HuBMAP and other teams are actively adding anatomical structure terms and axiom links to Uberon and novel cell types to Cell Ontology (CL) and the Provisional Cell Ontology (PCL) to improve the quality and coverage of these ontologies. The MC-IU team has added more than 1,600 terms and axioms to existing ontologies (see the table below).
+              Currently, existing ontologies present only a subset of all healthy anatomical structures and cell types. HuBMAP and other teams are actively adding anatomical structure terms and axiom links to Uberon and novel cell types to Cell Ontology (CL) and the Provisional Cell Ontology (PCL) to improve the quality and coverage of these ontologies. The MC-IU team has added more than 3,500 terms and axioms to existing ontologies (see the table below).
           - component: PageTable
             variant: alternating
             columns:
@@ -163,13 +163,13 @@ content:
               - ontology: Uberon
                 published: 2026-11-05 Release
                 publishedUrl: https://github.com/obophenotype/uberon/releases/tag/v2026-11-05
-                termsAdded: 289 # TBD_UBERON_TERMS
-                axiomsAdded: 289 # TBD_UBERON_AXIOMS
+                termsAdded: 520
+                axiomsAdded: 1422
               - ontology: CL
                 published: 2026-11-13 Release
                 publishedUrl: https://github.com/obophenotype/cell-ontology/releases/tag/v2026-11-13
-                termsAdded: 45 # TBD_CL_TERMS
-                axiomsAdded: 45 # TBD_CL_AXIOMS
+                termsAdded: 157
+                axiomsAdded: 474
               - ontology: PCL
                 published: 2026-11-16 Release
                 publishedUrl: https://github.com/obophenotype/provisional_cell_ontology/releases/tag/v2026-11-16
