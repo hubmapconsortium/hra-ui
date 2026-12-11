@@ -495,7 +495,8 @@ input[type=number] {
 markdown p {
   margin-bottom: 0;
 }
-markdown ul {
+markdown ul,
+markdown ol {
   margin: 0;
 }
 
