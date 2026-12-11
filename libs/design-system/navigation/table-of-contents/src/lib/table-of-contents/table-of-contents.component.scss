@@ -7,7 +7,8 @@
   border-radius: 0.5rem;
 
   .tagline {
-    @include utils.use-font(label, large);
+    @include utils.use-font(body, medium);
+    font-weight: 600;
     min-height: 3rem;
     padding: 0.75rem 1.5rem;
     border-bottom: 0.0625rem solid vars.$outline-variant;
@@ -20,14 +21,14 @@
   .links {
     display: flex;
     flex-direction: column;
-    @include utils.use-font(label, medium);
+    @include utils.use-font(body, medium);
     padding: 0.5rem;
 
     .link {
       min-height: 2rem;
-      border-radius: 0.5rem;
-      padding: 0.3438rem 1rem;
-      margin-left: calc((var(--indentation-level, 1) - 1) * 0.75rem);
+      border-radius: vars.$corner-full;
+      padding: 0.375rem 1rem;
+      margin-left: max(0rem, (var(--indentation-level, 2) - 2) * 0.75rem);
       color: vars.$primary;
       text-decoration: none;
 
@@ -45,7 +46,7 @@
     border: none;
 
     .tagline {
-      min-height: 2.5rem;
+      min-height: unset;
       padding: 0.5rem 1rem;
       border-bottom: none;
       background-color: unset;
