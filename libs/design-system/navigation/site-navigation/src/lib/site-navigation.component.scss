@@ -1,4 +1,5 @@
 @use '@angular/material' as mat;
+@use '../../../../styles/atlasng-text-colors';
 @use '../../../../styles/utils';
 @use '../../../../styles/vars';
 
@@ -10,6 +11,8 @@
   position: sticky;
   top: var(--hra-site-navigation-top-offset, 4.5rem);
   width: 20rem;
+
+  @include atlasng-text-colors.overrides();
 
   .scrollbar-container {
     padding: 3rem 1rem;
@@ -28,12 +31,10 @@
   @include mat.list-overrides(
     (
       active-indicator-color: utils.with-alpha(vars.$tertiary, 20%),
-      list-item-label-text-color: vars.$primary,
-      list-item-hover-label-text-color: vars.$tertiary-fixed,
-      list-item-hover-state-layer-color: vars.$on-tertiary-fixed,
-      list-item-hover-state-layer-opacity: 8%,
-      list-item-hover-leading-icon-color: vars.$tertiary-fixed,
-      // list-item-focus-state-layer-color: transparent,
+      active-indicator-shape: vars.$corner-full,
+      list-item-focus-state-layer-opacity: 0,
+      list-item-hover-state-layer-color: vars.$on-surface,
+      list-item-label-text-color: vars.$on-surface,
     )
   );
 
@@ -41,19 +42,16 @@
     padding: 0 0.75rem;
 
     .tagline {
-      color: vars.$secondary;
+      color: vars.$on-surface;
       margin-bottom: 8px;
-      @include utils.use-font(title, small);
+      @include utils.use-font(body, large);
+      font-weight: 500;
     }
 
     .description {
-      color: vars.$primary;
+      color: vars.$on-surface-variant;
       margin-bottom: 1.5rem;
       @include utils.use-font(body, medium);
     }
-  }
-
-  .content {
-    margin-top: 0.5rem;
   }
 }
