@@ -7,6 +7,7 @@ import {
 import { ButtonSchema } from '@hra-ui/design-system/buttons/button';
 import { TextHyperlinkSchema } from '@hra-ui/design-system/buttons/text-hyperlink';
 import { ActionCardSchema } from '@hra-ui/design-system/cards/action-card';
+import { ClickableCardSchema } from '@hra-ui/design-system/cards/clickable-card';
 import { ProfileCardSchema } from '@hra-ui/design-system/cards/profile-card';
 import { CodeBlockSchema } from '@hra-ui/design-system/code-block';
 import { AccordionSchema } from '@hra-ui/design-system/content-templates/accordion';
@@ -30,6 +31,7 @@ export {
   AnyContentTemplateSchema,
   ApiCommandSchema,
   ButtonSchema,
+  ClickableCardSchema,
   ClassesSchema,
   CodeBlockSchema,
   DataViewerSchema,
@@ -53,6 +55,7 @@ export default z.lazy(() => {
     ActionCardSchema,
     ApiCommandSchema,
     ButtonSchema,
+    ClickableCardSchema,
     CodeBlockSchema,
     DataViewerSchema,
     FlexContainerSchema,

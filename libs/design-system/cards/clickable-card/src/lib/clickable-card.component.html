@@ -1,0 +1,31 @@
+<div class="media"><ng-content select="[hraClickableCardMedia]" /></div>
+
+<div class="content">
+  @if (eyebrow(); as text) {
+    <div class="eyebrow">{{ text }}</div>
+  }
+
+  <div class="label" role="heading" [attr.aria-level]="level()">
+    <a
+      class="link"
+      [hraLink]="link()"
+      [hraLinkExternal]="external()"
+      [attr.aria-describedby]="external() ? newTabHintId : null"
+      >{{ label() }}</a
+    >
+  </div>
+
+  @if (description(); as text) {
+    <p class="description">{{ text }}</p>
+  }
+
+  <div class="free-content"><ng-content /></div>
+</div>
+
+@if (trailingIcon(); as icon) {
+  <mat-icon class="trailing-icon">{{ icon }}</mat-icon>
+}
+
+@if (external()) {
+  <span hidden [id]="newTabHintId">Opens in a new tab</span>
+}
