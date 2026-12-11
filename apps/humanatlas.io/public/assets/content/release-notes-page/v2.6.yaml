@@ -13,7 +13,7 @@ content:
         data: |
           HuBMAP's Indiana University Mapping Component (MC-IU) has published the 12th Release of the Human Reference Atlas (HRA)
           in close collaboration with the HuBMAP team and experts from more than 25 other consortia and teams. Users can now query
-          and explore TBD_AS_COUNT anatomical structures, TBD_CT_COUNT cell types, and TBD_B_COUNT biomarkers linked to ontologies
+          and explore 4,798 anatomical structures, 1,358 cell types, and 2,160 biomarkers linked to ontologies
           (Uberon/FMA, CL, and HGNC respectively) across scales. Every six months, a new version of Human Reference Atlas data and
           code is released with user interfaces and APIs that make it possible to visually explore the atlas or to programmatically
           access the data. Learn more in our *Nature Methods* paper entitled “[Human BioMolecular Atlas Program (HuBMAP): 3D Human Reference Atlas construction and usage](https://doi.org/10.1038/s41592-024-02563-5)”.
@@ -38,18 +38,18 @@ content:
       - component: Markdown
         data: |
           The Human Reference Atlas now includes:
-            * TBD_ASCTB_TABLE_COUNT ASCT+B tables with
-              * TBD_AS_COUNT anatomical structures linked to Uberon/FMA
-              * TBD_CT_COUNT cell types linked to Cell Ontology (CL) and Provisional Cell Ontology (PCL)
-              * TBD_B_COUNT biomarkers linked to HGNC
-            * TBD_FTU_2D_COUNT 2D functional tissue unit illustrations
-            * TBD_FTU_3D_COUNT 3D functional tissue unit illustration
-            * TBD_REF_OBJECT_COUNT 3D reference objects with TBD_REF_OBJECT_AS_COUNT 3D anatomical structures
-            * TBD_OMAP_COUNT organ mapping antibody panels (OMAPs)
-            * TBD_AVR_COUNT antibody validation reports (AVRs)
-            * TBD_CTANN_CROSSWALK_COUNT cell type annotation crosswalks
-            * TBD_VCCF_TABLE_COUNT vasculature common coordinate framework (VCCF) tables
-            * TBD_CROSSWALK_TABLE_COUNT crosswalk tables from 3D reference objects, functional tissue unit illustrations, and cell type annotation crosswalks to ASCT+B tables
+            * 37 ASCT+B tables with
+              * 4,798 anatomical structures linked to Uberon/FMA
+              * 1,358 cell types linked to Cell Ontology (CL) and Provisional Cell Ontology (PCL)
+              * 2,160 biomarkers linked to HGNC
+            * 27 2D functional tissue unit illustrations
+            * 1 3D functional tissue unit illustration
+            * 81 3D reference objects with 1,392 3D anatomical structures
+            * 43 organ mapping antibody panels (OMAPs)
+            * 1,053 antibody validation reports (AVRs)
+            * 10 cell type annotation crosswalks
+            * 7 vasculature common coordinate framework (VCCF) tables
+            * 12 crosswalk tables from 3D reference objects, functional tissue unit illustrations, and cell type annotation crosswalks to ASCT+B tables
 
       - component: Button
         label: Get data
@@ -63,20 +63,20 @@ content:
         content:
           - component: Markdown
             data: |
-              * TBD_NEW_FTU_2D_COUNT 2D functional tissue unit illustrations
+              * 2 2D functional tissue unit illustrations
                 * Mouth, gingival attachment
                 * Pancreas, exocrine pancreas
-              * TBD_NEW_ASCTB_TABLE_COUNT ASCT+B tables
+              * 3 ASCT+B tables
                 * Prostate, female
                 * Urethra, female
                 * Urethra, male
-              * TBD_NEW_OMAP_COUNT organ mapping antibody panels (OMAPs)
+              * 5 organ mapping antibody panels (OMAPs)
                 * OMAP-39: Large intestine, Phenocycler-Fusion
                 * OMAP-40: Lung, PhenoCyCler-Fusion
                 * OMAP-41: Skin and lung, IF or 4i
                 * OMAP-42: Skin, COMET
                 * OMAP-43: Spleen and thymus, CODEX (mouse)
-              * TBD_NEW_MILLITOME_COUNT millitomes
+              * 6 millitomes
                 * Lung, female, large
                 * Lung, female, medium
                 * Lung, female, small
@@ -91,12 +91,12 @@ content:
         content:
           - component: Markdown
             data: |
-              * TBD_REVISED_FTU_2D_COUNT 2D functional tissue unit illustrations
+              * 4 2D functional tissue unit illustrations
                 * Mouth, parotid gland
                 * Mouth, sublingual gland
                 * Mouth, submandibular gland
                 * Pancreas, endocrine pancreas
-              * TBD_REVISED_ASCTB_TABLE_COUNT ASCT+B tables
+              * 21 ASCT+B tables
                 * Anatomical systems
                 * Blood vasculature
                 * Bone marrow
@@ -118,7 +118,7 @@ content:
                 * Ureter
                 * Urinary bladder
                 * Uterus
-              * TBD_REVISED_CTANN_CROSSWALK_COUNT cell type annotation crosswalks
+              * 8 cell type annotation crosswalks
                 * CellTypist crosswalk
                 * DeepCell Types crosswalk
                 * DeepCell Types (HuBMAP Edition) crosswalk
@@ -127,7 +127,7 @@ content:
                 * popV crosswalk
                 * SpaTial cELl LeARning (STELLAR) crosswalk
                 * Vasculature Common Coordinate Framework (VCCF) crosswalk
-              * TBD_REVISED_CROSSWALK_TABLE_COUNT crosswalk tables
+              * 2 crosswalk tables
                 * 3D reference object crosswalk
                 * Functional tissue unit crosswalk
 
@@ -138,7 +138,7 @@ content:
         content:
           - component: Markdown
             data: |
-              Currently, existing ontologies present only a subset of all healthy anatomical structures and cell types. HuBMAP and other teams are actively adding anatomical structure terms and axiom links to Uberon and novel cell types to Cell Ontology (CL) and the Provisional Cell Ontology (PCL) to improve the quality and coverage of these ontologies. The MC-IU team has added more than TBD_ONTOLOGY_ADDITIONS_COUNT terms and axioms to existing ontologies (see the table below).
+              Currently, existing ontologies present only a subset of all healthy anatomical structures and cell types. HuBMAP and other teams are actively adding anatomical structure terms and axiom links to Uberon and novel cell types to Cell Ontology (CL) and the Provisional Cell Ontology (PCL) to improve the quality and coverage of these ontologies. The MC-IU team has added more than 1,600 terms and axioms to existing ontologies (see the table below).
           - component: PageTable
             variant: alternating
             columns:
@@ -161,24 +161,24 @@ content:
                   computeTotal: true
             rows:
               - ontology: Uberon
-                published: 2026-04-01 Release
-                publishedUrl: https://github.com/obophenotype/uberon/releases/tag/v2026-04-01
+                published: 2026-11-05 Release
+                publishedUrl: https://github.com/obophenotype/uberon/releases/tag/v2026-11-05
                 termsAdded: 289 # TBD_UBERON_TERMS
                 axiomsAdded: 289 # TBD_UBERON_AXIOMS
               - ontology: CL
-                published: 2026-06-08 Release
-                publishedUrl: https://github.com/obophenotype/cell-ontology/releases/tag/v2026-06-08
+                published: 2026-11-13 Release
+                publishedUrl: https://github.com/obophenotype/cell-ontology/releases/tag/v2026-11-13
                 termsAdded: 45 # TBD_CL_TERMS
                 axiomsAdded: 45 # TBD_CL_AXIOMS
               - ontology: PCL
-                published: Release v2025-07-08
-                publishedUrl: https://github.com/obophenotype/provisional_cell_ontology/releases/tag/v2025-07-08
+                published: Release v2026-11-16
+                publishedUrl: https://github.com/obophenotype/provisional_cell_ontology/releases/tag/v2026-11-16
                 termsAdded: 468 # TBD_PCL_TERMS
                 axiomsAdded: 468 # TBD_PCL_AXIOMS
           - component: Markdown
             data: |
               After new ontology terms are added, temporary identifiers (IDs) and inexact (aka too general) matches can be replaced.
-              Since the 10th HRA release, TBD_TEMP_ID_COUNT TEMP IDs in ASCT+B tables and TBD_INEXACT_MATCH_COUNT inexact matches in cell
+              Since the 10th HRA release, 803 TEMP IDs in ASCT+B tables and 125 inexact matches in cell
               type annotation crosswalks have been replaced by proper CL and Uberon terms.
 
   - component: PageSection
@@ -242,7 +242,7 @@ content:
         content:
           - component: Markdown
             data: |
-              HRA assets on NIH BioArt and NIH 3D have been reprocessed using Workflows 2.0, improving visualization and expanding file format support for NIH 3D models. These platforms provide open access to [80 3D reference objects](https://3d.nih.gov/discover?q=hra&sort=relevance) and, shortly after the 12th HRA release, [29 2D functional tissue unit (FTU) illustrations](https://bioart.niaid.nih.gov/discover?q=hra&sort=relevance) for research, education, and visualization.
+              HRA assets on NIH BioArt and NIH 3D have been reprocessed using Workflows 2.0, improving visualization and expanding file format support for NIH 3D models. These platforms provide open access to [80 of the 81 HRA 3D reference objects](https://3d.nih.gov/discover?q=hra&sort=relevance) and, shortly after the 12th HRA release, [28 2D functional tissue unit (FTU) illustrations](https://bioart.niaid.nih.gov/discover?q=hra&sort=relevance) for research, education, and visualization.
 
   - component: PageSection
     tagline: Other updates
