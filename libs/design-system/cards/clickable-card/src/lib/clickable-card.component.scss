@@ -1,9 +1,16 @@
+@use '@angular/material' as mat;
 @use '../../../../styles/atlasng-text-colors';
 @use '../../../../styles/utils';
 @use '../../../../styles/vars';
 
 :host {
   @include atlasng-text-colors.overrides();
+  // AtlasNG HRA's surface-bright, until hra-ui moves to its theme
+  @include mat.theme-overrides(
+    (
+      surface-bright: light-dark(#fcfbfd, #36393d),
+    )
+  );
 
   position: relative;
   isolation: isolate;
@@ -92,4 +99,18 @@
 
 .description {
   margin: 0;
+}
+
+.trailing-icon {
+  align-self: flex-end;
+  color: vars.$on-surface-variant;
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: transform 200ms cubic-bezier(0.2, 0, 0, 1);
+
+    :host(:hover) &,
+    :host(:has(.link:focus-visible)) & {
+      transform: translateX(0.25rem);
+    }
+  }
 }

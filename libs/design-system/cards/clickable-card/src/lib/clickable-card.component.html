@@ -22,6 +22,10 @@
   <div class="free-content"><ng-content /></div>
 </div>
 
+@if (trailingIcon(); as icon) {
+  <mat-icon class="trailing-icon">{{ icon }}</mat-icon>
+}
+
 @if (external()) {
   <span hidden [id]="newTabHintId">Opens in a new tab</span>
 }

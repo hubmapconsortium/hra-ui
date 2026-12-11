@@ -62,6 +62,22 @@ describe('ClickableCardComponent', () => {
     expect(screen.getByText('Free content').parentElement).toHaveClass('free-content');
   });
 
+  it('should show a decorative trailing icon when set', async () => {
+    const { container } = await render(ClickableCardComponent, {
+      inputs: { ...inputs, trailingIcon: 'arrow_right_alt' },
+    });
+
+    const icon = container.querySelector('.trailing-icon');
+    expect(icon).toHaveTextContent('arrow_right_alt');
+    expect(icon).toHaveAttribute('aria-hidden', 'true');
+  });
+
+  it('should hide the trailing icon by default', async () => {
+    const { container } = await render(ClickableCardComponent, { inputs });
+
+    expect(container.querySelector('.trailing-icon')).not.toBeInTheDocument();
+  });
+
   it('should set the appearance class', async () => {
     const { container } = await render(ClickableCardComponent, { inputs: { ...inputs, appearance: 'elevated' } });
 

@@ -21,6 +21,7 @@ describe('ClickableCardSchema', () => {
       description: 'Description',
       link: '/page',
       external: false,
+      trailingIcon: 'arrow_right_alt',
       level: 4,
       content: [{ component: 'Markdown', data: 'Text' }],
     });

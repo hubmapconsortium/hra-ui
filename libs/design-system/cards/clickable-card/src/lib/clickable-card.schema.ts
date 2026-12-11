@@ -22,6 +22,7 @@ export const ClickableCardSchema = ContentTemplateSchema.extend({
   description: z.string().optional(),
   link: z.string(),
   external: z.boolean().optional(),
+  trailingIcon: z.string().optional(),
   level: z.number().int().min(1).max(6).optional(),
   content: ProjectedContentTemplateSchema.optional(),
 }).meta({ id: 'ClickableCard' });

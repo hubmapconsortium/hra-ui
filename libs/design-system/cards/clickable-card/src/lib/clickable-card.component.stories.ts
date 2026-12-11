@@ -12,6 +12,7 @@ const meta: Meta<ClickableCardComponent> = {
     description: 'Explore relationships between anatomical structures, cell types, and biomarkers.',
     link: 'https://apps.humanatlas.io/asctb-reporter/',
     external: true,
+    trailingIcon: undefined,
     level: 3,
   },
   argTypes: {
@@ -35,6 +36,7 @@ const meta: Meta<ClickableCardComponent> = {
       [description]="description"
       [link]="link"
       [external]="external"
+      [trailingIcon]="trailingIcon"
       [level]="level"
     >
       <hra-icon hraClickableCardMedia svgIcon="product:asctb-reporter" style="width: 3rem; height: 3rem" />
@@ -52,6 +54,10 @@ export const Elevated: Story = {
 
 export const Filled: Story = {
   args: { appearance: 'filled' },
+};
+
+export const WithArrow: Story = {
+  args: { trailingIcon: 'arrow_right_alt' },
 };
 
 export const LabelOnly: Story = {
