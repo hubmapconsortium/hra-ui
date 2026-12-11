@@ -6,7 +6,7 @@
   max-width: 26.75rem;
   padding: 0.5rem;
   border-radius: vars.$corner-small;
-  background-color: vars.$surface-container;
+  background-color: vars.$surface-container-low;
   box-shadow: var(--mat-sys-level2);
   @include atlasng-text-colors.overrides();
 }

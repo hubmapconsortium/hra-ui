@@ -49,6 +49,16 @@
         },
         {
           "type": "group",
+          "label": "Human Reference Atlas Literature",
+          "url": "https://docs.humanatlas.io/data/hralit"
+        },
+        {
+          "type": "group",
+          "label": "Human Reference Atlas Cell Type Populations",
+          "url": "https://docs.humanatlas.io/data/hrapop"
+        },
+        {
+          "type": "group",
           "label": "Vasculature Common Coordinate Framework",
           "url": "https://humanatlas.io/vccf/"
         },
@@ -95,92 +105,74 @@
           "url": "https://apps.humanatlas.io/",
           "items": [
             {
-              "type": "subgroup",
-              "label": "Researcher Apps: Usage",
-              "items": [
-                {
-                  "type": "item",
-                  "label": "Cell Distance Explorer",
-                  "url": "https://apps.humanatlas.io/cde/"
-                },
-                {
-                  "type": "item",
-                  "label": "Cell Type Population Graphs",
-                  "url": "https://apps.humanatlas.io/cell-population-graphs/"
-                },
-                {
-                  "type": "item",
-                  "label": "Cell Type Population Predictor",
-                  "url": "https://apps.humanatlas.io/us1/"
-                },
-                {
-                  "type": "item",
-                  "label": "Dashboard",
-                  "url": "https://apps.humanatlas.io/dashboard/"
-                },
-                {
-                  "type": "item",
-                  "label": "Exploration User Interface",
-                  "url": "https://apps.humanatlas.io/eui/"
-                },
-                {
-                  "type": "item",
-                  "label": "Functional Tissue Unit Explorer",
-                  "url": "https://apps.humanatlas.io/ftu-explorer/"
-                },
-                {
-                  "type": "item",
-                  "label": "HRA Organ Gallery",
-                  "url": "https://humanatlas.io/hra-organ-gallery"
-                },
-                {
-                  "type": "item",
-                  "label": "HRApop Visualizer",
-                  "url": "https://apps.humanatlas.io/hra-pop-visualizer"
-                },
-                {
-                  "type": "item",
-                  "label": "Tissue Origin Predictor",
-                  "url": "https://apps.humanatlas.io/us2/"
-                }
-              ]
+              "type": "item",
+              "label": "APIs",
+              "url": "https://apps.humanatlas.io/api/"
             },
             {
-              "type": "subgroup",
-              "label": "Researcher Apps: Construction",
-              "items": [
-                {
-                  "type": "item",
-                  "label": "ASCT+B Reporter",
-                  "url": "https://apps.humanatlas.io/asctb-reporter/"
-                },
-                {
-                  "type": "item",
-                  "label": "Registration User Interface",
-                  "url": "https://apps.humanatlas.io/rui/"
-                }
-              ]
+              "type": "item",
+              "label": "ASCT+B Reporter",
+              "url": "https://apps.humanatlas.io/asctb-reporter/"
             },
             {
-              "type": "subgroup",
-              "label": "Developer Apps",
-              "items": [
-                {
-                  "type": "item",
-                  "label": "APIs",
-                  "url": "https://apps.humanatlas.io/api/"
-                },
-                {
-                  "type": "item",
-                  "label": "Knowledge Graph Explorer",
-                  "url": "https://lod.humanatlas.io/"
-                },
-                {
-                  "type": "item",
-                  "label": "Web Components",
-                  "url": "https://apps.humanatlas.io/us6/"
-                }
-              ]
+              "type": "item",
+              "label": "Cell Distance Explorer",
+              "url": "https://apps.humanatlas.io/cde/"
+            },
+            {
+              "type": "item",
+              "label": "Cell Type Population Graphs",
+              "url": "https://apps.humanatlas.io/cell-population-graphs/"
+            },
+            {
+              "type": "item",
+              "label": "Cell Type Population Predictor",
+              "url": "https://apps.humanatlas.io/us1/"
+            },
+            {
+              "type": "item",
+              "label": "Dashboard",
+              "url": "https://apps.humanatlas.io/dashboard/"
+            },
+            {
+              "type": "item",
+              "label": "Exploration User Interface",
+              "url": "https://apps.humanatlas.io/eui/"
+            },
+            {
+              "type": "item",
+              "label": "Functional Tissue Unit Explorer",
+              "url": "https://apps.humanatlas.io/ftu-explorer/"
+            },
+            {
+              "type": "item",
+              "label": "HRA Organ Gallery",
+              "url": "https://humanatlas.io/hra-organ-gallery"
+            },
+            {
+              "type": "item",
+              "label": "HRApop Visualizer",
+              "url": "https://apps.humanatlas.io/hra-pop-visualizer"
+            },
+            {
+              "type": "item",
+              "label": "Knowledge Graph Explorer",
+              "url": "https://lod.humanatlas.io/"
+            },
+            {
+              "type": "item",
+              "label": "Registration User Interface",
+              "url": "https://apps.humanatlas.io/rui/"
+            },
+            {
+              "type": "item",
+              "label": "Tissue Origin Predictor",
+              "url": "https://apps.humanatlas.io/us2/"
+            },
+            {
+              "type": "item",
+              "label": "Web Components",
+              "url": "https://apps.humanatlas.io/us6/"
             }
           ]
         }

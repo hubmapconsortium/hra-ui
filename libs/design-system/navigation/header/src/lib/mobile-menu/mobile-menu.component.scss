@@ -6,7 +6,7 @@
 :host {
   display: block;
   width: 100%;
-  background-color: vars.$surface-container;
+  background-color: vars.$surface-container-low;
   @include atlasng-text-colors.overrides();
 
   $header-height: 4rem;
@@ -14,7 +14,7 @@
   @include mat.expansion-overrides(
     (
       container-shape: vars.$corner-none,
-      container-background-color: vars.$surface-container,
+      container-background-color: vars.$surface-container-low,
       container-text-color: vars.$on-surface,
       header-collapsed-state-height: $header-height,
       header-expanded-state-height: $header-height,
