@@ -173,8 +173,8 @@ content:
               - ontology: PCL
                 published: 2026-11-16 Release
                 publishedUrl: https://github.com/obophenotype/provisional_cell_ontology/releases/tag/v2026-11-16
-                termsAdded: 468 # TBD_PCL_TERMS
-                axiomsAdded: 468 # TBD_PCL_AXIOMS
+                termsAdded: 468
+                axiomsAdded: 468
           - component: Markdown
             data: |
               After new ontology terms are added, temporary identifiers (IDs) and inexact (aka too general) matches can be replaced.
