@@ -20,7 +20,6 @@ export const ClickableCardSchema = ContentTemplateSchema.extend({
   eyebrow: z.string().optional(),
   label: z.string(),
   description: z.string().optional(),
-  tags: z.string().array().optional(),
   link: z.string(),
   external: z.boolean().optional(),
   level: z.number().int().min(1).max(6).optional(),

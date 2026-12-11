@@ -19,7 +19,6 @@ describe('ClickableCardSchema', () => {
       eyebrow: 'Eyebrow',
       label: 'Label',
       description: 'Description',
-      tags: ['Tag'],
       link: '/page',
       external: false,
       level: 4,

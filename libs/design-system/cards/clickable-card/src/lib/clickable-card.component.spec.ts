@@ -33,23 +33,20 @@ describe('ClickableCardComponent', () => {
     expect(screen.getByRole('link')).not.toHaveAttribute('aria-describedby');
   });
 
-  it('should show the eyebrow, description and tags when set', async () => {
+  it('should show the eyebrow and description when set', async () => {
     await render(ClickableCardComponent, {
-      inputs: { ...inputs, eyebrow: 'Eyebrow', description: 'Description', tags: ['Tag 1', 'Tag 2'] },
+      inputs: { ...inputs, eyebrow: 'Eyebrow', description: 'Description' },
     });
 
     expect(screen.getByText('Eyebrow')).toBeInTheDocument();
     expect(screen.getByText('Description')).toBeInTheDocument();
-    expect(screen.getByText('Tag 1')).toBeInTheDocument();
-    expect(screen.getByText('Tag 2')).toBeInTheDocument();
   });
 
-  it('should hide the eyebrow, description and tags when omitted', async () => {
+  it('should hide the eyebrow and description when omitted', async () => {
     const { container } = await render(ClickableCardComponent, { inputs });
 
     expect(container.querySelector('.eyebrow')).not.toBeInTheDocument();
     expect(container.querySelector('.description')).not.toBeInTheDocument();
-    expect(container.querySelector('.tags')).not.toBeInTheDocument();
   });
 
   it('should project media before the content and free content after it', async () => {
