@@ -45,14 +45,20 @@
     padding: 0.5rem;
   }
 
-  .hubmap-divider {
-    margin: 0.5rem 1rem;
+  .category-divider {
+    margin: 0 1rem;
+    @include mat.divider-overrides(
+      (
+        color: vars.$outline,
+      )
+    );
   }
 
   .panel {
     box-shadow: none;
-    // Material clips panels, which keeps the open header from sticking
-    overflow: visible;
+    // Material's overflow: hidden would keep the open header from sticking. Clip collapsed content vertically
+    // instead (clip isn't a scroll container), and let the sticky header's side fill spill into the gutters.
+    overflow: visible clip;
   }
 
   .header,

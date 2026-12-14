@@ -2,6 +2,10 @@
 <ng-scrollbar>
   <mat-accordion class="accordion" displayMode="flat" multi="false">
     @for (menu of menus(); track $index) {
+      @if (!$first) {
+        <mat-divider class="category-divider" />
+      }
+
       @if (menu.type === 'link') {
         <a
           class="link"
@@ -26,7 +30,7 @@
       }
     }
 
-    <mat-divider class="hubmap-divider" />
+    <mat-divider class="category-divider" />
 
     <mat-expansion-panel class="panel" hideToggle>
       <mat-expansion-panel-header class="header">
