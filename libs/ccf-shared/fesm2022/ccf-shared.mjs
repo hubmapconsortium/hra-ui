@@ -1137,7 +1137,7 @@ const ALL_POSSIBLE_ORGANS = [
         id: 'http://purl.obolibrary.org/obo/UBERON_0001987',
     },
     {
-        src: 'app:prostate',
+        src: 'app:prostate-male',
         organ: 'Prostate',
         name: 'Prostate',
         hasSex: false,
@@ -1146,7 +1146,7 @@ const ALL_POSSIBLE_ORGANS = [
         disabled: true,
     },
     {
-        src: 'app:prostate',
+        src: 'app:prostate-male',
         organ: 'Prostate',
         name: 'Prostate',
         hasSex: false,

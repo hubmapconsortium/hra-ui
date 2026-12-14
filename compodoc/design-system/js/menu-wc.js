@@ -773,6 +773,9 @@ customElements.define('compodoc-menu', class extends HTMLElement {
                                 <a href="components/CategoriesComponent.html" data-type="entity-link" >CategoriesComponent</a>
                             </li>
                             <li class="link">
+                                <a href="components/ClickableCardComponent.html" data-type="entity-link" >ClickableCardComponent</a>
+                            </li>
+                            <li class="link">
                                 <a href="components/CodeBlockComponent.html" data-type="entity-link" >CodeBlockComponent</a>
                             </li>
                             <li class="link">
