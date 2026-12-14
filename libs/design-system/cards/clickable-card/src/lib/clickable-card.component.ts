@@ -10,12 +10,19 @@ import {
 } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { LinkDirective } from '@hra-ui/common/router-ext';
-import { ClickableCardAppearance } from './clickable-card.schema';
+import {
+  ClickableCardAppearance,
+  ClickableCardLabelStyle,
+  ClickableCardTrailingIconPosition,
+} from './clickable-card.schema';
 
 /**
- * Card that is one link, named by its label.
- * Optional slots, in order: media (`[hraClickableCardMedia]`), eyebrow, label, description and free content.
- * An optional trailing icon sits in the bottom-right corner and moves right on hover and focus,
+ * Card that is one link, named by its title.
+ * Optional slots, in order: media (`[hraClickableCardMedia]`), eyebrow (`[hraClickableCardEyebrow]`),
+ * title (`[hraClickableCardTitle]`), supporting text (`[hraClickableCardSupportingText]`) and free content.
+ * The eyebrow, label and description inputs fill their slots when nothing is projected into them.
+ * An optional trailing icon sits in the bottom-right corner, or at the end of the content,
+ * and moves right on hover and focus,
  * and media images zoom in slightly.
  * Slots must not hold links, buttons or other controls.
  */
@@ -32,11 +39,13 @@ import { ClickableCardAppearance } from './clickable-card.schema';
 export class ClickableCardComponent {
   /** Card appearance */
   readonly appearance = input<ClickableCardAppearance>('outlined');
-  /** Small label above the label */
+  /** Small text above the title */
   readonly eyebrow = input<string>();
-  /** Card title, also the link's accessible name */
-  readonly label = input.required<string>();
-  /** Supporting text below the label */
+  /** Card title, also the link's accessible name. Required unless the title slot is filled */
+  readonly label = input<string>();
+  /** Text style of the title */
+  readonly labelStyle = input<ClickableCardLabelStyle>('title-small');
+  /** Supporting text below the title */
   readonly description = input<string>();
   /** Url the card links to */
   readonly link = input.required<string>();
@@ -44,21 +53,22 @@ export class ClickableCardComponent {
   readonly external = input(false, { transform: booleanAttribute });
   /** Material icon in the bottom-right corner, such as `arrow_right_alt`. Hidden when unset */
   readonly trailingIcon = input<string>();
-  /** Heading level of the label */
+  /** Where the trailing icon sits: the bottom-right corner, or at the end of the content, vertically centered */
+  readonly trailingIconPosition = input<ClickableCardTrailingIconPosition>('corner');
+  /** Heading level of the title */
   readonly level = input(3, { transform: numberAttribute });
 
-  /** Id prefix for the label, description and new tab hint */
+  /** Id prefix for the title, supporting text and new tab hint */
   private readonly id = inject(_IdGenerator).getId('hra-clickable-card-');
-  /** Id of the label, which names the link */
-  protected readonly labelId = `${this.id}-label`;
-  /** Id of the description */
-  protected readonly descriptionId = `${this.id}-description`;
+  /** Id of the title, which names the link */
+  protected readonly titleId = `${this.id}-title`;
+  /** Id of the supporting text */
+  protected readonly supportingTextId = `${this.id}-supporting-text`;
   /** Id of the hint that describes external links */
   protected readonly newTabHintId = `${this.id}-new-tab-hint`;
 
-  /** Ids of the description and new tab hint, which describe the link */
-  protected readonly describedBy = computed(() => {
-    const ids = [this.description() && this.descriptionId, this.external() && this.newTabHintId];
-    return ids.filter(Boolean).join(' ') || null;
-  });
+  /** Ids of the supporting text and new tab hint, which describe the link */
+  protected readonly describedBy = computed(() =>
+    this.external() ? `${this.supportingTextId} ${this.newTabHintId}` : this.supportingTextId,
+  );
 }

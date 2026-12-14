@@ -14,6 +14,7 @@
 
   display: flex;
   flex-direction: column;
+  justify-self: stretch;
   @include utils.use-font(body, medium);
   color: vars.$on-surface-variant;
 }
@@ -52,6 +53,12 @@
     @include utils.inset-outline(vars.$on-surface);
   }
 
+  &.trailing-icon-end {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+
   :host(.hra-clickable-card-appearance-outlined) & {
     background-color: vars.$surface-bright;
     border: 1px solid vars.$outline-variant;
@@ -68,8 +75,15 @@
 }
 
 .media:empty,
+.eyebrow:empty,
+.title:empty,
+.supporting-text:empty,
 .free-content:empty {
   display: none;
+}
+
+.media {
+  grid-column: 1 / -1;
 }
 
 .media:has(img) {
@@ -104,19 +118,24 @@
   color: vars.$on-primary-container;
 }
 
-.label {
+.title {
   @include utils.use-font(title, small);
   font-family: vars.$body-large-font;
   color: vars.$on-surface;
-}
 
-.description {
-  margin: 0;
+  &.title-body-large-emphasized {
+    @include utils.use-font(body, large);
+    font-weight: 600;
+  }
 }
 
 .trailing-icon {
   align-self: flex-end;
   color: vars.$on-surface-variant;
+
+  .trailing-icon-end & {
+    align-self: center;
+  }
 
   @media (prefers-reduced-motion: no-preference) {
     transition: transform 200ms cubic-bezier(0.2, 0, 0, 1);

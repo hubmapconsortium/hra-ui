@@ -1,22 +1,25 @@
 <a
   class="link"
+  [class.trailing-icon-end]="trailingIconPosition() === 'end'"
   [hraLink]="link()"
   [hraLinkExternal]="external()"
-  [attr.aria-labelledby]="labelId"
+  [attr.aria-labelledby]="titleId"
   [attr.aria-describedby]="describedBy()"
 >
   <div class="media"><ng-content select="[hraClickableCardMedia]" /></div>
 
   <div class="content">
-    @if (eyebrow(); as text) {
-      <div class="eyebrow">{{ text }}</div>
-    }
+    <div class="eyebrow">
+      <ng-content select="[hraClickableCardEyebrow]">{{ eyebrow() }}</ng-content>
+    </div>
 
-    <div class="label" role="heading" [attr.aria-level]="level()" [id]="labelId">{{ label() }}</div>
+    <div class="title" role="heading" [class]="`title-${labelStyle()}`" [attr.aria-level]="level()" [id]="titleId">
+      <ng-content select="[hraClickableCardTitle]">{{ label() }}</ng-content>
+    </div>
 
-    @if (description(); as text) {
-      <p class="description" [id]="descriptionId">{{ text }}</p>
-    }
+    <div class="supporting-text" [id]="supportingTextId">
+      <ng-content select="[hraClickableCardSupportingText]">{{ description() }}</ng-content>
+    </div>
 
     <div class="free-content"><ng-content /></div>
   </div>

@@ -4,5 +4,9 @@ export {
   ClickableCard,
   ClickableCardAppearance,
   ClickableCardAppearanceSchema,
+  ClickableCardLabelStyle,
+  ClickableCardLabelStyleSchema,
   ClickableCardSchema,
+  ClickableCardTrailingIconPosition,
+  ClickableCardTrailingIconPositionSchema,
 } from './lib/clickable-card.schema';
