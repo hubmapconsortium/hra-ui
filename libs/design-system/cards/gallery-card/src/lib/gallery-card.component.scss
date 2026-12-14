@@ -1,9 +1,14 @@
+@use '../../../../styles/atlasng-text-colors';
+@use '../../../../styles/atlasng-typography';
 @use '../../../../styles/utils';
 @use '../../../../styles/vars';
 
 :host {
   min-width: 17rem;
   max-width: 28rem;
+
+  @include atlasng-typography.overrides();
+  @include atlasng-text-colors.overrides();
 
   .image {
     width: 100%;
@@ -20,12 +25,12 @@
     min-height: 6.875rem;
 
     .date {
-      @include utils.use-font(label, medium);
-      color: vars.$on-secondary-fixed;
+      @include utils.use-font(title, small);
+      color: vars.$on-surface-variant;
     }
 
     .tagline-link {
-      color: vars.$tertiary;
+      color: vars.$on-surface;
       text-decoration: underline;
       cursor: pointer;
       @include utils.use-font(title, medium);

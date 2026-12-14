@@ -1,3 +1,5 @@
+@use '../../../../styles/atlasng-text-colors';
+@use '../../../../styles/atlasng-typography';
 @use '../../../../styles/utils';
 @use '../../../../styles/vars' as vars;
 
@@ -9,6 +11,9 @@
   box-shadow: 0rem 0.3125rem 1rem 0rem rgb(from vars.$on-background r g b / 0.24);
   background-color: vars.$surface-container-low;
 
+  @include atlasng-typography.overrides();
+  @include atlasng-text-colors.overrides();
+
   .component-tagline {
     display: flex;
     align-items: center;
@@ -16,7 +21,7 @@
 
     .component-title {
       @include utils.use-font(title, medium);
-      color: vars.$on-background;
+      color: vars.$on-surface;
     }
 
     .helpButton {
