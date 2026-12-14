@@ -1,0 +1,99 @@
+$schema: ../../../../src/app/schemas/content-page/content-page.schema.json
+title: Human Reference Atlas Literature
+subtitle: A database linking publications, expertise, funding, and experimental datasets to the Human Reference Atlas.
+icons: misc:publications
+headerContent:
+  component: FlexContainer
+  columnGap: 2rem
+  content:
+    - component: Button
+      label: Get data
+      href: https://doi.org/10.5281/zenodo.16619873
+      type: cta
+    - component: Button
+      label: Read publication
+      href: https://doi.org/10.1038/s41597-024-03416-8
+      type: cta
+      variant: secondary
+content:
+  - component: PageSection
+    tagline: Overview
+    anchor: overview
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          The Human Reference Atlas Literature (HRAlit) data brings together scholarly publications, researcher profiles, funding information, and experimental dataset metadata in support of the construction and usage of the Human Reference Atlas (HRA). It covers human organs, anatomical structures, cell types, and biomarkers, and helps researchers and HRA contributors identify relevant publications, leading experts, experimental evidence, and funding trends. The collection integrates publicly available data from PubMed, OpenAlex, the Human BioMolecular Atlas Program (HuBMAP), CZ CELLxGENE, Genotype-Tissue Expression (GTEx), and CellMarker. It provides interconnected data tables, a data dictionary, and database construction code to support data exploration, analysis, and reproducibility. Two versions have been released so far.
+
+      - component: Image
+        src: assets/content/hralit-page/hralit.png
+        alt: HRAlit v0.5 knowledge schema linking Human Reference Atlas entities, such as organs, cell types, and digital objects, to experimental data and to PubMed, OpenAlex, and CellMarker records
+
+      - component: Markdown
+        data: |
+          **Figure:** Knowledge schema for HRAlit v0.5
+
+  - component: PageSection
+    tagline: Summary statistics
+    anchor: summary-statistics
+    level: 2
+    content:
+      - component: PageSection
+        tagline: HRAlit v0.7.1
+        anchor: hralit-v0-7-1
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              The Resource Description Framework (RDF)-based knowledge graph is linked to Uberon IDs and the Cell Ontology and is documented on [Zenodo](https://doi.org/10.5281/zenodo.16619873).
+
+              - Publications: 8,780,250
+              - Authors: 8,706,646
+              - Research institutions: 24,213
+              - Journals: 13,962
+              - Medical Subject Headings (MeSH) terms: 29,716
+              - RDF triples: 289,421,773
+
+      - component: PageSection
+        tagline: HRAlit v0.5
+        anchor: hralit-v0-5
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              The original relational database was published in [*Scientific Data*](https://doi.org/10.1038/s41597-024-03416-8), with the dataset available on [Figshare](https://doi.org/10.6084/m9.figshare.24580669).
+
+              - Publications: 7,103,180
+              - Organs: 31
+              - HRA digital objects: 136
+              - Anatomical structures: 4,279
+              - Cell types: 1,210
+              - Biomarkers: 2,089
+              - Experts and authors: 583,117
+              - Research institutions: 26,235
+              - Funded projects: 896,680
+              - Funders (cleaned): 6,427
+              - Experimental datasets: 1,816
+              - Donors: 4,639
+
+              [Table 1](https://www.nature.com/articles/s41597-024-03416-8/tables/1) of the *Scientific Data* article lists record counts and source data for all 16 HRAlit data tables.
+
+  - component: PageSection
+    tagline: GitHub
+    anchor: github
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          - [HRAlit construction, technical validation, and usage](https://github.com/cns-iu/hra-literature)
+
+  - component: PageSection
+    tagline: References
+    anchor: references
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          - Kong, Yongxin, and Katy Börner. 2024. “Publication, Funding, and Experimental Data in Support of Human Reference Atlas Construction and Usage.” *Scientific Data* 11: 574. [https://doi.org/10.1038/s41597-024-03416-8](https://doi.org/10.1038/s41597-024-03416-8).
+          - Kong, Yongxin, and Katy Börner. 2024. Human Reference Atlas Literature (HRAlit) Database. Version 2. *Figshare*. Dataset. [https://doi.org/10.6084/m9.figshare.24580669](https://doi.org/10.6084/m9.figshare.24580669).
+          - Herr, Bruce W., II, Michael Ginda, Katy Börner, and Cyberinfrastructure for Network Science Center. 2025. Human Reference Atlas Literature Knowledge Graph. Version 0.7.1. *Zenodo*. Dataset. [https://doi.org/10.5281/zenodo.16619873](https://doi.org/10.5281/zenodo.16619873).

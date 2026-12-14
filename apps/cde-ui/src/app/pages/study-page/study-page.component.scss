@@ -20,6 +20,12 @@
       margin-top: 0;
     }
 
+    .citations-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
     .citations-list > markdown:first-child {
       ::ng-deep p {
         margin-top: 0;

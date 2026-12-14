@@ -12,9 +12,22 @@
     line-height: var(--ang-content-section-line-height, #{vars.$body-xl-line-height});
     letter-spacing: var(--ang-content-section-tracking, #{vars.$body-xl-tracking});
     color: var(--ang-content-section-color, #{vars.$primary});
-    margin-top: var(--hra-page-section-content-offset, 1rem);
+    margin-top: var(--hra-page-section-content-offset, 0.25rem);
     display: flex;
     flex-direction: column;
     gap: var(--hra-page-section-content-gap, 1.5rem);
+
+    &.underlined {
+      margin-top: 0.75rem;
+    }
+
+    // Text's line height adds visible space below the header; other content makes up for it
+    > ::ng-deep :first-child:not(hra-markdown, hra-text-hyperlink, hra-page-section, p) {
+      margin-top: 0.25rem;
+    }
+
+    > ::ng-deep hra-page-section:not(:first-child) {
+      margin-top: 1rem;
+    }
   }
 }
