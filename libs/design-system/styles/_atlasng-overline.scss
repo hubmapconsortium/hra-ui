@@ -1,0 +1,14 @@
+@use 'sass:map';
+@use './atlasng-hra/typography';
+
+$_type: typography.$typography-overrides;
+
+// AtlasNG HRA's overline (eyebrow), until hra-ui moves to AtlasNG's overline component
+@mixin styles() {
+  color: light-dark(#e00d3a, #ffb3b3);
+  font: #{map.get($_type, label-small-weight-prominent)}
+    #{map.get($_type, label-small-size)}/#{map.get($_type, label-small-line-height)}
+    #{map.get($_type, label-small-font)};
+  letter-spacing: 0.01875rem;
+  text-transform: uppercase;
+}

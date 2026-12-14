@@ -1,4 +1,6 @@
 @use '@angular/material' as mat;
+@use '../../../../styles/atlasng-text-colors';
+@use '../../../../styles/nav-text-button';
 @use '../../../../styles/utils';
 @use '../../../../styles/vars';
 
@@ -8,6 +10,7 @@
   top: 0;
   width: 100%;
   z-index: 200;
+  text-wrap: balance;
   // The container color reads AtlasNG's header shell token (--ang-header-shell-container-color) when an app sets it
   background-color: var(--ang-header-shell-container-color, #{utils.with-alpha(vars.$surface-bright, 80%)});
   backdrop-filter: blur(10rem);
@@ -39,8 +42,45 @@
       min-height: 2.5rem;
     }
 
+    // Sized like AtlasNG's header shell divider
+    .logo-divider {
+      height: 2.5rem;
+      margin: 0 1.25rem;
+      @include mat.divider-overrides(
+        (
+          color: vars.$outline,
+        )
+      );
+    }
+
+    .link {
+      flex-shrink: 0;
+      white-space: nowrap;
+      @include atlasng-text-colors.overrides();
+      @include mat.button-overrides(
+        (
+          text-container-shape: vars.$corner-extra-small,
+          text-horizontal-padding: 0.5rem,
+          text-label-text-color: vars.$on-surface,
+          text-label-text-font: vars.$body-large-font,
+          text-label-text-size: vars.$body-large-size,
+          text-label-text-tracking: vars.$body-large-tracking,
+          text-label-text-weight: 600,
+          text-state-layer-color: transparent,
+        )
+      );
+
+      &:is(:hover, :focus-visible) .link-text {
+        @include nav-text-button.underline();
+      }
+
+      &:focus-visible {
+        @include utils.inset-outline(vars.$on-surface);
+      }
+    }
+
     &.mobile-menu-open {
-      background-color: var(--hra-header-menu-container-color, #{vars.$surface-dim});
+      background-color: var(--hra-header-menu-container-color, #{vars.$surface-bright});
       backdrop-filter: none;
     }
 
@@ -59,4 +99,34 @@
       color: vars.$outline-variant,
     )
   );
+}
+
+// Angular only scopes keyframe names in top-level rules of minified CSS, so the animations stay outside the media
+// query. Unscoped names never run, and Angular's leave fallback then keeps the closed menu visible
+.menu-enter {
+  animation: menu-enter vars.$motion-duration-short4 vars.$motion-easing-emphasized-decelerate;
+}
+
+.menu-leave {
+  animation: menu-leave vars.$motion-duration-short2 vars.$motion-easing-linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-enter,
+  .menu-leave {
+    animation: none;
+  }
+}
+
+@keyframes menu-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-0.5rem);
+  }
+}
+
+@keyframes menu-leave {
+  to {
+    opacity: 0;
+  }
 }
