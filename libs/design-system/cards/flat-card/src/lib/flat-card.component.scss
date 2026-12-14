@@ -35,6 +35,7 @@
   }
 
   .card-content {
+    @include utils.use-font(body, large);
     padding: 1rem;
     flex-grow: 1;
   }

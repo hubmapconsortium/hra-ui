@@ -183,7 +183,6 @@ export const AllCards: Story = {
 
         .placeholder {
           margin: 0;
-          font: var(--mat-sys-body-medium);
           color: var(--mat-sys-on-surface-variant);
         }
 
