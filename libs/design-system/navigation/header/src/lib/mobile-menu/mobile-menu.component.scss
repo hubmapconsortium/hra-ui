@@ -9,7 +9,12 @@
   background-color: vars.$surface-bright;
   @include atlasng-text-colors.overrides();
 
-  $header-height: 3rem;
+  $header-height: 3.5rem;
+  // AtlasNG's title large in Nunito Sans; hra-ui's title large is still Metropolis
+  $category-font: vars.$body-large-font;
+  $category-size: 1.375rem;
+  $category-line-height: 1.75rem;
+  $category-weight: 500;
 
   @include mat.expansion-overrides(
     (
@@ -20,11 +25,11 @@
       header-expanded-state-height: $header-height,
       header-focus-state-layer-color: transparent,
       header-text-color: vars.$on-surface,
-      header-text-font: vars.$body-large-font,
-      header-text-size: vars.$body-large-size,
-      header-text-weight: 600,
-      header-text-line-height: vars.$body-large-line-height,
-      header-text-tracking: vars.$body-large-tracking,
+      header-text-font: $category-font,
+      header-text-size: $category-size,
+      header-text-weight: $category-weight,
+      header-text-line-height: $category-line-height,
+      header-text-tracking: 0,
     )
   );
 
@@ -33,6 +38,11 @@
       color: vars.$outline-variant,
     )
   );
+
+  .accordion {
+    display: block;
+    padding: 0.5rem;
+  }
 
   .hubmap-divider {
     margin: 0.5rem 1rem;
@@ -47,6 +57,7 @@
   .header,
   .link {
     padding: 0 1rem;
+    border-radius: vars.$corner-full;
 
     &:focus-visible {
       @include utils.inset-outline(vars.$on-surface);
@@ -84,6 +95,16 @@
     text-decoration: underline 0.125rem vars.$tertiary;
     text-underline-offset: 0.25rem;
 
+    // Fills the side gutters and the pill's corners, so links scrolling under the sticky header stay hidden
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0 -0.5rem;
+      z-index: -1;
+      background-color: vars.$surface-bright;
+      pointer-events: none;
+    }
+
     .toggle-icon {
       transform: rotate(180deg);
     }
@@ -95,8 +116,7 @@
     height: $header-height;
     color: vars.$on-surface;
     text-decoration: none;
-    @include utils.use-font(body, large);
-    font-weight: 600;
+    font: $category-weight #{$category-size}/#{$category-line-height} $category-font;
 
     &:hover {
       background-color: utils.with-alpha(vars.$on-surface, 8%);
@@ -105,7 +125,7 @@
 
   // Button labels have z-index 1, so they'd paint over the sticky header without their own stacking context
   .content {
-    padding-bottom: 0.5rem;
+    padding-bottom: 1rem;
     isolation: isolate;
   }
 

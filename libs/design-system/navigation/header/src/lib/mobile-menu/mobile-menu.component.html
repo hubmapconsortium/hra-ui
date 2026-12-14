@@ -1,6 +1,6 @@
 <mat-divider />
 <ng-scrollbar>
-  <mat-accordion displayMode="flat" multi="false">
+  <mat-accordion class="accordion" displayMode="flat" multi="false">
     @for (menu of menus(); track $index) {
       @if (menu.type === 'link') {
         <a
