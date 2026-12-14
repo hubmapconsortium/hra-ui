@@ -358,7 +358,7 @@ content:
                       - label: SVG
                         url: https://cdn.humanatlas.io/digital-objects/2d-ftu/placenta-chorionic-terminal-villus/v1.0/assets/2d-ftu-placenta-chorionic-terminal-villus.svg
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Prostate Glandular Acinus
                     alt: Image of Prostate Glandular Acinus
@@ -734,7 +734,7 @@ content:
                       - label: SVG
                         url: https://cdn.humanatlas.io/digital-objects/2d-ftu/pancreas-islets-langerhans/v1.3/assets/2d-ftu-pancreas-islets-langerhans.svg
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Prostate Glandular Acinus
                     alt: Image of Prostate Glandular Acinus
@@ -1110,7 +1110,7 @@ content:
                       - label: SVG
                         url: https://cdn.humanatlas.io/digital-objects/2d-ftu/pancreas-islets-langerhans/v1.2/assets/2d-ftu-pancreas-islets-langerhans.svg
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Prostate Glandular Acinus
                     alt: Image of Prostate Glandular Acinus
@@ -1444,7 +1444,7 @@ content:
                       - label: SVG
                         url: https://cdn.humanatlas.io/digital-objects/2d-ftu/pancreas-islets-langerhans/v1.2/assets/2d-ftu-pancreas-islets-langerhans.svg
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Prostate Glandular Acinus
                     alt: Image of Prostate Glandular Acinus
@@ -1765,7 +1765,7 @@ content:
                       - label: SVG
                         url: https://cdn.humanatlas.io/digital-objects/2d-ftu/pancreas-islets-langerhans/v1.2/assets/2d-ftu-pancreas-islets-langerhans.svg
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Prostate Glandular Acinus
                     alt: Image of Prostate Glandular Acinus
@@ -2086,7 +2086,7 @@ content:
                       - label: SVG
                         url: https://cdn.humanatlas.io/digital-objects/2d-ftu/pancreas-islets-langerhans/v1.2/assets/2d-ftu-pancreas-islets-langerhans.svg
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Prostate Glandular Acinus
                     alt: Image of Prostate Glandular Acinus
@@ -2407,7 +2407,7 @@ content:
                       - label: SVG
                         url: https://cdn.humanatlas.io/digital-objects/2d-ftu/pancreas-islets-langerhans/v1.1/assets/2d-ftu-pancreas-islets-langerhans.svg
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Prostate Glandular Acinus
                     alt: Image of Prostate Glandular Acinus
@@ -2712,7 +2712,7 @@ content:
                       - label: SVG
                         url: https://cdn.humanatlas.io/digital-objects/2d-ftu/pancreas-islets-langerhans/v1.1/assets/2d-ftu-pancreas-islets-langerhans.svg
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Prostate Glandular Acinus
                     alt: Image of Prostate Glandular Acinus
@@ -2859,7 +2859,7 @@ content:
                       - label: SVG
                         url: https://cdn.humanatlas.io/digital-objects/2d-ftu/pancreas-islets-langerhans/v1.0/assets/islets_langerhans_pancreas.svg
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Prostate Glandular Acinus
                     alt: Image of Prostate Glandular Acinus
