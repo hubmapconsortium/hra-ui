@@ -1,8 +1,7 @@
-@let isDesktop = variant() === 'desktop';
 @for (item of menu().items; track $index) {
   @if (item.type === 'group') {
     <ng-container *ngTemplateOutlet="groupTemplate; context: { $implicit: item }" />
-  } @else if (isDesktop) {
+  } @else {
     <mat-divider class="divider" />
   }
 }
@@ -18,7 +17,7 @@
     [hraFeature]="group.label | slugify"
   >
     {{ group.label }}
-    <mat-icon iconPositionEnd>arrow_right_alt</mat-icon>
+    <mat-icon class="arrow" iconPositionEnd>arrow_right_alt</mat-icon>
   </a>
 
   @if (group.description) {
@@ -29,9 +28,7 @@
 
   @let items = group.items ?? [];
   @if (items.length > 0) {
-    @if (isDesktop) {
-      <mat-divider class="divider" />
-    }
+    <mat-divider class="divider" />
 
     @for (item of items; track $index) {
       @let template = item.type === 'subgroup' ? subgroupTemplate : itemTemplate;

@@ -47,6 +47,16 @@
         text-label-text-weight: 600,
       )
     );
+
+    @media (prefers-reduced-motion: no-preference) {
+      .arrow {
+        transition: transform 200ms cubic-bezier(0.2, 0, 0, 1);
+      }
+
+      &:is(:hover, :focus-visible) .arrow {
+        transform: translateX(0.25rem);
+      }
+    }
   }
 
   .group-description,
@@ -76,15 +86,9 @@
 }
 
 :host.menu-content-variant-mobile {
-  padding: 0 0.5rem;
-
-  .item-label,
-  .group-description {
-    --hra-header-menu-content-item-horizontal-padding: 1.5rem;
-  }
-
-  .group-description + .group-label,
-  .item-label + .group-label {
-    margin-top: 0.5rem;
-  }
+  @include mat.button-overrides(
+    (
+      text-container-shape: vars.$corner-none,
+    )
+  );
 }

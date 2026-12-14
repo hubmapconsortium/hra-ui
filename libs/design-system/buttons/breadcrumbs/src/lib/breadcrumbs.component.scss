@@ -14,7 +14,7 @@
     margin: 0;
     padding: 0;
     color: vars.$primary;
-    @include utils.use-font('label', 'medium');
+    @include utils.use-font('body', 'medium');
     white-space: nowrap;
 
     .crumb {

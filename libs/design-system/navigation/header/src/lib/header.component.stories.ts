@@ -20,6 +20,12 @@ const meta: Meta<HeaderComponent> = {
     breadcrumbs: [{ name: 'path' }, { name: 'to' }, { name: 'current' }, { name: 'page' }],
     progress: false,
   },
+  argTypes: {
+    navigationPosition: {
+      control: 'inline-radio',
+      options: ['start', 'end'],
+    },
+  },
 };
 
 export default meta;

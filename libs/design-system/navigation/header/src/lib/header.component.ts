@@ -85,6 +85,11 @@ export class HeaderComponent {
   /** Breadcrumb items */
   readonly breadcrumbs = input<BreadcrumbItem[]>();
   /**
+   * Where the navigation categories sit on wide screens: at the start, after the logo and a divider,
+   * like AtlasNG's header shell, or at the end, by the menu button
+   */
+  readonly navigationPosition = input<'start' | 'end'>('start');
+  /**
    * Progress bar progress.
    * Use `true` for an indeterminate bar and values between `0` and `100` for a determinate bar.
    * Using false disables and hides the progress bar.

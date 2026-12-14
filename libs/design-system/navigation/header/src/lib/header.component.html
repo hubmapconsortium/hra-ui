@@ -20,14 +20,20 @@
   <div hraFeature="navigation" class="menus" #desktopMenuOrigin>
     <hra-brand-logo hraFeature="brand-logo" size="small" />
 
-    <div class="filler"></div>
+    @if (navigationPosition() === 'end') {
+      <div class="filler"></div>
+    }
 
     @if (!isMobile()) {
+      @if (navigationPosition() === 'start') {
+        <mat-divider class="logo-divider" vertical />
+      }
       @for (menu of menus(); track menu.id) {
         @if (menu.type === 'link') {
           <a
             mat-button
             class="link"
+            disableRipple
             hraClickEvent
             [hraFeature]="menu.id | slugify"
             [hraLink]="menu.url"
@@ -59,10 +65,20 @@
             (overlayOutsideClick)="closeMenu(menu)"
             (detach)="closeMenu(menu)"
           >
-            <hra-desktop-menu hraFeature="desktop-menu" [menu]="menu" [style.max-height]="desktopMenuMaxHeight()" />
+            <hra-desktop-menu
+              hraFeature="desktop-menu"
+              animate.enter="menu-enter"
+              animate.leave="menu-leave"
+              [menu]="menu"
+              [style.max-height]="desktopMenuMaxHeight()"
+            />
           </ng-template>
         }
       }
+    }
+
+    @if (navigationPosition() === 'start') {
+      <div class="filler"></div>
     }
 
     <button
@@ -101,7 +117,13 @@
         (detach)="closeMenu()"
         #mobileMenuOverlay
       >
-        <hra-mobile-menu hraFeature="mobile-menu" [hubmapMenu]="hubmapMenu()" [menus]="menus()" />
+        <hra-mobile-menu
+          hraFeature="mobile-menu"
+          animate.enter="menu-enter"
+          animate.leave="menu-leave"
+          [hubmapMenu]="hubmapMenu()"
+          [menus]="menus()"
+        />
       </ng-template>
     } @else {
       <ng-template
@@ -117,6 +139,8 @@
       >
         <hra-desktop-menu
           hraFeature="desktop-menu-main"
+          animate.enter="menu-enter"
+          animate.leave="menu-leave"
           [menu]="hubmapMenu()"
           [style.max-height]="desktopMenuMaxHeight()"
         />

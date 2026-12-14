@@ -30,6 +30,16 @@
       margin-right: 0.125rem;
     }
 
+    .icon {
+      @media (prefers-reduced-motion: no-preference) {
+        transition: transform 200ms cubic-bezier(0.2, 0, 0, 1);
+      }
+    }
+
+    &.mat-button-toggle-checked .icon {
+      transform: rotate(180deg);
+    }
+
     :is(&.mat-button-toggle-checked, &:hover, &:has(:focus-visible)) .text {
       text-decoration: underline 0.125rem vars.$tertiary;
       text-underline-offset: 0.25rem;

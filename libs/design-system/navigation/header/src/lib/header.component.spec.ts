@@ -70,6 +70,23 @@ describe('HeaderComponent', () => {
     expect(screen.getByRole('link', { name: link?.label })).toHaveAttribute('href', link?.url);
   });
 
+  it('should show the navigation categories after the logo and a divider by default', async () => {
+    const { container } = await render(HeaderComponent, { providers });
+
+    const children = Array.from(container.querySelector('.menus')?.children ?? []).map((child) =>
+      child.classList.contains('filler') ? 'filler' : child.tagName.toLowerCase(),
+    );
+    expect(children.slice(0, 3)).toEqual(['hra-brand-logo', 'mat-divider', 'hra-navigation-category-toggle']);
+    expect(children.indexOf('filler')).toBeGreaterThan(children.lastIndexOf('hra-navigation-category-toggle'));
+  });
+
+  it('should show the navigation categories at the end when navigationPosition is end', async () => {
+    const { container } = await render(HeaderComponent, { providers, inputs: { navigationPosition: 'end' } });
+
+    expect(container.querySelector('.logo-divider')).toBeNull();
+    expect(container.querySelector('.menus > :nth-child(2)')).toHaveClass('filler');
+  });
+
   it('should show an indeterminate progress bar when `progress === true`', async () => {
     await render(HeaderComponent, { providers, inputs: { progress: true } });
 
