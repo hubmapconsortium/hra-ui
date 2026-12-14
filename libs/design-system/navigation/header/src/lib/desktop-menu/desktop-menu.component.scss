@@ -9,5 +9,6 @@
   border-radius: vars.$corner-small;
   background-color: vars.$surface-bright;
   box-shadow: var(--mat-sys-level2);
+  text-wrap: balance;
   @include atlasng-text-colors.overrides();
 }

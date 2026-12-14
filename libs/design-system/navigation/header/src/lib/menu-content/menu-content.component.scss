@@ -12,6 +12,7 @@
     (
       text-container-shape: vars.$corner-full,
       text-focus-state-layer-opacity: 0,
+      text-icon-spacing: 0.375rem,
       text-label-text-color: vars.$on-surface-variant,
       text-label-text-font: vars.$body-medium-font,
       text-label-text-size: vars.$body-medium-size,
@@ -47,22 +48,13 @@
       )
     );
 
-    // Inline text rather than an inline block, so a wrapping label can't leave the arrow alone on the last line
-    .arrow {
-      display: inline;
-      position: relative;
-      left: 0;
-      margin-left: 0.375rem;
-      vertical-align: middle;
-    }
-
     @media (prefers-reduced-motion: no-preference) {
       .arrow {
-        transition: left 200ms cubic-bezier(0.2, 0, 0, 1);
+        transition: transform 200ms cubic-bezier(0.2, 0, 0, 1);
       }
 
       &:is(:hover, :focus-visible) .arrow {
-        left: 0.25rem;
+        transform: translateX(0.25rem);
       }
     }
   }

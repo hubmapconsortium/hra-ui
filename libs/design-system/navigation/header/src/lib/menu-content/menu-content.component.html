@@ -1,12 +1,13 @@
+@let isDesktop = variant() === 'desktop';
 @for (item of menu().items; track $index) {
   @if (item.type === 'group') {
-    <ng-container *ngTemplateOutlet="groupTemplate; context: { $implicit: item }" />
+    <ng-container *ngTemplateOutlet="groupTemplate; context: { $implicit: item, overview: $first }" />
   } @else {
     <mat-divider class="divider" />
   }
 }
 
-<ng-template let-group hraMenuGroup #groupTemplate>
+<ng-template let-group let-overview="overview" hraMenuGroup #groupTemplate>
   <a
     mat-button
     class="group-label"
@@ -16,7 +17,10 @@
     [hraLinkExternal]="group.external"
     [hraFeature]="group.label | slugify"
   >
-    <span>{{ group.label }}<mat-icon class="arrow">arrow_right_alt</mat-icon></span>
+    {{ group.label }}
+    @if (overview && isDesktop) {
+      <mat-icon class="arrow" iconPositionEnd>arrow_right_alt</mat-icon>
+    }
   </a>
 
   @if (group.description) {
