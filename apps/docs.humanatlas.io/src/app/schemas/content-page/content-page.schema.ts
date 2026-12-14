@@ -7,8 +7,10 @@ import {
 import { ButtonSchema } from '@hra-ui/design-system/buttons/button';
 import { TextHyperlinkSchema } from '@hra-ui/design-system/buttons/text-hyperlink';
 import { ActionCardSchema } from '@hra-ui/design-system/cards/action-card';
+import { ClickableCardSchema } from '@hra-ui/design-system/cards/clickable-card';
 import { ProfileCardSchema } from '@hra-ui/design-system/cards/profile-card';
 import { CodeBlockSchema } from '@hra-ui/design-system/code-block';
+import { AccordionSchema } from '@hra-ui/design-system/content-templates/accordion';
 import { ApiCommandSchema } from '@hra-ui/design-system/content-templates/api-command';
 import { ContentPageDataSchema } from '@hra-ui/design-system/content-templates/content-page';
 import { FlexContainerSchema } from '@hra-ui/design-system/content-templates/flex-container';
@@ -24,10 +26,12 @@ import { PageTableSchema } from '@hra-ui/design-system/table';
 import * as z from 'zod';
 
 export {
+  AccordionSchema,
   ActionCardSchema,
   AnyContentTemplateSchema,
   ApiCommandSchema,
   ButtonSchema,
+  ClickableCardSchema,
   ClassesSchema,
   CodeBlockSchema,
   DataViewerSchema,
@@ -47,9 +51,11 @@ export {
 
 export default z.lazy(() => {
   setContentTemplateSpecs([
+    AccordionSchema,
     ActionCardSchema,
     ApiCommandSchema,
     ButtonSchema,
+    ClickableCardSchema,
     CodeBlockSchema,
     DataViewerSchema,
     FlexContainerSchema,

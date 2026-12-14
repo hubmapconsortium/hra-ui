@@ -31,7 +31,7 @@ content:
         variant: alternating
         enableSort: false
         verticalDividers: false
-        label: Release Version
+        label: Release version
         columns:
           - column: label
             label: Organ

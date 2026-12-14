@@ -96,6 +96,53 @@ content:
               download: ''
 
   - component: PageSection
+    tagline: Use icons in code
+    anchor: icons-in-code
+    level: 3
+    content:
+      - component: Markdown
+        data: |
+          Developers can also add HRA icons to web applications with the <code>@atlasng/icons</code> npm package. The package includes every organ, product, and miscellaneous icon as an icon font, an SVG sprite, and individual SVG files, so apps can show any icon by name without downloading files.
+
+          The package is part of AtlasNG, a new set of libraries for building HRA applications. As of December 2026, AtlasNG is in early development, so the package may change between releases.
+
+      - component: GridContainer
+        content:
+          - component: ActionCard
+            variant: outlined-with-icons
+            tagline: Icon gallery
+            icons: product:design-system
+            content:
+              - component: Markdown
+                data: Browse and search every icon, with code examples for Angular apps.
+            actionsLeft:
+              component: TextHyperlink
+              text: View icons
+              url: https://cns-iu.github.io/AtlasNG/design-system/?path=/docs/design-system-icons--documentation
+          - component: ActionCard
+            variant: outlined-with-icons
+            tagline: npm package
+            icons: product:web-components
+            content:
+              - component: Markdown
+                data: Install <code>@atlasng/icons</code> to use the icons in any web application.
+            actionsLeft:
+              component: TextHyperlink
+              text: View package
+              url: https://www.npmjs.com/package/@atlasng/icons
+          - component: ActionCard
+            variant: outlined-with-icons
+            tagline: Source code
+            icons: product:developer-portal
+            content:
+              - component: Markdown
+                data: See the icon files, setup guide, and steps for adding new icons on GitHub.
+            actionsLeft:
+              component: TextHyperlink
+              text: View on GitHub
+              url: https://github.com/cns-iu/AtlasNG/tree/main/libs/resources/icons
+
+  - component: PageSection
     tagline: HRA symbol and logo
     anchor: hra-logo
     level: 2
@@ -177,7 +224,7 @@ content:
             actionsLeft:
               component: TextHyperlink
               text: Download
-              url: assets/content/visual-assets-page/downloads/hra-logos-SVG.zip
+              url: assets/content/visual-assets-page/downloads/hra-logos-svg.zip
               download: ''
           - component: ActionCard
             variant: outlined
