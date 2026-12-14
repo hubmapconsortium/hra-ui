@@ -1,5 +1,7 @@
 @use 'sass:map';
+@use '../../../../styles/atlasng-text-colors';
 @use '../../../../styles/utils';
+@use '../../../../styles/vars';
 
 $level-configs: (
   1: (
@@ -66,6 +68,10 @@ $level-configs: (
 
   .content {
     display: inline-block;
+    text-wrap: balance;
+    color: vars.$on-surface;
+
+    @include atlasng-text-colors.overrides();
   }
 
   &:hover .link-container .link .icon {

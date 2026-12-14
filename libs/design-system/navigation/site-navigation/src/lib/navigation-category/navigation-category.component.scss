@@ -40,6 +40,7 @@
     .header {
       border-radius: vars.$corner-full;
       padding: 0.5rem 1rem;
+      text-wrap: balance;
 
       &:focus-visible {
         @include utils.inset-outline(vars.$on-surface);
