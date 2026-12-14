@@ -1,4 +1,3 @@
-import { CommonModule } from '@angular/common';
 import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 import { ScrollingModule } from '@hra-ui/design-system/scrolling';
 import { HubmapMenuContentComponent } from '../hubmap-menu-content/hubmap-menu-content.component';
@@ -11,7 +10,7 @@ import { Menu } from '../types/menus.schema';
  */
 @Component({
   selector: 'hra-desktop-menu',
-  imports: [CommonModule, ScrollingModule, HubmapMenuContentComponent, MenuContentComponent],
+  imports: [ScrollingModule, HubmapMenuContentComponent, MenuContentComponent],
   templateUrl: './desktop-menu.component.html',
   styleUrl: './desktop-menu.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
