@@ -133,7 +133,7 @@
             <h3>File</h3>
         </p>
         <p class="comment">
-            <code>/home/workflows/workspace/libs/common/custom-scroll/src/lib/custom-scroll.service.ts</code>
+            <code>/home/runner/work/hra-ui/hra-ui/libs/common/custom-scroll/src/lib/custom-scroll.service.ts</code>
         </p>
 
 
@@ -141,7 +141,10 @@
                 <h3>Description</h3>
             </p>
             <p class="comment">
-                <p>Custom scroll service to handle scroll restoration on navigation events</p>
+                <p>Custom scroll service to handle scroll restoration on navigation events.</p>
+<p>Listens to navigation events directly instead of the router&#39;s <code>Scroll</code> events.
+The router only emits those after <code>ApplicationRef.bootstrap</code>, which never runs
+for apps started with <code>createCustomElement</code> (e.g. apps.humanatlas.io, dashboard).</p>
 
             </p>
 
@@ -159,7 +162,7 @@
                 </tr>
                         <tr>
                             <td class="col-md-4">
-                                <div class="io-line">Defined in <a href="" data-line="49" class="link-to-prism">/home/workflows/workspace/libs/common/custom-scroll/src/lib/custom-scroll.service.ts:49</a></div>
+                                <div class="io-line">Defined in <a href="" data-line="51" class="link-to-prism">/home/runner/work/hra-ui/hra-ui/libs/common/custom-scroll/src/lib/custom-scroll.service.ts:51</a></div>
                             </td>
                         </tr>
 
@@ -179,97 +182,167 @@
 
 
     <div class="tab-pane fade  tab-source-code" id="source">
-        <pre class="line-numbers compodoc-sourcecode"><code class="language-typescript">import { ViewportScroller } from &#x27;@angular/common&#x27;;
-import { inject, Injectable, InjectionToken, Provider } from &#x27;@angular/core&#x27;;
-import { Event, NavigationEnd, NavigationSkipped, Router, RouterEvent, Scroll } from &#x27;@angular/router&#x27;;
-import { filter, pairwise, startWith } from &#x27;rxjs/operators&#x27;;
+        <pre class="line-numbers compodoc-sourcecode"><code class="language-typescript">import { DOCUMENT, ViewportScroller } from &#x27;@angular/common&#x27;;
+import { inject, Injectable } from &#x27;@angular/core&#x27;;
+import { takeUntilDestroyed } from &#x27;@angular/core/rxjs-interop&#x27;;
+import {
+  Event,
+  NavigationEnd,
+  NavigationSkipped,
+  NavigationSkippedCode,
+  NavigationStart,
+  Router,
+} from &#x27;@angular/router&#x27;;
 
-/** Custom scroll options */
-export interface CustomScrollOptions {
-  /**
-   * Whether route changes and restored positions jump instantly, skipping the document&#x27;s smooth scroll-behavior,
-   * so a new page starts at the top right away. Anchor links still scroll smoothly.
-   */
-  instantNavigation: boolean;
-}
-
-/** Injection token for custom scroll options */
-export const CUSTOM_SCROLL_OPTIONS &#x3D; new InjectionToken&lt;CustomScrollOptions&gt;(&#x27;CustomScrollOptions&#x27;, {
-  providedIn: &#x27;root&#x27;,
-  factory: () &#x3D;&gt; ({ instantNavigation: false }),
-});
+/** Jumps even when the page or a site embedding the app sets &#x60;scroll-behavior: smooth&#x60; */
+const INSTANT_SCROLL: ScrollOptions &#x3D; { behavior: &#x27;instant&#x27; };
+/** How long to keep retrying a back/forward restore while the page is still growing */
+const RESTORE_TIMEOUT_MS &#x3D; 3000;
+/** User input that cancels a pending restore so it never fights the user */
+const USER_SCROLL_EVENTS &#x3D; [&#x27;wheel&#x27;, &#x27;touchstart&#x27;, &#x27;keydown&#x27;, &#x27;mousedown&#x27;] as const;
 
 /**
- * Provides custom scroll options
+ * Custom scroll service to handle scroll restoration on navigation events.
  *
- * @param options Custom scroll options
- * @returns A provider for the options
- */
-export function provideCustomScrollOptions(options: CustomScrollOptions): Provider {
-  return { provide: CUSTOM_SCROLL_OPTIONS, useValue: options };
-}
-
-/**
- * Custom scroll service to handle scroll restoration on navigation events
+ * Listens to navigation events directly instead of the router&#x27;s &#x60;Scroll&#x60; events.
+ * The router only emits those after &#x60;ApplicationRef.bootstrap&#x60;, which never runs
+ * for apps started with &#x60;createCustomElement&#x60; (e.g. apps.humanatlas.io, dashboard).
  */
 @Injectable({ providedIn: &#x27;root&#x27; })
 export class CustomScrollService {
   /**
    * Injects the Angular Router.
    */
-  private router &#x3D; inject(Router);
+  private readonly router &#x3D; inject(Router);
   /**
    * Injects the ViewportScroller.
    */
-  private viewportScroller &#x3D; inject(ViewportScroller);
-  /**
-   * Scroll options for route changes and restored positions
-   */
-  private navigationScrollOptions: ScrollOptions | undefined &#x3D; inject(CUSTOM_SCROLL_OPTIONS).instantNavigation
-    ? { behavior: &#x27;instant&#x27; }
-    : undefined;
+  private readonly viewportScroller &#x3D; inject(ViewportScroller);
+  /** Document reference */
+  private readonly document &#x3D; inject(DOCUMENT);
+
+  /** Cancels the in-progress back/forward restore, if any */
+  private restoreController?: AbortController;
+  /** Scroll position saved when leaving each navigation, keyed by navigation id */
+  private readonly positions &#x3D; new Map&lt;number, [number, number]&gt;();
+  /** Id of the most recently completed navigation */
+  private lastId &#x3D; 0;
+  /** What triggered the current navigation */
+  private lastTrigger: NavigationStart[&#x27;navigationTrigger&#x27;];
+  /** Id of the navigation being restored by a back/forward navigation */
+  private restoredId &#x3D; 0;
+  /** Base route of the previously completed navigation */
+  private previousBaseRoute?: string;
 
   /**
    * CustomScrollService constructor
-   * @param router The Angular Router instance to listen for navigation events
-   * @param viewportScroller The ViewportScroller instance to manage scroll positions
    */
   constructor() {
     this.viewportScroller.setHistoryScrollRestoration(&#x27;manual&#x27;);
-    this.handleScrollOnNavigation();
+    this.router.events.pipe(takeUntilDestroyed()).subscribe((event) &#x3D;&gt; this.handleRouterEvent(event));
   }
 
   /**
-   * Handles scroll restoration on navigation events.
-   * It listens for scroll events and manages the scroll position based on the navigation type.
+   * Tracks navigation state and schedules a scroll when a navigation completes.
+   * @param event Router event
+   */
+  private handleRouterEvent(event: Event): void {
+    if (event instanceof NavigationStart) {
+      this.restoreController?.abort();
+      this.positions.set(this.lastId, this.viewportScroller.getScrollPosition());
+      this.lastTrigger &#x3D; event.navigationTrigger;
+      this.restoredId &#x3D; event.restoredState?.navigationId ?? 0;
+    } else if (event instanceof NavigationEnd) {
+      this.lastId &#x3D; event.id;
+      const position &#x3D; this.lastTrigger &#x3D;&#x3D;&#x3D; &#x27;popstate&#x27; ? this.positions.get(this.restoredId) : undefined;
+      this.scheduleScroll(event.urlAfterRedirects, position);
+    } else if (event instanceof NavigationSkipped &amp;&amp; event.code &#x3D;&#x3D;&#x3D; NavigationSkippedCode.IgnoredSameUrlNavigation) {
+      this.lastTrigger &#x3D; undefined;
+      this.restoredId &#x3D; 0;
+      this.scheduleScroll(event.url);
+    }
+  }
+
+  /**
+   * Scrolls once the new page has rendered, using the same delay as the router.
    * - If the navigation is backward, it restores the previous scroll position.
    * - If the navigation is to an anchor, it scrolls to that anchor.
    * - If the navigation is forward (i.e., route change), it scrolls to the top.
+   * @param url Url navigated to
+   * @param position Scroll position to restore, if any
    */
-  private handleScrollOnNavigation(): void {
-    this.router.events
-      .pipe(
-        filter((e: Event): e is Scroll &#x3D;&gt; e instanceof Scroll),
-        startWith(new Scroll(new NavigationEnd(-1, &#x27;&#x27;, &#x27;&#x27;), null, null)),
-        pairwise(),
-      )
-      .subscribe((e: Scroll[]) &#x3D;&gt; {
-        const previous &#x3D; e[0];
-        const current &#x3D; e[1];
+  private scheduleScroll(url: string, position?: [number, number]): void {
+    const anchor &#x3D; this.router.parseUrl(url).fragment;
+    const baseRoute &#x3D; this.getBaseRoute(url);
+    const previousBaseRoute &#x3D; this.previousBaseRoute;
+    this.previousBaseRoute &#x3D; baseRoute;
 
-        if (current.position) {
-          this.viewportScroller.scrollToPosition(current.position, this.navigationScrollOptions);
-        } else if (current.anchor) {
-          this.viewportScroller.scrollToAnchor(current.anchor);
-        } else {
-          const previousUrl &#x3D; this.getUrlFromRouterEvent(previous.routerEvent);
-          const currentUrl &#x3D; this.getUrlFromRouterEvent(current.routerEvent);
+    this.afterRender(() &#x3D;&gt; {
+      if (position) {
+        this.restorePosition(position);
+      } else if (anchor) {
+        this.viewportScroller.scrollToAnchor(anchor);
+      } else if (previousBaseRoute !&#x3D;&#x3D; undefined &amp;&amp; previousBaseRoute !&#x3D;&#x3D; baseRoute) {
+        this.viewportScroller.scrollToPosition([0, 0], INSTANT_SCROLL);
+      }
+    });
+  }
 
-          if (previousUrl &amp;&amp; currentUrl &amp;&amp; this.getBaseRoute(previousUrl) !&#x3D;&#x3D; this.getBaseRoute(currentUrl)) {
-            this.viewportScroller.scrollToPosition([0, 0], this.navigationScrollOptions);
-          }
-        }
-      });
+  /**
+   * Restores a saved scroll position. Content that loads after render (web components,
+   * images, data) can leave the page too short to reach it, so the restore is reapplied
+   * as the page grows until it lands, times out, or the user scrolls.
+   * @param position Scroll position to restore
+   */
+  private restorePosition(position: [number, number]): void {
+    const restore &#x3D; (): boolean &#x3D;&gt; {
+      this.viewportScroller.scrollToPosition(position, INSTANT_SCROLL);
+      return Math.abs(this.viewportScroller.getScrollPosition()[1] - position[1]) &lt; 1;
+    };
+
+    const window &#x3D; this.document.defaultView;
+    if (restore() || !window || typeof ResizeObserver &#x3D;&#x3D;&#x3D; &#x27;undefined&#x27;) {
+      return;
+    }
+
+    const controller &#x3D; new AbortController();
+    const { signal } &#x3D; controller;
+    const observer &#x3D; new ResizeObserver(() &#x3D;&gt; {
+      if (restore()) {
+        controller.abort();
+      }
+    });
+    const timeout &#x3D; setTimeout(() &#x3D;&gt; controller.abort(), RESTORE_TIMEOUT_MS);
+
+    signal.addEventListener(&#x27;abort&#x27;, () &#x3D;&gt; {
+      observer.disconnect();
+      clearTimeout(timeout);
+    });
+    for (const type of USER_SCROLL_EVENTS) {
+      window.addEventListener(type, () &#x3D;&gt; controller.abort(), { passive: true, signal });
+    }
+
+    observer.observe(this.document.documentElement);
+    this.restoreController &#x3D; controller;
+  }
+
+  /**
+   * Runs a callback after the next timeout or animation frame, whichever comes first.
+   * @param callback Function to run
+   */
+  private afterRender(callback: () &#x3D;&gt; void): void {
+    let done &#x3D; false;
+    const run &#x3D; () &#x3D;&gt; {
+      if (!done) {
+        done &#x3D; true;
+        callback();
+      }
+    };
+
+    setTimeout(run);
+    if (typeof requestAnimationFrame !&#x3D;&#x3D; &#x27;undefined&#x27;) {
+      requestAnimationFrame(run);
+    }
   }
 
   /**
@@ -279,20 +352,6 @@ export class CustomScrollService {
    */
   private getBaseRoute(url: string): string {
     return url.split(&#x27;?&#x27;)[0];
-  }
-
-  /**
-   * Extracts the URL from a RouterEvent.
-   * @param event The RouterEvent to extract the URL from
-   * @returns The URL as a string, or null if the event does not contain a URL
-   * */
-  private getUrlFromRouterEvent(event: RouterEvent): string | null {
-    if (event instanceof NavigationEnd) {
-      return event.urlAfterRedirects;
-    } else if (event instanceof NavigationSkipped) {
-      return event.url;
-    }
-    return null;
   }
 }
 </code></pre>

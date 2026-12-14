@@ -157,6 +157,9 @@ declare class DataViewerComponent {
     readonly organ: _angular_core.ModelSignal<string | undefined>;
     /** Current selected release version */
     protected readonly releaseVersion_: _angular_core.Signal<{
+        version: string;
+        label: string;
+        date: string;
         organData: {
             label: string;
             icon: string;
@@ -173,13 +176,27 @@ declare class DataViewerComponent {
                 crosswalkUrl?: string | undefined;
             }[];
         }[];
-        version: string;
-        label: string;
-        date: string;
         crosswalkUrl?: string | undefined;
         extractionsSitesUrl?: string | undefined;
         referenceOrgansUrl?: string | undefined;
     }>;
+    /** Organs of the current release version, sentence cased and sorted by label */
+    protected readonly organData_: _angular_core.Signal<{
+        label: string;
+        icon: string;
+        cards: {
+            label: string;
+            fileUrl: string;
+            sourceDataUrl: string;
+            files: {
+                label: string;
+                url: string;
+            }[];
+            alt?: string | undefined;
+            fullscreenUrl?: string | undefined;
+            crosswalkUrl?: string | undefined;
+        }[];
+    }[]>;
     /** Current organ selected */
     protected readonly organ_: _angular_core.Signal<{
         label: string;

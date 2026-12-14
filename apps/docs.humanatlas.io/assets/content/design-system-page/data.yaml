@@ -61,9 +61,54 @@ content:
 
       - component: Markdown
         data: |
-          Developers maintain the Human Reference Atlas Design System in Storybook, which features a documented, interactive component library. Developers can explore, test, and integrate reusable UI components consistently across all HRA apps.
+          Developers maintain the Human Reference Atlas Design System in [Storybook](https://cdn.humanatlas.io/ui/storybook/design-system/), which features a documented, interactive component library. Developers can explore, test, and integrate reusable UI components consistently across all HRA apps.
 
           - Each component has its own page with configurable props and usage examples
           - Components align with the design patterns and color guidelines defined in Figma
           - Stories are organized by categories such as buttons, forms, navigation, and more
           - Stories are linked to their corresponding Figma designs for easy reference
+
+  - component: PageSection
+    tagline: AtlasNG preview
+    anchor: atlasng
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          AtlasNG is a new set of Angular libraries for building HRA applications, with components, theming, content pages, analytics, and icons. As of December 2026, AtlasNG is in early development, and no HRA applications use it yet. HRA applications use the HRA Design System described above, and AtlasNG libraries may change before any app adopts them.
+
+      - component: GridContainer
+        content:
+          - component: ActionCard
+            variant: outlined-with-icons
+            tagline: AtlasNG Storybook
+            icons: product:design-system
+            content:
+              - component: Markdown
+                data: Preview AtlasNG components, themes, and icons with interactive examples.
+            actionsLeft:
+              component: TextHyperlink
+              text: View Storybook
+              url: https://cns-iu.github.io/AtlasNG/
+          - component: ActionCard
+            variant: outlined-with-icons
+            tagline: npm packages
+            icons: product:web-components
+            content:
+              - component: Markdown
+                data: Try early releases of AtlasNG libraries, such as <code>@atlasng/design-system</code> and <code>@atlasng/icons</code>.
+            actionsLeft:
+              component: TextHyperlink
+              text: View packages
+              url: https://www.npmjs.com/org/atlasng
+          - component: ActionCard
+            variant: outlined-with-icons
+            tagline: Source code
+            icons: product:developer-portal
+            content:
+              - component: Markdown
+                data: Follow AtlasNG development and read the setup guide for each library on GitHub.
+            actionsLeft:
+              component: TextHyperlink
+              text: View on GitHub
+              url: https://github.com/cns-iu/AtlasNG

@@ -13,11 +13,15 @@ declare class CountCardComponent {
     readonly label: _angular_core.InputSignal<string>;
     /** Icon */
     readonly icon: _angular_core.InputSignal<string>;
+    /** Whether the user prefers reduced motion */
+    protected readonly reducedMotion: boolean;
+    /** Animated count, rendered by the defer block once the count is in view */
+    private readonly animatedCount;
     /** Number currently displayed in count */
     protected readonly currentCount: _angular_core.WritableSignal<number>;
     /**
      * Constructor that initializes the count card component.
-     * Starts the count up animation.
+     * Starts the count up animation once the count is in view.
      */
     constructor();
     /**

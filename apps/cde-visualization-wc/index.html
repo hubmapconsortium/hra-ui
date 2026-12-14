@@ -11,8 +11,7 @@
       window.addEventListener('DOMContentLoaded', () => {
         const cde = document.querySelector('#cde');
 
-        // Set data from javascript. Matches cde-ui's CRC01002 example: sampleExtra adds the source links and
-        // hides the placeholder creation date and time.
+        // Set data from javascript
         cde.metadata = {
           title: 'colon-cycif-sorgerlab / CRC01002',
           organ: 'Large Intestine',
@@ -21,13 +20,6 @@
           pixelSize: 0.65,
           creationTimestamp: 1710399803000,
           sourceFileName: '2D Large Intestine Sample',
-          sampleExtra: {
-            type: '2D',
-            organ: 'Large Intestine',
-            sampleUrl: 'https://doi.org/10.1016/j.cell.2022.12.028',
-            sourceDataUrl:
-              'https://docs.google.com/spreadsheets/d/1oy8U8ot7DX8ZZ2M8tz07EUHEbgzy5i2rmr09g5BrRmg/edit?gid=631939841#gid=631939841',
-          },
         };
 
         // Listen to events
@@ -36,7 +28,7 @@
         });
       });
     </script>
-  <style>html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0}html{box-sizing:border-box;scroll-behavior:smooth}*,*:before,*:after{box-sizing:inherit}</style><link rel="stylesheet" href="styles.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles.css"></noscript></head>
+  <style>html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0}html{box-sizing:border-box}*,*:before,*:after{box-sizing:inherit}</style><link rel="stylesheet" href="styles.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="styles.css"></noscript></head>
   <body style="height: 100vh">
     <cde-visualization id="cde" nodes="https://cdn.humanatlas.io/image-store/vccf-data-cell-nodes/published/colon-cycif-sorgerlab/CRC01002-nodes.csv" edges="https://cdn.humanatlas.io/image-store/vccf-data-cell-nodes/published/colon-cycif-sorgerlab/CRC01002-edges.csv">
     </cde-visualization>

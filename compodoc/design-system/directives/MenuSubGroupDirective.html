@@ -225,8 +225,8 @@
 
                     <tr>
                         <td class="col-md-4">
-                            <div class="io-line">Defined in <a href="" data-line="43"
-                                    class="link-to-prism">navigation/header/src/lib/menu-content/menu-content.component.ts:43</a></div>
+                            <div class="io-line">Defined in <a href="" data-line="46"
+                                    class="link-to-prism">navigation/header/src/lib/menu-content/menu-content.component.ts:46</a></div>
                         </td>
                     </tr>
 
@@ -309,9 +309,12 @@ export type MenuContentVariant &#x3D; &#x27;desktop&#x27; | &#x27;mobile&#x27;;
   selector: &#x27;ng-template[hraMenuGroup]&#x27;,
 })
 export class MenuGroupDirective {
-  /** Types the context as &#x60;MenuGroup&#x60; */
+  /** Types the context as &#x60;MenuGroup&#x60;, and whether it&#x27;s the menu&#x27;s overview (its first group) */
   /* istanbul ignore next */
-  static ngTemplateContextGuard(_dir: MenuGroupDirective, _ctx: unknown): _ctx is { $implicit: MenuGroup } {
+  static ngTemplateContextGuard(
+    _dir: MenuGroupDirective,
+    _ctx: unknown,
+  ): _ctx is { $implicit: MenuGroup; overview?: boolean } {
     return true;
   }
 }

@@ -63,6 +63,8 @@ declare class PageSectionComponent implements PageSectionInstance {
     readonly tagline: _angular_core.InputSignal<string>;
     /** Level of <hx> element to use for the header */
     readonly level: _angular_core.InputSignalWithTransform<number, unknown>;
+    /** Whether the header has a divider below it, as levels 3 to 6 don't */
+    protected readonly underlined: _angular_core.Signal<boolean>;
     /** Icons to display as part of the label */
     readonly icons: _angular_core.InputSignal<string | {
         svgIcon?: string | undefined;

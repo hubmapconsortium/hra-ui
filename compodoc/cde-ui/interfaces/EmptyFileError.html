@@ -244,7 +244,6 @@ import { HraCommonModule } from &#x27;@hra-ui/common&#x27;;
 import { CsvFileLoaderOptions, CsvFileLoaderService } from &#x27;@hra-ui/common/fs&#x27;;
 import { assetUrl, cssUrl } from &#x27;@hra-ui/common/url&#x27;;
 import { ButtonsModule } from &#x27;@hra-ui/design-system/buttons&#x27;;
-import { BreadcrumbItem } from &#x27;@hra-ui/design-system/buttons/breadcrumbs&#x27;;
 import { ErrorIndicatorComponent } from &#x27;@hra-ui/design-system/indicators/error-indicator&#x27;;
 import { StepIndicatorComponent } from &#x27;@hra-ui/design-system/indicators/step-indicator&#x27;;
 import { NavigationModule } from &#x27;@hra-ui/design-system/navigation&#x27;;
@@ -254,10 +253,8 @@ import { ColorMapView, NodesView } from &#x27;@hra-ui/node-dist-vis/models&#x27;
 import { ParseError } from &#x27;papaparse&#x27;;
 import { MarkEmptyFormControlDirective } from &#x27;../../components/empty-form-control/empty-form-control.directive&#x27;;
 import { FileLoadError, FileUploadComponent } from &#x27;../../components/file-upload/file-upload.component&#x27;;
-import { ThemeService } from &#x27;../../services/theme-service/theme.service&#x27;;
 import { VisualizationDataService } from &#x27;../../services/visualization-data-service/visualization-data.service&#x27;;
 import { validateInteger } from &#x27;../../shared/form-validators/is-integer&#x27;;
-import { validatePositive } from &#x27;../../shared/form-validators/is-positive&#x27;;
 import { OrganEntry } from &#x27;../../shared/resolvers/organs.resolver&#x27;;
 
 /** Error when missing required columns in uploaded csv */
@@ -309,31 +306,21 @@ function optionalValue&lt;T&gt;(): T | null {
   styleUrl: &#x27;./create-visualization-page.component.scss&#x27;,
   changeDetection: ChangeDetectionStrategy.OnPush,
   host: {
-    &#x27;[style.--page-background-image]&#x27;: &#x27;backgroundImageUrl()&#x27;,
+    &#x27;[style.background-image]&#x27;: &#x27;backgroundImageUrl()&#x27;,
   },
 })
 export class CreateVisualizationPageComponent {
   /** Organ entries */
   readonly organs &#x3D; input.required&lt;OrganEntry[]&gt;();
 
-  /** Breadcrumbs shown above the page title */
-  readonly breadcrumbs &#x3D; input&lt;BreadcrumbItem[]&gt;();
-
   /** Node data upload component */
   private readonly nodesFileUpload &#x3D; viewChild.required&lt;AnyFileUploadComponent&gt;(&#x27;nodesFileUpload&#x27;);
   /** Color map upload component */
   private readonly customColorMapFileUpload &#x3D; viewChild&lt;AnyFileUploadComponent&gt;(&#x27;customColorMapFileUpload&#x27;);
 
-  /** Light or dark theme, which picks the background image */
-  private readonly theme &#x3D; inject(ThemeService).theme;
-
-  /** Resolved background image URL, in the current theme */
+  /** Resolved background image URL */
   protected readonly backgroundImageUrl &#x3D; cssUrl(
-    assetUrl(() &#x3D;&gt;
-      this.theme() &#x3D;&#x3D;&#x3D; &#x27;dark&#x27;
-        ? &#x27;assets/backgrounds/create-visualization-page-background-dark.png&#x27;
-        : &#x27;assets/backgrounds/create-visualization-page-background.png&#x27;,
-    ),
+    assetUrl(&#x27;assets/backgrounds/create-visualization-page-background.png&#x27;),
   );
 
   /** Form builder */
@@ -380,10 +367,10 @@ export class CreateVisualizationPageComponent {
     }),
     parameters: this.fb.group({
       nodeTargetValue: [{ value: DEFAULT_NODE_TARGET_SELECTOR, disabled: true }],
-      distanceThreshold: [{ value: 1000, disabled: true }, validatePositive()],
-      pixelSizeX: [{ value: 1, disabled: true }, validatePositive()],
-      pixelSizeY: [{ value: 1, disabled: true }, validatePositive()],
-      pixelSizeZ: [{ value: 1, disabled: true }, validatePositive()],
+      distanceThreshold: [{ value: 1000, disabled: true }],
+      pixelSizeX: [{ value: 1, disabled: true }, Validators.min(1)],
+      pixelSizeY: [{ value: 1, disabled: true }, Validators.min(1)],
+      pixelSizeZ: [{ value: 1, disabled: true }, Validators.min(1)],
     }),
     metadata: this.fb.group({
       title: [optionalValue&lt;string&gt;()],
@@ -482,13 +469,13 @@ export class CreateVisualizationPageComponent {
       return undefined;
     }
     const { xAxis, yAxis, cellType } &#x3D; this.visualizationForm.controls[&#x27;headers&#x27;].value;
-    const xError &#x3D; xAxis ? undefined : &#x27;X&#x27;;
-    const yError &#x3D; yAxis ? undefined : &#x27;Y&#x27;;
-    const ctError &#x3D; cellType ? undefined : &#x27;cell type&#x27;;
+    const xError &#x3D; xAxis ? undefined : &#x27;X Axis&#x27;;
+    const yError &#x3D; yAxis ? undefined : &#x27;Y Axis&#x27;;
+    const ctError &#x3D; cellType ? undefined : &#x27;Cell Type&#x27;;
     const errorColumns &#x3D; [xError, yError, ctError].filter((e) &#x3D;&gt; !!e);
 
     return errorColumns.length &gt; 0
-      ? &#x60;Select the required column${errorColumns.length &#x3D;&#x3D;&#x3D; 1 ? &#x27;&#x27; : &#x27;s&#x27;}: ${errorColumns.join(&#x27;, &#x27;)}&#x60;
+      ? &#x60;Please select the required column header${errorColumns.length &#x3D;&#x3D;&#x3D; 1 ? &#x27;&#x27; : &#x27;s&#x27;}: ${[xError, yError, ctError].filter((e) &#x3D;&gt; !!e).join(&#x27;, &#x27;)}&#x60;
       : undefined;
   }
 
@@ -578,14 +565,6 @@ export class CreateVisualizationPageComponent {
   }
 
   /**
-   * Determines whether a dataset has been loaded, even if its columns aren&#x27;t mapped yet
-   * @returns true if the dataset has at least one row
-   */
-  hasDataset(): boolean {
-    return !!this.nodes &amp;&amp; this.nodes.length &gt; 0;
-  }
-
-  /**
    * Determines whether all required fields have been provided
    * @returns true if all required data has been filled in
    */
@@ -601,8 +580,7 @@ export class CreateVisualizationPageComponent {
       !!pixelSizeX &amp;&amp;
       !!pixelSizeY &amp;&amp;
       !!pixelSizeZ &amp;&amp;
-      !!distanceThreshold &amp;&amp;
-      this.visualizationForm.controls[&#x27;parameters&#x27;].valid
+      !!distanceThreshold
     );
   }
 
@@ -669,11 +647,10 @@ export class CreateVisualizationPageComponent {
     }
 
     const { nodes, customColorMap, visualizationForm, colorHeaders } &#x3D; this;
-    const { colorMapType, metadata, parameters } &#x3D; visualizationForm.value;
+    const { colorMapType, metadata } &#x3D; visualizationForm.value;
     const headers &#x3D; visualizationForm.value.headers;
-    const pixelSizes &#x3D; this.getPixelSizes();
 
-    const nodesView &#x3D; new NodesView(this.scaleNodes(nodes, pixelSizes), {
+    const nodesView &#x3D; new NodesView(nodes, {
       &#x27;Cell Type&#x27;: headers?.cellType ?? &#x27;&#x27;,
       &#x27;Cell Ontology ID&#x27;: headers?.ontologyId ?? undefined,
       X: headers?.xAxis ?? &#x27;&#x27;,
@@ -689,78 +666,26 @@ export class CreateVisualizationPageComponent {
           })
         : undefined;
 
+    const nodeTargetSelector &#x3D; visualizationForm.value.parameters
+      ? visualizationForm.value.parameters.nodeTargetValue
+      : undefined;
     const normalizedMetadata &#x3D; this.removeNullishValues({
       ...metadata,
       sourceFileName: this.nodesFileUpload().file?.name,
       colorMapFileName: this.customColorMapFileUpload()?.file?.name,
       organ: metadata?.organ?.label,
-      pixelSize: this.formatPixelSize(pixelSizes),
       creationTimestamp: Date.now(),
     });
 
     const nullishRemovedData &#x3D; this.removeNullishValues({
       nodes: nodesView,
-      nodeTargetSelector: parameters?.nodeTargetValue,
-      maxEdgeDistance: parameters?.distanceThreshold,
+      nodeTargetSelector,
       colorMap: colorMapView,
       metadata: normalizedMetadata,
     });
 
     this.dataService.setData(nullishRemovedData);
     this.router.navigate([&#x27;/visualize&#x27;]);
-  }
-
-  /**
-   * Gets the pixel size of each selected coordinate column
-   * @returns Column and pixel size pairs for the X, Y, and (if selected) Z axes
-   */
-  private getPixelSizes(): [string, number][] {
-    const { headers, parameters } &#x3D; this.visualizationForm.value;
-    const pairs: [string | null | undefined, number | null | undefined][] &#x3D; [
-      [headers?.xAxis, parameters?.pixelSizeX],
-      [headers?.yAxis, parameters?.pixelSizeY],
-      [headers?.zAxis, parameters?.pixelSizeZ],
-    ];
-
-    return pairs.filter((pair): pair is [string, number] &#x3D;&gt; !!pair[0] &amp;&amp; typeof pair[1] &#x3D;&#x3D;&#x3D; &#x27;number&#x27;);
-  }
-
-  /**
-   * Converts node coordinates to micrometers by multiplying them by their axis&#x27; pixel size
-   * @param nodes Nodes to scale
-   * @param pixelSizes Column and pixel size pairs
-   * @returns Scaled copies of the nodes, or the nodes themselves if every pixel size is 1
-   */
-  private scaleNodes(nodes: Record&lt;string, unknown&gt;[], pixelSizes: [string, number][]): Record&lt;string, unknown&gt;[] {
-    const scaledAxes &#x3D; pixelSizes.filter(([, size]) &#x3D;&gt; size !&#x3D;&#x3D; 1);
-    if (scaledAxes.length &#x3D;&#x3D;&#x3D; 0) {
-      return nodes;
-    }
-
-    return nodes.map((node) &#x3D;&gt; {
-      const scaledNode &#x3D; { ...node };
-      for (const [column, size] of scaledAxes) {
-        const value &#x3D; node[column];
-        if (typeof value &#x3D;&#x3D;&#x3D; &#x27;number&#x27;) {
-          scaledNode[column] &#x3D; value * size;
-        }
-      }
-      return scaledNode;
-    });
-  }
-
-  /**
-   * Formats pixel sizes for the sample metadata
-   * @param pixelSizes Column and pixel size pairs
-   * @returns The pixel size if every axis has the same size, otherwise the sizes as &quot;X × Y × Z&quot;
-   */
-  private formatPixelSize(pixelSizes: [string, number][]): number | string | undefined {
-    const sizes &#x3D; pixelSizes.map(([, size]) &#x3D;&gt; size);
-    if (sizes.length &#x3D;&#x3D;&#x3D; 0) {
-      return undefined;
-    }
-
-    return sizes.every((size) &#x3D;&gt; size &#x3D;&#x3D;&#x3D; sizes[0]) ? sizes[0] : sizes.join(&#x27; × &#x27;);
   }
 
   /**
@@ -799,22 +724,22 @@ export class CreateVisualizationPageComponent {
   private formatErrorMessage(error: ExtendedFileLoadError): string {
     switch (error.type) {
       case &#x27;missing-key-error&#x27;:
-        return &#x60;Missing required column${error.keys.length &#x3D;&#x3D;&#x3D; 1 ? &#x27;&#x27; : &#x27;s&#x27;}: ${error.keys.join(&#x27;, &#x27;)}&#x60;;
+        return &#x60;Required column${error.keys.length &#x3D;&#x3D;&#x3D; 1 ? &#x27;&#x27; : &#x27;s&#x27;} missing: ${error.keys.join(&#x27;, &#x27;)}&#x60;;
 
       case &#x27;empty-file-error&#x27;:
-        return &#x27;This file is empty.&#x27;;
+        return &#x27;File is empty.&#x27;;
 
       case &#x27;type-error&#x27;:
-        return &#x60;Unsupported file type: ${error.received}&#x60;;
+        return &#x60;Invalid file type: ${error.received}, expected csv&#x60;;
 
       case &#x27;parse-error&#x27;: {
         if (Array.isArray(error.cause)) {
-          return &#x60;Couldn&#x27;t read ${this.formatCsvErrors(error.cause)}&#x60;;
+          return &#x60;Invalid file: ${this.formatCsvErrors(error.cause)}&#x60;;
         } else if (error.cause instanceof Error) {
-          return &#x27;Colors must be #RRGGBB or [R, G, B].&#x27;;
+          return &#x60;Required color format not detected. Please use #RRGGBB or [R, G, B].&#x60;;
         }
 
-        return &quot;Too many rows couldn&#x27;t be read.&quot;;
+        return &#x27;Invalid file: too many invalid rows.&#x27;;
       }
 
       default:
@@ -832,12 +757,13 @@ export class CreateVisualizationPageComponent {
     const rows &#x3D; errors
       .slice(0, ROW_SAMPLE_SIZE)
       .map((e) &#x3D;&gt; e.row)
-      .filter((r) &#x3D;&gt; r !&#x3D;&#x3D; undefined);
+      .filter((r) &#x3D;&gt; r !&#x3D;&#x3D; undefined)
+      .join(&#x27;, &#x27;);
     const additionalErrorsLength &#x3D; errors.length - ROW_SAMPLE_SIZE;
-    let message &#x3D; &#x60;row${rows.length + Math.max(additionalErrorsLength, 0) &gt; 1 ? &#x27;s&#x27; : &#x27;&#x27;} ${rows.join(&#x27;, &#x27;)}&#x60;;
+    let message &#x3D; &#x60;errors on row${rows.length &gt; 1 ? &#x27;s&#x27; : &#x27;&#x27;} ${rows}&#x60;;
 
     if (additionalErrorsLength &gt; 0) {
-      message +&#x3D; &#x60; and ${additionalErrorsLength} more&#x60;;
+      message +&#x3D; &#x60; and ${additionalErrorsLength} more rows&#x60;;
     }
 
     return message;
@@ -854,11 +780,11 @@ export class CreateVisualizationPageComponent {
       case undefined:
         return &#x27;&#x27;;
       case &#x27;type-error&#x27;:
-        return &#x60;Upload a ${fileDescription} CSV file.&#x60;;
+        return &#x60;Please upload a ${fileDescription} CSV file.&#x60;;
       case &#x27;empty-file-error&#x27;:
-        return &#x60;Upload a ${fileDescription} CSV file with data.&#x60;;
+        return &#x60;Please upload a non-empty ${fileDescription} CSV file.&#x60;;
       default:
-        return &#x27;Upload a file with the required columns.&#x27;;
+        return &#x27;Please upload a file with the required columns.&#x27;;
     }
   }
 }

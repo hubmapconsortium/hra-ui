@@ -765,6 +765,9 @@ customElements.define('compodoc-menu', class extends HTMLElement {
                         </div>
                         <ul class="links collapse " ${ isNormalMode ? 'id="components-links"' : 'id="xs-components-links"' }>
                             <li class="link">
+                                <a href="components/AccordionComponent.html" data-type="entity-link" >AccordionComponent</a>
+                            </li>
+                            <li class="link">
                                 <a href="components/ActionCardActionComponent.html" data-type="entity-link" >ActionCardActionComponent</a>
                             </li>
                             <li class="link">
@@ -805,6 +808,9 @@ customElements.define('compodoc-menu', class extends HTMLElement {
                             </li>
                             <li class="link">
                                 <a href="components/CategoriesComponent.html" data-type="entity-link" >CategoriesComponent</a>
+                            </li>
+                            <li class="link">
+                                <a href="components/ClickableCardComponent.html" data-type="entity-link" >ClickableCardComponent</a>
                             </li>
                             <li class="link">
                                 <a href="components/CodeBlockComponent.html" data-type="entity-link" >CodeBlockComponent</a>

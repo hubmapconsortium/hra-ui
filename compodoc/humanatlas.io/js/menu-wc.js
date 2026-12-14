@@ -93,6 +93,9 @@ customElements.define('compodoc-menu', class extends HTMLElement {
                                     <a href="injectables/DataViewerParamSyncControllerService.html" data-type="entity-link" >DataViewerParamSyncControllerService</a>
                                 </li>
                                 <li class="link">
+                                    <a href="injectables/PageMetadataStrategy.html" data-type="entity-link" >PageMetadataStrategy</a>
+                                </li>
+                                <li class="link">
                                     <a href="injectables/VersionedTableParamSyncControllerService.html" data-type="entity-link" >VersionedTableParamSyncControllerService</a>
                                 </li>
                             </ul>

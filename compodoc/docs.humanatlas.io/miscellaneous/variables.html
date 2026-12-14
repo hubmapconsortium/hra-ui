@@ -213,9 +213,11 @@
     }),
     provideAnalytics(withRouterEvents(), withErrorHandler()),
     provideContentTemplateDefs([
+      AccordionDef,
       ActionCardDef,
       ApiCommandDef,
       ButtonDef,
+      ClickableCardDef,
       DataViewerDef,
       FlexContainerDef,
       GridContainerDef,
@@ -236,7 +238,7 @@
     provideRouter(
       appRoutes,
       withComponentInputBinding(),
-      withInMemoryScrolling({ anchorScrolling: &#x27;enabled&#x27;, scrollPositionRestoration: &#x27;enabled&#x27; }),
+      withInMemoryScrolling({ anchorScrolling: &#x27;disabled&#x27;, scrollPositionRestoration: &#x27;disabled&#x27; }),
     ),
     provideRouterExt(),
   ],
@@ -299,6 +301,20 @@
     component: ContentPageComponent,
     resolve: {
       data: createYamlSpecResolver(&#x27;assets/content/kg-explorer/data.yaml&#x27;, ContentPageDataSchema),
+    },
+  },
+  {
+    path: &#x27;data/hralit&#x27;,
+    component: ContentPageComponent,
+    resolve: {
+      data: createYamlSpecResolver(&#x27;assets/content/hralit-page/data.yaml&#x27;, ContentPageDataSchema),
+    },
+  },
+  {
+    path: &#x27;data/hrapop&#x27;,
+    component: ContentPageComponent,
+    resolve: {
+      data: createYamlSpecResolver(&#x27;assets/content/hrapop-page/data.yaml&#x27;, ContentPageDataSchema),
     },
   },
   {

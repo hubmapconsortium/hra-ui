@@ -132,7 +132,7 @@
             <h3>File</h3>
         </p>
         <p class="comment">
-            <code>/home/workflows/workspace/libs/design-system/navigation/header/src/lib/menu-content/menu-content.component.ts</code>
+            <code>/home/runner/work/hra-ui/hra-ui/libs/design-system/navigation/header/src/lib/menu-content/menu-content.component.ts</code>
         </p>
 
 
@@ -226,14 +226,14 @@
                     <tr>
                         <td class="col-md-4">
                             <div class="io-line">Defined in <a href="" data-line="19"
-                                    class="link-to-prism">/home/workflows/workspace/libs/design-system/navigation/header/src/lib/menu-content/menu-content.component.ts:19</a></div>
+                                    class="link-to-prism">/home/runner/work/hra-ui/hra-ui/libs/design-system/navigation/header/src/lib/menu-content/menu-content.component.ts:19</a></div>
                         </td>
                     </tr>
 
 
             <tr>
                 <td class="col-md-4">
-                        <div class="io-description"><p>Types the context as <code>MenuGroup</code></p>
+                        <div class="io-description"><p>Types the context as <code>MenuGroup</code>, and whether it&#39;s the menu&#39;s overview (its first group)</p>
 </div>
 
                             <div class="io-description">
@@ -309,9 +309,12 @@ export type MenuContentVariant &#x3D; &#x27;desktop&#x27; | &#x27;mobile&#x27;;
   selector: &#x27;ng-template[hraMenuGroup]&#x27;,
 })
 export class MenuGroupDirective {
-  /** Types the context as &#x60;MenuGroup&#x60; */
+  /** Types the context as &#x60;MenuGroup&#x60;, and whether it&#x27;s the menu&#x27;s overview (its first group) */
   /* istanbul ignore next */
-  static ngTemplateContextGuard(_dir: MenuGroupDirective, _ctx: unknown): _ctx is { $implicit: MenuGroup } {
+  static ngTemplateContextGuard(
+    _dir: MenuGroupDirective,
+    _ctx: unknown,
+  ): _ctx is { $implicit: MenuGroup; overview?: boolean } {
     return true;
   }
 }
