@@ -214,6 +214,9 @@
                             <a href="#injectWindow" title="/home/runner/work/hra-ui/hra-ui/libs/common/injectors/src/lib/window.ts" ><b>injectWindow</b>&nbsp;&nbsp;&nbsp;(/.../window.ts)</a>
                         </li>
                         <li>
+                            <a href="#INSTANT_SCROLL" title="/home/runner/work/hra-ui/hra-ui/libs/common/custom-scroll/src/lib/custom-scroll.service.ts" ><b>INSTANT_SCROLL</b>&nbsp;&nbsp;&nbsp;(/.../custom-scroll.service.ts)</a>
+                        </li>
+                        <li>
                             <a href="#INTERSECTION_OBSERVER" title="/home/runner/work/hra-ui/hra-ui/libs/common/src/lib/injection-tokens.ts" ><b>INTERSECTION_OBSERVER</b>&nbsp;&nbsp;&nbsp;(/.../injection-tokens.ts)</a>
                         </li>
                         <li>
@@ -262,6 +265,9 @@
                             <a href="#provideWindow" title="/home/runner/work/hra-ui/hra-ui/libs/common/injectors/src/lib/window.ts" ><b>provideWindow</b>&nbsp;&nbsp;&nbsp;(/.../window.ts)</a>
                         </li>
                         <li>
+                            <a href="#RESTORE_TIMEOUT_MS" title="/home/runner/work/hra-ui/hra-ui/libs/common/custom-scroll/src/lib/custom-scroll.service.ts" ><b>RESTORE_TIMEOUT_MS</b>&nbsp;&nbsp;&nbsp;(/.../custom-scroll.service.ts)</a>
+                        </li>
+                        <li>
                             <a href="#ROUTER" title="/home/runner/work/hra-ui/hra-ui/libs/common/router-ext/src/lib/injectors.ts" ><b>ROUTER</b>&nbsp;&nbsp;&nbsp;(/.../injectors.ts)</a>
                         </li>
                         <li>
@@ -272,6 +278,9 @@
                         </li>
                         <li>
                             <a href="#TELEMETRY_PARAMETER_FILTERS" title="/home/runner/work/hra-ui/hra-ui/libs/common/analytics/plugins/hra-analytics/src/lib/telemetry/telemetry.tokens.ts" ><b>TELEMETRY_PARAMETER_FILTERS</b>&nbsp;&nbsp;&nbsp;(/.../telemetry.tokens.ts)</a>
+                        </li>
+                        <li>
+                            <a href="#USER_SCROLL_EVENTS" title="/home/runner/work/hra-ui/hra-ui/libs/common/custom-scroll/src/lib/custom-scroll.service.ts" ><b>USER_SCROLL_EVENTS</b>&nbsp;&nbsp;&nbsp;(/.../custom-scroll.service.ts)</a>
                         </li>
                         <li>
                             <a href="#WINDOW" title="/home/runner/work/hra-ui/hra-ui/libs/common/src/lib/injection-tokens.ts" ><b>WINDOW</b>&nbsp;&nbsp;&nbsp;(/.../injection-tokens.ts)</a>
@@ -1811,6 +1820,105 @@ Use instead of <code>inject(Router, { optional: true })</code> for better tree s
             <tr>
                 <td class="col-md-4">
                     <div class="io-description"><p>window</p>
+</div>
+                </td>
+            </tr>
+
+        </tbody>
+    </table>
+</section>
+    <h3>/home/runner/work/hra-ui/hra-ui/libs/common/custom-scroll/src/lib/custom-scroll.service.ts</h3>
+    <section data-compodoc="block-properties">
+    <h3></h3>    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="INSTANT_SCROLL"></a>
+                    <span class="name">
+                        <span ><b>INSTANT_SCROLL</b></span>
+                        <a href="#INSTANT_SCROLL"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>ScrollOptions</code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>{ behavior: &#x27;instant&#x27; }</code>
+                    </td>
+                </tr>
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>Jumps even when the page or a site embedding the app sets <code>scroll-behavior: smooth</code></p>
+</div>
+                </td>
+            </tr>
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="RESTORE_TIMEOUT_MS"></a>
+                    <span class="name">
+                        <span ><b>RESTORE_TIMEOUT_MS</b></span>
+                        <a href="#RESTORE_TIMEOUT_MS"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/number" target="_blank" >number</a></code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>3000</code>
+                    </td>
+                </tr>
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>How long to keep retrying a back/forward restore while the page is still growing</p>
+</div>
+                </td>
+            </tr>
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="USER_SCROLL_EVENTS"></a>
+                    <span class="name">
+                        <span ><b>USER_SCROLL_EVENTS</b></span>
+                        <a href="#USER_SCROLL_EVENTS"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>unknown</code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>[&#x27;wheel&#x27;, &#x27;touchstart&#x27;, &#x27;keydown&#x27;, &#x27;mousedown&#x27;] as const</code>
+                    </td>
+                </tr>
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>User input that cancels a pending restore so it never fights the user</p>
 </div>
                 </td>
             </tr>

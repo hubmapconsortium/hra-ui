@@ -187,7 +187,7 @@
     provideRouter(
       appRoutes,
       withComponentInputBinding(),
-      withInMemoryScrolling({ scrollPositionRestoration: &#x27;enabled&#x27; }),
+      withInMemoryScrolling({ anchorScrolling: &#x27;disabled&#x27;, scrollPositionRestoration: &#x27;disabled&#x27; }),
     ),
     provideRouterExt(),
     provideHttpClient(),

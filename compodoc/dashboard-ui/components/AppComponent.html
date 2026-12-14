@@ -257,7 +257,7 @@
                 </tr>
                         <tr>
                             <td class="col-md-4">
-                                <div class="io-line">Defined in <a href="" data-line="30" class="link-to-prism">src/app/app.component.ts:30</a></div>
+                                <div class="io-line">Defined in <a href="" data-line="31" class="link-to-prism">src/app/app.component.ts:31</a></div>
                             </td>
                         </tr>
 
@@ -307,7 +307,7 @@
                 </tr>
                     <tr>
                         <td class="col-md-4">
-                                <div class="io-line">Defined in <a href="" data-line="30" class="link-to-prism">src/app/app.component.ts:30</a></div>
+                                <div class="io-line">Defined in <a href="" data-line="31" class="link-to-prism">src/app/app.component.ts:31</a></div>
                         </td>
                     </tr>
 
@@ -330,6 +330,7 @@
 import { Router, RouterModule } from &#x27;@angular/router&#x27;;
 import { BaseApplicationComponent } from &#x27;@hra-ui/application&#x27;;
 import { HraCommonModule } from &#x27;@hra-ui/common&#x27;;
+import { CustomScrollService } from &#x27;@hra-ui/common/custom-scroll&#x27;;
 import { ButtonsModule } from &#x27;@hra-ui/design-system/buttons&#x27;;
 import { BreadcrumbItem } from &#x27;@hra-ui/design-system/buttons/breadcrumbs&#x27;;
 import { IconsModule } from &#x27;@hra-ui/design-system/icons&#x27;;
@@ -360,6 +361,7 @@ export class AppComponent extends BaseApplicationComponent {
   /** Initialize app */
   constructor() {
     super({ screenSizeNotice: { width: 1280, height: 832 } });
+    inject(CustomScrollService);
     inject(Router).initialNavigation();
   }
 }
