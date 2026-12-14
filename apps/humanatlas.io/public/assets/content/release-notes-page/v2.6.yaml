@@ -1,0 +1,325 @@
+$schema: ../../../app/schemas/content-page/content-page.schema.json
+title: Release Notes
+subtitle: What's new in the Human Reference Atlas.
+headerContent:
+  component: ReleaseNotesVersionSelector
+content:
+  - component: PageSection
+    tagline: '12th Release (v2.6): December 15, 2026'
+    anchor: announcement
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          HuBMAP's Indiana University Mapping Component (MC-IU) has published the 12th Release of the Human Reference Atlas (HRA)
+          in close collaboration with the HuBMAP team and experts from more than 25 other consortia and teams. Users can now query
+          and explore 4,798 anatomical structures, 1,358 cell types, and 2,160 biomarkers linked to ontologies
+          (Uberon/FMA, CL, and HGNC respectively) across scales. Every six months, a new version of Human Reference Atlas data and
+          code is released with user interfaces and APIs that make it possible to visually explore the atlas or to programmatically
+          access the data. Learn more in our *Nature Methods* paper entitled “[Human BioMolecular Atlas Program (HuBMAP): 3D Human Reference Atlas construction and usage](https://doi.org/10.1038/s41592-024-02563-5)”.
+
+  - component: PageSection
+    tagline: Experts
+    anchor: experts
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          Many experts are contributing to the HRA:
+            * 429 working group members
+            * 165 digital object authors
+            * 114 digital object reviewers
+
+  - component: PageSection
+    tagline: Data
+    anchor: data
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          The Human Reference Atlas now includes:
+            * 37 ASCT+B tables with
+              * 4,798 anatomical structures linked to Uberon/FMA
+              * 1,358 cell types linked to Cell Ontology (CL) and Provisional Cell Ontology (PCL)
+              * 2,160 biomarkers linked to HGNC
+            * 27 2D functional tissue unit illustrations
+            * 1 3D functional tissue unit illustration
+            * 81 3D reference objects with 1,392 3D anatomical structures
+            * 43 organ mapping antibody panels (OMAPs)
+            * 1,053 antibody validation reports (AVRs)
+            * 10 cell type annotation crosswalks
+            * 7 vasculature common coordinate framework (VCCF) tables
+            * 12 crosswalk tables from 3D reference objects, functional tissue unit illustrations, and cell type annotation crosswalks to ASCT+B tables
+
+      - component: Button
+        label: Get data
+        href: https://purl.humanatlas.io/collection/hra
+        type: cta
+
+      - component: PageSection
+        tagline: New data
+        anchor: new-digital-objects
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              * 2 2D functional tissue unit illustrations
+                * Mouth, gingival attachment
+                * Pancreas, exocrine pancreas
+              * 3 ASCT+B tables
+                * Prostate, female
+                * Urethra, female
+                * Urethra, male
+              * 5 organ mapping antibody panels (OMAPs)
+                * OMAP-39: Large intestine, PhenoCycler-Fusion
+                * OMAP-40: Lung, PhenoCycler-Fusion
+                * OMAP-41: Skin and lung, IF or 4i
+                * OMAP-42: Skin, COMET
+                * OMAP-43: Spleen and thymus, CODEX (mouse)
+              * 6 millitomes
+                * Lung, female, large
+                * Lung, female, medium
+                * Lung, female, small
+                * Lung, male, large
+                * Lung, male, medium
+                * Lung, male, small
+
+      - component: PageSection
+        tagline: Revised data
+        anchor: revised-digital-objects
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              * 4 2D functional tissue unit illustrations
+                * Mouth, parotid gland
+                * Mouth, sublingual gland
+                * Mouth, submandibular gland
+                * Pancreas, endocrine pancreas
+              * 21 ASCT+B tables
+                * Anatomical systems
+                * Blood vasculature
+                * Bone marrow
+                * Brain
+                * Eye
+                * Fallopian tube
+                * Kidney
+                * Liver
+                * Lymph vasculature
+                * Mouth
+                * Ovary
+                * Pancreas
+                * Peripheral nervous system
+                * Placenta
+                * Prostate
+                * Skeleton
+                * Small intestine
+                * Spleen
+                * Ureter
+                * Urinary bladder
+                * Uterus
+              * 8 cell type annotation crosswalks
+                * CellTypist crosswalk
+                * DeepCell Types crosswalk
+                * DeepCell Types (HuBMAP Edition) crosswalk
+                * FRMatch crosswalk
+                * Pan-human Azimuth crosswalk
+                * popV crosswalk
+                * SpaTial cELl LeARning (STELLAR) crosswalk
+                * Vasculature Common Coordinate Framework (VCCF) crosswalk
+              * 2 crosswalk tables
+                * 3D reference object crosswalk
+                * Functional tissue unit crosswalk
+
+      - component: PageSection
+        tagline: Updated ontologies
+        anchor: ontology-updates
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              Currently, existing ontologies present only a subset of all healthy anatomical structures and cell types. HuBMAP and other teams are actively adding anatomical structure terms and axiom links to Uberon and novel cell types to Cell Ontology (CL) and the Provisional Cell Ontology (PCL) to improve the quality and coverage of these ontologies. The MC-IU team has added more than 3,500 terms and axioms to existing ontologies (see the table below).
+          - component: PageTable
+            variant: alternating
+            columns:
+              - column: ontology
+                label: Ontology
+              - column: published
+                label: Last published release
+                type:
+                  type: link
+                  urlColumn: publishedUrl
+              - column: termsAdded
+                label: Terms added
+                type:
+                  type: numeric
+                  computeTotal: true
+              - column: axiomsAdded
+                label: Axioms added
+                type:
+                  type: numeric
+                  computeTotal: true
+            rows:
+              - ontology: Uberon
+                published: 2026-11-05 Release
+                publishedUrl: https://github.com/obophenotype/uberon/releases/tag/v2026-11-05
+                termsAdded: 520
+                axiomsAdded: 1422
+              - ontology: CL
+                published: 2026-11-13 Release
+                publishedUrl: https://github.com/obophenotype/cell-ontology/releases/tag/v2026-11-13
+                termsAdded: 157
+                axiomsAdded: 474
+              - ontology: PCL
+                published: 2026-11-16 Release
+                publishedUrl: https://github.com/obophenotype/provisional_cell_ontology/releases/tag/v2026-11-16
+                termsAdded: 468
+                axiomsAdded: 468
+          - component: Markdown
+            data: |
+              After new ontology terms are added, temporary identifiers (IDs) and inexact (aka too general) matches can be replaced.
+              Since the 10th HRA release, 803 TEMP IDs in ASCT+B tables and 125 inexact matches in cell
+              type annotation crosswalks have been replaced by proper CL and Uberon terms.
+
+  - component: PageSection
+    tagline: Applications
+    anchor: applications
+    level: 2
+    content:
+      - component: PageSection
+        tagline: Updated apps
+        anchor: updated-apps
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              1. [API](https://apps.humanatlas.io/api): Added new data
+              2. [ASCT+B Reporter](https://apps.humanatlas.io/asctb-reporter/): Added new data
+              3. [Cell Distance Explorer](https://apps.humanatlas.io/cde/): Added new data
+              4. [Cell Population Predictor](https://apps.humanatlas.io/us1): Added new data
+              5. [Dashboard](https://apps.humanatlas.io/dashboard/): Added new data
+              6. [Exploration User Interface](https://apps.humanatlas.io/eui/): Added new data
+              7. [Functional Tissue Unit Explorer](https://apps.humanatlas.io/ftu-explorer/): Added new data
+              8. [Help & Documentation](https://docs.humanatlas.io/): Added new data and updated content
+                 * New [Visual Assets](https://docs.humanatlas.io/visual-assets) page for downloading open-source HRA logos and icons
+                 * New pages for supporting datasets: [HRA Literature](https://docs.humanatlas.io/data/hralit) and [HRA Cell Type Populations](https://docs.humanatlas.io/data/hrapop)
+              9. [HRA Organ Gallery](https://humanatlas.io/hra-organ-gallery): Added new data, now in v2.5.2
+                 * Documented in a [*bioRxiv* preprint](https://www.biorxiv.org/content/10.64898/2026.07.07.737090) and available to install from the [Meta Horizon Store](https://www.meta.com/experiences/5696814507101529/)
+              10. [Knowledge Graph Explorer](https://apps.humanatlas.io/kg-explorer): Added new data
+              11. [Registration User Interface](https://apps.humanatlas.io/rui/): Added new data
+              12. [Tissue Origin Predictor](https://apps.humanatlas.io/us2): Added new data
+              13. [Web Components](https://apps.humanatlas.io/us6): Added new data
+
+      - component: PageSection
+        tagline: New preview apps
+        anchor: new-preview-apps
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              * [Supertree](https://cns-iu.github.io/lung-azimuth-comparison/): Compare how cell type annotation tools label lung cells against a supertree built from 10 Human Reference Atlas crosswalks.
+              * Senotype Explorer
+
+      - component: PageSection
+        tagline: HRA Time Capsule
+        anchor: hra-time-capsule
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              The HRA Time Capsule is a downloadable, citable snapshot of the HRA Knowledge Graph
+              that preserves each release for long-term access and use. Developers can use it to create local installations,
+              mirror sites, and custom deployments without depending on external infrastructure.
+          - component: Button
+            label: Get code
+            href: https://doi.org/10.5281/zenodo.15323983
+            type: cta
+
+      - component: PageSection
+        tagline: NIH BioArt and NIH 3D improvements
+        anchor: nih-bioart-and-nih-3d-improvements
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              HRA assets on NIH BioArt and NIH 3D have been reprocessed using Workflows 2.0, improving visualization and expanding file format support for NIH 3D models. These platforms provide open access to [80 of the 81 HRA 3D reference objects](https://3d.nih.gov/discover?q=hra&sort=relevance) and, shortly after the 12th HRA release, [28 2D functional tissue unit (FTU) illustrations](https://bioart.niaid.nih.gov/discover?q=hra&sort=relevance) for research, education, and visualization.
+
+  - component: PageSection
+    tagline: Other updates
+    anchor: other-updates
+    level: 2
+    content:
+      - component: PageSection
+        tagline: New Human Atlas story
+        anchor: human-atlas-story
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              [Pan-organ Immunosenescence Atlas](https://cns-iu.github.io/hra-scrollytelling/story/6/), the sixth
+              [Human Atlas Story](https://cns-iu.github.io/hra-scrollytelling/), shows how immune cells change with age across
+              organs and how researchers study those changes. It includes a guided tour of the Cell Distance Explorer.
+      - component: PageSection
+        tagline: '4th Hackathon: August 3-5, 2026'
+        anchor: 4th-hackathon
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              [Cyberinfrastructure for Network Science Center](https://cns.iu.edu) hosted the [4th HRA Hackathon](https://cns-iu.github.io/workshops/2026-08-03_hra_hackathon/) at Indiana University in Bloomington, IN, on August 3-5, 2026. This hackathon brought together principal investigators, programmers,
+              and key personnel from teams in the Human BioMolecular Atlas Program ([HuBMAP](https://hubmapconsortium.org)), the Cellular
+              Senescence Network ([SenNet](https://sennetconsortium.org/)), the Common Fund Data Ecosystem ([CFDE](https://cfde.cloud/)),
+              the Kidney Precision Medicine Project ([KPMP](https://www.kpmp.org/)), and the Whole Person Physiome project
+              ([WPP](https://www.nih.gov/news-events/news-releases/nih-launches-landmark-project-whole-person-health-function))
+              to discuss the integration of the HRA with other atlassing efforts.
+      - component: PageSection
+        tagline: '5th Hackathon in Berlin: August 27-28, 2026'
+        anchor: 5th-hackathon
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              The [5th HRA Hackathon](https://cns-iu.github.io/workshops/2026-08-27_hra_hackathon/) was held August 27-28, 2026, at the
+              Berlin Institute of Health at Charité in Berlin. This hackathon brought together principal investigators, programmers,
+              and key personnel from teams in the Human BioMolecular Atlas Program ([HuBMAP](https://hubmapconsortium.org)), the Cellular
+              Senescence Network ([SenNet](https://sennetconsortium.org/)), the Common Fund Data Ecosystem ([CFDE](https://cfde.cloud/)),
+              the Kidney Precision Medicine Project ([KPMP](https://www.kpmp.org/)), and the Whole Person Physiome project
+              ([WPP](https://www.nih.gov/news-events/news-releases/nih-launches-landmark-project-whole-person-health-function)) to
+              discuss the integration of the HRA with other atlassing efforts. Over the course of 2 days, hackathon participants
+              identified focused coding and data projects, set up timelines, and implemented minimum viable products (MVPs) and
+              prototypes on site.
+
+  - component: PageSection
+    tagline: Publications
+    anchor: publications
+    level: 2
+    content:
+      - component: PageSection
+        tagline: Scholarly publications
+        anchor: scholarly-publications
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              * Bueckle, Andreas, Christiane V. R. Hütter, Renata G. Raidou, Chris Bryan, Peter Mindek, Hannes Kaufmann, Niklas Elmqvist, Jörg Menche, and Katy Börner. 2026. “Challenges and Opportunities for Theory-Grounded Data Visualization in Extended Reality.” *IEEE Computer Graphics and Applications* 46 (4): 111–18. [https://doi.org/10.1109/MCG.2026.3685140](https://doi.org/10.1109/MCG.2026.3685140).
+              * Bueckle, Andreas, Chenchen Zhu, Alex Y. H. Wong, Archibald Enninful, Yang Miao, Negin Farzad, Maria Pedersen, Courteney Mattison, Nicholas Sloan, Jason Mares, Cheng Xing, Bruce W. Herr II, Juhi Khare, Yash Kumar, Keyur Parekh, Siddhi Chavan, Paean Luby, Ushma Patel, Yashvardhan Jain, John Hickey, Gary D. Bader, Hemali Phatnani, Vilas Menon, Rong Fan, Peter K. Sorger, Michael Snyder, and Katy Börner. 2026. “Multiscale Harmonization, Semantic Integration, and Immersive Exploration of Single-Cell Data in Support of Novel Biological Insights.” Preprint, *bioRxiv*, July 11. [https://doi.org/10.64898/2026.07.07.737090](https://doi.org/10.64898/2026.07.07.737090).
+              * Bueckle, Andreas, Matthias Stahl, Kelly Krause, Torsten Möller, and Helena Klara Jambor. 2026. “The Companion Website.” *Nature Methods* 23 (11): 2113–15. [https://doi.org/10.1038/s41592-026-03276-7](https://doi.org/10.1038/s41592-026-03276-7). [View PDF](https://cns-iu.github.io/cns-website/content/publications/7xcj7sciird7fwev579et/10.13.2026-bueckle-pov-natscience.pdf).
+              * Donaldson, Devan Ray, Mary Nelson, and Katy Börner. 2026. “Auditing the Human BioMolecular Atlas Program (HuBMAP) Human Reference Atlas (HRA): An Evaluation of Core Digital Objects.” *International Journal of Digital Curation* 20 (1). [https://doi.org/10.2218/ijdc.v20i1.1126](https://doi.org/10.2218/ijdc.v20i1.1126).
+              * Jain, Yashvardhan, Bhargav Desai, Danial Qaurooni, Antara Bhavsar, Peter Kienle, Alison M. Pouch, Kathleen O’Neill, Siddharth Apte, Bruce W. Herr II, Stephen A. Fisher, and Katy Börner. 2026. “Bridging Biomedical Atlas Ecosystem: Cross-Atlas Alignment and Scalable Tissue Specimen Registration.” Preprint, *bioRxiv*, August 18. [https://doi.org/10.64898/2026.08.13.744704](https://doi.org/10.64898/2026.08.13.744704).
+              * Jain, Yashvardhan, Claire L. Walsh, Ekin Yagis, Shahab Aslani, Sonal Nandanwar, Yang Zhou, Juhyung Ha, Katherine S. Gustilo, Joseph Brunet, Shahrokh Rahmani, Paul Tafforeau, Alexandre Bellier, Griffin M. Weber, Peter D. Lee, and Katy Börner. 2026. “Vasculature Segmentation in 3D Hierarchical Phase-Contrast Tomography Images of Human Kidneys.” *Nature Communications* 17 (1): 8273. [https://doi.org/10.1038/s41467-026-74050-8](https://doi.org/10.1038/s41467-026-74050-8).
+              * Kong, Yongxin, and Katy Börner. 2026. “AI-Supported Extraction of Functional Tissue Unit Properties for Human Reference Atlas Construction.” *Communications Biology*, September 7. [https://doi.org/10.1038/s42003-026-10850-4](https://doi.org/10.1038/s42003-026-10850-4).
+              * Sarkar, Sourav, Zhuoyan Li, Gesmira Molla, Anagha Shenoy, Brian Zhang, David Collins, Nicole Vasilevsky, Joseph P. Gaut, Aleix Puig-Barbe, Andreas Bueckle, David Osumi-Sutherland, Katy Börner, Sanjay Jain, and Rahul Satija. 2026. “Organism-Scale Annotation with Pan-Human Azimuth.” Preprint, *bioRxiv*, July 21. [https://doi.org/10.64898/2026.07.16.738997](https://doi.org/10.64898/2026.07.16.738997).
+
+      - component: PageSection
+        tagline: Standard operating procedures (SOPs)
+        anchor: sops
+        level: 3
+        content:
+          - component: PageSection
+            tagline: Revised SOPs
+            anchor: revised-sops
+            level: 4
+            content:
+              - component: Markdown
+                data: |
+                  * [Adding New Datasets to the Human Reference Atlas Organ Gallery](https://doi.org/10.5281/zenodo.20027446)
