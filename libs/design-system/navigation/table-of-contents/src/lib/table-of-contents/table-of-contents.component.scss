@@ -33,6 +33,7 @@
       margin-left: max(0rem, (var(--indentation-level, 2) - 2) * 0.75rem);
       color: vars.$on-surface-variant;
       text-decoration: none;
+      text-wrap: balance;
 
       &:hover {
         background-color: utils.with-alpha(vars.$on-surface, 8%);

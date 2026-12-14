@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 import { MatChipsModule } from '@angular/material/chips';
 import { HraCommonModule } from '@hra-ui/common';
 import { AssetUrlPipe } from '@hra-ui/common/url';
+import { ChipSizeDirective } from '@hra-ui/design-system/chips';
 import { coerceIconList, IconsModule } from '@hra-ui/design-system/icons';
 
 /** Helper component for projecting card actions into the right location */
@@ -18,7 +19,7 @@ export class CollectionCardActionComponent {
 /** Design system collection card */
 @Component({
   selector: 'hra-collection-card',
-  imports: [AssetUrlPipe, HraCommonModule, IconsModule, MatChipsModule],
+  imports: [AssetUrlPipe, ChipSizeDirective, HraCommonModule, IconsModule, MatChipsModule],
   templateUrl: './collection-card.component.html',
   styleUrl: './collection-card.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

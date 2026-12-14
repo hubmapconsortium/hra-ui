@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 import { MatChipsModule } from '@angular/material/chips';
 import { LinkDirective } from '@hra-ui/common/router-ext';
 import { AssetUrlPipe } from '@hra-ui/common/url';
+import { ChipSizeDirective } from '@hra-ui/design-system/chips';
 import { PlainTooltipDirective } from '@hra-ui/design-system/tooltips/plain-tooltip';
 import { TextHyperlinkDirective } from '@hra-ui/design-system/buttons/text-hyperlink';
 
@@ -10,7 +11,14 @@ import { TextHyperlinkDirective } from '@hra-ui/design-system/buttons/text-hyper
  */
 @Component({
   selector: 'hra-gallery-card',
-  imports: [AssetUrlPipe, LinkDirective, MatChipsModule, PlainTooltipDirective, TextHyperlinkDirective],
+  imports: [
+    AssetUrlPipe,
+    ChipSizeDirective,
+    LinkDirective,
+    MatChipsModule,
+    PlainTooltipDirective,
+    TextHyperlinkDirective,
+  ],
   templateUrl: './gallery-card.component.html',
   styleUrl: './gallery-card.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
