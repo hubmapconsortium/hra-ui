@@ -95,19 +95,20 @@ $overrides: (
   body-small-font: $_plain,
   body-small-line-height: 1.125rem,
   body-small-size: 0.75rem,
-  body-small-tracking: 0.025rem,
+  body-small-tracking: 0.006rem,
   body-small-weight: 400,
 );
 
 @mixin custom-variants() {
   & {
-    // Body XL
-    --mat-sys-body-xl: 400 1.0625rem / 1.5 #{$_plain};
-    --mat-sys-body-xl-font: #{$_plain};
+    // Body XL: body large scaled like AtlasNG's content-paragraph, which replaces it
+    --mat-sys-body-xl: var(--mat-sys-body-xl-weight) var(--mat-sys-body-xl-size) / var(--mat-sys-body-xl-line-height)
+      var(--mat-sys-body-xl-font);
+    --mat-sys-body-xl-font: var(--mat-sys-body-large-font);
     --mat-sys-body-xl-line-height: 1.5;
-    --mat-sys-body-xl-size: 1.0625rem;
-    --mat-sys-body-xl-tracking: 0rem;
-    --mat-sys-body-xl-weight: 400;
+    --mat-sys-body-xl-size: calc(var(--mat-sys-body-large-size) * 1.0625);
+    --mat-sys-body-xl-tracking: var(--mat-sys-body-large-tracking);
+    --mat-sys-body-xl-weight: var(--mat-sys-body-large-weight);
 
     // Wordmark
     --mat-sys-wordmark-large: 400 1.5625rem / 2.25rem #{$_brand};
