@@ -2,11 +2,9 @@
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "width": "container",
   "height": "container",
-  "background": {
-    "expr": "themeBackground"
-  },
+  "background": "#fcfcfc",
   "config": {
-    "font": "Nunito Sans Variable",
+    "font": "Metropolis",
     "padding": {
       "top": 0,
       "right": 16,
@@ -14,24 +12,17 @@
       "left": 16
     },
     "axis": {
-      "labelFontSize": 14,
+      "labelFontSize": 12,
       "titleFontSize": 14,
-      "titleFontWeight": 400,
-      "labelFontWeight": 400,
+      "titleFontWeight": 500,
+      "labelFontWeight": 500,
       "titleLineHeight": 21,
-      "labelLineHeight": 21,
-      "titleColor": {
-        "expr": "themeTitleColor"
-      },
-      "labelColor": {
-        "expr": "themeLabelColor"
-      },
+      "labelLineHeight": 18,
+      "titleColor": "#201E3D",
+      "labelColor": "#4B4B5E",
       "ticks": false,
       "domain": false,
-      "labelPadding": 8,
-      "gridColor": {
-        "expr": "themeGridColor"
-      }
+      "labelPadding": 8
     }
   },
   "data": {
@@ -46,42 +37,15 @@
     {
       "name": "colors",
       "value": []
-    },
-    {
-      "name": "themeBackground",
-      "value": "#fcfbfd"
-    },
-    {
-      "name": "themeTitleColor",
-      "value": "#1a1c1e"
-    },
-    {
-      "name": "themeLabelColor",
-      "value": "#414751"
-    },
-    {
-      "name": "themeGridColor",
-      "value": "#c1c7d4"
-    },
-    {
-      "name": "themeMarkColor",
-      "value": "#1a1c1e"
     }
   ],
   "transform": [
     {
-      "calculate": "[datum.type, 'All cells']",
+      "calculate": "[datum.type, 'All Cells']",
       "as": "type"
     },
     {
       "flatten": ["type"]
-    },
-    {
-      "bin": {
-        "step": 5
-      },
-      "field": "distance",
-      "as": "bin_start"
     }
   ],
   "mark": {
@@ -90,19 +54,19 @@
   },
   "encoding": {
     "x": {
-      "field": "bin_start",
-      "type": "quantitative",
+      "field": "distance",
       "title": "Distance (µm)",
+      "bandPosition": 0,
+      "bin": {
+        "step": 5
+      },
       "scale": {
         "domainMin": -5
       },
       "axis": {
         "orient": "top",
-        "tickCount": {
-          "expr": "ceil(width / 80)"
-        },
         "minExtent": 25,
-        "labelFlush": true,
+        "labelFlush": false,
         "grid": true,
         "labelAngle": 0,
         "labelOverlap": true,
@@ -111,7 +75,7 @@
     },
     "y": {
       "aggregate": "count",
-      "title": "Number of cells",
+      "title": "Number of Cells",
       "axis": {
         "minExtent": 70,
         "tickCount": {
@@ -125,7 +89,7 @@
       "scale": {
         "range": [
           {
-            "expr": "'Replaced/repeated in javascript' && colors[0] || themeMarkColor"
+            "expr": "'Replaced/repeated in javascript' && colors[0] || '#000'"
           }
         ]
       }

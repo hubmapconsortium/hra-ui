@@ -1,10 +1,16 @@
-import { ChangeDetectionStrategy, Component, Pipe, PipeTransform, input } from '@angular/core';
+import { OverlayModule } from '@angular/cdk/overlay';
+import { ChangeDetectionStrategy, Component, Pipe, PipeTransform, computed, input, signal } from '@angular/core';
+import { MatButtonModule } from '@angular/material/button';
 import { MatExpansionModule } from '@angular/material/expansion';
+import { MatIconModule } from '@angular/material/icon';
+import { MatMenuModule } from '@angular/material/menu';
 import { HraCommonModule } from '@hra-ui/common';
 import { ButtonsModule } from '@hra-ui/design-system/buttons';
-import { ExpansionPanelComponent } from '@hra-ui/design-system/expansion-panel';
+import { ExpansionPanelActionsComponent, ExpansionPanelComponent } from '@hra-ui/design-system/expansion-panel';
+import { TooltipContent } from '@hra-ui/design-system/tooltip-card';
+import { PlainTooltipDirective } from '@hra-ui/design-system/tooltips/plain-tooltip';
 import { Metadata } from '../../models/metadata';
-import { SkeletonComponent } from '../skeleton/skeleton.component';
+import { TOOLTIP_POSITION_RIGHT_SIDE } from '../../shared/tooltip-position';
 
 /** List of metadata fields that can be hidden */
 const HIDABLE_FIELDS: (keyof Metadata)[] = [
@@ -20,40 +26,6 @@ const HIDABLE_FIELDS: (keyof Metadata)[] = [
   'creationTimestamp',
 ];
 
-/** Fields that example datasets show only with all metadata, since their values are placeholders */
-const EXAMPLE_PLACEHOLDER_FIELDS: (keyof Metadata)[] = ['creationTimestamp'];
-
-/**
- * Checks whether a field holds a placeholder value, which example datasets have in place of real metadata
- *
- * @param metadata Metadata to check
- * @param field Field to check
- * @returns Whether the field holds a placeholder
- */
-function isPlaceholder(metadata: Metadata, field: keyof Metadata): boolean {
-  return metadata.sampleExtra !== undefined && EXAMPLE_PLACEHOLDER_FIELDS.includes(field);
-}
-
-/**
- * Checks whether the metadata has fields that only show with all metadata: empty ones and placeholders
- *
- * @param metadata Metadata to check
- * @returns Whether any field is hidden until all metadata shows
- */
-export function hasHiddenFields(metadata: Metadata): boolean {
-  return HIDABLE_FIELDS.some((field) => metadata[field] === undefined || isPlaceholder(metadata, field));
-}
-
-/** Label and value widths of the skeleton rows shown while the metadata loads, varied like real rows */
-const SKELETON_ROWS = [
-  { label: '8.5rem', value: '90%' },
-  { label: '6rem', value: '70%' },
-  { label: '3.5rem', value: '45%' },
-  { label: '6.5rem', value: '30%' },
-  { label: '8rem', value: '15%' },
-  { label: '7rem', value: '55%' },
-];
-
 /** Defines a pipe that provides a default value if the input is undefined or empty */
 @Pipe({
   name: 'defaultTo',
@@ -65,17 +37,6 @@ export class DefaultToPipe implements PipeTransform {
   }
 }
 
-/** Defines a pipe that drops a URL's protocol, so a link reads as `doi.org/...` instead of `https://doi.org/...` */
-@Pipe({
-  name: 'withoutProtocol',
-  pure: true,
-})
-export class WithoutProtocolPipe implements PipeTransform {
-  transform(url: string): string {
-    return url.replace(/^https?:\/\//, '');
-  }
-}
-
 /**
  * Metadata Component
  */
@@ -83,12 +44,16 @@ export class WithoutProtocolPipe implements PipeTransform {
   selector: 'cde-metadata',
   imports: [
     HraCommonModule,
+    MatButtonModule,
+    MatIconModule,
     MatExpansionModule,
+    OverlayModule,
     DefaultToPipe,
-    WithoutProtocolPipe,
+    MatMenuModule,
+    PlainTooltipDirective,
     ButtonsModule,
     ExpansionPanelComponent,
-    SkeletonComponent,
+    ExpansionPanelActionsComponent,
   ],
   templateUrl: './metadata.component.html',
   styleUrl: './metadata.component.scss',
@@ -98,14 +63,24 @@ export class MetadataComponent {
   /** Input for Metadata Component */
   readonly metadata = input.required<Metadata>();
 
-  /** Whether the metadata is loading, which shows skeleton rows in place of the fields */
-  readonly loading = input(false);
+  /** Defines a reactive signal to track the visibility of empty fields */
+  readonly showEmptyFields = signal(false);
 
-  /** Skeleton rows shown while the metadata loads */
-  protected readonly skeletonRows = SKELETON_ROWS;
+  /** Defines a computed property to check for empty fields */
+  readonly hasEmptyFields = computed(() => {
+    const metadata = this.metadata();
+    return HIDABLE_FIELDS.some((field) => metadata[field] === undefined);
+  });
 
-  /** Whether every field shows, including empty ones and placeholders. Set from the toolbar's Display menu. */
-  readonly showEmptyFields = input(false);
+  /** Sets the tooltip position to the right side */
+  readonly tooltipPosition = TOOLTIP_POSITION_RIGHT_SIDE;
+
+  /** Tooltip content */
+  readonly tooltipContent: TooltipContent[] = [
+    {
+      description: 'Visualization metadata for the sample dataset. Sample files may be viewed in Google Sheets.',
+    },
+  ];
 
   /** Creates a date formatter with default locale */
   readonly dateFormat = new Intl.DateTimeFormat(undefined, {
@@ -121,14 +96,18 @@ export class MetadataComponent {
     second: '2-digit',
   });
 
+  /** Flag to check if info tooltip is open */
+  tooltipOpen = false;
+
   /** Checks if a field is visible based on its value and the showEmptyFields signal */
   isFieldVisible(field: keyof Metadata): boolean {
-    if (this.loading()) {
-      return false;
-    }
-
     const value = this.metadata()[field];
-    return this.showEmptyFields() || (value !== undefined && value !== '' && !isPlaceholder(this.metadata(), field));
+    return this.showEmptyFields() || (value !== undefined && value !== '');
+  }
+
+  /** Toggle function for the show/hide buttons */
+  toggleEmptyFields(): void {
+    this.showEmptyFields.set(!this.showEmptyFields());
   }
 
   /** Formats the creation timestamp using a given formatter */
