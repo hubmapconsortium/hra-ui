@@ -29,9 +29,9 @@ export class AppComponent extends BaseApplicationComponent {
 
   /** Call to action message */
   protected readonly cta: CtaConfig = {
-    description: '🎉  11th Release (v2.5) has arrived!',
+    description: '🎉  12th Release (v2.6) has arrived!',
     action: 'Learn more',
-    url: 'https://humanatlas.io/release-notes/v2.5',
+    url: 'https://humanatlas.io/release-notes/v2.6',
   };
 
   /** Whether the CTA is dismissed or not */

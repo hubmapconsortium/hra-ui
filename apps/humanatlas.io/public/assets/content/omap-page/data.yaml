@@ -48,9 +48,9 @@ content:
         verticalDividers: true
         label: Release version
         items:
-          - label: 11th Release (v2.5)
-            version: v2.5
-            csvUrl: assets/content/omap-page/table-data/omaps_release11.csv
+          - label: 12th Release (v2.6)
+            version: v2.6
+            csvUrl: assets/content/omap-page/table-data/omaps_release12.csv
             columns: &table_columns
               - column: omapId
                 label: OMAP ID
@@ -84,6 +84,10 @@ content:
               - column: bp
                 label: '#BP'
                 type: numeric
+          - label: 11th Release (v2.5)
+            version: v2.5
+            csvUrl: assets/content/omap-page/table-data/omaps_release11.csv
+            columns: *table_columns
           - label: 10th Release (v2.4)
             version: v2.4
             csvUrl: assets/content/omap-page/table-data/omaps_release10.csv
