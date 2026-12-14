@@ -31,8 +31,9 @@ jobs:
           filter: tree:0
 
       - name: Enable task distribution via Nx Cloud
+        # Pin to the workspace's nx version; npx would otherwise fetch the latest nx
         run: |
-          npx nx start-ci-run --distribute-on="3 linux-medium-plus-js" \
+          npx nx@$(node -p "require('./package.json').devDependencies.nx") start-ci-run --distribute-on="3 linux-medium-plus-js" \
             --stop-agents-after="build,build-webcomponent,build-storybook,lint,test,compodoc:ci"
 
       - name: Set up Node.js
