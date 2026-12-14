@@ -15,6 +15,7 @@
 
   .header {
     .image {
+      display: block;
       width: 100%;
       aspect-ratio: 16 / 9;
     }
@@ -61,8 +62,8 @@
 
     .content {
       .subtagline {
-        @include utils.use-font(title, small);
-        color: vars.$on-surface-variant;
+        @include atlasng-overline.styles();
+        margin-bottom: 0.25rem;
       }
 
       .tagline {
@@ -100,6 +101,10 @@
     border: 0.0625rem solid vars.$outline;
     border-radius: 0.75rem;
     background-color: vars.$on-primary;
+
+    .content .description {
+      @include utils.use-font(body, large);
+    }
   }
 
   &.hra-action-card-variant-outlined {
@@ -108,12 +113,16 @@
 
       .eyebrow {
         @include atlasng-overline.styles();
-        margin-bottom: 0.75rem;
+        margin-bottom: 0.25rem;
       }
 
       .tagline {
         margin-bottom: 0.5rem;
       }
+    }
+
+    mat-divider + .content {
+      margin-top: 0.75rem;
     }
   }
 
