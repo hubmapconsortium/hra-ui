@@ -33,7 +33,9 @@ describe('HeaderComponent', () => {
     await render(HeaderComponent, { providers });
 
     // Open the menu
-    const button = screen.getByRole('button', { name: /main navigation/i });
+    const button = screen
+      .getAllByRole('button', { name: 'Apps' })
+      .find((element) => element.matches('[mat-icon-button]')) as HTMLElement;
     await userEvent.click(button);
     expect(screen.queryByText(group.label)).toBeDefined();
 
@@ -59,6 +61,30 @@ describe('HeaderComponent', () => {
     const button = screen.getByRole('button', { name: /main navigation/i });
     await userEvent.click(button);
     expect(screen.queryAllByText(menu.label).length).toBeGreaterThan(0);
+  });
+
+  it('should render top-level links in the bar', async () => {
+    const link = MENUS.find((menu) => menu.type === 'link');
+    await render(HeaderComponent, { providers });
+
+    expect(screen.getByRole('link', { name: link?.label })).toHaveAttribute('href', link?.url);
+  });
+
+  it('should show the navigation categories after the logo and a divider by default', async () => {
+    const { container } = await render(HeaderComponent, { providers });
+
+    const children = Array.from(container.querySelector('.menus')?.children ?? []).map((child) =>
+      child.classList.contains('filler') ? 'filler' : child.tagName.toLowerCase(),
+    );
+    expect(children.slice(0, 3)).toEqual(['hra-brand-logo', 'mat-divider', 'hra-navigation-category-toggle']);
+    expect(children.indexOf('filler')).toBeGreaterThan(children.lastIndexOf('hra-navigation-category-toggle'));
+  });
+
+  it('should show the navigation categories at the end when navigationPosition is end', async () => {
+    const { container } = await render(HeaderComponent, { providers, inputs: { navigationPosition: 'end' } });
+
+    expect(container.querySelector('.logo-divider')).toBeNull();
+    expect(container.querySelector('.menus > :nth-child(2)')).toHaveClass('filler');
   });
 
   it('should show an indeterminate progress bar when `progress === true`', async () => {

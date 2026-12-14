@@ -9,8 +9,12 @@ describe('MobileMenuComponent', () => {
     });
 
     for (const menu of MENUS) {
-      const group = menu.items.find((item) => item.type === 'group');
-      screen.getByText(group?.label ?? '');
+      if (menu.type === 'link') {
+        screen.getByRole('link', { name: menu.label });
+      } else {
+        const group = menu.items.find((item) => item.type === 'group');
+        screen.getByText(group?.label ?? '');
+      }
     }
 
     screen.getByText(HUBMAP_MENU[0].label);

@@ -1,4 +1,6 @@
 @use '@angular/material' as mat;
+@use '../../../../styles/atlasng-text-colors';
+@use '../../../../styles/nav-text-button';
 @use '../../../../styles/utils';
 @use '../../../../styles/vars';
 
@@ -8,6 +10,7 @@
   top: 0;
   width: 100%;
   z-index: 200;
+  text-wrap: balance;
   background-color: utils.with-alpha(vars.$surface-bright, 80%);
   backdrop-filter: blur(10rem);
   box-shadow: 0rem 0.25rem 0.25rem 0rem utils.with-alpha(vars.$secondary, 20%);
@@ -28,8 +31,45 @@
       height: 4.5rem;
     }
 
+    // Sized like AtlasNG's header shell divider
+    .logo-divider {
+      height: 2.5rem;
+      margin: 0 1.25rem;
+      @include mat.divider-overrides(
+        (
+          color: vars.$outline,
+        )
+      );
+    }
+
+    .link {
+      flex-shrink: 0;
+      white-space: nowrap;
+      @include atlasng-text-colors.overrides();
+      @include mat.button-overrides(
+        (
+          text-container-shape: vars.$corner-extra-small,
+          text-horizontal-padding: 0.5rem,
+          text-label-text-color: vars.$on-surface,
+          text-label-text-font: vars.$body-large-font,
+          text-label-text-size: vars.$body-large-size,
+          text-label-text-tracking: vars.$body-large-tracking,
+          text-label-text-weight: 600,
+          text-state-layer-color: transparent,
+        )
+      );
+
+      &:is(:hover, :focus-visible) .link-text {
+        @include nav-text-button.underline();
+      }
+
+      &:focus-visible {
+        @include utils.inset-outline(vars.$on-surface);
+      }
+    }
+
     &.mobile-menu-open {
-      background-color: vars.$surface-dim;
+      background-color: vars.$surface-bright;
       backdrop-filter: none;
     }
 
@@ -48,4 +88,27 @@
       color: vars.$outline-variant,
     )
   );
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .menu-enter {
+    animation: menu-enter vars.$motion-duration-short4 vars.$motion-easing-emphasized-decelerate;
+  }
+
+  .menu-leave {
+    animation: menu-leave vars.$motion-duration-short2 vars.$motion-easing-linear forwards;
+  }
+}
+
+@keyframes menu-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-0.5rem);
+  }
+}
+
+@keyframes menu-leave {
+  to {
+    opacity: 0;
+  }
 }

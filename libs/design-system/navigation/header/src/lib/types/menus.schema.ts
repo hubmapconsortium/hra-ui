@@ -60,13 +60,26 @@ export const MenuSchema = z
   })
   .meta({ id: 'HeaderMenu' });
 
+/** A top-level link shown alongside the menus */
+export type MenuLink = z.infer<typeof MenuLinkSchema>;
+/** Schema for a top-level link */
+export const MenuLinkSchema = z
+  .object({
+    type: z.literal('link'),
+    id: z.string(),
+    label: z.string(),
+    url: z.string().url(),
+    external: z.boolean().optional(),
+  })
+  .meta({ id: 'HeaderMenuLink' });
+
 /** Multiple menus */
 export type Menus = z.infer<typeof MenusSchema>;
 /** Schema for multiple menus */
 export const MenusSchema = z
   .object({
     $schema: z.string(),
-    menus: MenuSchema.array(),
+    menus: z.union([MenuSchema, MenuLinkSchema]).array(),
   })
   .meta({ id: 'HeaderMenus' });
 
