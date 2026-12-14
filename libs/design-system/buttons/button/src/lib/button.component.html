@@ -20,6 +20,14 @@
       <mat-icon>{{ icon() }}</mat-icon>
     </a>
   }
+  @case ('outlined') {
+    <a mat-stroked-button [disabled]="disabled()" [hraLink]="href()" [hraLinkExternal]="external()">
+      {{ label() }}
+      @if (icon()) {
+        <mat-icon>{{ icon() }}</mat-icon>
+      }
+    </a>
+  }
   @case ('cta') {
     <a
       mat-button

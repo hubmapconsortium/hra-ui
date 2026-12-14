@@ -4,11 +4,19 @@
 
 :host {
   display: block;
-  --hra-navigation-item-padding-left: 2.25rem;
+  --hra-navigation-item-font-weight: 400;
+  --hra-navigation-item-margin: 0;
+  --hra-navigation-item-padding: 0.375rem 1rem;
 
   ::ng-deep .mat-expansion-panel-body {
     padding: 0;
   }
+
+  @include mat.list-overrides(
+    (
+      list-item-label-text-color: vars.$on-surface-variant,
+    )
+  );
 
   @include mat.expansion-overrides(
     (
@@ -16,29 +24,42 @@
       container-background-color: transparent,
       header-collapsed-state-height: 1.5rem,
       header-expanded-state-height: 1.5rem,
-      header-hover-state-layer-color: utils.with-alpha(vars.$secondary, 8%),
-      header-text-font: vars.$label-large-font,
-      header-text-size: vars.$label-large-size,
-      header-text-weight: vars.$label-large-weight,
-      header-text-line-height: vars.$label-large-line-height,
-      header-text-tracking: vars.$label-large-tracking,
+      header-focus-state-layer-color: transparent,
+      header-text-font: vars.$body-medium-font,
+      header-text-size: vars.$body-medium-size,
+      header-text-weight: 600,
+      header-text-line-height: vars.$body-medium-line-height,
+      header-text-tracking: vars.$body-medium-tracking,
     )
   );
 
   .category {
     box-shadow: none;
-    margin: 0.5rem 0;
+    margin: 0.25rem 0;
 
     .header {
-      border-radius: 0.5rem;
+      border-radius: vars.$corner-full;
       padding: 0.5rem 1rem;
+
+      &:focus-visible {
+        @include utils.inset-outline(vars.$on-surface);
+      }
 
       ::ng-deep .mat-content {
         align-items: center;
         gap: 0.75rem;
       }
 
-      @include utils.use-font(label, medium);
+      mat-icon {
+        color: vars.$on-surface-variant;
+      }
     }
+  }
+
+  .children {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+    padding-top: 0.125rem;
   }
 }

@@ -37,7 +37,7 @@ export class ButtonComponent {
   readonly external = input<boolean>(true);
 
   /** Button version */
-  readonly type = input<'default' | 'flat' | 'cta' | 'fab'>('default');
+  readonly type = input<'default' | 'flat' | 'outlined' | 'cta' | 'fab'>('default');
 
   /** Button color variant */
   readonly variant = input<ButtonVariant>('primary');

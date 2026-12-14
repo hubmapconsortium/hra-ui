@@ -1,0 +1,28 @@
+<mat-accordion multi>
+  @for (panel of panelsWithContent(); track $index) {
+    <mat-expansion-panel>
+      <div
+        ngProjectAs="mat-expansion-panel-header"
+        [attr.role]="level() ? 'heading' : null"
+        [attr.aria-level]="level() ?? null"
+      >
+        <mat-expansion-panel-header>
+          <mat-panel-title>{{ panel.title }}</mat-panel-title>
+          @if (panel.description) {
+            <mat-panel-description>{{ panel.description }}</mat-panel-description>
+          }
+        </mat-expansion-panel-header>
+      </div>
+
+      @if (divider()) {
+        <mat-divider class="divider" />
+      }
+
+      <div class="content">
+        @for (item of panel.content; track $index) {
+          <ng-container *hraContentTemplateOutlet="item" />
+        }
+      </div>
+    </mat-expansion-panel>
+  }
+</mat-accordion>

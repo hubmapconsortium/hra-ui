@@ -1,5 +1,5 @@
-import { ChangeDetectionStrategy, Component, effect, input, signal } from '@angular/core';
-import { HraCommonModule } from '@hra-ui/common';
+import { ChangeDetectionStrategy, Component, effect, inject, input, linkedSignal, viewChild } from '@angular/core';
+import { HraCommonModule, WINDOW } from '@hra-ui/common';
 import { IconsModule } from '@hra-ui/design-system/icons';
 
 /**
@@ -26,17 +26,25 @@ export class CountCardComponent {
   /** Icon */
   readonly icon = input.required<string>();
 
+  /** Whether the user prefers reduced motion */
+  protected readonly reducedMotion = inject(WINDOW)?.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
+
+  /** Animated count, rendered by the defer block once the count is in view */
+  private readonly animatedCount = viewChild('animatedCount');
+
   /** Number currently displayed in count */
-  protected readonly currentCount = signal(0);
+  protected readonly currentCount = linkedSignal(() => (this.reducedMotion ? this.count() : 0));
 
   /**
    * Constructor that initializes the count card component.
-   * Starts the count up animation.
+   * Starts the count up animation once the count is in view.
    */
   constructor() {
     effect((onCleanup) => {
-      const cleanup = this.startCountUp(this.count(), 100);
-      onCleanup(cleanup);
+      if (this.animatedCount() && !this.reducedMotion) {
+        const cleanup = this.startCountUp(this.count(), 100);
+        onCleanup(cleanup);
+      }
     });
   }
 
