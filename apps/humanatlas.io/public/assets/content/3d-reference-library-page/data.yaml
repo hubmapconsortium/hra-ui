@@ -1046,7 +1046,7 @@ content:
                     crosswalkUrl: https://cdn.humanatlas.io/digital-objects/ref-organ/placenta-full-term-female/v1.1/assets/crosswalk.csv
                     files: []
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Male
                     alt: Prostate, Male
@@ -1663,7 +1663,7 @@ content:
                     crosswalkUrl: https://cdn.humanatlas.io/digital-objects/ref-organ/placenta-full-term-female/v1.1/assets/crosswalk.csv
                     files: []
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Male
                     alt: Prostate, Male
@@ -2250,7 +2250,7 @@ content:
                     crosswalkUrl: https://cdn.humanatlas.io/digital-objects/ref-organ/placenta-full-term-female/v1.1/assets/crosswalk.csv
                     files: []
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Male
                     alt: Prostate, Male
@@ -2792,7 +2792,7 @@ content:
                     crosswalkUrl: https://cdn.humanatlas.io/digital-objects/ref-organ/placenta-full-term-female/v1.1/assets/crosswalk.csv
                     files: []
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Male
                     alt: Prostate, Male
@@ -3325,7 +3325,7 @@ content:
                     crosswalkUrl: https://cdn.humanatlas.io/digital-objects/ref-organ/placenta-full-term-female/v1.1/assets/crosswalk.csv
                     files: []
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Male
                     alt: Prostate, Male
@@ -3822,7 +3822,7 @@ content:
                     crosswalkUrl: https://cdn.humanatlas.io/digital-objects/ref-organ/placenta-full-term-female/v1.0/assets/crosswalk.csv
                     files: []
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Male
                     alt: Prostate, Male
@@ -4315,7 +4315,7 @@ content:
                     crosswalkUrl: https://cdn.humanatlas.io/digital-objects/ref-organ/placenta-full-term-female/v1.0/assets/crosswalk.csv
                     files: []
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Male
                     alt: Prostate, Male
@@ -4755,7 +4755,7 @@ content:
                     crosswalkUrl: https://cdn.humanatlas.io/digital-objects/ref-organ/placenta-full-term-female/v1.0/assets/crosswalk.csv
                     files: []
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Male
                     alt: Prostate, Male
@@ -5165,7 +5165,7 @@ content:
                     crosswalkUrl: https://cdn.humanatlas.io/digital-objects/ref-organ/placenta-full-term-female/v1.0/assets/crosswalk.csv
                     files: []
               - label: Prostate
-                icon: organ:prostate
+                icon: organ:prostate-male
                 cards:
                   - label: Male
                     alt: Prostate, Male
