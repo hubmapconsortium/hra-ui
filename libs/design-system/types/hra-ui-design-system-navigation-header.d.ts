@@ -84,6 +84,16 @@ declare const MenuSchema: z.ZodObject<{
         type: z.ZodLiteral<"divider">;
     }, z.core.$strip>]>>;
 }, z.core.$strip>;
+/** A top-level link shown alongside the menus */
+type MenuLink = z.infer<typeof MenuLinkSchema>;
+/** Schema for a top-level link */
+declare const MenuLinkSchema: z.ZodObject<{
+    type: z.ZodLiteral<"link">;
+    id: z.ZodString;
+    label: z.ZodString;
+    url: z.ZodString;
+    external: z.ZodOptional<z.ZodBoolean>;
+}, z.core.$strip>;
 
 /** Call to action configuration */
 interface CtaConfig {
@@ -112,7 +122,7 @@ declare class HeaderComponent {
         }[];
     }[]>;
     /** All other menus */
-    readonly menus: _angular_core.InputSignal<{
+    readonly menus: _angular_core.InputSignal<({
         type: "menu";
         id: string;
         label: string;
@@ -143,9 +153,20 @@ declare class HeaderComponent {
                 }[];
             })[] | undefined;
         })[];
-    }[]>;
+    } | {
+        type: "link";
+        id: string;
+        label: string;
+        url: string;
+        external?: boolean | undefined;
+    })[]>;
     /** Breadcrumb items */
     readonly breadcrumbs: _angular_core.InputSignal<BreadcrumbItem[] | undefined>;
+    /**
+     * Where the navigation categories sit on wide screens: at the start, after the logo and a divider,
+     * like AtlasNG's header shell, or at the end, by the menu button
+     */
+    readonly navigationPosition: _angular_core.InputSignal<"start" | "end">;
     /**
      * Progress bar progress.
      * Use `true` for an indeterminate bar and values between `0` and `100` for a determinate bar.
@@ -156,7 +177,7 @@ declare class HeaderComponent {
     readonly ctaDismissed: _angular_core.ModelSignal<boolean>;
     /** Progress bar mode */
     protected readonly progressMode: _angular_core.Signal<ProgressBarMode>;
-    /** Whether the screen is currently mobile sized */
+    /** Whether the screen is too narrow for the desktop menus (below Material's medium breakpoint) */
     protected readonly isMobile: _angular_core.Signal<boolean>;
     /** Reference to this component's html element */
     private readonly elementRef;
@@ -221,7 +242,7 @@ declare class HeaderComponent {
      */
     private updateMenuPositions;
     static ɵfac: _angular_core.ɵɵFactoryDeclaration<HeaderComponent, never>;
-    static ɵcmp: _angular_core.ɵɵComponentDeclaration<HeaderComponent, "hra-header", never, { "cta": { "alias": "cta"; "required": false; "isSignal": true; }; "hubmapMenu": { "alias": "hubmapMenu"; "required": false; "isSignal": true; }; "menus": { "alias": "menus"; "required": false; "isSignal": true; }; "breadcrumbs": { "alias": "breadcrumbs"; "required": false; "isSignal": true; }; "progress": { "alias": "progress"; "required": false; "isSignal": true; }; "ctaDismissed": { "alias": "ctaDismissed"; "required": false; "isSignal": true; }; }, { "ctaDismissed": "ctaDismissedChange"; }, never, ["*"], true, never>;
+    static ɵcmp: _angular_core.ɵɵComponentDeclaration<HeaderComponent, "hra-header", never, { "cta": { "alias": "cta"; "required": false; "isSignal": true; }; "hubmapMenu": { "alias": "hubmapMenu"; "required": false; "isSignal": true; }; "menus": { "alias": "menus"; "required": false; "isSignal": true; }; "breadcrumbs": { "alias": "breadcrumbs"; "required": false; "isSignal": true; }; "navigationPosition": { "alias": "navigationPosition"; "required": false; "isSignal": true; }; "progress": { "alias": "progress"; "required": false; "isSignal": true; }; "ctaDismissed": { "alias": "ctaDismissed"; "required": false; "isSignal": true; }; }, { "ctaDismissed": "ctaDismissedChange"; }, never, ["*"], true, never>;
 }
 
 /** A hubmap menu item */
@@ -264,7 +285,7 @@ declare const HubmapMenuSchema: z.ZodObject<{
 /** Hubmap menu objects */
 declare const HUBMAP_MENU: HubmapMenuGroup[];
 /** Menus objects */
-declare const MENUS: Menu[];
+declare const MENUS: (Menu | MenuLink)[];
 
 export { HUBMAP_MENU as DEFAULT_HUBMAP_MENU, MENUS as DEFAULT_MENUS, HeaderComponent };
-export type { CtaConfig, HubmapMenu, HubmapMenuGroup, HubmapMenuItem, Menu, MenuDivider, MenuGroup, MenuItem };
+export type { CtaConfig, HubmapMenu, HubmapMenuGroup, HubmapMenuItem, Menu, MenuDivider, MenuGroup, MenuItem, MenuLink };

@@ -334,12 +334,13 @@ import { MatDividerModule } from &#x27;@angular/material/divider&#x27;;
 import { MatIconModule } from &#x27;@angular/material/icon&#x27;;
 import { MatProgressBarModule, ProgressBarMode } from &#x27;@angular/material/progress-bar&#x27;;
 import { EventType } from &#x27;@angular/router&#x27;;
-import { Breakpoints, watchBreakpoint } from &#x27;@hra-ui/cdk/breakpoints&#x27;;
-import { injectRouter } from &#x27;@hra-ui/common/router-ext&#x27;;
+import { watchBreakpoint } from &#x27;@hra-ui/cdk/breakpoints&#x27;;
+import { injectRouter, LinkDirective } from &#x27;@hra-ui/common/router-ext&#x27;;
 import { BrandModule } from &#x27;@hra-ui/design-system/brand&#x27;;
 import { ButtonsModule } from &#x27;@hra-ui/design-system/buttons&#x27;;
 import { BreadcrumbItem } from &#x27;@hra-ui/design-system/buttons/breadcrumbs&#x27;;
 import { CtaBarComponent } from &#x27;@hra-ui/design-system/navigation/cta-bar&#x27;;
+import { PlainTooltipDirective } from &#x27;@hra-ui/design-system/tooltips/plain-tooltip&#x27;;
 import { explicitEffect } from &#x27;ngxtension/explicit-effect&#x27;;
 import { filter } from &#x27;rxjs&#x27;;
 import { DesktopMenuComponent } from &#x27;./desktop-menu/desktop-menu.component&#x27;;
@@ -375,6 +376,7 @@ const DESKTOP_MENU_POSITIONS: ConnectedPosition[] &#x3D; [
   selector: &#x27;hra-header&#x27;,
   imports: [
     HraCommonModule,
+    LinkDirective,
     OverlayModule,
     MatDividerModule,
     MatIconModule,
@@ -384,6 +386,7 @@ const DESKTOP_MENU_POSITIONS: ConnectedPosition[] &#x3D; [
     CtaBarComponent,
     DesktopMenuComponent,
     MobileMenuComponent,
+    PlainTooltipDirective,
   ],
   templateUrl: &#x27;./header.component.html&#x27;,
   styleUrl: &#x27;./header.component.scss&#x27;,
@@ -400,6 +403,11 @@ export class HeaderComponent {
   /** Breadcrumb items */
   readonly breadcrumbs &#x3D; input&lt;BreadcrumbItem[]&gt;();
   /**
+   * Where the navigation categories sit on wide screens: at the start, after the logo and a divider,
+   * like AtlasNG&#x27;s header shell, or at the end, by the menu button
+   */
+  readonly navigationPosition &#x3D; input&lt;&#x27;start&#x27; | &#x27;end&#x27;&gt;(&#x27;start&#x27;);
+  /**
    * Progress bar progress.
    * Use &#x60;true&#x60; for an indeterminate bar and values between &#x60;0&#x60; and &#x60;100&#x60; for a determinate bar.
    * Using false disables and hides the progress bar.
@@ -414,8 +422,8 @@ export class HeaderComponent {
     return typeof this.progress() &#x3D;&#x3D;&#x3D; &#x27;boolean&#x27; ? &#x27;indeterminate&#x27; : &#x27;determinate&#x27;;
   });
 
-  /** Whether the screen is currently mobile sized */
-  protected readonly isMobile &#x3D; watchBreakpoint(Breakpoints.Mobile);
+  /** Whether the screen is too narrow for the desktop menus (below Material&#x27;s medium breakpoint) */
+  protected readonly isMobile &#x3D; watchBreakpoint(&#x27;(max-width: 959.98px)&#x27;);
   /** Reference to this component&#x27;s html element */
   private readonly elementRef &#x3D; inject&lt;ElementRef&lt;Element&gt;&gt;(ElementRef);
 

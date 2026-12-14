@@ -238,7 +238,7 @@
                 </tr>
                         <tr>
                             <td class="col-md-2" colspan="2">
-                                    <div class="io-line">Defined in <a href="" data-line="15" class="link-to-prism">cards/collection-card/src/lib/collection-card.component.ts:15</a></div>
+                                    <div class="io-line">Defined in <a href="" data-line="16" class="link-to-prism">cards/collection-card/src/lib/collection-card.component.ts:16</a></div>
                             </td>
                         </tr>
                 <tr>
@@ -263,6 +263,7 @@
 import { MatChipsModule } from &#x27;@angular/material/chips&#x27;;
 import { HraCommonModule } from &#x27;@hra-ui/common&#x27;;
 import { AssetUrlPipe } from &#x27;@hra-ui/common/url&#x27;;
+import { ChipSizeDirective } from &#x27;@hra-ui/design-system/chips&#x27;;
 import { coerceIconList, IconsModule } from &#x27;@hra-ui/design-system/icons&#x27;;
 
 /** Helper component for projecting card actions into the right location */
@@ -279,7 +280,7 @@ export class CollectionCardActionComponent {
 /** Design system collection card */
 @Component({
   selector: &#x27;hra-collection-card&#x27;,
-  imports: [AssetUrlPipe, HraCommonModule, IconsModule, MatChipsModule],
+  imports: [AssetUrlPipe, ChipSizeDirective, HraCommonModule, IconsModule, MatChipsModule],
   templateUrl: &#x27;./collection-card.component.html&#x27;,
   styleUrl: &#x27;./collection-card.component.scss&#x27;,
   changeDetection: ChangeDetectionStrategy.OnPush,
