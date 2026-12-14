@@ -26,9 +26,8 @@ content:
       - component: Markdown
         data: |
           Many experts are contributing to the HRA:
-            * 429 working group members
-            * 165 digital object authors
-            * 114 digital object reviewers
+            * 429 HRA working group members
+            * 235 unique HRA digital object authors and reviewers
 
   - component: PageSection
     tagline: Data
@@ -138,7 +137,7 @@ content:
         content:
           - component: Markdown
             data: |
-              Currently, existing ontologies present only a subset of all healthy anatomical structures and cell types. HuBMAP and other teams are actively adding anatomical structure terms and axiom links to Uberon and novel cell types to Cell Ontology (CL) and the Provisional Cell Ontology (PCL) to improve the quality and coverage of these ontologies. The MC-IU team has added more than 3,500 terms and axioms to existing ontologies (see the table below).
+              Currently, existing ontologies present only a subset of all healthy anatomical structures and cell types. HuBMAP and other teams are actively adding anatomical structure terms and axiom links to Uberon, novel cell types to Cell Ontology (CL) and the Provisional Cell Ontology (PCL), and assay types to the Experimental Factor Ontology (EFO) to improve the quality and coverage of these ontologies. The MC-IU team has added more than 3,500 terms and axioms to existing ontologies (see the table below).
           - component: PageTable
             variant: alternating
             columns:
@@ -175,11 +174,27 @@ content:
                 publishedUrl: https://github.com/obophenotype/provisional_cell_ontology/releases/tag/v2026-11-16
                 termsAdded: 468
                 axiomsAdded: 468
+              - ontology: EFO
+                published: 2026-11-11 Release
+                publishedUrl: https://github.com/EBISPOT/efo/releases/tag/v3.96.0
+                termsAdded: 68
           - component: Markdown
             data: |
               After new ontology terms are added, temporary identifiers (IDs) and inexact (aka too general) matches can be replaced.
               Since the 10th HRA release, 803 TEMP IDs in ASCT+B tables and 125 inexact matches in cell
               type annotation crosswalks have been replaced by proper CL and Uberon terms.
+
+      - component: PageSection
+        tagline: Data mirrors
+        anchor: data-mirrors
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              Data mirrors keep a full copy of the HRA Knowledge Graph in support of HRA data access, usage, and collaborations.
+
+              * [Berlin, Germany](https://humanatlas.bihealth.org/mirror/)
+              * [Shanghai, China](https://msdc.fudan.edu.cn/humanatlas-mirror)
 
   - component: PageSection
     tagline: Applications
