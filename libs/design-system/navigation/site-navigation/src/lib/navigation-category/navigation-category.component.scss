@@ -10,7 +10,7 @@ $item-indent: $header-padding-x + $icon-size + $icon-gap - $item-padding-x;
 
 :host {
   display: block;
-  --hra-navigation-item-font-weight: 400;
+  --hra-navigation-item-font-weight: 500;
   --hra-navigation-item-margin: 0 0 0 #{$item-indent};
   --hra-navigation-item-padding: 0.375rem #{$item-padding-x};
 
