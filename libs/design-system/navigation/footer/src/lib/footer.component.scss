@@ -26,9 +26,7 @@ $_fluid-space: clamp(1.5rem, 1rem + 2.5vw, 2.5rem);
     justify-content: space-between;
     flex-wrap: wrap;
     gap: $_fluid-space;
-    font: vars.$label-medium;
-    font-family: vars.$body-medium-font;
-    letter-spacing: vars.$label-medium-tracking;
+    @include utils.use-font(body, small);
     margin-bottom: $_fluid-space;
 
     hra-brand-logo,
@@ -48,8 +46,7 @@ $_fluid-space: clamp(1.5rem, 1rem + 2.5vw, 2.5rem);
     justify-content: space-between;
     flex-wrap: wrap;
     align-items: center;
-    font: vars.$label-medium;
-    font-family: vars.$body-medium-font;
+    @include utils.use-font(body, small);
     margin-top: $_fluid-space;
     gap: $_fluid-space;
 

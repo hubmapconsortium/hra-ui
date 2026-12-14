@@ -1,14 +1,9 @@
-@use '../../../../../../../libs/design-system/styles/vars' as vars;
-
 :host {
   display: flex;
   flex-direction: column;
 
   .title {
     margin-bottom: 0.5rem;
-    font: vars.$label-medium;
-    font-family: vars.$body-medium-font;
-    letter-spacing: vars.$label-medium-tracking;
   }
 
   .funders {
