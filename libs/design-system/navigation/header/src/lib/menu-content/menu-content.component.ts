@@ -14,9 +14,12 @@ export type MenuContentVariant = 'desktop' | 'mobile';
   selector: 'ng-template[hraMenuGroup]',
 })
 export class MenuGroupDirective {
-  /** Types the context as `MenuGroup` */
+  /** Types the context as `MenuGroup`, and whether it's the menu's overview (its first group) */
   /* istanbul ignore next */
-  static ngTemplateContextGuard(_dir: MenuGroupDirective, _ctx: unknown): _ctx is { $implicit: MenuGroup } {
+  static ngTemplateContextGuard(
+    _dir: MenuGroupDirective,
+    _ctx: unknown,
+  ): _ctx is { $implicit: MenuGroup; overview?: boolean } {
     return true;
   }
 }

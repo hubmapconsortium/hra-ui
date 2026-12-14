@@ -48,7 +48,9 @@
           var(--hra-table-of-contents-indentation-step, 0.75rem)
       );
       color: var(--ang-table-of-contents-item-color, #{vars.$on-surface-variant});
+      font-weight: var(--ang-table-of-contents-item-weight, 500);
       text-decoration: none;
+      text-wrap: balance;
 
       &:hover {
         background-color: utils.with-alpha(

@@ -1,32 +1,46 @@
 <mat-divider />
 <ng-scrollbar>
-  <mat-accordion displayMode="flat" multi="false">
+  <mat-accordion class="accordion" displayMode="flat" multi="false">
     @for (menu of menus(); track $index) {
-      <mat-expansion-panel class="panel" hideToggle>
-        <mat-expansion-panel-header class="header">
-          <mat-panel-title>
-            {{ menu.label }}
-            <mat-icon class="toggle-icon" />
-          </mat-panel-title>
-        </mat-expansion-panel-header>
+      @if (!$first) {
+        <mat-divider class="category-divider" />
+      }
 
-        <hra-menu-content class="content" variant="mobile" [menu]="menu" />
-      </mat-expansion-panel>
+      @if (menu.type === 'link') {
+        <a
+          class="link"
+          hraClickEvent
+          [hraFeature]="menu.id | slugify"
+          [hraLink]="menu.url"
+          [hraLinkExternal]="menu.external"
+        >
+          {{ menu.label }}
+        </a>
+      } @else {
+        <mat-expansion-panel class="panel" hideToggle>
+          <mat-expansion-panel-header class="header">
+            <mat-panel-title>
+              {{ menu.label }}
+              <mat-icon class="toggle-icon">expand_more</mat-icon>
+            </mat-panel-title>
+          </mat-expansion-panel-header>
 
-      <mat-divider />
+          <hra-menu-content class="content" variant="mobile" [menu]="menu" />
+        </mat-expansion-panel>
+      }
     }
+
+    <mat-divider class="category-divider" />
 
     <mat-expansion-panel class="panel" hideToggle>
       <mat-expansion-panel-header class="header">
         <mat-panel-title>
           HuBMAP Tools & Applications
-          <mat-icon class="toggle-icon" />
+          <mat-icon class="toggle-icon">expand_more</mat-icon>
         </mat-panel-title>
       </mat-expansion-panel-header>
 
       <hra-hubmap-menu-content class="content" [menu]="hubmapMenu()" />
     </mat-expansion-panel>
-
-    <mat-divider />
   </mat-accordion>
 </ng-scrollbar>

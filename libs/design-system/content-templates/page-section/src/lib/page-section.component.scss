@@ -1,4 +1,5 @@
 @use '../../../../styles/vars' as vars;
+@use '../../../../styles/atlasng-text-colors';
 
 :host {
   display: block;
@@ -11,7 +12,8 @@
     font-weight: var(--ang-content-section-weight, #{vars.$body-xl-weight});
     line-height: var(--ang-content-section-line-height, #{vars.$body-xl-line-height});
     letter-spacing: var(--ang-content-section-tracking, #{vars.$body-xl-tracking});
-    color: var(--ang-content-section-color, #{vars.$primary});
+    @include atlasng-text-colors.overrides();
+    color: var(--ang-content-section-color, #{vars.$on-surface-variant});
     margin-top: var(--hra-page-section-content-offset, 0.25rem);
     display: flex;
     flex-direction: column;

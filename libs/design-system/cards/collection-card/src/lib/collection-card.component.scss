@@ -1,4 +1,5 @@
-@use '@angular/material' as mat;
+@use '../../../../styles/atlasng-text-colors';
+@use '../../../../styles/atlasng-typography';
 @use '../../../../styles/utils';
 @use '../../../../styles/vars';
 
@@ -13,6 +14,9 @@
   border: 0.0625rem solid var(--hra-collection-card-outline-color, #{vars.$outline});
   border-radius: 0.75rem;
   background-color: var(--hra-collection-card-container-color, #{vars.$on-primary});
+
+  @include atlasng-typography.overrides();
+  @include atlasng-text-colors.overrides();
 
   mat-chip {
     margin-top: 0rem;
@@ -32,7 +36,7 @@
     gap: 0.75rem;
     width: calc(100% + 2px);
     padding: 1rem;
-    @include utils.use-font(title, small);
+    @include utils.use-font(title, medium);
 
     .icon {
       flex-shrink: 0;
@@ -43,7 +47,8 @@
     .container {
       .title {
         display: block;
-        color: var(--hra-collection-card-title-color, #{vars.$secondary});
+        color: var(--hra-collection-card-title-color, #{vars.$on-surface});
+        text-wrap: balance;
         margin-bottom: 0.5rem;
       }
     }
@@ -56,14 +61,15 @@
 
     .label {
       margin-bottom: 2px;
-      color: var(--hra-collection-card-label-color, #{vars.$secondary});
-      @include utils.use-font(label, large);
+      color: var(--hra-collection-card-label-color, #{vars.$on-surface});
+      text-wrap: balance;
+      @include utils.use-font(title, small);
     }
 
     .supporting-text {
-      color: var(--hra-collection-card-supporting-text-color, #{vars.$primary});
+      color: var(--hra-collection-card-supporting-text-color, #{vars.$on-surface-variant});
       margin-bottom: 1rem;
-      @include utils.use-font(label, medium);
+      @include utils.use-font(body, medium);
     }
 
     mat-chip-set {
@@ -81,15 +87,6 @@
     display: flex;
     align-items: center;
     padding: 1rem;
-
-    @include mat.button-overrides(
-      (
-        filled-label-text-font: vars.$label-medium-font,
-        filled-label-text-size: vars.$label-medium-size,
-        filled-label-text-tracking: vars.$label-medium-tracking,
-        filled-label-text-weight: vars.$label-medium-weight,
-      )
-    );
 
     .spacer {
       flex-grow: 1;

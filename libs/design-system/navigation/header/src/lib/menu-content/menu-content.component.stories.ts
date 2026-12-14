@@ -3,7 +3,8 @@ import { MENUS } from '../static-data/parsed';
 import { Menu } from '../types/menus.schema';
 import { MenuContentComponent } from './menu-content.component';
 
-const MENUS_BY_LABEL = MENUS.reduce<Record<string, Menu>>((acc, menu) => {
+const MENUS_ONLY = MENUS.filter((menu): menu is Menu => menu.type === 'menu');
+const MENUS_BY_LABEL = MENUS_ONLY.reduce<Record<string, Menu>>((acc, menu) => {
   acc[menu.label] = menu;
   return acc;
 }, {});
@@ -30,7 +31,7 @@ const meta: Meta<MenuContentComponent> = {
   },
   args: {
     variant: 'mobile',
-    menu: MENUS[0],
+    menu: MENUS_ONLY[0],
   },
 };
 
