@@ -36,51 +36,40 @@ export const CollectionCard: Story = {
     tagline: 'Tagline',
     icons: ['misc:data'],
     taglineChips: ['Tag 1', 'Tag 2'],
+    label: 'Label',
+    supportingText: 'Supporting text',
+    tags: [
+      { icon: 'label', text: 'Label' },
+      { icon: 'label', text: 'Label' },
+    ],
   },
   render: (args) => ({
     props: args,
     template: `
-        <hra-collection-card [tagline]="tagline" [image]="image" [icons]="icons" [chips]="chips">
-          <div>
-            <div class="label">Label</div>
-            <div class="supporting-text">Supporting Text</div>
-              <mat-chip-set aria-label="Chip with icon">
-                <mat-chip hraChipSize="medium">
-                  Label
-                </mat-chip>
-                <mat-chip hraChipSize="medium">
-                  Label
-                </mat-chip>
-              </mat-chip-set>
-          </div>
+        <hra-collection-card
+          [tagline]="tagline"
+          [image]="image"
+          [icons]="icons"
+          [taglineChips]="taglineChips"
+          [label]="label"
+          [supportingText]="supportingText"
+          [tags]="tags"
+        >
           <hra-collection-card-action>
             <div class="left-actions">
-              <button mat-flat-button hraButtonSize="medium" disabled="false">
-                Action
-              </button>
-              <button mat-icon-button hraIconButtonSize="large" hraIconButtonVariant="dark">
+              <button mat-flat-button>Action</button>
+              <button mat-icon-button hraIconButtonSize="large" hraIconButtonVariant="dark" aria-label="More actions">
                 <mat-icon>more_vert</mat-icon>
               </button>
             </div>
           </hra-collection-card-action>
           <hra-collection-card-action alignment="right">
-            <button mat-button hraButtonSize="medium" disabled="false">
-                Action
-            </button>
+            <button mat-button>Action</button>
           </hra-collection-card-action>
         </hra-collection-card>
     `,
     styles: [
       `
-      .label {
-        font: var(--mat-sys-label-large);
-      }
-
-      .supporting-text {
-        font: var(--mat-sys-label-medium);
-        margin-bottom: 0.75rem;
-      }
-
       .left-actions {
         display: flex;
         gap: 0.5rem;

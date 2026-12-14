@@ -40,17 +40,6 @@ function render(variant: ActionCardVariant, actions: string): Story['render'] {
       ${args.content}
       ${actions}
     </hra-action-card>`,
-    styles: [
-      `
-        a {
-          font-family: Metropolis;
-          font-weight: 500;
-          font-size: 16px;
-          line-height: 24px;
-          letter-spacing: 0px;
-        }
-      `,
-    ],
   });
 }
 

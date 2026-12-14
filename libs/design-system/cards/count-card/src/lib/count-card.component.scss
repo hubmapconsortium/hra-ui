@@ -1,4 +1,6 @@
 @use '@angular/cdk';
+@use '../../../../styles/atlasng-text-colors';
+@use '../../../../styles/atlasng-typography';
 @use '../../../../styles/utils';
 @use '../../../../styles/vars';
 
@@ -9,6 +11,9 @@
   padding: 1rem 0 1rem 0;
   width: 9rem;
   gap: 1rem;
+
+  @include atlasng-typography.overrides();
+  @include atlasng-text-colors.overrides();
 
   .logo {
     width: 3rem;
@@ -24,14 +29,14 @@
   .count {
     display: flex;
     @include utils.use-font(headline, small);
-    color: vars.$secondary;
+    color: vars.$on-surface;
     font-variant-numeric: tabular-nums;
   }
 
   .label-text {
     margin: 0;
     @include utils.use-font(body, large);
-    color: vars.$primary;
+    color: vars.$on-surface-variant;
     text-align: center;
     text-wrap: balance;
   }
