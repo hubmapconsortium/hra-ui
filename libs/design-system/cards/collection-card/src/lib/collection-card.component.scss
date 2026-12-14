@@ -47,6 +47,7 @@
       .title {
         display: block;
         color: vars.$on-surface;
+        text-wrap: balance;
         margin-bottom: 0.5rem;
       }
     }
@@ -60,6 +61,7 @@
     .label {
       margin-bottom: 2px;
       color: vars.$on-surface;
+      text-wrap: balance;
       @include utils.use-font(title, small);
     }
 

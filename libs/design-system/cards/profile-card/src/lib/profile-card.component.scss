@@ -33,6 +33,7 @@
       @include utils.use-font(title, medium);
       color: vars.$on-surface;
       margin-bottom: 0.5rem;
+      text-wrap: balance;
     }
 
     .description {

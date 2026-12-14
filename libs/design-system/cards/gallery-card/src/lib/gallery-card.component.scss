@@ -33,6 +33,7 @@
     .tagline-link {
       color: vars.$on-surface;
       text-decoration: underline;
+      text-wrap: balance;
       cursor: pointer;
       @include utils.use-font(title, medium);
       @include utils.line-clamp(2);

@@ -22,6 +22,7 @@
     .component-title {
       @include utils.use-font(title, medium);
       color: vars.$on-surface;
+      text-wrap: balance;
     }
 
     .helpButton {
