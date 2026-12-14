@@ -87,11 +87,6 @@
     @media (prefers-reduced-motion: no-preference) {
       transition: transform 200ms cubic-bezier(0.2, 0, 0, 1);
     }
-
-    &::after {
-      display: block;
-      content: 'keyboard_arrow_down';
-    }
   }
 
   .mat-expanded .header {
@@ -126,7 +121,7 @@
     font: $category-weight #{$category-size}/#{$category-line-height} $category-font;
 
     &:hover {
-      background-color: utils.with-alpha(vars.$on-surface, 8%);
+      background-color: utils.with-alpha(vars.$on-surface, var(--mat-sys-hover-state-layer-opacity));
     }
   }
 

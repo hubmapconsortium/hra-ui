@@ -18,11 +18,11 @@
     text-decoration: none;
 
     &:hover {
-      background: utils.with-alpha(vars.$on-surface, 8%);
+      background: utils.with-alpha(vars.$on-surface, var(--mat-sys-hover-state-layer-opacity));
     }
 
     &:active {
-      background: utils.with-alpha(vars.$on-surface, 10%);
+      background: utils.with-alpha(vars.$on-surface, var(--mat-sys-pressed-state-layer-opacity));
     }
 
     &:focus-visible {

@@ -1,4 +1,3 @@
-import { CommonModule } from '@angular/common';
 import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 import { MatDividerModule } from '@angular/material/divider';
 import { MatExpansionModule } from '@angular/material/expansion';
@@ -17,7 +16,6 @@ import { Menu, MenuLink } from '../types/menus.schema';
 @Component({
   selector: 'hra-mobile-menu',
   imports: [
-    CommonModule,
     HraCommonModule,
     LinkDirective,
     MatDividerModule,
