@@ -44,7 +44,7 @@
           (ngModelChange)="releaseVersion.set($event.version)"
         >
           <mat-select-trigger>{{ releaseVersion_().label }}</mat-select-trigger>
-          @for (dataset of releaseVersionData(); track dataset) {
+          @for (dataset of releaseVersionData(); track dataset.version) {
             <mat-option [value]="dataset">
               <div class="release-label">
                 <span class="release-name">{{ dataset.label }}</span>
@@ -66,7 +66,7 @@
           [ngModel]="organ_()"
           (ngModelChange)="organ.set($event.label)"
         >
-          @for (organ of releaseVersion_().organData; track organ) {
+          @for (organ of organData_(); track organ.label) {
             <mat-option [value]="organ">{{ organ.label }}</mat-option>
           }
         </mat-select>
@@ -77,7 +77,7 @@
     </div>
 
     <div class="viewer-cards" hraFeature="cards">
-      @for (viewerCard of organ_()?.cards; track viewerCard) {
+      @for (viewerCard of organ_()?.cards; track viewerCard.label) {
         <hra-viewer-card
           [hraFeature]="getCardFeatureId(viewerCard)"
           [variant]="variant()"

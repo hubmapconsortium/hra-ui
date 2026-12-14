@@ -56,22 +56,23 @@ export class DataViewerComponent {
   protected readonly releaseVersion_ = computed(() => {
     const releaseVersion = this.releaseVersion();
     const data = this.releaseVersionData();
-    const currentSelectedVersion = data.find((item) => item.version === releaseVersion) ?? data[0];
-    const organData = currentSelectedVersion.organData.map((organ) => {
-      return {
-        ...organ,
-        label: this.sentenceCase(organ.label),
-      };
-    });
-    const sortedOrganData = organData.sort((a, b) => a.label.localeCompare(b.label));
-    return { ...currentSelectedVersion, organData: sortedOrganData };
+    return data.find((item) => item.version === releaseVersion) ?? data[0];
+  });
+
+  /** Organs of the current release version, sentence cased and sorted by label */
+  protected readonly organData_ = computed(() => {
+    const organData = this.releaseVersion_().organData.map((organ) => ({
+      ...organ,
+      label: this.sentenceCase(organ.label),
+    }));
+    return organData.sort((a, b) => a.label.localeCompare(b.label));
   });
 
   /** Current organ selected */
   protected readonly organ_ = computed(() => {
-    const releaseVersion = this.releaseVersion_();
-    const organ = this.organ() ?? releaseVersion.organData[0].label;
-    return releaseVersion.organData.find((item) => item.label === organ) ?? undefined;
+    const organData = this.organData_();
+    const organ = this.organ() ?? organData[0].label;
+    return organData.find((item) => item.label === organ) ?? undefined;
   });
 
   /** constructor to set the release version and organ from the model from effect*/
