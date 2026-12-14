@@ -1,5 +1,6 @@
 @use '@angular/material' as mat;
 @use '../../../../../styles/atlasng-text-colors';
+@use '../../../../../styles/nav-text-button';
 @use '../../../../../styles/utils';
 @use '../../../../../styles/vars';
 
@@ -85,7 +86,7 @@
     color: vars.$on-surface-variant;
 
     @media (prefers-reduced-motion: no-preference) {
-      transition: transform 200ms cubic-bezier(0.2, 0, 0, 1);
+      transition: transform vars.$motion-duration-short4 vars.$motion-easing-standard;
     }
   }
 
@@ -94,8 +95,7 @@
     top: 0;
     z-index: 1;
     background-color: vars.$surface-bright;
-    text-decoration: underline 0.125rem vars.$tertiary;
-    text-underline-offset: 0.25rem;
+    @include nav-text-button.underline();
 
     // Fills the side gutters and the pill's corners, so links scrolling under the sticky header stay hidden
     &::after {

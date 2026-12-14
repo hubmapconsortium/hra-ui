@@ -1,5 +1,6 @@
 @use '@angular/material' as mat;
 @use '../../../../styles/atlasng-text-colors';
+@use '../../../../styles/nav-text-button';
 @use '../../../../styles/utils';
 @use '../../../../styles/vars';
 
@@ -59,8 +60,7 @@
       );
 
       &:is(:hover, :focus-visible) .link-text {
-        text-decoration: underline 0.125rem vars.$tertiary;
-        text-underline-offset: 0.25rem;
+        @include nav-text-button.underline();
       }
 
       &:focus-visible {
@@ -92,11 +92,11 @@
 
 @media (prefers-reduced-motion: no-preference) {
   .menu-enter {
-    animation: menu-enter 200ms cubic-bezier(0.05, 0.7, 0.1, 1);
+    animation: menu-enter vars.$motion-duration-short4 vars.$motion-easing-emphasized-decelerate;
   }
 
   .menu-leave {
-    animation: menu-leave 150ms cubic-bezier(0.3, 0, 0.8, 0.15) forwards;
+    animation: menu-leave vars.$motion-duration-short2 vars.$motion-easing-linear forwards;
   }
 }
 
@@ -110,6 +110,5 @@
 @keyframes menu-leave {
   to {
     opacity: 0;
-    transform: translateY(-0.5rem);
   }
 }

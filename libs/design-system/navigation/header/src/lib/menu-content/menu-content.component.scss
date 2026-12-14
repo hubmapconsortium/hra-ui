@@ -50,7 +50,7 @@ $item-horizontal-padding: 1rem;
 
     @media (prefers-reduced-motion: no-preference) {
       .arrow {
-        transition: transform 200ms cubic-bezier(0.2, 0, 0, 1);
+        transition: transform vars.$motion-duration-short4 vars.$motion-easing-standard;
       }
 
       &:is(:hover, :focus-visible) .arrow {
