@@ -90,13 +90,20 @@
   );
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .menu-enter {
-    animation: menu-enter vars.$motion-duration-short4 vars.$motion-easing-emphasized-decelerate;
-  }
+// Angular only scopes keyframe names in top-level rules of minified CSS, so the animations stay outside the media
+// query. Unscoped names never run, and Angular's leave fallback then keeps the closed menu visible
+.menu-enter {
+  animation: menu-enter vars.$motion-duration-short4 vars.$motion-easing-emphasized-decelerate;
+}
 
+.menu-leave {
+  animation: menu-leave vars.$motion-duration-short2 vars.$motion-easing-linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-enter,
   .menu-leave {
-    animation: menu-leave vars.$motion-duration-short2 vars.$motion-easing-linear forwards;
+    animation: none;
   }
 }
 
