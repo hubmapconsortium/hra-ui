@@ -49,6 +49,21 @@
         },
         {
           "type": "group",
+          "label": "HRA API",
+          "description": "Get API access to all Human Reference Atlas datasets.",
+          "url": "https://apps.humanatlas.io/api/"
+        },
+        {
+          "type": "group",
+          "label": "Knowledge Graph Explorer",
+          "url": "https://lod.humanatlas.io/",
+          "description": "Query, filter, and download digital objects"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "group",
           "label": "Human Reference Atlas Literature",
           "url": "https://docs.humanatlas.io/data/hralit"
         },
@@ -61,21 +76,6 @@
           "type": "group",
           "label": "Vasculature Common Coordinate Framework",
           "url": "https://humanatlas.io/vccf/"
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "group",
-          "label": "HRA API",
-          "description": "Get API access to all Human Reference Atlas datasets.",
-          "url": "https://apps.humanatlas.io/api/"
-        },
-        {
-          "type": "group",
-          "label": "Knowledge Graph Explorer",
-          "url": "https://lod.humanatlas.io/",
-          "description": "Query, filter, and download digital objects"
         },
         {
           "type": "divider"
