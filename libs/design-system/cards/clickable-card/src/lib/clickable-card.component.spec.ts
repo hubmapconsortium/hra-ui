@@ -4,20 +4,13 @@ import { ClickableCardComponent } from './clickable-card.component';
 describe('ClickableCardComponent', () => {
   const inputs = { label: 'Label', link: 'https://example.com' };
 
-  it('should wrap the card in a link named by its level 3 heading label', async () => {
+  it('should wrap the card in a link named by all of its text', async () => {
     await render(ClickableCardComponent, { inputs: { ...inputs, eyebrow: 'Eyebrow', description: 'Description' } });
 
     const heading = screen.getByRole('heading', { level: 3, name: 'Label' });
-    const link = screen.getByRole('link', { name: 'Label' });
+    const link = screen.getByRole('link', { name: 'Eyebrow Label Description' });
     expect(link).toContainElement(heading);
-    expect(link).toContainElement(screen.getByText('Eyebrow'));
     expect(link).toHaveAttribute('href', 'https://example.com');
-  });
-
-  it('should describe the link with the description', async () => {
-    await render(ClickableCardComponent, { inputs: { ...inputs, description: 'Description' } });
-
-    expect(screen.getByRole('link')).toHaveAccessibleDescription('Description');
   });
 
   it('should set the heading level', async () => {
@@ -34,14 +27,8 @@ describe('ClickableCardComponent', () => {
     expect(link).toHaveAccessibleDescription('Opens in a new tab');
   });
 
-  it('should describe external links with the description and new tab hint', async () => {
-    await render(ClickableCardComponent, { inputs: { ...inputs, description: 'Description', external: true } });
-
-    expect(screen.getByRole('link')).toHaveAccessibleDescription('Description Opens in a new tab');
-  });
-
-  it('should not describe internal links without a description', async () => {
-    await render(ClickableCardComponent, { inputs });
+  it('should not describe internal links', async () => {
+    await render(ClickableCardComponent, { inputs: { ...inputs, description: 'Description' } });
 
     expect(screen.getByRole('link')).not.toHaveAttribute('aria-describedby');
   });
