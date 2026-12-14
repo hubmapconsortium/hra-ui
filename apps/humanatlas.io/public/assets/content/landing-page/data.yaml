@@ -44,22 +44,22 @@ countInfo:
     label: publications
     suffix: +
     icon: misc:publications
-  - count: 85
+  - count: 83
     label: organs
     icon: misc:heart
-  - count: 4807
+  - count: 4798
     label: anatomical structures
     icon: misc:asctb-reporter
-  - count: 2215
+  - count: 1358
     label: cell types
     icon: misc:cell-type
-  - count: 1347
+  - count: 2160
     label: biomarkers
     icon: misc:biomarker
-  - count: 38
+  - count: 43
     label: organ mapping antibody panels
     icon: misc:omaps
-  - count: 29
+  - count: 27
     label: functional tissue units
     icon: misc:ftu
 
