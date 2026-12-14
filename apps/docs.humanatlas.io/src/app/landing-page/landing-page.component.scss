@@ -2,9 +2,10 @@
 
 :host {
   .banner {
-    aspect-ratio: 4 / 1;
     width: 100%;
+    height: clamp(12rem, 25vw, 22rem);
     object-fit: cover;
+    object-position: 55% top;
   }
 
   .content {
