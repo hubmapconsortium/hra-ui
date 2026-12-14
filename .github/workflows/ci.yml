@@ -6,13 +6,22 @@ on:
       - main
       - develop
   pull_request:
+  workflow_dispatch:
+    inputs:
+      disable_nx_cloud:
+        description: Run without Nx Cloud (all tasks on this runner)
+        type: boolean
+        default: false
 
 permissions:
   actions: read
   contents: read
 
 env:
-  NX_CLOUD_ACCESS_TOKEN: ${{ secrets.NX_CLOUD_ACCESS_TOKEN }}
+  # Run all tasks on this runner without Nx Cloud when the DISABLE_NX_CLOUD repo variable is 'true'
+  # (e.g. during an outage) or when a manual run checks disable_nx_cloud
+  NX_NO_CLOUD: ${{ inputs.disable_nx_cloud || vars.DISABLE_NX_CLOUD == 'true' }}
+  NX_CLOUD_ACCESS_TOKEN: ${{ !inputs.disable_nx_cloud && vars.DISABLE_NX_CLOUD != 'true' && secrets.NX_CLOUD_ACCESS_TOKEN || '' }}
   BUILD_COMMAND: ${{ contains('main,develop', github.ref_name) && 'run-many' || 'affected' }}
   BUILD_CONFIGURATION: ${{ github.ref_name == 'main' && 'production' || github.ref_name == 'develop' && 'staging' || 'preview' }}
 
@@ -31,6 +40,7 @@ jobs:
           filter: tree:0
 
       - name: Enable task distribution via Nx Cloud
+        if: ${{ env.NX_NO_CLOUD != 'true' }}
         # Pin to the workspace's nx version; npx would otherwise fetch the latest nx
         run: |
           NX_VERSION=$(node -p "require('./package.json').devDependencies.nx")
