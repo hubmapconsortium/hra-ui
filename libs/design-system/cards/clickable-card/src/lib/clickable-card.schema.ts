@@ -9,14 +9,6 @@ export const ClickableCardAppearanceSchema = z
   .enum(['outlined', 'elevated', 'filled'])
   .meta({ id: 'ClickableCardAppearance' });
 
-/** Clickable card title text styles */
-export type ClickableCardLabelStyle = z.infer<typeof ClickableCardLabelStyleSchema>;
-
-/** Schema for clickable card title text styles */
-export const ClickableCardLabelStyleSchema = z
-  .enum(['title-small', 'body-large-emphasized'])
-  .meta({ id: 'ClickableCardLabelStyle' });
-
 /** Clickable card trailing icon positions */
 export type ClickableCardTrailingIconPosition = z.infer<typeof ClickableCardTrailingIconPositionSchema>;
 
@@ -35,7 +27,7 @@ export const ClickableCardSchema = ContentTemplateSchema.extend({
   media: ProjectedContentTemplateSchema.optional(),
   eyebrow: z.string().optional(),
   label: z.string(),
-  labelStyle: ClickableCardLabelStyleSchema.optional(),
+  emphasized: z.boolean().optional(),
   description: z.string().optional(),
   link: z.string(),
   external: z.boolean().optional(),

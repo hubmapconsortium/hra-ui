@@ -18,7 +18,7 @@ describe('ClickableCardSchema', () => {
       media: { component: 'Icon', svgIcon: 'product:api' },
       eyebrow: 'Eyebrow',
       label: 'Label',
-      labelStyle: 'body-large-emphasized',
+      emphasized: true,
       description: 'Description',
       link: '/page',
       external: false,
@@ -42,17 +42,6 @@ describe('ClickableCardSchema', () => {
       component: 'ClickableCard',
       appearance: 'tonal',
       label: 'Label',
-      link: 'https://example.com',
-    });
-
-    expect(result.success).toBe(false);
-  });
-
-  it('should reject an unknown label style', () => {
-    const result = ClickableCardSchema.safeParse({
-      component: 'ClickableCard',
-      label: 'Label',
-      labelStyle: 'headline-large',
       link: 'https://example.com',
     });
 

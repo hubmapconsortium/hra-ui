@@ -31,8 +31,7 @@ describe('ClickableCardComponent', () => {
 
     const link = screen.getByRole('link', { name: 'Label' });
     expect(link).toHaveAttribute('target', '_blank');
-    // jsdom keeps the space after the empty supporting text; browsers trim it
-    expect(link).toHaveAccessibleDescription(/^\s?Opens in a new tab$/);
+    expect(link).toHaveAccessibleDescription('Opens in a new tab');
   });
 
   it('should describe external links with the description and new tab hint', async () => {
@@ -44,7 +43,7 @@ describe('ClickableCardComponent', () => {
   it('should not describe internal links without a description', async () => {
     await render(ClickableCardComponent, { inputs });
 
-    expect(screen.getByRole('link')).toHaveAccessibleDescription('');
+    expect(screen.getByRole('link')).not.toHaveAttribute('aria-describedby');
   });
 
   it('should show the eyebrow and description when set', async () => {
@@ -56,35 +55,17 @@ describe('ClickableCardComponent', () => {
     expect(screen.getByText('Description')).toBeInTheDocument();
   });
 
-  it('should leave the eyebrow and supporting text empty when omitted', async () => {
+  it('should hide the eyebrow and description when omitted', async () => {
     const { container } = await render(ClickableCardComponent, { inputs });
 
-    expect(container.querySelector('.eyebrow')).toHaveTextContent(/^$/);
-    expect(container.querySelector('.supporting-text')).toHaveTextContent(/^$/);
+    expect(container.querySelector('.eyebrow')).not.toBeInTheDocument();
+    expect(container.querySelector('.description')).not.toBeInTheDocument();
   });
 
-  it('should project the eyebrow, title and supporting text slots in place of the inputs', async () => {
-    await render(
-      `<hra-clickable-card eyebrow="Eyebrow input" description="Description input" link="https://example.com">
-        <span hraClickableCardEyebrow>Eyebrow</span>
-        <span hraClickableCardTitle>Title</span>
-        <span hraClickableCardSupportingText>Supporting text</span>
-      </hra-clickable-card>`,
-      { imports: [ClickableCardComponent] },
-    );
+  it('should emphasize the label', async () => {
+    await render(ClickableCardComponent, { inputs: { ...inputs, emphasized: true } });
 
-    const link = screen.getByRole('link', { name: 'Title' });
-    expect(link).toHaveAccessibleDescription('Supporting text');
-    expect(link).toContainElement(screen.getByText('Eyebrow'));
-    expect(screen.getByRole('heading', { level: 3, name: 'Title' })).toBeInTheDocument();
-    expect(screen.queryByText('Eyebrow input')).not.toBeInTheDocument();
-    expect(screen.queryByText('Description input')).not.toBeInTheDocument();
-  });
-
-  it('should set the title style', async () => {
-    await render(ClickableCardComponent, { inputs: { ...inputs, labelStyle: 'body-large-emphasized' } });
-
-    expect(screen.getByRole('heading')).toHaveClass('title', 'title-body-large-emphasized');
+    expect(screen.getByRole('heading')).toHaveClass('label', 'emphasized');
   });
 
   it('should project media before the content and free content after it', async () => {

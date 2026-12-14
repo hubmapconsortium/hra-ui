@@ -495,8 +495,8 @@
         "label": {
           "type": "string"
         },
-        "labelStyle": {
-          "$ref": "#/$defs/ClickableCardLabelStyle"
+        "emphasized": {
+          "type": "boolean"
         },
         "description": {
           "type": "string"
@@ -535,13 +535,6 @@
         "outlined",
         "elevated",
         "filled"
-      ]
-    },
-    "ClickableCardLabelStyle": {
-      "type": "string",
-      "enum": [
-        "title-small",
-        "body-large-emphasized"
       ]
     },
     "ClickableCardTrailingIconPosition": {

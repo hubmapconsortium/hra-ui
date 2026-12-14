@@ -10,7 +10,7 @@ const meta: Meta<ClickableCardComponent> = {
     appearance: 'outlined',
     eyebrow: 'App',
     label: 'ASCT+B Reporter',
-    labelStyle: 'title-small',
+    emphasized: false,
     description: 'Explore relationships between anatomical structures, cell types, and biomarkers.',
     link: 'https://apps.humanatlas.io/asctb-reporter/',
     external: true,
@@ -22,10 +22,6 @@ const meta: Meta<ClickableCardComponent> = {
     appearance: {
       control: 'select',
       options: ['outlined', 'elevated', 'filled'],
-    },
-    labelStyle: {
-      control: 'select',
-      options: ['title-small', 'body-large-emphasized'],
     },
     trailingIconPosition: {
       control: 'select',
@@ -44,7 +40,7 @@ const meta: Meta<ClickableCardComponent> = {
       [appearance]="appearance"
       [eyebrow]="eyebrow"
       [label]="label"
-      [labelStyle]="labelStyle"
+      [emphasized]="emphasized"
       [description]="description"
       [link]="link"
       [external]="external"
@@ -110,7 +106,7 @@ export const CompactGrid: Story = {
       <hra-clickable-card
         [appearance]="appearance"
         label="Data mirror hosted in Berlin, Germany"
-        labelStyle="body-large-emphasized"
+        emphasized
         link="https://humanatlas.bihealth.org/mirror/"
         external
         trailingIcon="open_in_new"
@@ -119,24 +115,12 @@ export const CompactGrid: Story = {
       <hra-clickable-card
         [appearance]="appearance"
         label="Data mirror hosted in Shanghai, China"
-        labelStyle="body-large-emphasized"
+        emphasized
         link="https://msdc.fudan.edu.cn/humanatlas-mirror"
         external
         trailingIcon="open_in_new"
         trailingIconPosition="end"
       />
     </hra-grid-container>`,
-  }),
-};
-
-export const ProjectedSlots: Story = {
-  render: (args) => ({
-    props: args,
-    styles: [':host { display: block; max-width: 25.5rem; }'],
-    template: `<hra-clickable-card [appearance]="appearance" [link]="link" [external]="external">
-      <span hraClickableCardEyebrow>Projected eyebrow</span>
-      <span hraClickableCardTitle>Projected title</span>
-      <span hraClickableCardSupportingText>Projected supporting text, in place of the description input.</span>
-    </hra-clickable-card>`,
   }),
 };
