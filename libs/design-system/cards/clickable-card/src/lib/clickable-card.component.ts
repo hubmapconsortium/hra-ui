@@ -1,5 +1,13 @@
 import { _IdGenerator } from '@angular/cdk/a11y';
-import { booleanAttribute, ChangeDetectionStrategy, Component, inject, input, numberAttribute } from '@angular/core';
+import {
+  booleanAttribute,
+  ChangeDetectionStrategy,
+  Component,
+  computed,
+  inject,
+  input,
+  numberAttribute,
+} from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { LinkDirective } from '@hra-ui/common/router-ext';
 import { ClickableCardAppearance } from './clickable-card.schema';
@@ -39,6 +47,18 @@ export class ClickableCardComponent {
   /** Heading level of the label */
   readonly level = input(3, { transform: numberAttribute });
 
+  /** Id prefix for the label, description and new tab hint */
+  private readonly id = inject(_IdGenerator).getId('hra-clickable-card-');
+  /** Id of the label, which names the link */
+  protected readonly labelId = `${this.id}-label`;
+  /** Id of the description */
+  protected readonly descriptionId = `${this.id}-description`;
   /** Id of the hint that describes external links */
-  protected readonly newTabHintId = inject(_IdGenerator).getId('hra-clickable-card-new-tab-hint-');
+  protected readonly newTabHintId = `${this.id}-new-tab-hint`;
+
+  /** Ids of the description and new tab hint, which describe the link */
+  protected readonly describedBy = computed(() => {
+    const ids = [this.description() && this.descriptionId, this.external() && this.newTabHintId];
+    return ids.filter(Boolean).join(' ') || null;
+  });
 }

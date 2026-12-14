@@ -12,15 +12,23 @@
     )
   );
 
-  position: relative;
-  isolation: isolate;
   display: flex;
   flex-direction: column;
+  @include utils.use-font(body, medium);
+  color: vars.$on-surface-variant;
+}
+
+.link {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
   gap: 1rem;
   padding: 1rem;
   border-radius: vars.$corner-medium;
-  @include utils.use-font(body, medium);
-  color: vars.$on-surface-variant;
+  color: inherit;
+  text-decoration: none;
+  outline: none;
 
   &::before {
     content: '';
@@ -36,25 +44,25 @@
     opacity: var(--mat-sys-hover-state-layer-opacity);
   }
 
-  &:has(.link:active)::before {
+  &:active::before {
     opacity: var(--mat-sys-pressed-state-layer-opacity);
   }
 
-  &:has(.link:focus-visible) {
+  &:focus-visible {
     @include utils.inset-outline(vars.$on-surface);
   }
 
-  &.hra-clickable-card-appearance-outlined {
+  :host(.hra-clickable-card-appearance-outlined) & {
     background-color: vars.$surface-bright;
     border: 1px solid vars.$outline-variant;
   }
 
-  &.hra-clickable-card-appearance-elevated {
+  :host(.hra-clickable-card-appearance-elevated) & {
     background-color: vars.$surface-container-low;
     box-shadow: var(--mat-sys-level1);
   }
 
-  &.hra-clickable-card-appearance-filled {
+  :host(.hra-clickable-card-appearance-filled) & {
     background-color: vars.$surface-container-highest;
   }
 }
@@ -75,8 +83,8 @@
   @media (prefers-reduced-motion: no-preference) {
     transition: transform 200ms cubic-bezier(0.2, 0, 0, 1);
 
-    :host(:hover) &,
-    :host(:has(.link:focus-visible)) & {
+    .link:hover &,
+    .link:focus-visible & {
       transform: scale(1.05);
     }
   }
@@ -102,19 +110,6 @@
   color: vars.$on-surface;
 }
 
-.link {
-  color: inherit;
-  text-decoration: none;
-  outline: none;
-
-  &::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-  }
-}
-
 .description {
   margin: 0;
 }
@@ -126,8 +121,8 @@
   @media (prefers-reduced-motion: no-preference) {
     transition: transform 200ms cubic-bezier(0.2, 0, 0, 1);
 
-    :host(:hover) &,
-    :host(:has(.link:focus-visible)) & {
+    .link:hover &,
+    .link:focus-visible & {
       transform: translateX(0.25rem);
     }
   }
