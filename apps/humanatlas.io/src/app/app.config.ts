@@ -9,6 +9,7 @@ import { provideDesignSystem } from '@hra-ui/design-system';
 import { ButtonDef } from '@hra-ui/design-system/buttons/button';
 import { TextHyperlinkDef } from '@hra-ui/design-system/buttons/text-hyperlink';
 import { ActionCardDef } from '@hra-ui/design-system/cards/action-card';
+import { ClickableCardDef } from '@hra-ui/design-system/cards/clickable-card';
 import { ProfileCardDef } from '@hra-ui/design-system/cards/profile-card';
 import { AccordionDef } from '@hra-ui/design-system/content-templates/accordion';
 import { ApiCommandDef } from '@hra-ui/design-system/content-templates/api-command';
@@ -45,6 +46,7 @@ export const appConfig: ApplicationConfig = {
       ActionCardDef,
       ApiCommandDef,
       ButtonDef,
+      ClickableCardDef,
       DataViewerDef,
       DataViewerWithQueryParamsDef,
       FlexContainerDef,
