@@ -121,7 +121,7 @@ content:
     content:
       - component: Markdown
         data: |
-          Find applications, data packages, mirrors, APIs, and documentation for using HRA data.
+          Find applications, data packages, repositories, APIs, and documentation for using HRA data.
 
       - component: GridContainer
         content:
@@ -151,18 +151,6 @@ content:
               component: TextHyperlink
               text: Learn more
               url: https://docs.humanatlas.io/dev/api
-          - component: ActionCard
-            variant: outlined
-            eyebrow: Data mirror
-            tagline: Berlin data mirror
-            content:
-              - component: Markdown
-                data: Access HRA data through a mirror hosted in Berlin, Germany.
-            actionsLeft:
-              component: TextHyperlink
-              text: View mirror
-              icon: open_in_new
-              url: https://humanatlas.bihealth.org/mirror/
           - component: ActionCard
             variant: outlined
             eyebrow: Data package
@@ -203,6 +191,71 @@ content:
               url: https://docs.humanatlas.io/apps/kg
           - component: ActionCard
             variant: outlined
+            eyebrow: Data repository
+            tagline: National Institutes of Health (NIH) 3D
+            content:
+              - component: Markdown
+                data: Browse and download expert-reviewed HRA 3D models of human organs in male and female collections.
+            actionsLeft:
+              component: TextHyperlink
+              text: View collection
+              icon: open_in_new
+              url: https://3d.nih.gov/collections/hra
+          - component: ActionCard
+            variant: outlined
+            eyebrow: Data repository
+            tagline: NIH BioArt
+            content:
+              - component: Markdown
+                data: Download HRA illustrations that show how cells are arranged in tissues, available as Illustrator, SVG, and PNG files.
+            actionsLeft:
+              component: TextHyperlink
+              text: View collection
+              icon: open_in_new
+              url: https://bioart.niaid.nih.gov/discover?sort=date_desc&collection=2
+
+  - component: PageSection
+    tagline: Data mirrors
+    anchor: data-mirrors
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          Access HRA data through mirror sites hosted around the world, or set up a new mirror.
+      - component: GridContainer
+        content:
+          - component: ActionCard
+            variant: outlined
+            styles:
+              max-width: none
+            eyebrow: Data mirror
+            tagline: Berlin data mirror
+            content:
+              - component: Markdown
+                data: Access HRA data through a mirror hosted in Berlin, Germany.
+            actionsLeft:
+              component: TextHyperlink
+              text: View mirror
+              icon: open_in_new
+              url: https://humanatlas.bihealth.org/mirror/
+          - component: ActionCard
+            variant: outlined
+            styles:
+              max-width: none
+            eyebrow: Data mirror
+            tagline: Shanghai data mirror
+            content:
+              - component: Markdown
+                data: Access HRA data through a mirror hosted in Shanghai, China.
+            actionsLeft:
+              component: TextHyperlink
+              text: View mirror
+              icon: open_in_new
+              url: https://msdc.fudan.edu.cn/humanatlas-mirror
+          - component: ActionCard
+            variant: outlined
+            styles:
+              max-width: none
             eyebrow: Standard operating procedure
             tagline: Set up a data mirror
             content:
@@ -214,18 +267,6 @@ content:
               text: Learn more
               icon: open_in_new
               url: https://doi.org/10.5281/zenodo.17873664
-          - component: ActionCard
-            variant: outlined
-            eyebrow: Data mirror
-            tagline: Shanghai data mirror
-            content:
-              - component: Markdown
-                data: Access HRA data through a mirror hosted in Shanghai, China.
-            actionsLeft:
-              component: TextHyperlink
-              text: View mirror
-              icon: open_in_new
-              url: https://msdc.fudan.edu.cn/humanatlas-mirror
 
   - component: PageSection
     tagline: Collaborator data portals
@@ -236,7 +277,11 @@ content:
         data: |
           Explore data repositories from collaborators who help build the evolving Human Reference Atlas.
 
+          - [Canadian Institute for Advanced Research (CIFAR) MacMillan Multiscale Human Data Showcase](https://multiscalehuman.github.io/): See HRA anatomy alongside visualizations of research data at different scales, from tissues to organs.
           - [Cellular Senescence Network (SenNet) Data Portal](https://data.sennetconsortium.org/): Browse publicly accessible atlases of senescent cells across the body.
-          - [Genotype-Tissue Expression (GTEx) Portal](https://www.gtexportal.org/home/): See how genetic variation affects gene expression across dozens of human tissues.
+          - [Common Fund Data Ecosystem (CFDE) Workbench](https://cfde.cloud/info/dcc/HuBMAP): See where tissue samples from NIH Common Fund programs fit on the body in the HRA [Exploration User Interface (EUI)](https://apps.humanatlas.io/eui/cfde.html).
+          - [GenitoUrinary Development Molecular Anatomy Project (GUDMAP) Database](https://strandlab.net/GUDMAP/): Find curated data and tools for research on the genitourinary tract.
+          - [Genotype-Tissue Expression (GTEx) Portal](https://www.gtexportal.org/home/): See how genetic variation affects gene expression across dozens of human tissues, and see where its single-cell samples came from in the [EUI](https://gtexportal.org/home/eui).
           - [Human BioMolecular Atlas Program (HuBMAP) Data Portal](https://portal.hubmapconsortium.org/): Explore, visualize, and download consortium-generated spatial and single-cell data for the human body.
-          - [Kidney Precision Medicine Project (KPMP) Data Portal](https://atlas.kpmp.org/): Explore the Kidney Tissue Atlas, built from biopsies of people with chronic kidney disease or acute kidney injury.
+          - [Human Organ Atlas](https://human-organ-atlas.esrf.fr/): Browse imaging of human organs from micron to whole-organ scale, and see how its heart data lines up with the HRA 3D heart model in the [EUI](https://hubmapconsortium.github.io/hra-registrations/hoa-heart-walsh-2025/).
+          - [Kidney Precision Medicine Project (KPMP) Data Portal](https://atlas.kpmp.org/): Explore the Kidney Tissue Atlas, built from biopsies of people with chronic kidney disease or acute kidney injury, and see where cell types are found in [illustrated kidney structures](https://atlas.kpmp.org/explorer/) from the HRA.
