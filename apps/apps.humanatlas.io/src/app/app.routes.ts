@@ -166,7 +166,7 @@ export const appRoutes: Route[] = [
   },
   {
     path: 'organ-info',
-    ...createExternalRedirectRoute('https://apps.humanatlas.io/organ-info'),
+    ...createExternalRedirectRoute('https://cdn.humanatlas.io/ui/ccf-organ-info/'),
   },
   {
     path: 'rui',
