@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://docs.humanatlas.io/</loc></url>
+  <url><loc>https://docs.humanatlas.io/apps</loc></url>
+  <url><loc>https://docs.humanatlas.io/apps/kg</loc></url>
+  <url><loc>https://docs.humanatlas.io/data/hralit</loc></url>
+  <url><loc>https://docs.humanatlas.io/data/hrapop</loc></url>
+  <url><loc>https://docs.humanatlas.io/dev</loc></url>
+  <url><loc>https://docs.humanatlas.io/dev/api</loc></url>
+  <url><loc>https://docs.humanatlas.io/dev/changelog</loc></url>
+  <url><loc>https://docs.humanatlas.io/dev/design-system</loc></url>
+  <url><loc>https://docs.humanatlas.io/dev/digital-objects</loc></url>
+  <url><loc>https://docs.humanatlas.io/dev/faq</loc></url>
+  <url><loc>https://docs.humanatlas.io/dev/kg</loc></url>
+  <url><loc>https://docs.humanatlas.io/dev/support</loc></url>
+  <url><loc>https://docs.humanatlas.io/dev/tutorials</loc></url>
+  <url><loc>https://docs.humanatlas.io/dev/web-components</loc></url>
+  <url><loc>https://docs.humanatlas.io/visual-assets</loc></url>
+</urlset>
