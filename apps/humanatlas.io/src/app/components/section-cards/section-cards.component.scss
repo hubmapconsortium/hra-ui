@@ -11,9 +11,10 @@
 
   .section-title {
     @include utils.use-font(headline, large);
-    color: vars.$secondary;
+    color: vars.$on-surface;
     text-align: center;
     margin: 0;
+    text-wrap: balance;
   }
 
   .cards {
