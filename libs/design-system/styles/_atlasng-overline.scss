@@ -5,7 +5,8 @@ $_type: typography.$typography-overrides;
 
 // AtlasNG HRA's overline (eyebrow), until hra-ui moves to AtlasNG's overline component
 @mixin styles() {
-  color: light-dark(#e00d3a, #ffb3b3);
+  // AtlasNG HRA's tertiary; hra-ui's tertiary is red
+  color: light-dark(#4b4b5e, #c6c4db);
   font: #{map.get($_type, label-small-weight-prominent)}
     #{map.get($_type, label-small-size)}/#{map.get($_type, label-small-line-height)}
     #{map.get($_type, label-small-font)};
