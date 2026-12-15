@@ -14,13 +14,13 @@ More information about the Human Reference Atlas can be found at <https://humana
 
 Anatomical Structures, Cell Types, and Biomarkers (ASCT+B) tables aim to capture the nested part_of structure of anatomical human body parts, the typology of cells, and the biomarkers used to identify cell types (e.g., gene, protein, lipid or metabolic markers). The tables are authored and reviewed by an international team of anatomists, pathologists, physicians, and other experts. More information is at <https://humanatlas.io/asctb-tables>.
 
-ASCT+B Tables can be visualized and reviewed using the ASCT+B Reporter tool at <https://hubmapconsortium.github.io/ccf-asct-reporter/>. Links below take you to visualizations of individual ASCT+B tables for specific organs.
+ASCT+B Tables can be visualized and reviewed using the ASCT+B Reporter tool at <https://apps.humanatlas.io/asctb-reporter/>. Links below take you to visualizations of individual ASCT+B tables for specific organs.
 
-- [Kidney](https://hubmapconsortium.github.io/ccf-asct-reporter/vis?selectedOrgans=kidney-v1.4&playground=false)
-- [Ureter](https://hubmapconsortium.github.io/ccf-asct-reporter/vis?selectedOrgans=Ureter-v1.0&playground=false)
-- [Urinary Bladder](https://hubmapconsortium.github.io/ccf-asct-reporter/vis?selectedOrgans=Urinary_Bladder-v1.0&playground=false)
-- [Prostate](https://hubmapconsortium.github.io/ccf-asct-reporter/vis?selectedOrgans=Prostate-v1.1&playground=false)
-- [Uterus](https://hubmapconsortium.github.io/ccf-asct-reporter/vis?selectedOrgans=Uterus-v1.1&playground=false)
+- [Kidney](https://apps.humanatlas.io/asctb-reporter/vis?selectedOrgans=kidney-v1.4&playground=false)
+- [Ureter](https://apps.humanatlas.io/asctb-reporter/vis?selectedOrgans=ureter-v1.0&playground=false)
+- [Urinary Bladder](https://apps.humanatlas.io/asctb-reporter/vis?selectedOrgans=urinary-bladder-v1.0&playground=false)
+- [Prostate](https://apps.humanatlas.io/asctb-reporter/vis?selectedOrgans=prostate-v1.1&playground=false)
+- [Uterus](https://apps.humanatlas.io/asctb-reporter/vis?selectedOrgans=uterus-v1.1&playground=false)
 
 ### 3D Reference Organs
 
