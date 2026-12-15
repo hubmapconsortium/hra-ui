@@ -223,11 +223,10 @@ content:
         data: |
           Access HRA data through mirror sites hosted around the world, or set up a new mirror.
       - component: GridContainer
+        maxColumns: 4
         content:
           - component: ActionCard
             variant: outlined
-            styles:
-              max-width: none
             eyebrow: Data mirror
             tagline: Berlin data mirror
             content:
@@ -240,8 +239,6 @@ content:
               url: https://humanatlas.bihealth.org/mirror/
           - component: ActionCard
             variant: outlined
-            styles:
-              max-width: none
             eyebrow: Data mirror
             tagline: Shanghai data mirror
             content:
@@ -254,8 +251,6 @@ content:
               url: https://msdc.fudan.edu.cn/humanatlas-mirror
           - component: ActionCard
             variant: outlined
-            styles:
-              max-width: none
             eyebrow: Standard operating procedure
             tagline: Set up a data mirror
             content:

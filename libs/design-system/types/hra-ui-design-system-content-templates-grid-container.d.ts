@@ -1,4 +1,4 @@
-import * as i0 from '@angular/core';
+import * as _angular_core from '@angular/core';
 import { AnyContentTemplateDef } from '@hra-ui/cdk/content-template';
 import * as z from 'zod';
 
@@ -7,9 +7,16 @@ import * as z from 'zod';
  */
 declare class GridContainerComponent {
     /** Minimum item width */
-    readonly itemMinWidth: i0.InputSignal<string | undefined>;
-    static ɵfac: i0.ɵɵFactoryDeclaration<GridContainerComponent, never>;
-    static ɵcmp: i0.ɵɵComponentDeclaration<GridContainerComponent, "hra-grid-container", never, { "itemMinWidth": { "alias": "itemMinWidth"; "required": false; "isSignal": true; }; }, {}, never, ["*"], true, never>;
+    readonly itemMinWidth: _angular_core.InputSignal<string | undefined>;
+    /**
+     * Maximum number of columns. Empty columns are kept,
+     * so grids with the same value line up even when one has fewer items.
+     */
+    readonly maxColumns: _angular_core.InputSignal<number | undefined>;
+    /** Space between rows and columns */
+    readonly gap: _angular_core.InputSignal<string | undefined>;
+    static ɵfac: _angular_core.ɵɵFactoryDeclaration<GridContainerComponent, never>;
+    static ɵcmp: _angular_core.ɵɵComponentDeclaration<GridContainerComponent, "hra-grid-container", never, { "itemMinWidth": { "alias": "itemMinWidth"; "required": false; "isSignal": true; }; "maxColumns": { "alias": "maxColumns"; "required": false; "isSignal": true; }; "gap": { "alias": "gap"; "required": false; "isSignal": true; }; }, {}, never, ["*"], true, never>;
 }
 
 /** GridContainer content template definition */
@@ -24,6 +31,8 @@ declare const GridContainerSchema: z.ZodObject<{
     }, z.core.$loose>>>;
     component: z.ZodLiteral<"GridContainer">;
     itemMinWidth: z.ZodOptional<z.ZodString>;
+    maxColumns: z.ZodOptional<z.ZodNumber>;
+    gap: z.ZodOptional<z.ZodString>;
     content: z.ZodArray<z.ZodType<{
         [x: string]: unknown;
         component: string;
