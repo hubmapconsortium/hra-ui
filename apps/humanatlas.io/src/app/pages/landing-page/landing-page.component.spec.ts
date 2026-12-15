@@ -2,6 +2,7 @@ import { provideHttpClient } from '@angular/common/http';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { provideIcons } from '@hra-ui/design-system/icons';
 import { render, screen } from '@testing-library/angular';
+import { register, SwiperContainer } from 'swiper/element/bundle';
 import { LandingPageData } from '../../schemas/landing-page/landing-page.schema';
 import { LandingPageComponent } from './landing-page.component';
 
@@ -35,6 +36,15 @@ describe('LandingPageComponent', () => {
   };
 
   const providers = [provideIcons(), provideHttpClient(), provideHttpClientTesting()];
+
+  beforeAll(() => {
+    // Swiper loads only its core modules under Jest, so stand in for its autoplay module
+    register();
+    const swiperContainer = customElements.get('swiper-container') as CustomElementConstructor;
+    jest.spyOn(swiperContainer.prototype, 'initialize').mockImplementation(function (this: SwiperContainer) {
+      Object.assign(this, { swiper: { autoplay: { start: jest.fn(), stop: jest.fn() } } });
+    });
+  });
 
   it('should render', async () => {
     await render(LandingPageComponent, {
