@@ -1,18 +1,26 @@
 $schema: ../../../../src/app/schemas/content-page/content-page.schema.json
 title: API Reference
-subtitle: |
-  The Human Reference Atlas (HRA) API provides programmatic access to the data and services of the Common Coordinate Framework (CCF). Whether you're a researcher, developer, or data scientist, you can use the HRA API to explore anatomical structures, spatial relationships, and reference data across various biological domains.
-
-  This page guides you on how to interact with the HRA API using:
-  - The **REST API** for direct HTTP requests
-  - **Client libraries** for JavaScript, Angular, and Python, enabling seamless integration into your applications
-
-  Use the HRA API to:
-  - Query anatomical structures and their spatial relationships
-  - Access data schemas, endpoints, and example queries
-  - Integrate CCF data into custom tools, visualizations, or workflows
+subtitle: Query Human Reference Atlas data with the REST API or client libraries for JavaScript, Angular, and Python.
 icons: product:api
 content:
+  - component: PageSection
+    tagline: Overview
+    anchor: overview
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          The Human Reference Atlas (HRA) API provides programmatic access to the data and services of the Common Coordinate Framework (CCF). Whether you're a researcher, developer, or data scientist, you can use the HRA API to explore anatomical structures, spatial relationships, and reference data across various biological domains.
+
+          This page guides you on how to interact with the HRA API using:
+          - The **REST API** for direct HTTP requests
+          - **Client libraries** for JavaScript, Angular, and Python, enabling seamless integration into your applications
+
+          Use the HRA API to:
+          - Query anatomical structures and their spatial relationships
+          - Access data schemas, endpoints, and example queries
+          - Integrate CCF data into custom tools, visualizations, or workflows
+
   - component: PageSection
     tagline: Get started
     anchor: get-started

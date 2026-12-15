@@ -506,6 +506,15 @@ markdown ol {
   top: 0 !important;
 }
 
+/* iOS 27.3 sizes a collapsed expansion panel's `0fr` row to its hidden content. A zero minimum keeps it closed */
+.mat-expansion-panel .mat-expansion-panel-content-wrapper {
+  grid-template-rows: minmax(0, 0fr);
+}
+
+.mat-expansion-panel.mat-expanded > .mat-expansion-panel-content-wrapper {
+  grid-template-rows: minmax(0, 1fr);
+}
+
 html {
   --mat-sys-background: #f8fafc;
   --mat-sys-error: #883700;

@@ -1046,7 +1046,7 @@ Using false disables and hides the progress bar.</p>
                 </tr>
                 <tr>
                     <td class="col-md-4">
-                        <i>Default value : </i><code>computed(() &#x3D;&gt; &#x60;calc(100vh - ${this.menuOffsetPx()}px)&#x60;)</code>
+                        <i>Default value : </i><code>computed(() &#x3D;&gt; &#x60;calc(100dvh - ${this.menuOffsetPx()}px)&#x60;)</code>
                     </td>
                 </tr>
                     <tr>
@@ -1057,7 +1057,7 @@ Using false disables and hides the progress bar.</p>
 
             <tr>
                 <td class="col-md-4">
-                    <div class="io-description"><p>Mobile menu height. Fills the entire screen</p>
+                    <div class="io-description"><p>Mobile menu height. Fills the visible screen, so mobile browser toolbars don&#39;t cover its bottom</p>
 </div>
                 </td>
             </tr>
@@ -1269,8 +1269,8 @@ export class HeaderComponent {
   protected readonly mobileMenuBlockScroll &#x3D; inject(Overlay).scrollStrategies.block();
   /** Offset from top to the menu. Used to calculate menu heights and max heights */
   protected readonly menuOffsetPx &#x3D; signal&lt;number&gt;(0);
-  /** Mobile menu height. Fills the entire screen */
-  protected readonly mobileMenuHeight &#x3D; computed(() &#x3D;&gt; &#x60;calc(100vh - ${this.menuOffsetPx()}px)&#x60;);
+  /** Mobile menu height. Fills the visible screen, so mobile browser toolbars don&#x27;t cover its bottom */
+  protected readonly mobileMenuHeight &#x3D; computed(() &#x3D;&gt; &#x60;calc(100dvh - ${this.menuOffsetPx()}px)&#x60;);
   /** Desktop menu max height */
   protected readonly desktopMenuMaxHeight &#x3D; computed(() &#x3D;&gt; &#x60;calc(100vh - ${this.menuOffsetPx()}px - 16px)&#x60;);
   /** Mobile menu overlay origin */

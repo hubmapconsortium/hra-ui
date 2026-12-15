@@ -599,8 +599,8 @@ class HeaderComponent {
     mobileMenuBlockScroll = inject(Overlay).scrollStrategies.block();
     /** Offset from top to the menu. Used to calculate menu heights and max heights */
     menuOffsetPx = signal(0, ...(ngDevMode ? [{ debugName: "menuOffsetPx" }] : /* istanbul ignore next */ []));
-    /** Mobile menu height. Fills the entire screen */
-    mobileMenuHeight = computed(() => `calc(100vh - ${this.menuOffsetPx()}px)`, ...(ngDevMode ? [{ debugName: "mobileMenuHeight" }] : /* istanbul ignore next */ []));
+    /** Mobile menu height. Fills the visible screen, so mobile browser toolbars don't cover its bottom */
+    mobileMenuHeight = computed(() => `calc(100dvh - ${this.menuOffsetPx()}px)`, ...(ngDevMode ? [{ debugName: "mobileMenuHeight" }] : /* istanbul ignore next */ []));
     /** Desktop menu max height */
     desktopMenuMaxHeight = computed(() => `calc(100vh - ${this.menuOffsetPx()}px - 16px)`, ...(ngDevMode ? [{ debugName: "desktopMenuMaxHeight" }] : /* istanbul ignore next */ []));
     /** Mobile menu overlay origin */

@@ -256,18 +256,18 @@ content:
             icons: azimuth
             content:
               - component: Markdown
-                data: Functional Unit State Identification and Navigation with WSI.
+                data: Azimuth uses a reference dataset to process, analyze, and interpret single-cell RNA-seq or ATAC-seq experiments.
             actionsLeft:
               component: TextHyperlink
               text: Explore
               url: https://azimuth.hubmapconsortium.org/
           - component: ActionCard
             variant: outlined-with-icons
-            tagline: Fusion
+            tagline: FUSION
             icons: fusion
             content:
               - component: Markdown
-                data: Azimuth uses a reference dataset to process, analyze, and interpret single-cell RNA-seq or ATAC-seq experiments.
+                data: Functional Unit State Identification and Navigation with WSI.
             actionsLeft:
               component: TextHyperlink
               text: Explore

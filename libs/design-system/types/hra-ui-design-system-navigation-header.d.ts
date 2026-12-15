@@ -189,7 +189,7 @@ declare class HeaderComponent {
     protected readonly mobileMenuBlockScroll: _angular_cdk_overlay.BlockScrollStrategy;
     /** Offset from top to the menu. Used to calculate menu heights and max heights */
     protected readonly menuOffsetPx: _angular_core.WritableSignal<number>;
-    /** Mobile menu height. Fills the entire screen */
+    /** Mobile menu height. Fills the visible screen, so mobile browser toolbars don't cover its bottom */
     protected readonly mobileMenuHeight: _angular_core.Signal<string>;
     /** Desktop menu max height */
     protected readonly desktopMenuMaxHeight: _angular_core.Signal<string>;

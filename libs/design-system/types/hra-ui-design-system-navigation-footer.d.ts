@@ -3,7 +3,8 @@ import * as z from 'zod';
 import { PrivacyPreferencesService } from '@hra-ui/design-system/privacy';
 
 /**
- * Global footer component
+ * Global footer component.
+ * The content is wrapped in a `<footer>` element, which is exposed as the `contentinfo` landmark.
  */
 declare class FooterComponent {
     /** List of funders to show */
