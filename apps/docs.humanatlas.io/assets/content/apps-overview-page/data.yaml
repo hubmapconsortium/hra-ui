@@ -215,71 +215,12 @@ content:
       - component: Markdown
         data: |
           Explore apps from collaborators who help build the evolving Human Reference Atlas.
-      - component: GridContainer
-        content:
-          - component: ActionCard
-            variant: outlined-with-icons
-            tagline: HuBMAP Consortium
-            icons: hubmap-consortium
-            content:
-              - component: Markdown
-                data: HuBMAP all access- Learn about us, our policies, data, and tools. Explore our publications and how to work with us.
-            actionsLeft:
-              component: TextHyperlink
-              text: Explore
-              url: https://hubmapconsortium.org/
-          - component: ActionCard
-            variant: outlined-with-icons
-            tagline: HuBMAP Data Portal
-            icons: hubmap-data-portal
-            content:
-              - component: Markdown
-                data: Explore, visualize and download consortium-generated spatial and single cell data for the human body.
-            actionsLeft:
-              component: TextHyperlink
-              text: Explore
-              url: https://portal.hubmapconsortium.org/
-          - component: ActionCard
-            variant: outlined-with-icons
-            tagline: Data Portal Workspaces
-            icons: hubmap-data-portal
-            content:
-              - component: Markdown
-                data: Access HuBMAP data in a lightweight exploration platform and perform analyses directly within the portal.
-            actionsLeft:
-              component: TextHyperlink
-              text: Explore
-              url: https://portal.hubmapconsortium.org/workspaces
-          - component: ActionCard
-            variant: outlined-with-icons
-            tagline: Azimuth
-            icons: azimuth
-            content:
-              - component: Markdown
-                data: Azimuth uses a reference dataset to process, analyze, and interpret single-cell RNA-seq or ATAC-seq experiments.
-            actionsLeft:
-              component: TextHyperlink
-              text: Explore
-              url: https://azimuth.hubmapconsortium.org/
-          - component: ActionCard
-            variant: outlined-with-icons
-            tagline: FUSION
-            icons: fusion
-            content:
-              - component: Markdown
-                data: Functional Unit State Identification and Navigation with WSI.
-            actionsLeft:
-              component: TextHyperlink
-              text: Explore
-              url: https://fusion.hubmapconsortium.org/
-          - component: ActionCard
-            variant: outlined-with-icons
-            tagline: Antibody Validation Reports
-            icons: antibody-validation-reports
-            content:
-              - component: Markdown
-                data: Provides antibody details for multiplex imaging assays and capture data requested by journals for manuscript submission.
-            actionsLeft:
-              component: TextHyperlink
-              text: Explore
-              url: https://avr.xconsortia.org/
+
+          - [Antibody Validation Reports](https://avr.xconsortia.org/): Provides antibody details for multiplex imaging assays and captures data requested by journals for manuscript submission.
+          - [Azimuth](https://azimuth.hubmapconsortium.org/): Use a reference dataset to process, analyze, and interpret single-cell RNA-seq or ATAC-seq experiments.
+          - [Data Portal Workspaces](https://portal.hubmapconsortium.org/workspaces): Access Human BioMolecular Atlas Program (HuBMAP) data in a lightweight exploration platform and perform analyses directly within the portal.
+          - [FUSION](https://fusion.hubmapconsortium.org/): Interact with spatial transcriptomics data integrated with histopathology, driven by artificial intelligence.
+          - [HRA Computational Model Atlas](https://vivarium-collective.github.io/viva-human-atlas/workbench/studies/hra-atlas-browser/viz/atlas/): See which parts of the body have computational models and where those models map to HRA organs. Built by the [Vivarium Collective](https://vivarium-collective.github.io/).
+          - [HuBMAP Consortium](https://hubmapconsortium.org/): Learn about HuBMAP's policies, data, tools, and publications, and how to work with the consortium.
+          - [HuBMAP Data Portal](https://portal.hubmapconsortium.org/): Explore, visualize, and download consortium-generated spatial and single-cell data for the human body.
+          - [Open Twin XR](https://github.com/Opening-Science/open-twin-xr): View the HRA male and female organ models in an open-source 3D body viewer for browsers and extended reality (XR) headsets. Built by the Swiss [Open Science Foundation](https://opening.science/).

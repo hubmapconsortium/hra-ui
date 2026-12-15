@@ -46,7 +46,7 @@ content:
         All data follows Linked Open Data principles and supports standard RDF formats.
 
   - component: PageSection
-    tagline: SPARQL Endpoint
+    tagline: SPARQL endpoint
     anchor: sparql-endpoint
     level: 3
     content:
@@ -56,7 +56,7 @@ content:
           This interface provides full graph access, including support for content negotiation to retrieve data in various RDF serialization formats.
 
   - component: PageSection
-    tagline: cURL Example
+    tagline: cURL example
     anchor: curl-example
     level: 4
     content:
@@ -95,7 +95,7 @@ content:
           ```
 
       - component: TextHyperlink
-        text: Explore More Queries
+        text: Explore more queries
         url: https://apps.humanatlas.io/api/grlc/
         icon: arrow_right_alt
 
@@ -115,7 +115,7 @@ content:
         icon: arrow_right_alt
 
   - component: PageSection
-    tagline: Client Libraries
+    tagline: Client libraries
     anchor: client-libraries
     level: 3
     content:
@@ -137,16 +137,15 @@ content:
         icon: arrow_right_alt
 
   - component: PageSection
-    tagline: Interactive User Interfaces
+    tagline: Interactive user interfaces
     anchor: interactive-ui
     level: 3
     content:
       - component: Markdown
         data: |
+          Several browser-based tools enable visual exploration of HRA-KG data and its associated ontologies.
           These tools support ontology browsing, data inspection, and semantic navigation without requiring SPARQL or API interaction.
 
-          Several browser-based tools enable visual exploration of HRA-KG data and its associated ontologies.
-
-          -	LOD Graph Viewer: https://lod.humanatlas.io/graph/ccf/v1.0.0
-          -	HRA Dashboard: https://apps.humanatlas.io/dashboard/data
-          -	Exploration Interfaces: Accessible via the HRA Portal
+          - [Knowledge Graph Explorer](https://lod.humanatlas.io/)
+          - [HRA Dashboard](https://apps.humanatlas.io/dashboard/data)
+          - Exploration interfaces on the [HRA Portal](https://humanatlas.io/)
