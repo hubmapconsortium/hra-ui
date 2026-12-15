@@ -132,6 +132,10 @@ export const appRoutes: Route[] = [
   // Error pages and redirects
   {
     path: '**',
+    title: 'Page Not Found',
     component: NotFoundPageComponent,
+    data: {
+      robots: 'noindex',
+    },
   },
 ];
