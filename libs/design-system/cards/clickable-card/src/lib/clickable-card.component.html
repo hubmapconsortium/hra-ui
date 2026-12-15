@@ -1,5 +1,6 @@
 <a
   class="link"
+  [class.trailing-icon-end]="trailingIconPosition() === 'end'"
   [hraLink]="link()"
   [hraLinkExternal]="external()"
   [attr.aria-labelledby]="labelId"
@@ -12,7 +13,9 @@
       <div class="eyebrow">{{ text }}</div>
     }
 
-    <div class="label" role="heading" [attr.aria-level]="level()" [id]="labelId">{{ label() }}</div>
+    <div class="label" role="heading" [class.emphasized]="emphasized()" [attr.aria-level]="level()" [id]="labelId">
+      {{ label() }}
+    </div>
 
     @if (description(); as text) {
       <p class="description" [id]="descriptionId">{{ text }}</p>

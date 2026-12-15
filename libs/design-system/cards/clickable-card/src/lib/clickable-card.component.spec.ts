@@ -62,6 +62,12 @@ describe('ClickableCardComponent', () => {
     expect(container.querySelector('.description')).not.toBeInTheDocument();
   });
 
+  it('should emphasize the label', async () => {
+    await render(ClickableCardComponent, { inputs: { ...inputs, emphasized: true } });
+
+    expect(screen.getByRole('heading')).toHaveClass('label', 'emphasized');
+  });
+
   it('should project media before the content and free content after it', async () => {
     await render(
       `<hra-clickable-card label="Label" link="https://example.com">
@@ -86,6 +92,14 @@ describe('ClickableCardComponent', () => {
     const icon = container.querySelector('.trailing-icon');
     expect(icon).toHaveTextContent('arrow_right_alt');
     expect(icon).toHaveAttribute('aria-hidden', 'true');
+  });
+
+  it('should place the trailing icon at the end of the content', async () => {
+    const { container } = await render(ClickableCardComponent, {
+      inputs: { ...inputs, trailingIcon: 'arrow_right_alt', trailingIconPosition: 'end' },
+    });
+
+    expect(container.querySelector('.link')).toHaveClass('trailing-icon-end');
   });
 
   it('should hide the trailing icon by default', async () => {

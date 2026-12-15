@@ -121,6 +121,9 @@
           "$ref": "#/$defs/Button"
         },
         {
+          "$ref": "#/$defs/ClickableCard"
+        },
+        {
           "$ref": "#/$defs/CodeBlock"
         },
         {
@@ -454,6 +457,86 @@
         "href"
       ],
       "additionalProperties": false
+    },
+    "ClickableCard": {
+      "type": "object",
+      "properties": {
+        "component": {
+          "type": "string",
+          "const": "ClickableCard"
+        },
+        "classes": {
+          "$ref": "#/$defs/Classes"
+        },
+        "styles": {
+          "$ref": "#/$defs/Styles"
+        },
+        "controllers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Controller"
+          }
+        },
+        "appearance": {
+          "$ref": "#/$defs/ClickableCardAppearance"
+        },
+        "media": {
+          "$ref": "#/$defs/ProjectedContentTemplate"
+        },
+        "eyebrow": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "emphasized": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        },
+        "link": {
+          "type": "string"
+        },
+        "external": {
+          "type": "boolean"
+        },
+        "trailingIcon": {
+          "type": "string"
+        },
+        "trailingIconPosition": {
+          "$ref": "#/$defs/ClickableCardTrailingIconPosition"
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "content": {
+          "$ref": "#/$defs/ProjectedContentTemplate"
+        }
+      },
+      "required": [
+        "component",
+        "label",
+        "link"
+      ],
+      "additionalProperties": false
+    },
+    "ClickableCardAppearance": {
+      "type": "string",
+      "enum": [
+        "outlined",
+        "elevated",
+        "filled"
+      ]
+    },
+    "ClickableCardTrailingIconPosition": {
+      "type": "string",
+      "enum": [
+        "corner",
+        "end"
+      ]
     },
     "CodeBlock": {
       "type": "object",
