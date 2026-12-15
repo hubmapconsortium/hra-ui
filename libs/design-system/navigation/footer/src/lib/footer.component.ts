@@ -10,7 +10,8 @@ import { MatDividerModule } from '@angular/material/divider';
 import { PrivacyPreferencesService } from '@hra-ui/design-system/privacy';
 
 /**
- * Global footer component
+ * Global footer component.
+ * The content is wrapped in a `<footer>` element, which is exposed as the `contentinfo` landmark.
  */
 @Component({
   selector: 'hra-footer',
