@@ -18,6 +18,7 @@ import { FlexContainerDef } from '@hra-ui/design-system/content-templates/flex-c
 import { GridContainerDef } from '@hra-ui/design-system/content-templates/grid-container';
 import { ImageDef } from '@hra-ui/design-system/content-templates/image';
 import { MarkdownDef } from '@hra-ui/design-system/content-templates/markdown';
+import { providePageMetadata } from '@hra-ui/design-system/content-templates/page-metadata';
 import { PageSectionDef } from '@hra-ui/design-system/content-templates/page-section';
 import { VersionedDataTableDef } from '@hra-ui/design-system/content-templates/versioned-data-table';
 import { YouTubePlayerDef } from '@hra-ui/design-system/content-templates/youtube-player';
@@ -65,5 +66,11 @@ export const appConfig: ApplicationConfig = {
       withInMemoryScrolling({ anchorScrolling: 'disabled', scrollPositionRestoration: 'disabled' }),
     ),
     provideRouterExt(),
+    providePageMetadata({
+      siteName: 'HRA Documentation',
+      defaultTitle: 'Human Reference Atlas Documentation',
+      defaultDescription:
+        'Documentation and guides for the apps, data, APIs, and web components of the Human Reference Atlas (HRA), an open atlas of the healthy human body.',
+    }),
   ],
 };

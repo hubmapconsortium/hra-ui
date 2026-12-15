@@ -1,18 +1,21 @@
-import { DOCUMENT, inject, Injectable } from '@angular/core';
+import { DOCUMENT, inject, Injectable, InjectionToken } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
 import { ActivatedRouteSnapshot, RouterStateSnapshot, TitleStrategy } from '@angular/router';
 import { injectAppConfiguration } from '@hra-ui/common/injectors';
 import { ContentPageData } from '@hra-ui/design-system/content-templates/content-page';
 
-/** Site name appended to page titles */
-const SITE_NAME = 'Human Reference Atlas';
+/** Site defaults for page metadata */
+export interface PageMetadataOptions {
+  /** Site name appended to page titles, for example `Publications | Human Reference Atlas` */
+  siteName: string;
+  /** Title for pages without their own, such as the homepage. Should match index.html */
+  defaultTitle: string;
+  /** Description for pages without a subtitle. Should match index.html */
+  defaultDescription: string;
+}
 
-/** Title for pages without their own, such as the homepage. Matches index.html */
-const DEFAULT_TITLE = 'Human Reference Atlas Portal';
-
-/** Description for pages without a subtitle. Matches index.html */
-const DEFAULT_DESCRIPTION =
-  'The Human Reference Atlas (HRA) is a multiscale, multimodal, three-dimensional atlas of the anatomical structures and cells in the healthy human body.';
+/** Page metadata options token */
+export const PAGE_METADATA_OPTIONS = new InjectionToken<PageMetadataOptions>('Page metadata options');
 
 /**
  * Sets the title, description, canonical link, Open Graph tags, and robots
@@ -31,6 +34,8 @@ export class PageMetadataStrategy extends TitleStrategy {
   private readonly meta = inject(Meta);
   /** Site url used for canonical links */
   private readonly siteUrl = injectAppConfiguration().url;
+  /** Site defaults */
+  private readonly options = inject(PAGE_METADATA_OPTIONS);
 
   /**
    * Updates the page metadata for the current route
@@ -41,14 +46,15 @@ export class PageMetadataStrategy extends TitleStrategy {
     const content = (route.data['data'] ?? {}) as Partial<ContentPageData>;
     const robots = route.data['robots'] as string | undefined;
     const pageTitle = this.buildTitle(snapshot) ?? cleanText(content.title);
-    const description = cleanText(content.subtitle) ?? DEFAULT_DESCRIPTION;
+    const { siteName, defaultTitle, defaultDescription } = this.options;
+    const description = cleanText(content.subtitle) ?? defaultDescription;
     const url = this.siteUrl ? getCanonicalUrl(snapshot.url, this.siteUrl) : undefined;
     const canonicalUrl = robots?.includes('noindex') ? undefined : url;
 
-    this.title.setTitle(pageTitle ? `${pageTitle} | ${SITE_NAME}` : DEFAULT_TITLE);
+    this.title.setTitle(pageTitle ? `${pageTitle} | ${siteName}` : defaultTitle);
     this.setTag('name', 'description', description);
     this.setTag('name', 'robots', robots);
-    this.setTag('property', 'og:title', pageTitle ?? DEFAULT_TITLE);
+    this.setTag('property', 'og:title', pageTitle ?? defaultTitle);
     this.setTag('property', 'og:description', description);
     this.setTag('property', 'og:url', canonicalUrl);
     this.setCanonicalLink(canonicalUrl);
@@ -102,7 +108,7 @@ function getDeepestChild(route: ActivatedRouteSnapshot): ActivatedRouteSnapshot 
 }
 
 /**
- * Strips HTML tags and collapses whitespace
+ * Strips HTML tags and markdown links, and collapses whitespace
  * @param text Text from content data
  * @returns Plain text, or undefined if empty
  */
@@ -110,6 +116,7 @@ function cleanText(text: string | undefined): string | undefined {
   return (
     text
       ?.replace(/<[^>]*>/g, '')
+      .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
       .replace(/\s+/g, ' ')
       .trim() || undefined
   );

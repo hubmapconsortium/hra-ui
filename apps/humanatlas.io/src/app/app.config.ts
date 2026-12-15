@@ -1,6 +1,6 @@
 import { HttpClient } from '@angular/common/http';
 import { ApplicationConfig, provideZonelessChangeDetection } from '@angular/core';
-import { provideRouter, TitleStrategy, withComponentInputBinding, withInMemoryScrolling } from '@angular/router';
+import { provideRouter, withComponentInputBinding, withInMemoryScrolling } from '@angular/router';
 import { provideContentTemplateControllers, provideContentTemplateDefs } from '@hra-ui/cdk/content-template';
 import { provideAnalytics, withErrorHandler, withRouterEvents } from '@hra-ui/common/analytics';
 import { provideAppConfiguration } from '@hra-ui/common/injectors';
@@ -17,6 +17,7 @@ import { FlexContainerDef } from '@hra-ui/design-system/content-templates/flex-c
 import { GridContainerDef } from '@hra-ui/design-system/content-templates/grid-container';
 import { ImageDef } from '@hra-ui/design-system/content-templates/image';
 import { MarkdownDef } from '@hra-ui/design-system/content-templates/markdown';
+import { providePageMetadata } from '@hra-ui/design-system/content-templates/page-metadata';
 import { PageSectionDef } from '@hra-ui/design-system/content-templates/page-section';
 import { VersionedDataTableDef } from '@hra-ui/design-system/content-templates/versioned-data-table';
 import { YouTubePlayerDef } from '@hra-ui/design-system/content-templates/youtube-player';
@@ -30,7 +31,6 @@ import { ReleaseNotesVersionSelectorDef } from './components/release-notes-versi
 import { SummaryStatisticsTableDef } from './components/summary-statistics-table/summary-statistics-table.definition';
 import { DataViewerParamSyncControllerService } from './controllers/data-viewer-param-sync/data-viewer-param-sync.service';
 import { VersionedTableParamSyncControllerService } from './controllers/versioned-table-param-sync/versioned-table-param-sync.service';
-import { PageMetadataStrategy } from './utils/page-metadata-strategy';
 
 /** Application configuration */
 export const appConfig: ApplicationConfig = {
@@ -73,6 +73,11 @@ export const appConfig: ApplicationConfig = {
       withInMemoryScrolling({ anchorScrolling: 'disabled', scrollPositionRestoration: 'disabled' }),
     ),
     provideRouterExt(),
-    { provide: TitleStrategy, useClass: PageMetadataStrategy },
+    providePageMetadata({
+      siteName: 'Human Reference Atlas',
+      defaultTitle: 'Human Reference Atlas Portal',
+      defaultDescription:
+        'The Human Reference Atlas (HRA) is a multiscale, multimodal, three-dimensional atlas of the anatomical structures and cells in the healthy human body.',
+    }),
   ],
 };

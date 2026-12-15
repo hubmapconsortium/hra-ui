@@ -1,10 +1,10 @@
 import { Component, DOCUMENT } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { Meta, Title } from '@angular/platform-browser';
-import { provideRouter, Routes, TitleStrategy } from '@angular/router';
+import { provideRouter, Routes } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 import { provideAppConfiguration } from '@hra-ui/common/injectors';
-import { PageMetadataStrategy } from './page-metadata-strategy';
+import { providePageMetadata } from './providers';
 
 @Component({ template: '' })
 class DummyComponent {}
@@ -15,7 +15,10 @@ const ROUTES: Routes = [
     path: 'about',
     component: DummyComponent,
     resolve: {
-      data: () => ({ title: ' About\n  the HRA ', subtitle: 'See <a href="/data">digital objects</a>\n  here.' }),
+      data: () => ({
+        title: ' About\n  the HRA ',
+        subtitle: 'See <a href="/data">digital objects</a>\n  and [apps](https://apps.humanatlas.io/) here.',
+      }),
     },
   },
   {
@@ -44,20 +47,24 @@ describe('PageMetadataStrategy', () => {
       providers: [
         provideRouter(ROUTES),
         provideAppConfiguration({ url: 'https://humanatlas.io/' }),
-        { provide: TitleStrategy, useClass: PageMetadataStrategy },
+        providePageMetadata({
+          siteName: 'Human Reference Atlas',
+          defaultTitle: 'Human Reference Atlas Portal',
+          defaultDescription: 'The Human Reference Atlas (HRA) is an atlas of the healthy human body.',
+        }),
       ],
     });
     meta = TestBed.inject(Meta);
     harness = await RouterTestingHarness.create();
   });
 
-  it('uses the content page title and subtitle', async () => {
+  it('uses the content page title and subtitle as plain text', async () => {
     await harness.navigateByUrl('/about?organ=kidney#team');
 
     expect(TestBed.inject(Title).getTitle()).toBe('About the HRA | Human Reference Atlas');
     expect(getTag('property="og:title"')).toBe('About the HRA');
-    expect(getTag('name="description"')).toBe('See digital objects here.');
-    expect(getTag('property="og:description"')).toBe('See digital objects here.');
+    expect(getTag('name="description"')).toBe('See digital objects and apps here.');
+    expect(getTag('property="og:description"')).toBe('See digital objects and apps here.');
     expect(getTag('property="og:url"')).toBe('https://humanatlas.io/about');
     expect(getCanonicalUrl()).toBe('https://humanatlas.io/about');
   });
@@ -73,7 +80,7 @@ describe('PageMetadataStrategy', () => {
     await harness.navigateByUrl('/');
 
     expect(TestBed.inject(Title).getTitle()).toBe('Human Reference Atlas Portal');
-    expect(getTag('name="description"')).toMatch(/^The Human Reference Atlas \(HRA\) is/);
+    expect(getTag('name="description"')).toBe('The Human Reference Atlas (HRA) is an atlas of the healthy human body.');
     expect(getCanonicalUrl()).toBe('https://humanatlas.io/');
   });
 
