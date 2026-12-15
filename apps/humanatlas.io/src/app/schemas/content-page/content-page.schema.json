@@ -121,6 +121,9 @@
           "$ref": "#/$defs/Button"
         },
         {
+          "$ref": "#/$defs/Callout"
+        },
+        {
           "$ref": "#/$defs/ClickableCard"
         },
         {
@@ -461,6 +464,49 @@
         "component",
         "label",
         "href"
+      ],
+      "additionalProperties": false
+    },
+    "Callout": {
+      "type": "object",
+      "properties": {
+        "component": {
+          "type": "string",
+          "const": "Callout"
+        },
+        "classes": {
+          "$ref": "#/$defs/Classes"
+        },
+        "styles": {
+          "$ref": "#/$defs/Styles"
+        },
+        "controllers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Controller"
+          }
+        },
+        "icon": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "backgroundColor": {
+          "type": "string"
+        },
+        "textColor": {
+          "type": "string"
+        },
+        "iconColor": {
+          "type": "string"
+        },
+        "borderWidth": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "component"
       ],
       "additionalProperties": false
     },

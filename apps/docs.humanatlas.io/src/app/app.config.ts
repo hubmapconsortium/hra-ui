@@ -14,6 +14,7 @@ import { ProfileCardDef } from '@hra-ui/design-system/cards/profile-card';
 import { CodeBlockDef } from '@hra-ui/design-system/code-block';
 import { AccordionDef } from '@hra-ui/design-system/content-templates/accordion';
 import { ApiCommandDef } from '@hra-ui/design-system/content-templates/api-command';
+import { CalloutDef } from '@hra-ui/design-system/content-templates/callout';
 import { FlexContainerDef } from '@hra-ui/design-system/content-templates/flex-container';
 import { GridContainerDef } from '@hra-ui/design-system/content-templates/grid-container';
 import { ImageDef } from '@hra-ui/design-system/content-templates/image';
@@ -42,6 +43,7 @@ export const appConfig: ApplicationConfig = {
       ActionCardDef,
       ApiCommandDef,
       ButtonDef,
+      CalloutDef,
       ClickableCardDef,
       DataViewerDef,
       FlexContainerDef,

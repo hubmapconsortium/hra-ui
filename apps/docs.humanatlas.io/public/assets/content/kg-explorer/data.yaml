@@ -260,25 +260,8 @@ content:
         text: Knowledge Graph for Developers
         url: https://docs.humanatlas.io/dev/kg
         icon: arrow_right_alt
-      - component: GridContainer
-        styles:
-          background-color: rgba(23, 145, 255, 0.12)
-          border-radius: 0.5rem
-          padding: .75rem
-          padding-bottom: 0
-          font: var(--mat-sys-label-large)
-          display: flex
-          gap: .75rem
-        content:
-          - component: TextHyperlink
-            text: ''
-            url: ''
-            icon: info
-            styles:
-              pointer-events: none
-              --mat-sys-tertiary: '#00529C'
-          - component: Markdown
-            data: |
-              The app documentation (this page) and the dev docs are meant to complement each other: Start here
-              to understand what the Knowledge Graph offers, then dive into the dev docs when ready to work
-              with the data programmatically.
+      - component: Callout
+        description: |
+          The app documentation (this page) and the dev docs are meant to complement each other: Start here
+          to understand what the Knowledge Graph offers, then dive into the dev docs when ready to work
+          with the data programmatically.
