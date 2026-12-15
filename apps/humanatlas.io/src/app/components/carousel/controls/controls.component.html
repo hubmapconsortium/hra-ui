@@ -1,14 +1,16 @@
 <ng-container hraFeature="controls">
-  <button
-    mat-icon-button
-    class="pause-button"
-    hraFeature="pause-slides"
-    hraClickEvent
-    [attr.aria-label]="playing() ? 'Pause slideshow' : 'Play slideshow'"
-    (click)="playing.set(!playing())"
-  >
-    <mat-icon>{{ playing() ? 'pause' : 'play_arrow' }}</mat-icon>
-  </button>
+  @if (autoplay()) {
+    <button
+      mat-icon-button
+      class="pause-button"
+      hraFeature="pause-slides"
+      hraClickEvent
+      [attr.aria-label]="playing() ? 'Pause slideshow' : 'Play slideshow'"
+      (click)="playing.set(!playing())"
+    >
+      <mat-icon>{{ playing() ? 'pause' : 'play_arrow' }}</mat-icon>
+    </button>
+  }
 
   <button mat-icon-button class="prev-button" hraFeature="previous-slide" hraClickEvent #prevButton>
     <mat-icon>chevron_left</mat-icon>

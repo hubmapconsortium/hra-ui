@@ -1,3 +1,4 @@
+import { MediaMatcher } from '@angular/cdk/layout';
 import { provideHttpClient } from '@angular/common/http';
 import { provideRouter } from '@angular/router';
 import { fireEvent, render, screen } from '@testing-library/angular';
@@ -27,8 +28,12 @@ describe('CarouselComponent', () => {
 
   const providers = [provideHttpClient(), provideRouter([])];
 
-  async function setup(inputs = { items: mockItems }) {
-    const result = await render(CarouselComponent, { providers, inputs });
+  async function setup(inputs = { items: mockItems }, reduceMotion = false) {
+    const mediaMatcher = { matchMedia: () => ({ matches: reduceMotion }) };
+    const result = await render(CarouselComponent, {
+      providers: [...providers, { provide: MediaMatcher, useValue: mediaMatcher }],
+      inputs,
+    });
     return result;
   }
 
@@ -53,10 +58,6 @@ describe('CarouselComponent', () => {
 
   beforeEach(() => {
     autoplay.running = false;
-  });
-
-  afterEach(() => {
-    delete (window as Partial<Window>).matchMedia;
   });
 
   it('should create', async () => {
@@ -105,43 +106,35 @@ describe('CarouselComponent', () => {
     expect(autoplay.running).toBe(true);
   });
 
-  it('should pause while the slides are hovered or focused', async () => {
+  it('should pause while the mouse is over the slides', async () => {
+    await setup();
+    expect(getSwiperElement().autoplay).toEqual(expect.objectContaining({ pauseOnMouseEnter: true }));
+  });
+
+  it('should stop rotating when a slide gets keyboard focus', async () => {
     await setup();
     const swiperEl = getSwiperElement();
-
-    fireEvent.pointerEnter(swiperEl);
-    expect(autoplay.running).toBe(false);
-    fireEvent.pointerLeave(swiperEl);
-    expect(autoplay.running).toBe(true);
 
     fireEvent.focusIn(swiperEl);
     expect(autoplay.running).toBe(false);
     fireEvent.focusOut(swiperEl);
-    expect(autoplay.running).toBe(true);
+    expect(autoplay.running).toBe(false);
+    expect(screen.getByRole('button', { name: 'Play slideshow' })).toBeInTheDocument();
   });
 
-  it('should keep rotating when autoplay changes the slide', async () => {
+  it('should show the play button when someone changes the slide', async () => {
     await setup();
-    fireEvent(getSwiperElement(), new CustomEvent('swiperslidechangetransitionstart'));
-    expect(screen.getByRole('button', { name: 'Pause slideshow' })).toBeInTheDocument();
-  });
-
-  it('should stop rotating when someone changes the slide', async () => {
-    await setup();
-    const swiperEl = getSwiperElement();
     autoplay.stop();
-    fireEvent(swiperEl, new CustomEvent('swiperslidechangetransitionstart'));
+    fireEvent(getSwiperElement(), new CustomEvent('swiperautoplaystop'));
 
     expect(screen.getByRole('button', { name: 'Play slideshow' })).toBeInTheDocument();
-    fireEvent.pointerLeave(swiperEl);
-    expect(autoplay.running).toBe(false);
   });
 
-  it('should not rotate when the user prefers reduced motion', async () => {
-    window.matchMedia = jest.fn().mockReturnValue({ matches: true });
-    await setup();
+  it('should not autoplay or show the pause button when the user prefers reduced motion', async () => {
+    await setup(undefined, true);
 
+    expect(getSwiperElement().autoplay).toBeUndefined();
     expect(autoplay.running).toBe(false);
-    expect(screen.getByRole('button', { name: 'Play slideshow' })).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /slideshow/ })).not.toBeInTheDocument();
   });
 });

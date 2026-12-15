@@ -7,7 +7,7 @@ import { ControlsComponent } from './controls.component';
 describe('ControlsComponent', () => {
   const providers = [provideHttpClient()];
 
-  async function setup(inputs = { playing: true }) {
+  async function setup(inputs = { autoplay: true, playing: true }) {
     const result = await render(ControlsComponent, { providers, inputs });
     return result;
   }
@@ -26,6 +26,12 @@ describe('ControlsComponent', () => {
     const nextIcon = screen.getByText('chevron_right');
     expect(prevIcon).toBeInTheDocument();
     expect(nextIcon).toBeInTheDocument();
+  });
+
+  it('should hide the pause button without autoplay', async () => {
+    await setup({ autoplay: false, playing: false });
+
+    expect(screen.getAllByRole('button').length).toBe(2);
   });
 
   it('should toggle playing with the pause button', async () => {

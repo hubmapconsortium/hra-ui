@@ -1,5 +1,6 @@
 import { coerceElement } from '@angular/cdk/coercion';
-import { HraCommonModule, WINDOW } from '@hra-ui/common';
+import { MediaMatcher } from '@angular/cdk/layout';
+import { HraCommonModule } from '@hra-ui/common';
 import {
   ChangeDetectionStrategy,
   Component,
@@ -38,14 +39,10 @@ export class CarouselComponent {
   /** Details of slides to be displayed inside the carousel */
   readonly items = input.required<CarouselItem[]>();
 
-  /** Whether the slides rotate: off with reduced motion, toggled by the pause button, turned off by navigation */
-  protected readonly playing = signal(
-    !(inject(WINDOW)?.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false),
-  );
-  /** Whether a pointer is over the slides */
-  protected readonly hovered = signal(false);
-  /** Whether focus is inside the slides */
-  protected readonly focused = signal(false);
+  /** Whether the user prefers reduced motion, which turns off autoplay and its pause button */
+  protected readonly reduceMotion = inject(MediaMatcher).matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /** Whether the slides rotate: toggled by the pause button, stopped by navigation or keyboard focus */
+  protected readonly playing = signal(!this.reduceMotion);
 
   /** Reference to swiper element */
   private readonly swiper = viewChild.required<ElementRef<SwiperContainer>>('swiper');
@@ -54,10 +51,13 @@ export class CarouselComponent {
 
   /** Swiper config settings */
   private readonly params = computed((): SwiperOptions => ({
-    autoplay: {
-      delay: 10000,
-      disableOnInteraction: true,
-    },
+    autoplay: this.reduceMotion
+      ? undefined
+      : {
+          delay: 10000,
+          disableOnInteraction: true,
+          pauseOnMouseEnter: true,
+        },
     effect: 'fade',
     fadeEffect: {
       crossFade: true,
@@ -77,7 +77,7 @@ export class CarouselComponent {
 
   /**
    * Registers swiper, initializes the carousel swiper element with config,
-   * then runs autoplay only while playing and the slides aren't hovered or focused
+   * then starts or stops autoplay with the pause button
    */
   constructor() {
     register();
@@ -90,21 +90,11 @@ export class CarouselComponent {
 
     effect(() => {
       const { autoplay } = coerceElement(this.swiper()).swiper;
-      if (this.playing() && !this.hovered() && !this.focused()) {
+      if (this.playing()) {
         autoplay.start();
       } else {
         autoplay.stop();
       }
     });
-  }
-
-  /**
-   * Stops rotation for good when someone changes the slide.
-   * Autoplay is stopped by then: by Swiper (disableOnInteraction), or by hover, focus, or the pause button.
-   */
-  protected onSlideChange(): void {
-    if (!coerceElement(this.swiper()).swiper.autoplay.running) {
-      this.playing.set(false);
-    }
   }
 }

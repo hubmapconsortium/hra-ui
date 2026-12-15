@@ -1,5 +1,5 @@
 import { HraCommonModule } from '@hra-ui/common';
-import { ChangeDetectionStrategy, Component, ElementRef, model, viewChild } from '@angular/core';
+import { ChangeDetectionStrategy, Component, ElementRef, input, model, viewChild } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { ButtonsModule } from '@hra-ui/design-system/buttons';
 
@@ -14,6 +14,8 @@ import { ButtonsModule } from '@hra-ui/design-system/buttons';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ControlsComponent {
+  /** Whether the carousel autoplays, which shows the pause button */
+  readonly autoplay = input(false);
   /** Whether the slides rotate automatically, toggled by the pause button */
   readonly playing = model(false);
 

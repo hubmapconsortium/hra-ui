@@ -2,11 +2,8 @@
   <swiper-container
     init="false"
     class="carousel"
-    (pointerenter)="hovered.set(true)"
-    (pointerleave)="hovered.set(false)"
-    (focusin)="focused.set(true)"
-    (focusout)="focused.set(false)"
-    (swiperslidechangetransitionstart)="onSlideChange()"
+    (focusin)="playing.set(false)"
+    (swiperautoplaystop)="playing.set(false)"
     #swiper
   >
     @for (item of items(); track item) {
@@ -16,5 +13,5 @@
     }
   </swiper-container>
 
-  <hra-carousel-controls class="controls" [(playing)]="playing" #controls />
+  <hra-carousel-controls class="controls" [autoplay]="!reduceMotion" [(playing)]="playing" #controls />
 </ng-container>
