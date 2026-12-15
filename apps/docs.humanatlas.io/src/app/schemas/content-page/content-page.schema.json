@@ -795,6 +795,14 @@
         "itemMinWidth": {
           "type": "string"
         },
+        "maxColumns": {
+          "type": "integer",
+          "exclusiveMinimum": 0,
+          "maximum": 9007199254740991
+        },
+        "gap": {
+          "type": "string"
+        },
         "content": {
           "type": "array",
           "items": {

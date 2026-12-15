@@ -23,7 +23,7 @@
 
 #### Question 4: Can I determine the number and identity of unique AS, CT, and B comparing all or some of the ASCT+B Master organ tables of interest?
 
-**Answer 4:** Yes, on the ASCT+B organ table [selection page](https://hubmapconsortium.github.io/ccf-asct-reporter/vis), click the All organs, or select the organs of interest, the choose the Report button and the down arrow icon to download the spreadsheet of unique ASCT+B for the organs of interest.
+**Answer 4:** Yes, on the ASCT+B organ table [selection page](https://apps.humanatlas.io/asctb-reporter/vis), click the All organs, or select the organs of interest, the choose the Report button and the down arrow icon to download the spreadsheet of unique ASCT+B for the organs of interest.
 
 #### Question 5: Can I simultaneously compare more than one new experimental table of AS, CT, B to a master ASCT+B table?
 

@@ -1,8 +1,21 @@
 :host {
   --_hra-grid-container-item-min-width: var(--hra-grid-container-item-min-width, 17rem);
+  --_hra-grid-container-gap: var(--hra-grid-container-gap, 1.5rem);
 
   display: grid;
-  gap: var(--hra-grid-container-gap, 1.5rem);
+  gap: var(--_hra-grid-container-gap);
   grid-template-columns: repeat(auto-fit, minmax(var(--_hra-grid-container-item-min-width), 1fr));
   justify-items: center;
+
+  &.max-columns {
+    --_hra-grid-container-max-item-width: calc(
+      (100% - (var(--hra-grid-container-max-columns) - 1) * var(--_hra-grid-container-gap)) /
+        var(--hra-grid-container-max-columns)
+    );
+
+    grid-template-columns: repeat(
+      auto-fill,
+      minmax(max(var(--_hra-grid-container-item-min-width), var(--_hra-grid-container-max-item-width)), 1fr)
+    );
+  }
 }
