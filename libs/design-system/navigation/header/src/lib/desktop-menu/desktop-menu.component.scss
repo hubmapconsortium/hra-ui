@@ -6,9 +6,9 @@
   max-width: 26.75rem;
   padding: 0.5rem;
   border: 1px solid vars.$outline-variant;
-  border-radius: vars.$corner-small;
-  background-color: vars.$surface-bright;
-  box-shadow: var(--mat-sys-level2);
+  border-radius: var(--hra-header-menu-shape, #{vars.$corner-small});
+  background-color: var(--hra-header-menu-container-color, #{vars.$surface-bright});
+  box-shadow: var(--hra-header-menu-shadow, var(--mat-sys-level2));
   text-wrap: balance;
   @include atlasng-text-colors.overrides();
 }

@@ -1,6 +1,8 @@
 import { BreakpointObserver } from '@angular/cdk/layout';
 import { provideHttpClient } from '@angular/common/http';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
+import { MatTooltip } from '@angular/material/tooltip';
+import { By } from '@angular/platform-browser';
 import { render, screen } from '@testing-library/angular';
 import { userEvent } from '@testing-library/user-event';
 import { of } from 'rxjs';
@@ -61,6 +63,29 @@ describe('HeaderComponent', () => {
     const button = screen.getByRole('button', { name: /main navigation/i });
     await userEvent.click(button);
     expect(screen.queryAllByText(menu.label).length).toBeGreaterThan(0);
+  });
+
+  it('should show actions in the main bar, even without breadcrumbs', async () => {
+    const { container } = await render(
+      `<hra-header>
+        <button hraHeaderActions>Upload</button>
+        <span>Breadcrumbs row content</span>
+      </hra-header>`,
+      { imports: [HeaderComponent], providers },
+    );
+
+    const action = screen.getByRole('button', { name: 'Upload' });
+    const menuButton = container.querySelector('[hraFeature="menu-toggle"]') as HTMLElement;
+    expect(action.closest('.menus')).toBe(menuButton.closest('.menus'));
+    expect(action.compareDocumentPosition(menuButton) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(screen.queryByText('Breadcrumbs row content')).toBeNull();
+  });
+
+  it('should name the logo Homepage in its tooltip', async () => {
+    const { fixture } = await render(HeaderComponent, { providers });
+
+    const logo = fixture.debugElement.query(By.css('hra-brand-logo a'));
+    expect(logo.injector.get(MatTooltip).message).toBe('Homepage');
   });
 
   it('should render top-level links in the bar', async () => {

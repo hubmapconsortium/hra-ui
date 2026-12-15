@@ -85,11 +85,17 @@ export const FlatRound: StoryObj<CommonButtonArgs & WithSize> = {
   }),
 };
 
-export const Outlined: StoryObj<CommonButtonArgs> = {
+export const Outlined: StoryObj<CommonButtonArgs & WithSize> = {
+  argTypes: {
+    ...SIZE_ARG_TYPES,
+  },
+  args: {
+    size: 'medium',
+  },
   render: (args) => ({
-    template: `<button mat-stroked-button disabled="${args.disabled}">
+    template: `<button mat-stroked-button hraButtonSize="${args.size}" disabled="${args.disabled}">
       Click me!
-      <mat-icon>download</mat-icon>
+      ${args.size !== 'small' ? '<mat-icon iconPositionEnd>open_in_new</mat-icon>' : ''}
     </button>`,
   }),
 };

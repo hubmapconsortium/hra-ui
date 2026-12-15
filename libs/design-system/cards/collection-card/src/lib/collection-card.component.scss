@@ -10,9 +10,10 @@
   flex-grow: 1;
   width: 100%;
   min-width: 16.5rem;
-  border: 0.0625rem solid vars.$outline;
+  // Colors read --hra-collection-card-* tokens when an app sets them
+  border: 0.0625rem solid var(--hra-collection-card-outline-color, #{vars.$outline});
   border-radius: 0.75rem;
-  background-color: vars.$on-primary;
+  background-color: var(--hra-collection-card-container-color, #{vars.$on-primary});
 
   @include atlasng-typography.overrides();
   @include atlasng-text-colors.overrides();
@@ -26,7 +27,7 @@
   .image {
     width: 100%;
     aspect-ratio: 16 / 9;
-    border-block: 0.0625rem solid vars.$outline;
+    border-block: 0.0625rem solid var(--hra-collection-card-outline-color, #{vars.$outline});
   }
 
   .tagline {
@@ -46,7 +47,7 @@
     .container {
       .title {
         display: block;
-        color: vars.$on-surface;
+        color: var(--hra-collection-card-title-color, #{vars.$on-surface});
         text-wrap: balance;
         margin-bottom: 0.5rem;
       }
@@ -60,13 +61,13 @@
 
     .label {
       margin-bottom: 2px;
-      color: vars.$on-surface;
+      color: var(--hra-collection-card-label-color, #{vars.$on-surface});
       text-wrap: balance;
       @include utils.use-font(title, small);
     }
 
     .supporting-text {
-      color: vars.$on-surface-variant;
+      color: var(--hra-collection-card-supporting-text-color, #{vars.$on-surface-variant});
       margin-bottom: 1rem;
       @include utils.use-font(body, medium);
     }

@@ -7,7 +7,8 @@
 :host {
   display: block;
   width: 100%;
-  background-color: vars.$surface-bright;
+  $container-color: var(--hra-header-menu-container-color, #{vars.$surface-bright});
+  background-color: $container-color;
   text-wrap: balance;
   @include atlasng-text-colors.overrides();
 
@@ -21,7 +22,7 @@
   @include mat.expansion-overrides(
     (
       container-shape: vars.$corner-none,
-      container-background-color: vars.$surface-bright,
+      container-background-color: $container-color,
       container-text-color: vars.$on-surface,
       header-collapsed-state-height: $header-height,
       header-expanded-state-height: $header-height,
@@ -94,8 +95,9 @@
     position: sticky;
     top: 0;
     z-index: 1;
-    background-color: vars.$surface-bright;
+    background-color: $container-color;
     @include nav-text-button.underline();
+    text-decoration-color: var(--hra-header-mobile-menu-underline-color, #{vars.$tertiary});
 
     // Fills the side gutters and the pill's corners, so links scrolling under the sticky header stay hidden
     &::after {
@@ -103,7 +105,7 @@
       position: absolute;
       inset: 0 -0.5rem;
       z-index: -1;
-      background-color: vars.$surface-bright;
+      background-color: $container-color;
       pointer-events: none;
     }
 

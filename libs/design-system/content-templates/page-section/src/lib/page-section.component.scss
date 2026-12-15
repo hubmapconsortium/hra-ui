@@ -1,18 +1,23 @@
-@use '../../../../styles/utils';
 @use '../../../../styles/vars' as vars;
 @use '../../../../styles/atlasng-text-colors';
 
 :host {
   display: block;
 
+  // Type and color read AtlasNG content section tokens (--ang-content-section-*),
+  // and spacing reads --hra-page-section-* tokens, when an app sets them
   .content {
-    @include utils.use-font(body, xl);
+    font-family: var(--ang-content-section-font, #{vars.$body-xl-font});
+    font-size: var(--ang-content-section-size, #{vars.$body-xl-size});
+    font-weight: var(--ang-content-section-weight, #{vars.$body-xl-weight});
+    line-height: var(--ang-content-section-line-height, #{vars.$body-xl-line-height});
+    letter-spacing: var(--ang-content-section-tracking, #{vars.$body-xl-tracking});
     @include atlasng-text-colors.overrides();
-    color: vars.$on-surface-variant;
-    margin-top: 0.25rem;
+    color: var(--ang-content-section-color, #{vars.$on-surface-variant});
+    margin-top: var(--hra-page-section-content-offset, 0.25rem);
     display: flex;
     flex-direction: column;
-    gap: 1.5rem;
+    gap: var(--hra-page-section-content-gap, 1.5rem);
 
     &.underlined {
       margin-top: 0.75rem;

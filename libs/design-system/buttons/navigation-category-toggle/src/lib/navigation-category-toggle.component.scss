@@ -17,8 +17,8 @@
       label-text-tracking: vars.$body-large-tracking,
       label-text-weight: 600,
       selected-state-background-color: transparent,
-      selected-state-text-color: vars.$on-surface,
-      text-color: vars.$on-surface,
+      selected-state-text-color: var(--hra-navigation-category-toggle-text-color, #{vars.$on-surface}),
+      text-color: var(--hra-navigation-category-toggle-text-color, #{vars.$on-surface}),
     )
   );
 
@@ -29,6 +29,17 @@
     .text {
       display: inline-block;
       margin-right: 0.125rem;
+      // Unset by default, so the text inherits the button toggle's label font
+      font: var(--hra-navigation-category-toggle-text-font);
+      letter-spacing: var(--hra-navigation-category-toggle-text-tracking);
+    }
+
+    .icon {
+      $size: var(--hra-navigation-category-toggle-icon-size, 1.5rem);
+      width: $size;
+      height: $size;
+      font-size: $size;
+      line-height: $size;
     }
 
     .icon {
@@ -43,6 +54,7 @@
 
     :is(&.mat-button-toggle-checked, &:hover, &:has(:focus-visible)) .text {
       @include nav-text-button.underline();
+      text-decoration-color: var(--hra-navigation-category-toggle-underline-color, #{vars.$tertiary});
     }
 
     ::ng-deep .mat-button-toggle-label-content {
@@ -52,7 +64,7 @@
     }
 
     ::ng-deep button:focus-visible {
-      @include utils.inset-outline(vars.$on-surface);
+      @include utils.inset-outline(var(--hra-navigation-category-toggle-focus-color, #{vars.$on-surface}));
     }
   }
 }

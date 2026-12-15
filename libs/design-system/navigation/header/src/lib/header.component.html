@@ -18,7 +18,7 @@
   #mobileMenuOrigin="cdkOverlayOrigin"
 >
   <div hraFeature="navigation" class="menus" #desktopMenuOrigin>
-    <hra-brand-logo hraFeature="brand-logo" size="small" />
+    <hra-brand-logo hraFeature="brand-logo" size="small" tooltip="Homepage" />
 
     @if (navigationPosition() === 'end') {
       <div class="filler"></div>
@@ -80,6 +80,8 @@
     @if (navigationPosition() === 'start') {
       <div class="filler"></div>
     }
+
+    <ng-content select="[hraHeaderActions]" />
 
     <button
       hraFeature="menu-toggle"

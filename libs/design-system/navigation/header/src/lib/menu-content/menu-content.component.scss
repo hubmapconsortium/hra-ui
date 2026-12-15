@@ -63,18 +63,24 @@ $item-horizontal-padding: 1rem;
   .group-description,
   .subgroup-label {
     padding: 0 $item-horizontal-padding;
-    color: vars.$on-surface-variant;
+    color: var(--hra-header-menu-supporting-text-color, #{vars.$on-surface-variant});
     @include utils.use-font(body, small);
   }
 
   .group-description {
     padding-bottom: 0.5rem;
+    font: var(--hra-header-menu-description-font, #{vars.$body-small});
+    letter-spacing: var(--hra-header-menu-description-tracking, #{vars.$body-small-tracking});
   }
 
   .subgroup-label {
     padding-top: 0.5rem;
     padding-bottom: 0.25rem;
-    font-weight: 600;
+    font: var(
+      --hra-header-menu-section-label-font,
+      600 #{vars.$body-small-size}/#{vars.$body-small-line-height} #{vars.$body-small-font}
+    );
+    letter-spacing: var(--hra-header-menu-section-label-tracking, #{vars.$body-small-tracking});
   }
 
   .subgroup-items {
