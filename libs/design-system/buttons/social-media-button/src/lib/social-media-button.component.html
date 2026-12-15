@@ -1,9 +1,10 @@
+@let isEmail = data().link.startsWith('mailto:');
 <a
   mat-icon-button
   hraFeature="social-media"
   hraClickEvent
-  target="_blank"
-  rel="noopener noreferrer"
+  [attr.target]="isEmail ? null : '_blank'"
+  [attr.rel]="isEmail ? null : 'noopener noreferrer'"
   [hraIconButtonVariant]="variant()"
   [hraIconButtonSize]="size()"
   [attr.aria-label]="data().label"
