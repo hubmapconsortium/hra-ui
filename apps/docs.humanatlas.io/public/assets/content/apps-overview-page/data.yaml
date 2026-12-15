@@ -266,7 +266,7 @@ content:
                 width: 3rem
                 height: 3rem
           - component: ClickableCard
-            label: Fusion
+            label: FUSION
             description: Functional Unit State Identification and Navigation with WSI.
             link: https://fusion.hubmapconsortium.org/
             external: true
