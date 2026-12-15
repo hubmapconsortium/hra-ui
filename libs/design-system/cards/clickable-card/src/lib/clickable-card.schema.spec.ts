@@ -18,10 +18,12 @@ describe('ClickableCardSchema', () => {
       media: { component: 'Icon', svgIcon: 'product:api' },
       eyebrow: 'Eyebrow',
       label: 'Label',
+      emphasized: true,
       description: 'Description',
       link: '/page',
       external: false,
       trailingIcon: 'arrow_right_alt',
+      trailingIconPosition: 'end',
       level: 4,
       content: [{ component: 'Markdown', data: 'Text' }],
     });

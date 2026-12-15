@@ -9,6 +9,14 @@ export const ClickableCardAppearanceSchema = z
   .enum(['outlined', 'elevated', 'filled'])
   .meta({ id: 'ClickableCardAppearance' });
 
+/** Clickable card trailing icon positions */
+export type ClickableCardTrailingIconPosition = z.infer<typeof ClickableCardTrailingIconPositionSchema>;
+
+/** Schema for clickable card trailing icon positions */
+export const ClickableCardTrailingIconPositionSchema = z
+  .enum(['corner', 'end'])
+  .meta({ id: 'ClickableCardTrailingIconPosition' });
+
 /** Content template clickable card data */
 export type ClickableCard = z.infer<typeof ClickableCardSchema>;
 
@@ -19,10 +27,12 @@ export const ClickableCardSchema = ContentTemplateSchema.extend({
   media: ProjectedContentTemplateSchema.optional(),
   eyebrow: z.string().optional(),
   label: z.string(),
+  emphasized: z.boolean().optional(),
   description: z.string().optional(),
   link: z.string(),
   external: z.boolean().optional(),
   trailingIcon: z.string().optional(),
+  trailingIconPosition: ClickableCardTrailingIconPositionSchema.optional(),
   level: z.number().int().min(1).max(6).optional(),
   content: ProjectedContentTemplateSchema.optional(),
 }).meta({ id: 'ClickableCard' });

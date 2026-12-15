@@ -38,6 +38,27 @@ describe('SocialMediaButtonComponent', () => {
     }
   });
 
+  it('opens web links in a new tab', async () => {
+    await render(SocialMediaButtonComponent, {
+      providers,
+      inputs: { id: 'github' as SocialMediaId },
+    });
+    const link = screen.getByRole('link');
+    expect(link).toHaveAttribute('target', '_blank');
+    expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+  });
+
+  it('opens email links without a new tab', async () => {
+    await render(SocialMediaButtonComponent, {
+      providers,
+      inputs: { id: 'email' as SocialMediaId },
+    });
+    const link = screen.getByRole('link');
+    expect(link).toHaveAttribute('href', 'mailto:infoccf@iu.edu');
+    expect(link).not.toHaveAttribute('target');
+    expect(link).not.toHaveAttribute('rel');
+  });
+
   it('should error when passed an invalid id', async () => {
     const result = render(SocialMediaButtonComponent, {
       providers,

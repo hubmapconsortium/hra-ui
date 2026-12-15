@@ -1,9 +1,9 @@
 <a
   class="link"
+  [class.trailing-icon-end]="trailingIconPosition() === 'end'"
   [hraLink]="link()"
   [hraLinkExternal]="external()"
-  [attr.aria-labelledby]="labelId"
-  [attr.aria-describedby]="describedBy()"
+  [attr.aria-describedby]="external() ? newTabHintId : null"
 >
   <div class="media"><ng-content select="[hraClickableCardMedia]" /></div>
 
@@ -12,10 +12,12 @@
       <div class="eyebrow">{{ text }}</div>
     }
 
-    <div class="label" role="heading" [attr.aria-level]="level()" [id]="labelId">{{ label() }}</div>
+    <div class="label" role="heading" [class.emphasized]="emphasized()" [attr.aria-level]="level()">
+      {{ label() }}
+    </div>
 
     @if (description(); as text) {
-      <p class="description" [id]="descriptionId">{{ text }}</p>
+      <p class="description">{{ text }}</p>
     }
 
     <div class="free-content"><ng-content /></div>

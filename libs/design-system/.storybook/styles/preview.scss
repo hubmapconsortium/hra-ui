@@ -3,4 +3,6 @@
 
 html {
   @include theming.theme(light-theme.$theme);
+
+  --hra-grid-container-gap: 1rem;
 }
