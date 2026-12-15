@@ -32,11 +32,12 @@ content:
       data: |
         Mixed-media animated essays designed to introduce the HRA to a general audience.
 
-        1. [What is a Human Reference Atlas?](https://cns-iu.github.io/hra-scrollytelling/story1.html)
-        2. [Squiggy's Identity Crisis](https://cns-iu.github.io/hra-scrollytelling/story2.html)
-        3. [Something's NOT Registering!](https://cns-iu.github.io/hra-scrollytelling/story3.html)
-        4. [Data Detangle](https://cns-iu.github.io/hra-scrollytelling/story4.html)
-        5. [Know Your Body Buddies](https://cns-iu.github.io/hra-scrollytelling/story5.html)
+        1. [What is a Human Reference Atlas?](https://cns-iu.github.io/hra-scrollytelling/story/1/)
+        2. [Squiggy's Identity Crisis](https://cns-iu.github.io/hra-scrollytelling/story/2/)
+        3. [Something's NOT Registering!](https://cns-iu.github.io/hra-scrollytelling/story/3/)
+        4. [Data Detangle](https://cns-iu.github.io/hra-scrollytelling/story/4/)
+        5. [Know Your Body Buddies](https://cns-iu.github.io/hra-scrollytelling/story/5/)
+        6. [Pan-organ Immunosenescence Atlas](https://cns-iu.github.io/hra-scrollytelling/story/6/)
 
   - component: PageSection
     tagline: Videos
@@ -155,4 +156,5 @@ content:
         - [Functional Tissue Unit Segmentation](https://hubmapconsortium.github.io/hra-previews/pilots/pilot6.html)
         - [HRA vs. Experimental Data](https://hubmapconsortium.github.io/hra-previews/pilots/pilot3.html)
         - [Human Atlas Stories](https://hubmapconsortium.github.io/hra-previews/pilots/pilot4.html)
+        - [Supertree](https://cns-iu.github.io/lung-azimuth-comparison/)
         - [Vasculature CCF Visualization](https://hubmapconsortium.github.io/hra-previews/pilots/pilot2.html)

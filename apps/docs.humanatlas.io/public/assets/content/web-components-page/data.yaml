@@ -202,7 +202,7 @@ content:
 
       - component: TextHyperlink
         text: Use app
-        url: https://hubmapconsortium.github.io/ccf-asct-reporter/vis?selectedOrgans=kidney-v1.4&playground=false
+        url: https://apps.humanatlas.io/asctb-reporter/
         icon: arrow_right_alt
 
   - component: PageSection
