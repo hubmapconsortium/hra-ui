@@ -1303,3 +1303,6 @@ html::selection, html ::selection {
     background-color: Highlight;
   }
 }
+html {
+  --hra-grid-container-gap: 1rem;
+}
