@@ -1,4 +1,5 @@
 @use '@angular/material' as mat;
+@use '../../../../styles/atlasng-overline';
 @use '../../../../styles/atlasng-text-colors';
 @use '../../../../styles/utils';
 @use '../../../../styles/vars';
@@ -120,10 +121,7 @@
   }
 
   .eyebrow {
-    @include utils.use-font(body, small);
-    font-weight: 600;
-    text-transform: uppercase;
-    color: vars.$on-primary-container;
+    @include atlasng-overline.styles();
   }
 
   .label {
