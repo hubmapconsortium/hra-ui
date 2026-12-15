@@ -19,8 +19,8 @@
   align-items: flex-start;
   gap: 1rem;
   padding: 1rem;
-  border: 2px solid var(--_hra-callout-icon-color);
-  border-radius: vars.$corner-extra-small;
+  border: var(--hra-callout-border-width, 1px) solid var(--_hra-callout-icon-color);
+  border-radius: vars.$corner-small;
   background-color: var(--hra-callout-background-color, light-dark(#edf0ff, #004395));
   color: var(--_hra-callout-text-color);
 

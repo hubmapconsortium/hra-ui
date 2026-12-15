@@ -30,11 +30,17 @@ describe('CalloutComponent', () => {
     expect(screen.queryByRole('link')).not.toBeInTheDocument();
   });
 
-  it('should bind colors to custom properties', async () => {
-    const { fixture } = await setup({ backgroundColor: '#ffffff', textColor: '#000000', iconColor: '#ff0000' });
+  it('should bind colors and border width to custom properties', async () => {
+    const { fixture } = await setup({
+      backgroundColor: '#ffffff',
+      textColor: '#000000',
+      iconColor: '#ff0000',
+      borderWidth: '0px',
+    });
     const host = fixture.nativeElement as HTMLElement;
     expect(host.style.getPropertyValue('--hra-callout-background-color')).toBe('#ffffff');
     expect(host.style.getPropertyValue('--hra-callout-text-color')).toBe('#000000');
     expect(host.style.getPropertyValue('--hra-callout-icon-color')).toBe('#ff0000');
+    expect(host.style.getPropertyValue('--hra-callout-border-width')).toBe('0px');
   });
 });

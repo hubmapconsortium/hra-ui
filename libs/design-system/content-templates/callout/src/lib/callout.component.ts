@@ -15,6 +15,7 @@ import { MarkdownComponent } from '@hra-ui/design-system/content-templates/markd
     '[style.--hra-callout-background-color]': 'backgroundColor()',
     '[style.--hra-callout-text-color]': 'textColor()',
     '[style.--hra-callout-icon-color]': 'iconColor()',
+    '[style.--hra-callout-border-width]': 'borderWidth()',
   },
 })
 export class CalloutComponent {
@@ -32,4 +33,7 @@ export class CalloutComponent {
 
   /** Icon and border color */
   readonly iconColor = input<string>();
+
+  /** Border width; `0px` hides the border */
+  readonly borderWidth = input<string>();
 }

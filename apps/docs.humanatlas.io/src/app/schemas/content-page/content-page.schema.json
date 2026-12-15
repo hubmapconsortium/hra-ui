@@ -494,6 +494,9 @@
         },
         "iconColor": {
           "type": "string"
+        },
+        "borderWidth": {
+          "type": "string"
         }
       },
       "required": [

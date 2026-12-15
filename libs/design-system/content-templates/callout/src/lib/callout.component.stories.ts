@@ -24,3 +24,9 @@ export const CustomColors: Story = {
     icon: 'lightbulb',
   },
 };
+
+export const NoBorder: Story = {
+  args: {
+    borderWidth: '0px',
+  },
+};

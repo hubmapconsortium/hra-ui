@@ -12,4 +12,5 @@ export const CalloutSchema = ContentTemplateSchema.extend({
   backgroundColor: z.string().optional(),
   textColor: z.string().optional(),
   iconColor: z.string().optional(),
+  borderWidth: z.string().optional(),
 }).meta({ id: 'Callout' });
