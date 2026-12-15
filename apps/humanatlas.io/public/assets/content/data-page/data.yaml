@@ -236,50 +236,7 @@ content:
         data: |
           Explore data repositories from collaborators who help build the evolving Human Reference Atlas.
 
-      - component: GridContainer
-        content:
-          - component: ClickableCard
-            label: Human BioMolecular Atlas Program (HuBMAP) Data Portal
-            link: https://portal.hubmapconsortium.org/
-            external: true
-            trailingIcon: open_in_new
-            media:
-              component: Image
-              src: assets/content/data-page/images/HuBMAP.png
-              alt: ''
-          - component: ClickableCard
-            label: Cellular Senescence Network (SenNet) Data Portal
-            link: https://data.sennetconsortium.org/
-            external: true
-            trailingIcon: open_in_new
-            media:
-              component: Image
-              src: assets/content/data-page/images/SenNet.png
-              alt: ''
-          - component: ClickableCard
-            label: Kidney Precision Medicine Project (KPMP) Data Portal
-            link: https://www.kpmp.org/
-            external: true
-            trailingIcon: open_in_new
-            media:
-              component: Image
-              src: assets/content/data-page/images/KPMP.png
-              alt: ''
-          - component: ClickableCard
-            label: The Genotype-Tissue Expression (GTEx) Portal
-            link: https://www.gtexportal.org/home/
-            external: true
-            trailingIcon: open_in_new
-            media:
-              component: Image
-              src: assets/content/data-page/images/GTEx.png
-              alt: ''
-          - component: ClickableCard
-            label: GenitoUrinary Development Molecular Anatomy Project (GUDMAP) Database
-            link: https://strandlab.net/GUDMAP/
-            external: true
-            trailingIcon: open_in_new
-            media:
-              component: Image
-              src: assets/content/data-page/images/GUDMAP.png
-              alt: ''
+          - [Cellular Senescence Network (SenNet) Data Portal](https://data.sennetconsortium.org/): Browse publicly accessible atlases of senescent cells across the body.
+          - [Genotype-Tissue Expression (GTEx) Portal](https://www.gtexportal.org/home/): See how genetic variation affects gene expression across dozens of human tissues.
+          - [Human BioMolecular Atlas Program (HuBMAP) Data Portal](https://portal.hubmapconsortium.org/): Explore, visualize, and download consortium-generated spatial and single-cell data for the human body.
+          - [Kidney Precision Medicine Project (KPMP) Data Portal](https://atlas.kpmp.org/): Explore the Kidney Tissue Atlas, built from biopsies of people with chronic kidney disease or acute kidney injury.

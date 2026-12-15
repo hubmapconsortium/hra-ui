@@ -215,77 +215,10 @@ content:
       - component: Markdown
         data: |
           Explore apps from collaborators who help build the evolving Human Reference Atlas.
-      - component: GridContainer
-        content:
-          - component: ClickableCard
-            label: HuBMAP Consortium
-            description: HuBMAP all access- Learn about us, our policies, data, and tools. Explore our publications and how to work with us.
-            link: https://hubmapconsortium.org/
-            external: true
-            trailingIcon: open_in_new
-            media:
-              component: Icon
-              svgIcon: hubmap-consortium
-              styles:
-                width: 3rem
-                height: 3rem
-          - component: ClickableCard
-            label: HuBMAP Data Portal
-            description: Explore, visualize and download consortium-generated spatial and single cell data for the human body.
-            link: https://portal.hubmapconsortium.org/
-            external: true
-            trailingIcon: open_in_new
-            media:
-              component: Icon
-              svgIcon: hubmap-data-portal
-              styles:
-                width: 3rem
-                height: 3rem
-          - component: ClickableCard
-            label: Data Portal Workspaces
-            description: Access HuBMAP data in a lightweight exploration platform and perform analyses directly within the portal.
-            link: https://portal.hubmapconsortium.org/workspaces
-            external: true
-            trailingIcon: open_in_new
-            media:
-              component: Icon
-              svgIcon: hubmap-data-portal
-              styles:
-                width: 3rem
-                height: 3rem
-          - component: ClickableCard
-            label: Azimuth
-            description: Azimuth uses a reference dataset to process, analyze, and interpret single-cell RNA-seq or ATAC-seq experiments.
-            link: https://azimuth.hubmapconsortium.org/
-            external: true
-            trailingIcon: open_in_new
-            media:
-              component: Icon
-              svgIcon: azimuth
-              styles:
-                width: 3rem
-                height: 3rem
-          - component: ClickableCard
-            label: FUSION
-            description: Functional Unit State Identification and Navigation with WSI.
-            link: https://fusion.hubmapconsortium.org/
-            external: true
-            trailingIcon: open_in_new
-            media:
-              component: Icon
-              svgIcon: fusion
-              styles:
-                width: 3rem
-                height: 3rem
-          - component: ClickableCard
-            label: Antibody Validation Reports
-            description: Provides antibody details for multiplex imaging assays and capture data requested by journals for manuscript submission.
-            link: https://avr.xconsortia.org/
-            external: true
-            trailingIcon: open_in_new
-            media:
-              component: Icon
-              svgIcon: antibody-validation-reports
-              styles:
-                width: 3rem
-                height: 3rem
+
+          - [Antibody Validation Reports](https://avr.xconsortia.org/): Provides antibody details for multiplex imaging assays and captures data requested by journals for manuscript submission.
+          - [Azimuth](https://azimuth.hubmapconsortium.org/): Use a reference dataset to process, analyze, and interpret single-cell RNA-seq or ATAC-seq experiments.
+          - [Data Portal Workspaces](https://portal.hubmapconsortium.org/workspaces): Access Human BioMolecular Atlas Program (HuBMAP) data in a lightweight exploration platform and perform analyses directly within the portal.
+          - [FUSION](https://fusion.hubmapconsortium.org/): Functional Unit State Identification and Navigation with Whole Slide Imaging (WSI).
+          - [HuBMAP Consortium](https://hubmapconsortium.org/): Learn about HuBMAP's policies, data, tools, and publications, and how to work with the consortium.
+          - [HuBMAP Data Portal](https://portal.hubmapconsortium.org/): Explore, visualize, and download consortium-generated spatial and single-cell data for the human body.
