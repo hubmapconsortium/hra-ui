@@ -14,12 +14,18 @@
   .info {
     .tagline {
       @include utils.use-font(title, large);
+      color: vars.$on-surface;
       margin-bottom: 0.75rem;
+      text-wrap: balance;
     }
 
     .description {
       @include utils.use-font(body, large);
+      color: vars.$on-surface-variant;
       margin-bottom: 2rem;
+      // Firefox fallback
+      text-wrap: balance;
+      text-wrap: pretty;
     }
   }
 

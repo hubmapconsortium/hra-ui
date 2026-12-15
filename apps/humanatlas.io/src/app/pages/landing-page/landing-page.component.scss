@@ -1,9 +1,14 @@
+@use 'atlasng-text-colors';
+@use 'atlasng-typography';
 @use 'utils';
 @use 'vars';
 
 :host {
   display: flex;
   flex-direction: column;
+
+  @include atlasng-typography.overrides();
+  @include atlasng-text-colors.overrides();
 
   .intro {
     margin: 5rem 1rem;
@@ -14,20 +19,25 @@
 
     .header {
       @include utils.use-font(display, large);
-      color: vars.$secondary;
+      color: vars.$on-surface;
       margin: 0;
+      text-wrap: balance;
     }
 
     .subheader {
       @include utils.use-font(title, large);
-      color: vars.$primary;
+      color: vars.$on-surface-variant;
       margin: 0 0 1rem;
+      text-wrap: balance;
     }
 
     .description {
       @include utils.use-font(body, xl);
-      color: vars.$primary;
+      color: vars.$on-surface-variant;
       margin: 0;
+      // Firefox fallback
+      text-wrap: balance;
+      text-wrap: pretty;
     }
   }
 
