@@ -241,6 +241,12 @@
       withInMemoryScrolling({ anchorScrolling: &#x27;disabled&#x27;, scrollPositionRestoration: &#x27;disabled&#x27; }),
     ),
     provideRouterExt(),
+    providePageMetadata({
+      siteName: &#x27;HRA Documentation&#x27;,
+      defaultTitle: &#x27;Human Reference Atlas Documentation&#x27;,
+      defaultDescription:
+        &#x27;Documentation and guides for the apps, data, APIs, and web components of the Human Reference Atlas (HRA), an open atlas of the healthy human body.&#x27;,
+    }),
   ],
 }</code>
                     </td>
@@ -402,7 +408,11 @@
   // Error pages and redirects
   {
     path: &#x27;**&#x27;,
+    title: &#x27;Page Not Found&#x27;,
     component: NotFoundPageComponent,
+    data: {
+      robots: &#x27;noindex&#x27;,
+    },
   },
 ]</code>
                     </td>

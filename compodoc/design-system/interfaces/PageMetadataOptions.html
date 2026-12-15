@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <meta http-equiv="x-ua-compatible" content="ie=edge">
-        <title>Code Documentation for humanatlas.io</title>
+        <title>Code Documentation for design-system</title>
         <meta name="description" content="">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -78,7 +78,7 @@
 
         <div class="navbar navbar-default navbar-fixed-top d-md-none p-0">
                <div class="d-flex">
-                    <a href="../" class="navbar-brand">Code Documentation for humanatlas.io</a>
+                    <a href="../" class="navbar-brand">Code Documentation for design-system</a>
                     <button type="button" class="btn btn-default btn-menu ion-ios-menu" id="btn-menu"></button>
                </div>
         </div>
@@ -93,7 +93,7 @@
                    <compodoc-menu mode="normal"></compodoc-menu>
                </div>
                <!-- START CONTENT -->
-               <div class="content injectable">
+               <div class="content interface">
                    <div class="content-data">
 
 
@@ -107,9 +107,16 @@
 
 
 
+
+
+
+
+
 <ol class="breadcrumb">
-  <li class="breadcrumb-item">Injectables</li>
-  <li class="breadcrumb-item" >PageMetadataStrategy</li>
+  <li class="breadcrumb-item">Interfaces</li>
+  <li class="breadcrumb-item"
+  >
+  PageMetadataOptions</li>
 </ol>
 
 <ul class="nav nav-tabs" role="tablist">
@@ -133,7 +140,7 @@
             <h3>File</h3>
         </p>
         <p class="comment">
-            <code>src/app/utils/page-metadata-strategy.ts</code>
+            <code>content-templates/page-metadata/src/lib/page-metadata-strategy.ts</code>
         </p>
 
 
@@ -141,154 +148,192 @@
                 <h3>Description</h3>
             </p>
             <p class="comment">
-                <p>Sets the title, description, canonical link, Open Graph tags, and robots
-directive after each navigation. Titles come from the route&#39;s <code>title</code>, else
-the resolved content page title. Descriptions come from the content page
-subtitle. Set <code>robots</code> in route data to add a robots directive, for example
-<code>noindex</code>; pages with <code>noindex</code> get no canonical link.</p>
+                <p>Site defaults for page metadata</p>
 
             </p>
 
-            <p class="comment">
-                <h3>Extends</h3>
-            </p>
-            <p class="comment">
-                        <code>TitleStrategy</code>
-            </p>
 
-
-            <section data-compodoc="block-index">
-    <h3 id="index">Index</h3>
-    <table class="table table-sm table-bordered index-table">
-        <tbody>
-
-                <tr>
-                    <td class="col-md-4">
-                        <h6><b>Methods</b></h6>
-                    </td>
-                </tr>
-                <tr>
-                    <td class="col-md-4">
-                        <ul class="index-list">
-                            <li>
-                                    <span class="modifier"></span>
-                                <a href="#updateTitle" >updateTitle</a>
-                            </li>
-                        </ul>
-                    </td>
-                </tr>
-
-
-
-
-
-        </tbody>
-    </table>
-</section>
-
-
-            <section data-compodoc="block-methods">
-    
-    <h3 id="methods">
-        Methods
-    </h3>
-    <table class="table table-sm table-bordered">
-        <tbody>
-            <tr>
-                <td class="col-md-4">
-                    <a name="updateTitle"></a>
-                    <span class="name">
-                            <span class="modifier"></span>
-                        <span ><b>updateTitle</b></span>
-                        <a href="#updateTitle"><span class="icon ion-ios-link"></span></a>
-                    </span>
-                </td>
-            </tr>
-            <tr>
-                <td class="col-md-4">
-                        <span class="modifier-icon icon ion-ios-reset"></span>
-                    <code>updateTitle(snapshot: <a href="https://angular.io/api/router/RouterStateSnapshot" target="_blank">RouterStateSnapshot</a>)</code>
-                </td>
-            </tr>
-
-
+        <section data-compodoc="block-index">
+            <h3 id="index">Index</h3>
+            <table class="table table-sm table-bordered index-table">
+                <tbody>
                     <tr>
                         <td class="col-md-4">
-                            <div class="io-line">Defined in <a href="" data-line="39"
-                                    class="link-to-prism">src/app/utils/page-metadata-strategy.ts:39</a></div>
+                            <h6><b>Properties</b></h6>
                         </td>
                     </tr>
+                    <tr>
+                        <td class="col-md-4">
+                            <ul class="index-list">
+                                <li>
+                                        <a href="#defaultDescription" 
+>
+                                            defaultDescription
+                                        </a>
+                                </li>
+                                <li>
+                                        <a href="#defaultTitle" 
+>
+                                            defaultTitle
+                                        </a>
+                                </li>
+                                <li>
+                                        <a href="#siteName" 
+>
+                                            siteName
+                                        </a>
+                                </li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
 
 
-            <tr>
-                <td class="col-md-4">
-                        <div class="io-description"><p>Updates the page metadata for the current route</p>
+
+            <section data-compodoc="block-properties">
+                <h3 id="inputs">Properties</h3>
+                    <table class="table table-sm table-bordered">
+                        <tbody>
+                                <tr>
+                                    <td class="col-md-4">
+                                        <a name="defaultDescription"></a>
+                                        <span class="name "><b>defaultDescription</b>
+                                            <a href="#defaultDescription">
+                                                <span class="icon ion-ios-link"></span>
+                                            </a>
+                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="col-md-4">
+                                        <code>defaultDescription:         <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+</code>
+                                    </td>
+                                </tr>
+
+
+                                    <tr>
+                                        <td class="col-md-4">
+                                            <i>Type : </i>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+
+                                        </td>
+                                    </tr>
+
+
+
+
+
+                            <tr>
+                                <td class="col-md-4">
+                                    <div class="io-description"><p>Description for pages without a subtitle. Should match index.html</p>
 </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table class="table table-sm table-bordered">
+                        <tbody>
+                                <tr>
+                                    <td class="col-md-4">
+                                        <a name="defaultTitle"></a>
+                                        <span class="name "><b>defaultTitle</b>
+                                            <a href="#defaultTitle">
+                                                <span class="icon ion-ios-link"></span>
+                                            </a>
+                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="col-md-4">
+                                        <code>defaultTitle:         <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+</code>
+                                    </td>
+                                </tr>
 
-                            <div class="io-description">
-                                <b>Parameters :</b>
-                                
-                                <table class="params">
-                                    <thead>
-                                        <tr>
-                                            <td>Name</td>
-                                                <td>Type</td>
-                                            <td>Optional</td>
-                                                <td>Description</td>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr>
-                                                <td>snapshot</td>
-                                            <td>
-                                                            <code><a href="https://angular.io/api/router/RouterStateSnapshot" target="_blank" >RouterStateSnapshot</a></code>
-                                            </td>
 
-                                            <td>
-                                                    No
-                                            </td>
+                                    <tr>
+                                        <td class="col-md-4">
+                                            <i>Type : </i>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+
+                                        </td>
+                                    </tr>
 
 
-                                            <td>
-                                                    <p>Router state after navigation</p>
 
-                                            </td>
-                                        </tr>
-                                    </tbody>
-                                </table>
-                            </div>
-                        <div class="io-description">
-                            <b>Returns : </b>        <code><a href="https://www.typescriptlang.org/docs/handbook/basic-types.html" target="_blank" >void</a></code>
 
-                        </div>
-                            <div class="io-description">
-                                
-                            </div>
-                </td>
-            </tr>
-        </tbody>
-    </table>
-</section>
 
+                            <tr>
+                                <td class="col-md-4">
+                                    <div class="io-description"><p>Title for pages without their own, such as the homepage. Should match index.html</p>
+</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table class="table table-sm table-bordered">
+                        <tbody>
+                                <tr>
+                                    <td class="col-md-4">
+                                        <a name="siteName"></a>
+                                        <span class="name "><b>siteName</b>
+                                            <a href="#siteName">
+                                                <span class="icon ion-ios-link"></span>
+                                            </a>
+                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="col-md-4">
+                                        <code>siteName:         <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+</code>
+                                    </td>
+                                </tr>
+
+
+                                    <tr>
+                                        <td class="col-md-4">
+                                            <i>Type : </i>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+
+                                        </td>
+                                    </tr>
+
+
+
+
+
+                            <tr>
+                                <td class="col-md-4">
+                                    <div class="io-description"><p>Site name appended to page titles, for example <code>Publications | Human Reference Atlas</code></p>
+</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+            </section>
     </div>
 
 
     <div class="tab-pane fade  tab-source-code" id="source">
-        <pre class="line-numbers compodoc-sourcecode"><code class="language-typescript">import { DOCUMENT, inject, Injectable } from &#x27;@angular/core&#x27;;
+        <pre class="line-numbers compodoc-sourcecode"><code class="language-typescript">import { DOCUMENT, inject, Injectable, InjectionToken } from &#x27;@angular/core&#x27;;
 import { Meta, Title } from &#x27;@angular/platform-browser&#x27;;
 import { ActivatedRouteSnapshot, RouterStateSnapshot, TitleStrategy } from &#x27;@angular/router&#x27;;
 import { injectAppConfiguration } from &#x27;@hra-ui/common/injectors&#x27;;
 import { ContentPageData } from &#x27;@hra-ui/design-system/content-templates/content-page&#x27;;
 
-/** Site name appended to page titles */
-const SITE_NAME &#x3D; &#x27;Human Reference Atlas&#x27;;
+/** Site defaults for page metadata */
+export interface PageMetadataOptions {
+  /** Site name appended to page titles, for example &#x60;Publications | Human Reference Atlas&#x60; */
+  siteName: string;
+  /** Title for pages without their own, such as the homepage. Should match index.html */
+  defaultTitle: string;
+  /** Description for pages without a subtitle. Should match index.html */
+  defaultDescription: string;
+}
 
-/** Title for pages without their own, such as the homepage. Matches index.html */
-const DEFAULT_TITLE &#x3D; &#x27;Human Reference Atlas Portal&#x27;;
-
-/** Description for pages without a subtitle. Matches index.html */
-const DEFAULT_DESCRIPTION &#x3D;
-  &#x27;The Human Reference Atlas (HRA) is a multiscale, multimodal, three-dimensional atlas of the anatomical structures and cells in the healthy human body.&#x27;;
+/** Page metadata options token */
+export const PAGE_METADATA_OPTIONS &#x3D; new InjectionToken&lt;PageMetadataOptions&gt;(&#x27;Page metadata options&#x27;);
 
 /**
  * Sets the title, description, canonical link, Open Graph tags, and robots
@@ -307,6 +352,8 @@ export class PageMetadataStrategy extends TitleStrategy {
   private readonly meta &#x3D; inject(Meta);
   /** Site url used for canonical links */
   private readonly siteUrl &#x3D; injectAppConfiguration().url;
+  /** Site defaults */
+  private readonly options &#x3D; inject(PAGE_METADATA_OPTIONS);
 
   /**
    * Updates the page metadata for the current route
@@ -317,14 +364,15 @@ export class PageMetadataStrategy extends TitleStrategy {
     const content &#x3D; (route.data[&#x27;data&#x27;] ?? {}) as Partial&lt;ContentPageData&gt;;
     const robots &#x3D; route.data[&#x27;robots&#x27;] as string | undefined;
     const pageTitle &#x3D; this.buildTitle(snapshot) ?? cleanText(content.title);
-    const description &#x3D; cleanText(content.subtitle) ?? DEFAULT_DESCRIPTION;
+    const { siteName, defaultTitle, defaultDescription } &#x3D; this.options;
+    const description &#x3D; cleanText(content.subtitle) ?? defaultDescription;
     const url &#x3D; this.siteUrl ? getCanonicalUrl(snapshot.url, this.siteUrl) : undefined;
     const canonicalUrl &#x3D; robots?.includes(&#x27;noindex&#x27;) ? undefined : url;
 
-    this.title.setTitle(pageTitle ? &#x60;${pageTitle} | ${SITE_NAME}&#x60; : DEFAULT_TITLE);
+    this.title.setTitle(pageTitle ? &#x60;${pageTitle} | ${siteName}&#x60; : defaultTitle);
     this.setTag(&#x27;name&#x27;, &#x27;description&#x27;, description);
     this.setTag(&#x27;name&#x27;, &#x27;robots&#x27;, robots);
-    this.setTag(&#x27;property&#x27;, &#x27;og:title&#x27;, pageTitle ?? DEFAULT_TITLE);
+    this.setTag(&#x27;property&#x27;, &#x27;og:title&#x27;, pageTitle ?? defaultTitle);
     this.setTag(&#x27;property&#x27;, &#x27;og:description&#x27;, description);
     this.setTag(&#x27;property&#x27;, &#x27;og:url&#x27;, canonicalUrl);
     this.setCanonicalLink(canonicalUrl);
@@ -378,7 +426,7 @@ function getDeepestChild(route: ActivatedRouteSnapshot): ActivatedRouteSnapshot 
 }
 
 /**
- * Strips HTML tags and collapses whitespace
+ * Strips HTML tags and markdown links, and collapses whitespace
  * @param text Text from content data
  * @returns Plain text, or undefined if empty
  */
@@ -386,6 +434,7 @@ function cleanText(text: string | undefined): string | undefined {
   return (
     text
       ?.replace(/&lt;[^&gt;]*&gt;/g, &#x27;&#x27;)
+      .replace(/\[([^\]]*)\]\([^)]*\)/g, &#x27;$1&#x27;)
       .replace(/\s+/g, &#x27; &#x27;)
       .trim() || undefined
   );
@@ -405,13 +454,7 @@ function getCanonicalUrl(path: string, siteUrl: string): string {
 }
 </code></pre>
     </div>
-
 </div>
-
-
-
-
-
 
 
 
@@ -445,8 +488,8 @@ function getCanonicalUrl(path: string, siteUrl: string): string {
 
        <script>
             var COMPODOC_CURRENT_PAGE_DEPTH = 1;
-            var COMPODOC_CURRENT_PAGE_CONTEXT = 'injectable';
-            var COMPODOC_CURRENT_PAGE_URL = 'PageMetadataStrategy.html';
+            var COMPODOC_CURRENT_PAGE_CONTEXT = 'interface';
+            var COMPODOC_CURRENT_PAGE_URL = 'PageMetadataOptions.html';
             var MAX_SEARCH_RESULTS = 15;
        </script>
 
