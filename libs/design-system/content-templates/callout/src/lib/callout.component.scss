@@ -1,0 +1,36 @@
+@use '@angular/material' as mat;
+@use '../../../../styles/utils';
+@use '../../../../styles/vars' as vars;
+
+:host {
+  // AtlasNG HRA info colors; hra-ui has no info color roles
+  --_hra-callout-text-color: var(--hra-callout-text-color, light-dark(#434751, #c3c6d3));
+  --_hra-callout-icon-color: var(--hra-callout-icon-color, light-dark(#185bbb, #aec6ff));
+
+  @include utils.use-font(body, large);
+  // Markdown links take their color from tertiary
+  @include mat.theme-overrides(
+    (
+      tertiary: var(--_hra-callout-text-color),
+    )
+  );
+
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem;
+  border: 2px solid var(--_hra-callout-icon-color);
+  border-radius: vars.$corner-extra-small;
+  background-color: var(--hra-callout-background-color, light-dark(#edf0ff, #004395));
+  color: var(--_hra-callout-text-color);
+
+  .icon {
+    flex-shrink: 0;
+    color: var(--_hra-callout-icon-color);
+  }
+
+  .description {
+    flex: 1;
+    min-width: 0;
+  }
+}

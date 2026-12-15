@@ -12,6 +12,7 @@ import { ProfileCardSchema } from '@hra-ui/design-system/cards/profile-card';
 import { CodeBlockSchema } from '@hra-ui/design-system/code-block';
 import { AccordionSchema } from '@hra-ui/design-system/content-templates/accordion';
 import { ApiCommandSchema } from '@hra-ui/design-system/content-templates/api-command';
+import { CalloutSchema } from '@hra-ui/design-system/content-templates/callout';
 import { ContentPageDataSchema } from '@hra-ui/design-system/content-templates/content-page';
 import { FlexContainerSchema } from '@hra-ui/design-system/content-templates/flex-container';
 import { GridContainerSchema } from '@hra-ui/design-system/content-templates/grid-container';
@@ -31,6 +32,7 @@ export {
   AnyContentTemplateSchema,
   ApiCommandSchema,
   ButtonSchema,
+  CalloutSchema,
   ClickableCardSchema,
   ClassesSchema,
   CodeBlockSchema,
@@ -55,6 +57,7 @@ export default z.lazy(() => {
     ActionCardSchema,
     ApiCommandSchema,
     ButtonSchema,
+    CalloutSchema,
     ClickableCardSchema,
     CodeBlockSchema,
     DataViewerSchema,
