@@ -38,6 +38,14 @@ describe('SocialMediaButtonComponent', () => {
     }
   });
 
+  it('describes web links as opening in a new tab', async () => {
+    await render(SocialMediaButtonComponent, {
+      providers,
+      inputs: { id: 'github' as SocialMediaId },
+    });
+    expect(screen.getByRole('link')).toHaveAccessibleDescription('Opens in a new tab');
+  });
+
   it('should error when passed an invalid id', async () => {
     const result = render(SocialMediaButtonComponent, {
       providers,

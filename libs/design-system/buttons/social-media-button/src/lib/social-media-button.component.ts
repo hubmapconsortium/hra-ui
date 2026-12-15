@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
+import { NewTabHintDirective } from '@hra-ui/cdk/a11y';
 import { HraCommonModule } from '@hra-ui/common';
 import { IconButtonModule, IconButtonSize, IconButtonVariant } from '@hra-ui/design-system/buttons/icon-button';
 import { SOCIALS } from './static-data/parsed';
@@ -10,7 +11,7 @@ import { findOrThrow } from '@hra-ui/common/array-util';
  */
 @Component({
   selector: 'hra-social-media-button',
-  imports: [HraCommonModule, IconButtonModule],
+  imports: [HraCommonModule, IconButtonModule, NewTabHintDirective],
   templateUrl: './social-media-button.component.html',
   styleUrl: './social-media-button.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

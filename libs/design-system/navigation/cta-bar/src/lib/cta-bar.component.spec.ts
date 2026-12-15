@@ -20,6 +20,7 @@ describe('CtaBarComponent', () => {
     expect(link).toBeInTheDocument();
     expect(link).toHaveTextContent(action);
     expect(link).toHaveAttribute('href', url);
+    expect(link).toHaveAccessibleDescription(`${description} Opens in a new tab`);
 
     const button = screen.queryByRole('button');
     expect(button).toBeInTheDocument();
