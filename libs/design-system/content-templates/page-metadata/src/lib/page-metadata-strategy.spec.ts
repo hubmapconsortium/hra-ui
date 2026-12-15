@@ -4,6 +4,7 @@ import { Meta, Title } from '@angular/platform-browser';
 import { provideRouter, Routes } from '@angular/router';
 import { RouterTestingHarness } from '@angular/router/testing';
 import { provideAppConfiguration } from '@hra-ui/common/injectors';
+import { PageMetadataOptions } from './page-metadata-strategy';
 import { providePageMetadata } from './providers';
 
 @Component({ template: '' })
@@ -30,6 +31,27 @@ const ROUTES: Routes = [
   { path: '**', title: 'Page Not Found', component: DummyComponent, data: { robots: 'noindex' } },
 ];
 
+const OPTIONS: PageMetadataOptions = {
+  siteName: 'Human Reference Atlas',
+  defaultTitle: 'Human Reference Atlas Portal',
+  defaultDescription: 'The Human Reference Atlas (HRA) is an atlas of the healthy human body.',
+};
+
+async function setup(options: Partial<PageMetadataOptions> = {}): Promise<RouterTestingHarness> {
+  TestBed.configureTestingModule({
+    providers: [
+      provideRouter(ROUTES),
+      provideAppConfiguration({ url: 'https://humanatlas.io/' }),
+      providePageMetadata({ ...OPTIONS, ...options }),
+    ],
+  });
+  return RouterTestingHarness.create();
+}
+
+function getCanonicalUrl(): string | null | undefined {
+  return TestBed.inject(DOCUMENT).head.querySelector('link[rel="canonical"]')?.getAttribute('href');
+}
+
 describe('PageMetadataStrategy', () => {
   let harness: RouterTestingHarness;
   let meta: Meta;
@@ -38,24 +60,9 @@ describe('PageMetadataStrategy', () => {
     return meta.getTag(selector)?.content;
   }
 
-  function getCanonicalUrl(): string | null | undefined {
-    return TestBed.inject(DOCUMENT).head.querySelector('link[rel="canonical"]')?.getAttribute('href');
-  }
-
   beforeEach(async () => {
-    TestBed.configureTestingModule({
-      providers: [
-        provideRouter(ROUTES),
-        provideAppConfiguration({ url: 'https://humanatlas.io/' }),
-        providePageMetadata({
-          siteName: 'Human Reference Atlas',
-          defaultTitle: 'Human Reference Atlas Portal',
-          defaultDescription: 'The Human Reference Atlas (HRA) is an atlas of the healthy human body.',
-        }),
-      ],
-    });
+    harness = await setup();
     meta = TestBed.inject(Meta);
-    harness = await RouterTestingHarness.create();
   });
 
   it('uses the content page title and subtitle as plain text', async () => {
@@ -96,5 +103,17 @@ describe('PageMetadataStrategy', () => {
 
     expect(getTag('name="robots"')).toBeUndefined();
     expect(getCanonicalUrl()).toBe('https://humanatlas.io/about');
+  });
+});
+
+describe('PageMetadataStrategy with trailingSlash', () => {
+  it('ends canonical urls with a slash', async () => {
+    const harness = await setup({ trailingSlash: true });
+
+    await harness.navigateByUrl('/about?organ=kidney#team');
+    expect(getCanonicalUrl()).toBe('https://humanatlas.io/about/');
+
+    await harness.navigateByUrl('/');
+    expect(getCanonicalUrl()).toBe('https://humanatlas.io/');
   });
 });
