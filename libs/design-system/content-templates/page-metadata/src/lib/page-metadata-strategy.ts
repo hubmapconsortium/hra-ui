@@ -12,6 +12,8 @@ export interface PageMetadataOptions {
   defaultTitle: string;
   /** Description for pages without a subtitle. Should match index.html */
   defaultDescription: string;
+  /** Whether canonical urls end with a slash, for hosts that redirect `/page` to `/page/` */
+  trailingSlash?: boolean;
 }
 
 /** Page metadata options token */
@@ -46,9 +48,9 @@ export class PageMetadataStrategy extends TitleStrategy {
     const content = (route.data['data'] ?? {}) as Partial<ContentPageData>;
     const robots = route.data['robots'] as string | undefined;
     const pageTitle = this.buildTitle(snapshot) ?? cleanText(content.title);
-    const { siteName, defaultTitle, defaultDescription } = this.options;
+    const { siteName, defaultTitle, defaultDescription, trailingSlash } = this.options;
     const description = cleanText(content.subtitle) ?? defaultDescription;
-    const url = this.siteUrl ? getCanonicalUrl(snapshot.url, this.siteUrl) : undefined;
+    const url = this.siteUrl ? getCanonicalUrl(snapshot.url, this.siteUrl, trailingSlash) : undefined;
     const canonicalUrl = robots?.includes('noindex') ? undefined : url;
 
     this.title.setTitle(pageTitle ? `${pageTitle} | ${siteName}` : defaultTitle);
@@ -126,11 +128,15 @@ function cleanText(text: string | undefined): string | undefined {
  * Builds a canonical url without the query or fragment
  * @param path Router url
  * @param siteUrl Site url
+ * @param trailingSlash Whether the url should end with a slash
  * @returns Canonical url
  */
-function getCanonicalUrl(path: string, siteUrl: string): string {
+function getCanonicalUrl(path: string, siteUrl: string, trailingSlash = false): string {
   const url = new URL(path, siteUrl);
   url.search = '';
   url.hash = '';
+  if (trailingSlash && !url.pathname.endsWith('/')) {
+    url.pathname += '/';
+  }
   return url.href;
 }

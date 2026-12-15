@@ -69,7 +69,7 @@ export const appConfig: ApplicationConfig = {
     ),
     provideRouterExt(),
     providePageMetadata({
-      siteName: 'HRA Documentation',
+      siteName: 'Human Reference Atlas',
       defaultTitle: 'Human Reference Atlas Documentation',
       defaultDescription:
         'Documentation and guides for the apps, data, APIs, and web components of the Human Reference Atlas (HRA), an open atlas of the healthy human body.',

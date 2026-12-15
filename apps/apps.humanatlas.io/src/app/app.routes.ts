@@ -36,6 +36,7 @@ export const appRoutes: Route[] = [
 
   {
     path: 'api',
+    title: 'API',
     children: [
       {
         path: '',
@@ -60,6 +61,7 @@ export const appRoutes: Route[] = [
   },
   {
     path: 'cell-population-graphs',
+    title: 'Cell Type Population Graphs',
     component: CellPopulationGraphComponent,
     data: {
       crumbs: [{ name: 'Apps', route: '/' }, { name: 'Cell Population Graphs' }] satisfies BreadcrumbItem[],
@@ -68,6 +70,7 @@ export const appRoutes: Route[] = [
   },
   {
     path: 'hra-pop-visualizer',
+    title: 'HRApop Visualizer',
     component: HraPopVisualizerComponent,
     data: {
       crumbs: [{ name: 'Apps', route: '/' }, { name: 'HRApop Visualizer' }] satisfies BreadcrumbItem[],
@@ -76,6 +79,7 @@ export const appRoutes: Route[] = [
   },
   {
     path: 'us1',
+    title: 'Cell Type Population Predictor',
     children: [
       {
         path: '',
@@ -84,7 +88,11 @@ export const appRoutes: Route[] = [
       },
       {
         path: 'result',
+        title: 'Cell Type Population Predictions',
         component: CellPopulationPredictionsComponent,
+        data: {
+          robots: 'noindex',
+        },
         resolve: {
           data: resolveInfo<CellPopulationPredictionData>,
           predictions: createPredictionsResolver('/us1', (data: CellPopulationPredictionData) =>
@@ -100,6 +108,7 @@ export const appRoutes: Route[] = [
   },
   {
     path: 'us2',
+    title: 'Tissue Origin Predictor',
     children: [
       {
         path: '',
@@ -108,7 +117,11 @@ export const appRoutes: Route[] = [
       },
       {
         path: 'result',
+        title: 'Tissue Origin Predictions',
         component: TissueOriginPredictionsComponent,
+        data: {
+          robots: 'noindex',
+        },
         resolve: {
           data: resolveInfo<TissuePredictionData>,
           predictions: createPredictionsResolver('/us2', (data: TissuePredictionData) =>
@@ -124,6 +137,7 @@ export const appRoutes: Route[] = [
   },
   {
     path: 'us6',
+    title: 'Web Components',
     component: WebComponentsComponent,
     data: {
       crumbs: [{ name: 'Apps', route: '/' }, { name: 'User Story 6' }] satisfies BreadcrumbItem[],
@@ -180,10 +194,18 @@ export const appRoutes: Route[] = [
   // Error pages
   {
     path: '500',
+    title: 'Server Error',
     component: ServerErrorPageComponent,
+    data: {
+      robots: 'noindex',
+    },
   },
   {
     path: '**',
+    title: 'Page Not Found',
     component: NotFoundPageComponent,
+    data: {
+      robots: 'noindex',
+    },
   },
 ];
