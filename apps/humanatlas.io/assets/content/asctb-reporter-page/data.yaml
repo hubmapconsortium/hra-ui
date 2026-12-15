@@ -25,26 +25,9 @@ content:
 
           ASCT+B tables are curated by domain experts and aligned with established ontologies to support consistent reference data across Human Reference Atlas applications.
 
-      - component: GridContainer
-        styles:
-          background-color: rgba(23, 145, 255, 0.12)
-          border-radius: 0.5rem
-          padding: .75rem
-          padding-bottom: 0rem
-          font: var(--mat-sys-label-large)
-          display: flex
-          gap: .75rem
-        content:
-          - component: TextHyperlink
-            text: ''
-            url: ''
-            icon: info
-            styles:
-              pointer-events: none
-              --mat-sys-tertiary: '#00529C'
-          - component: Markdown
-            data: |
-              This documentation provides a high-level overview of the ASCT+B Reporter application.
+      - component: Callout
+        description: |
+          This documentation provides a high-level overview of the ASCT+B Reporter application.
       - component: Markdown
         data: |
           Use the [ASCT+B Table Template](https://docs.google.com/spreadsheets/d/1smQ8_3F-KSRlY7bmozsoM1EonQL4ahNaXP7zeQFf3Ko/edit?usp=sharing) to structure your data.
@@ -210,29 +193,12 @@ content:
         data: |
           Sort, filter, and resize nodes in the visualization to help make the current view easier to explore. These settings apply to **cell type** and **biomarker** nodes.
 
-      - component: GridContainer
-        styles:
-          background-color: rgba(23, 145, 255, 0.12)
-          border-radius: 0.5rem
-          padding: .75rem
-          padding-bottom: .75rem
-          font: var(--mat-sys-label-large)
-          display: flex
-          gap: .75rem
-        content:
-          - component: TextHyperlink
-            text: ''
-            url: ''
-            icon: info
-            styles:
-              pointer-events: none
-              --mat-sys-tertiary: '#00529C'
-          - component: Markdown
-            data: |
-              Some visualization functions use connection counts to sort or size nodes.
-              - **Indegree**: Number of incoming links to a node
-              - **Outdegree**: Number of outgoing links from a node
-              - **Degree**: Total number of incoming and outgoing links
+      - component: Callout
+        description: |
+          Some visualization functions use connection counts to sort or size nodes.
+          - **Indegree**: Number of incoming links to a node
+          - **Outdegree**: Number of outgoing links from a node
+          - **Degree**: Total number of incoming and outgoing links
       - component: Markdown
         data: |
           **Sort nodes:** Change the order of cell type and biomarker nodes in the visualization. Nodes can be sorted:

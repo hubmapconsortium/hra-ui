@@ -183,6 +183,13 @@
                                             siteName
                                         </a>
                                 </li>
+                                <li>
+                                            <span class="modifier">Optional</span>
+                                        <a href="#trailingSlash" 
+>
+                                            trailingSlash
+                                        </a>
+                                </li>
                             </ul>
                         </td>
                     </tr>
@@ -311,6 +318,50 @@
                             </tr>
                         </tbody>
                     </table>
+                    <table class="table table-sm table-bordered">
+                        <tbody>
+                                <tr>
+                                    <td class="col-md-4">
+                                        <a name="trailingSlash"></a>
+                                        <span class="name "><b>trailingSlash</b>
+                                            <a href="#trailingSlash">
+                                                <span class="icon ion-ios-link"></span>
+                                            </a>
+                                        </span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="col-md-4">
+                                        <code>trailingSlash:         <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean" target="_blank" >boolean</a></code>
+</code>
+                                    </td>
+                                </tr>
+
+
+                                    <tr>
+                                        <td class="col-md-4">
+                                            <i>Type : </i>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/boolean" target="_blank" >boolean</a></code>
+
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td class="col-md-4">
+                                            <i>Optional</i>
+                                        </td>
+                                    </tr>
+
+
+
+
+                            <tr>
+                                <td class="col-md-4">
+                                    <div class="io-description"><p>Whether canonical urls end with a slash, for hosts that redirect <code>/page</code> to <code>/page/</code></p>
+</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
             </section>
     </div>
 
@@ -330,6 +381,8 @@ export interface PageMetadataOptions {
   defaultTitle: string;
   /** Description for pages without a subtitle. Should match index.html */
   defaultDescription: string;
+  /** Whether canonical urls end with a slash, for hosts that redirect &#x60;/page&#x60; to &#x60;/page/&#x60; */
+  trailingSlash?: boolean;
 }
 
 /** Page metadata options token */
@@ -364,9 +417,9 @@ export class PageMetadataStrategy extends TitleStrategy {
     const content &#x3D; (route.data[&#x27;data&#x27;] ?? {}) as Partial&lt;ContentPageData&gt;;
     const robots &#x3D; route.data[&#x27;robots&#x27;] as string | undefined;
     const pageTitle &#x3D; this.buildTitle(snapshot) ?? cleanText(content.title);
-    const { siteName, defaultTitle, defaultDescription } &#x3D; this.options;
+    const { siteName, defaultTitle, defaultDescription, trailingSlash } &#x3D; this.options;
     const description &#x3D; cleanText(content.subtitle) ?? defaultDescription;
-    const url &#x3D; this.siteUrl ? getCanonicalUrl(snapshot.url, this.siteUrl) : undefined;
+    const url &#x3D; this.siteUrl ? getCanonicalUrl(snapshot.url, this.siteUrl, trailingSlash) : undefined;
     const canonicalUrl &#x3D; robots?.includes(&#x27;noindex&#x27;) ? undefined : url;
 
     this.title.setTitle(pageTitle ? &#x60;${pageTitle} | ${siteName}&#x60; : defaultTitle);
@@ -444,12 +497,16 @@ function cleanText(text: string | undefined): string | undefined {
  * Builds a canonical url without the query or fragment
  * @param path Router url
  * @param siteUrl Site url
+ * @param trailingSlash Whether the url should end with a slash
  * @returns Canonical url
  */
-function getCanonicalUrl(path: string, siteUrl: string): string {
+function getCanonicalUrl(path: string, siteUrl: string, trailingSlash &#x3D; false): string {
   const url &#x3D; new URL(path, siteUrl);
   url.search &#x3D; &#x27;&#x27;;
   url.hash &#x3D; &#x27;&#x27;;
+  if (trailingSlash &amp;&amp; !url.pathname.endsWith(&#x27;/&#x27;)) {
+    url.pathname +&#x3D; &#x27;/&#x27;;
+  }
   return url.href;
 }
 </code></pre>

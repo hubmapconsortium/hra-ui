@@ -214,8 +214,8 @@ subtitle. Set <code>robots</code> in route data to add a robots directive, for e
 
                     <tr>
                         <td class="col-md-4">
-                            <div class="io-line">Defined in <a href="" data-line="44"
-                                    class="link-to-prism">content-templates/page-metadata/src/lib/page-metadata-strategy.ts:44</a></div>
+                            <div class="io-line">Defined in <a href="" data-line="46"
+                                    class="link-to-prism">content-templates/page-metadata/src/lib/page-metadata-strategy.ts:46</a></div>
                         </td>
                     </tr>
 
@@ -288,6 +288,8 @@ export interface PageMetadataOptions {
   defaultTitle: string;
   /** Description for pages without a subtitle. Should match index.html */
   defaultDescription: string;
+  /** Whether canonical urls end with a slash, for hosts that redirect &#x60;/page&#x60; to &#x60;/page/&#x60; */
+  trailingSlash?: boolean;
 }
 
 /** Page metadata options token */
@@ -322,9 +324,9 @@ export class PageMetadataStrategy extends TitleStrategy {
     const content &#x3D; (route.data[&#x27;data&#x27;] ?? {}) as Partial&lt;ContentPageData&gt;;
     const robots &#x3D; route.data[&#x27;robots&#x27;] as string | undefined;
     const pageTitle &#x3D; this.buildTitle(snapshot) ?? cleanText(content.title);
-    const { siteName, defaultTitle, defaultDescription } &#x3D; this.options;
+    const { siteName, defaultTitle, defaultDescription, trailingSlash } &#x3D; this.options;
     const description &#x3D; cleanText(content.subtitle) ?? defaultDescription;
-    const url &#x3D; this.siteUrl ? getCanonicalUrl(snapshot.url, this.siteUrl) : undefined;
+    const url &#x3D; this.siteUrl ? getCanonicalUrl(snapshot.url, this.siteUrl, trailingSlash) : undefined;
     const canonicalUrl &#x3D; robots?.includes(&#x27;noindex&#x27;) ? undefined : url;
 
     this.title.setTitle(pageTitle ? &#x60;${pageTitle} | ${siteName}&#x60; : defaultTitle);
@@ -402,12 +404,16 @@ function cleanText(text: string | undefined): string | undefined {
  * Builds a canonical url without the query or fragment
  * @param path Router url
  * @param siteUrl Site url
+ * @param trailingSlash Whether the url should end with a slash
  * @returns Canonical url
  */
-function getCanonicalUrl(path: string, siteUrl: string): string {
+function getCanonicalUrl(path: string, siteUrl: string, trailingSlash &#x3D; false): string {
   const url &#x3D; new URL(path, siteUrl);
   url.search &#x3D; &#x27;&#x27;;
   url.hash &#x3D; &#x27;&#x27;;
+  if (trailingSlash &amp;&amp; !url.pathname.endsWith(&#x27;/&#x27;)) {
+    url.pathname +&#x3D; &#x27;/&#x27;;
+  }
   return url.href;
 }
 </code></pre>

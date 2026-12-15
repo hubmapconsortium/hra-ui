@@ -33,9 +33,9 @@ class PageMetadataStrategy extends TitleStrategy {
         const content = (route.data['data'] ?? {});
         const robots = route.data['robots'];
         const pageTitle = this.buildTitle(snapshot) ?? cleanText(content.title);
-        const { siteName, defaultTitle, defaultDescription } = this.options;
+        const { siteName, defaultTitle, defaultDescription, trailingSlash } = this.options;
         const description = cleanText(content.subtitle) ?? defaultDescription;
-        const url = this.siteUrl ? getCanonicalUrl(snapshot.url, this.siteUrl) : undefined;
+        const url = this.siteUrl ? getCanonicalUrl(snapshot.url, this.siteUrl, trailingSlash) : undefined;
         const canonicalUrl = robots?.includes('noindex') ? undefined : url;
         this.title.setTitle(pageTitle ? `${pageTitle} | ${siteName}` : defaultTitle);
         this.setTag('name', 'description', description);
@@ -110,12 +110,16 @@ function cleanText(text) {
  * Builds a canonical url without the query or fragment
  * @param path Router url
  * @param siteUrl Site url
+ * @param trailingSlash Whether the url should end with a slash
  * @returns Canonical url
  */
-function getCanonicalUrl(path, siteUrl) {
+function getCanonicalUrl(path, siteUrl, trailingSlash = false) {
     const url = new URL(path, siteUrl);
     url.search = '';
     url.hash = '';
+    if (trailingSlash && !url.pathname.endsWith('/')) {
+        url.pathname += '/';
+    }
     return url.href;
 }
 

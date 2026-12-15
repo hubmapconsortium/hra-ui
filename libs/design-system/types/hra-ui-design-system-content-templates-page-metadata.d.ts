@@ -8,6 +8,8 @@ interface PageMetadataOptions {
     defaultTitle: string;
     /** Description for pages without a subtitle. Should match index.html */
     defaultDescription: string;
+    /** Whether canonical urls end with a slash, for hosts that redirect `/page` to `/page/` */
+    trailingSlash?: boolean;
 }
 
 /**
