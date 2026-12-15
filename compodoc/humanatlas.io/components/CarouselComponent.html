@@ -163,6 +163,10 @@
 
 
 
+            <tr>
+                <td class="col-md-3">host</td>
+                <td class="col-md-9"><code>{<br>}</code></td>
+            </tr>
 
 
 
@@ -211,6 +215,27 @@
     <h3 id="index">Index</h3>
     <table class="table table-sm table-bordered index-table">
         <tbody>
+                <tr>
+                    <td class="col-md-4">
+                        <h6><b>Properties</b></h6>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <ul class="index-list">
+                            <li>
+                                    <span class="modifier">Protected</span>
+                                    <span class="modifier">Readonly</span>
+                                <a href="#playing" >playing</a>
+                            </li>
+                            <li>
+                                    <span class="modifier">Protected</span>
+                                    <span class="modifier">Readonly</span>
+                                <a href="#reduceMotion" >reduceMotion</a>
+                            </li>
+                        </ul>
+                    </td>
+                </tr>
 
 
                 <tr>
@@ -246,13 +271,14 @@
                 </tr>
                         <tr>
                             <td class="col-md-4">
-                                <div class="io-line">Defined in <a href="" data-line="62" class="link-to-prism">src/app/components/carousel/carousel.component.ts:62</a></div>
+                                <div class="io-line">Defined in <a href="" data-line="76" class="link-to-prism">src/app/components/carousel/carousel.component.ts:76</a></div>
                             </td>
                         </tr>
 
                 <tr>
                     <td class="col-md-4">
-                            <div class="io-description"><p>Registers swiper then initializes the carousel swiper element with config</p>
+                            <div class="io-description"><p>Registers swiper, initializes the carousel swiper element with config,
+then starts or stops autoplay with the pause button</p>
 </div>
                     </td>
                 </tr>
@@ -283,7 +309,7 @@
                 </tr>
                         <tr>
                             <td class="col-md-2" colspan="2">
-                                    <div class="io-line">Defined in <a href="" data-line="32" class="link-to-prism">src/app/components/carousel/carousel.component.ts:32</a></div>
+                                    <div class="io-line">Defined in <a href="" data-line="40" class="link-to-prism">src/app/components/carousel/carousel.component.ts:40</a></div>
                             </td>
                         </tr>
                 <tr>
@@ -299,12 +325,97 @@
 
 
 
+    <section data-compodoc="block-properties">
+    
+    <h3 id="inputs">
+        Properties
+    </h3>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="playing"></a>
+                    <span class="name">
+                            <span class="modifier">Protected</span>
+                            <span class="modifier">Readonly</span>
+                        <span ><b>playing</b></span>
+                        <a href="#playing"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>unknown</code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>signal(!this.reduceMotion)</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="45" class="link-to-prism">src/app/components/carousel/carousel.component.ts:45</a></div>
+                        </td>
+                    </tr>
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>Whether the slides rotate: toggled by the pause button, stopped by navigation or keyboard focus</p>
+</div>
+                </td>
+            </tr>
+
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="reduceMotion"></a>
+                    <span class="name">
+                            <span class="modifier">Protected</span>
+                            <span class="modifier">Readonly</span>
+                        <span ><b>reduceMotion</b></span>
+                        <a href="#reduceMotion"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Type : </i>    <code>unknown</code>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>inject(MediaMatcher).matchMedia(&#x27;(prefers-reduced-motion: reduce)&#x27;).matches</code>
+                    </td>
+                </tr>
+                    <tr>
+                        <td class="col-md-4">
+                                <div class="io-line">Defined in <a href="" data-line="43" class="link-to-prism">src/app/components/carousel/carousel.component.ts:43</a></div>
+                        </td>
+                    </tr>
+
+            <tr>
+                <td class="col-md-4">
+                    <div class="io-description"><p>Whether the user prefers reduced motion, which turns off autoplay and its pause button</p>
+</div>
+                </td>
+            </tr>
+
+        </tbody>
+    </table>
+</section>
 
 </div>
 
 
     <div class="tab-pane fade  tab-source-code" id="source">
         <pre class="line-numbers compodoc-sourcecode"><code class="language-typescript">import { coerceElement } from &#x27;@angular/cdk/coercion&#x27;;
+import { MediaMatcher } from &#x27;@angular/cdk/layout&#x27;;
 import { HraCommonModule } from &#x27;@hra-ui/common&#x27;;
 import {
   ChangeDetectionStrategy,
@@ -313,7 +424,9 @@ import {
   CUSTOM_ELEMENTS_SCHEMA,
   effect,
   ElementRef,
+  inject,
   input,
+  signal,
   viewChild,
 } from &#x27;@angular/core&#x27;;
 import { register, SwiperContainer } from &#x27;swiper/element/bundle&#x27;;
@@ -331,11 +444,21 @@ import { ControlsComponent } from &#x27;./controls/controls.component&#x27;;
   templateUrl: &#x27;./carousel.component.html&#x27;,
   styleUrl: &#x27;./carousel.component.scss&#x27;,
   changeDetection: ChangeDetectionStrategy.OnPush,
+  host: {
+    role: &#x27;region&#x27;,
+    &#x27;aria-roledescription&#x27;: &#x27;carousel&#x27;,
+    &#x27;aria-label&#x27;: &#x27;Highlights&#x27;,
+  },
   schemas: [CUSTOM_ELEMENTS_SCHEMA],
 })
 export class CarouselComponent {
   /** Details of slides to be displayed inside the carousel */
   readonly items &#x3D; input.required&lt;CarouselItem[]&gt;();
+
+  /** Whether the user prefers reduced motion, which turns off autoplay and its pause button */
+  protected readonly reduceMotion &#x3D; inject(MediaMatcher).matchMedia(&#x27;(prefers-reduced-motion: reduce)&#x27;).matches;
+  /** Whether the slides rotate: toggled by the pause button, stopped by navigation or keyboard focus */
+  protected readonly playing &#x3D; signal(!this.reduceMotion);
 
   /** Reference to swiper element */
   private readonly swiper &#x3D; viewChild.required&lt;ElementRef&lt;SwiperContainer&gt;&gt;(&#x27;swiper&#x27;);
@@ -343,32 +466,34 @@ export class CarouselComponent {
   private readonly controls &#x3D; viewChild.required(ControlsComponent);
 
   /** Swiper config settings */
-  private readonly params &#x3D; computed(
-    (): SwiperOptions &#x3D;&gt; ({
-      autoplay: {
-        delay: 10000,
-        disableOnInteraction: false,
-      },
-      effect: &#x27;fade&#x27;,
-      fadeEffect: {
-        crossFade: true,
-      },
-      navigation: {
-        prevEl: coerceElement(this.controls().prevButton()),
-        nextEl: coerceElement(this.controls().nextButton()),
-      },
-      pagination: {
-        enabled: true,
-        clickable: true,
-        el: coerceElement(this.controls().paginationContainer()),
-      },
-      resizeObserver: false,
-      rewind: true,
-    }),
-  );
+  private readonly params &#x3D; computed((): SwiperOptions &#x3D;&gt; ({
+    autoplay: this.reduceMotion
+      ? undefined
+      : {
+          delay: 10000,
+          disableOnInteraction: true,
+          pauseOnMouseEnter: true,
+        },
+    effect: &#x27;fade&#x27;,
+    fadeEffect: {
+      crossFade: true,
+    },
+    navigation: {
+      prevEl: coerceElement(this.controls().prevButton()),
+      nextEl: coerceElement(this.controls().nextButton()),
+    },
+    pagination: {
+      enabled: true,
+      clickable: true,
+      el: coerceElement(this.controls().paginationContainer()),
+    },
+    resizeObserver: false,
+    rewind: true,
+  }));
 
   /**
-   * Registers swiper then initializes the carousel swiper element with config
+   * Registers swiper, initializes the carousel swiper element with config,
+   * then starts or stops autoplay with the pause button
    */
   constructor() {
     register();
@@ -378,6 +503,15 @@ export class CarouselComponent {
       Object.assign(swiperEl, this.params());
       swiperEl.initialize();
     });
+
+    effect(() &#x3D;&gt; {
+      const { autoplay } &#x3D; coerceElement(this.swiper()).swiper;
+      if (this.playing()) {
+        autoplay.start();
+      } else {
+        autoplay.stop();
+      }
+    });
   }
 }
 </code></pre>
@@ -385,7 +519,13 @@ export class CarouselComponent {
 
     <div class="tab-pane fade " id="templateData">
         <pre class="line-numbers"><code class="language-html">&lt;ng-container hraFeature&#x3D;&quot;carousel&quot;&gt;
-  &lt;swiper-container init&#x3D;&quot;false&quot; class&#x3D;&quot;carousel&quot; #swiper&gt;
+  &lt;swiper-container
+    init&#x3D;&quot;false&quot;
+    class&#x3D;&quot;carousel&quot;
+    (focusin)&#x3D;&quot;playing.set(false)&quot;
+    (swiperautoplaystop)&#x3D;&quot;playing.set(false)&quot;
+    #swiper
+  &gt;
     @for (item of items(); track item) {
       &lt;swiper-slide class&#x3D;&quot;slide&quot;&gt;
         &lt;hra-carousel-content [item]&#x3D;&quot;item&quot; /&gt;
@@ -393,7 +533,7 @@ export class CarouselComponent {
     }
   &lt;/swiper-container&gt;
 
-  &lt;hra-carousel-controls class&#x3D;&quot;controls&quot; #controls /&gt;
+  &lt;hra-carousel-controls class&#x3D;&quot;controls&quot; [autoplay]&#x3D;&quot;!reduceMotion&quot; [(playing)]&#x3D;&quot;playing&quot; #controls /&gt;
 &lt;/ng-container&gt;
 </code></pre>
     </div>
@@ -424,7 +564,7 @@ export class CarouselComponent {
 <script src="../js/libs/htmlparser.js"></script>
 <script src="../js/libs/deep-iterator.js"></script>
 <script>
-        var COMPONENT_TEMPLATE = '<div><ng-container hraFeature="carousel">  <swiper-container init="false" class="carousel" #swiper>    @for (item of items(); track item) {      <swiper-slide class="slide">        <hra-carousel-content [item]="item" />      </swiper-slide>    }  </swiper-container>  <hra-carousel-controls class="controls" #controls /></ng-container></div>'
+        var COMPONENT_TEMPLATE = '<div><ng-container hraFeature="carousel">  <swiper-container    init="false"    class="carousel"    (focusin)="playing.set(false)"    (swiperautoplaystop)="playing.set(false)"    #swiper  >    @for (item of items(); track item) {      <swiper-slide class="slide">        <hra-carousel-content [item]="item" />      </swiper-slide>    }  </swiper-container>  <hra-carousel-controls class="controls" [autoplay]="!reduceMotion" [(playing)]="playing" #controls /></ng-container></div>'
     var COMPONENTS = [{'name': 'AppComponent', 'selector': 'hra-portal'},{'name': 'CarouselComponent', 'selector': 'hra-carousel'},{'name': 'ContentComponent', 'selector': 'hra-carousel-content'},{'name': 'ControlsComponent', 'selector': 'hra-carousel-controls'},{'name': 'CountInfoComponent', 'selector': 'hra-count-info'},{'name': 'DataViewerWithQueryParamsComponent', 'selector': 'hra-data-viewer-with-query-params'},{'name': 'LandingPageComponent', 'selector': 'hra-landing-page'},{'name': 'PublicationsPageComponent', 'selector': 'hra-publications-page'},{'name': 'ReleaseNotesVersionSelectorComponent', 'selector': 'hra-release-notes-version-selector'},{'name': 'SectionCardsComponent', 'selector': 'hra-section-cards'},{'name': 'SummaryStatisticsTableComponent', 'selector': 'hra-summary-statistics-table'}];
     var DIRECTIVES = [];
     var ACTUAL_COMPONENT = {'name': 'CarouselComponent'};

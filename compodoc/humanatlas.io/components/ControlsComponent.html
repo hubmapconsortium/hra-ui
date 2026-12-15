@@ -142,7 +142,7 @@
         <h3>Description</h3>
     </p>
     <p class="comment">
-        <p>Contains pagination buttons and bullets for the carousel component</p>
+        <p>Contains the pause button, pagination buttons, and bullets for the carousel component</p>
 
     </p>
 
@@ -236,7 +236,38 @@
                 </tr>
 
 
+                <tr>
+                    <td class="col-md-4">
+                        <h6><b>Inputs</b></h6>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <ul class="index-list">
+                            <li>
+                                <a href="#autoplay" >autoplay</a>
+                            </li>
+                            <li>
+                                <a href="#playing" >playing</a>
+                            </li>
+                        </ul>
+                    </td>
+                </tr>
 
+                <tr>
+                    <td class="col-md-4">
+                        <h6><b>Outputs</b></h6>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <ul class="index-list">
+                            <li>
+                                <a href="#playing" >playing</a>
+                            </li>
+                        </ul>
+                    </td>
+                </tr>
 
 
 
@@ -245,8 +276,85 @@
 </section>
 
 
-
-
+    <section data-compodoc="block-inputs">
+    <h3 id="inputs">Inputs</h3>
+        <table class="table table-sm table-bordered">
+            <tbody>
+                <tr>
+                    <td class="col-md-4">
+                        <a name="autoplay"></a>
+                        <b>autoplay</b>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>false</code>
+                    </td>
+                </tr>
+                        <tr>
+                            <td class="col-md-2" colspan="2">
+                                    <div class="io-line">Defined in <a href="" data-line="18" class="link-to-prism">src/app/components/carousel/controls/controls.component.ts:18</a></div>
+                            </td>
+                        </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <div class="io-description"><p>Whether the carousel autoplays, which shows the pause button</p>
+</div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        <table class="table table-sm table-bordered">
+            <tbody>
+                <tr>
+                    <td class="col-md-4">
+                        <a name="playing"></a>
+                        <b>playing</b>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <i>Default value : </i><code>false</code>
+                    </td>
+                </tr>
+                        <tr>
+                            <td class="col-md-2" colspan="2">
+                                    <div class="io-line">Defined in <a href="" data-line="20" class="link-to-prism">src/app/components/carousel/controls/controls.component.ts:20</a></div>
+                            </td>
+                        </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <div class="io-description"><p>Whether the slides rotate automatically, toggled by the pause button</p>
+</div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+</section>
+    <section data-compodoc="block-outputs">
+    <h3 id="outputs">Outputs</h3>
+        <table class="table table-sm table-bordered">
+            <tbody>
+                <tr>
+                    <td class="col-md-4">
+                        <a name="playing"></a>
+                        <b>playing</b>
+                    </td>
+                </tr>
+                        <tr>
+                            <td class="col-md-2" colspan="2">
+                                    <div class="io-line">Defined in <a href="" data-line="20" class="link-to-prism">src/app/components/carousel/controls/controls.component.ts:20</a></div>
+                            </td>
+                        </tr>
+                <tr>
+                    <td class="col-md-4">
+                        <div class="io-description"><p>Whether the slides rotate automatically, toggled by the pause button</p>
+</div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+</section>
 
 
 
@@ -280,7 +388,7 @@
                 </tr>
                     <tr>
                         <td class="col-md-4">
-                                <div class="io-line">Defined in <a href="" data-line="20" class="link-to-prism">src/app/components/carousel/controls/controls.component.ts:20</a></div>
+                                <div class="io-line">Defined in <a href="" data-line="25" class="link-to-prism">src/app/components/carousel/controls/controls.component.ts:25</a></div>
                         </td>
                     </tr>
 
@@ -318,7 +426,7 @@
                 </tr>
                     <tr>
                         <td class="col-md-4">
-                                <div class="io-line">Defined in <a href="" data-line="22" class="link-to-prism">src/app/components/carousel/controls/controls.component.ts:22</a></div>
+                                <div class="io-line">Defined in <a href="" data-line="27" class="link-to-prism">src/app/components/carousel/controls/controls.component.ts:27</a></div>
                         </td>
                     </tr>
 
@@ -356,7 +464,7 @@
                 </tr>
                     <tr>
                         <td class="col-md-4">
-                                <div class="io-line">Defined in <a href="" data-line="18" class="link-to-prism">src/app/components/carousel/controls/controls.component.ts:18</a></div>
+                                <div class="io-line">Defined in <a href="" data-line="23" class="link-to-prism">src/app/components/carousel/controls/controls.component.ts:23</a></div>
                         </td>
                     </tr>
 
@@ -376,12 +484,12 @@
 
     <div class="tab-pane fade  tab-source-code" id="source">
         <pre class="line-numbers compodoc-sourcecode"><code class="language-typescript">import { HraCommonModule } from &#x27;@hra-ui/common&#x27;;
-import { ChangeDetectionStrategy, Component, ElementRef, viewChild } from &#x27;@angular/core&#x27;;
+import { ChangeDetectionStrategy, Component, ElementRef, input, model, viewChild } from &#x27;@angular/core&#x27;;
 import { MatIconModule } from &#x27;@angular/material/icon&#x27;;
 import { ButtonsModule } from &#x27;@hra-ui/design-system/buttons&#x27;;
 
 /**
- * Contains pagination buttons and bullets for the carousel component
+ * Contains the pause button, pagination buttons, and bullets for the carousel component
  */
 @Component({
   selector: &#x27;hra-carousel-controls&#x27;,
@@ -391,6 +499,11 @@ import { ButtonsModule } from &#x27;@hra-ui/design-system/buttons&#x27;;
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ControlsComponent {
+  /** Whether the carousel autoplays, which shows the pause button */
+  readonly autoplay &#x3D; input(false);
+  /** Whether the slides rotate automatically, toggled by the pause button */
+  readonly playing &#x3D; model(false);
+
   /** Reference to previous slide button */
   readonly prevButton &#x3D; viewChild.required(&#x27;prevButton&#x27;, { read: ElementRef });
   /** Reference to next slide button */
@@ -403,6 +516,19 @@ export class ControlsComponent {
 
     <div class="tab-pane fade " id="templateData">
         <pre class="line-numbers"><code class="language-html">&lt;ng-container hraFeature&#x3D;&quot;controls&quot;&gt;
+  @if (autoplay()) {
+    &lt;button
+      mat-icon-button
+      class&#x3D;&quot;pause-button&quot;
+      hraFeature&#x3D;&quot;pause-slides&quot;
+      hraClickEvent
+      [attr.aria-label]&#x3D;&quot;playing() ? &#x27;Pause slideshow&#x27; : &#x27;Play slideshow&#x27;&quot;
+      (click)&#x3D;&quot;playing.set(!playing())&quot;
+    &gt;
+      &lt;mat-icon&gt;{{ playing() ? &#x27;pause&#x27; : &#x27;play_arrow&#x27; }}&lt;/mat-icon&gt;
+    &lt;/button&gt;
+  }
+
   &lt;button mat-icon-button class&#x3D;&quot;prev-button&quot; hraFeature&#x3D;&quot;previous-slide&quot; hraClickEvent #prevButton&gt;
     &lt;mat-icon&gt;chevron_left&lt;/mat-icon&gt;
   &lt;/button&gt;
@@ -442,7 +568,7 @@ export class ControlsComponent {
 <script src="../js/libs/htmlparser.js"></script>
 <script src="../js/libs/deep-iterator.js"></script>
 <script>
-        var COMPONENT_TEMPLATE = '<div><ng-container hraFeature="controls">  <button mat-icon-button class="prev-button" hraFeature="previous-slide" hraClickEvent #prevButton>    <mat-icon>chevron_left</mat-icon>  </button>  <div class="pagination-container" hraFeature="slide-dot" hraClickEvent #paginationContainer></div>  <button mat-icon-button class="next-button" hraFeature="next-slide" hraClickEvent #nextButton>    <mat-icon>chevron_right</mat-icon>  </button></ng-container></div>'
+        var COMPONENT_TEMPLATE = '<div><ng-container hraFeature="controls">  @if (autoplay()) {    <button      mat-icon-button      class="pause-button"      hraFeature="pause-slides"      hraClickEvent      [attr.aria-label]="playing() ? \'Pause slideshow\' : \'Play slideshow\'"      (click)="playing.set(!playing())"    >      <mat-icon>{{ playing() ? \'pause\' : \'play_arrow\' }}</mat-icon>    </button>  }  <button mat-icon-button class="prev-button" hraFeature="previous-slide" hraClickEvent #prevButton>    <mat-icon>chevron_left</mat-icon>  </button>  <div class="pagination-container" hraFeature="slide-dot" hraClickEvent #paginationContainer></div>  <button mat-icon-button class="next-button" hraFeature="next-slide" hraClickEvent #nextButton>    <mat-icon>chevron_right</mat-icon>  </button></ng-container></div>'
     var COMPONENTS = [{'name': 'AppComponent', 'selector': 'hra-portal'},{'name': 'CarouselComponent', 'selector': 'hra-carousel'},{'name': 'ContentComponent', 'selector': 'hra-carousel-content'},{'name': 'ControlsComponent', 'selector': 'hra-carousel-controls'},{'name': 'CountInfoComponent', 'selector': 'hra-count-info'},{'name': 'DataViewerWithQueryParamsComponent', 'selector': 'hra-data-viewer-with-query-params'},{'name': 'LandingPageComponent', 'selector': 'hra-landing-page'},{'name': 'PublicationsPageComponent', 'selector': 'hra-publications-page'},{'name': 'ReleaseNotesVersionSelectorComponent', 'selector': 'hra-release-notes-version-selector'},{'name': 'SectionCardsComponent', 'selector': 'hra-section-cards'},{'name': 'SummaryStatisticsTableComponent', 'selector': 'hra-summary-statistics-table'}];
     var DIRECTIVES = [];
     var ACTUAL_COMPONENT = {'name': 'ControlsComponent'};
