@@ -259,6 +259,197 @@ content:
             data: |
               HRA assets on NIH BioArt and NIH 3D have been reprocessed using Workflows 2.0, improving visualization and expanding file format support for NIH 3D models. These platforms provide open access to [80 of the 81 HRA 3D reference objects](https://3d.nih.gov/discover?q=hra&sort=relevance) and, shortly after the 12th HRA release, [28 2D functional tissue unit (FTU) illustrations](https://bioart.niaid.nih.gov/discover?q=hra&sort=relevance) for research, education, and visualization.
 
+      - component: PageSection
+        tagline: Apps and portals using HRA data
+        anchor: apps-and-portals-using-hra-data
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              Other websites use data from the HRA to show where cells, tissues, and organs are found in the human body.
+          - component: GridContainer
+            content:
+              - component: ActionCard
+                variant: outlined
+                styles:
+                  max-width: none
+                image: assets/content/release-notes-page/images/v2.6/gtex-portal.webp
+                tagline: Genotype-Tissue Expression (GTEx) Portal
+                content:
+                  - component: Markdown
+                    data: |
+                      See where tissue samples from the [GTEx single-cell study](https://gtexportal.org/home/singleCellOverviewPage) came from on a 3D map of the body.
+                actionsLeft:
+                  component: TextHyperlink
+                  text: Explore GTEx Portal
+                  icon: open_in_new
+                  url: https://gtexportal.org/home/eui
+              - component: ActionCard
+                variant: outlined
+                styles:
+                  max-width: none
+                image: assets/content/release-notes-page/images/v2.6/nih-3d.webp
+                tagline: NIH 3D
+                content:
+                  - component: Markdown
+                    data: |
+                      Browse expert-reviewed 3D models of human organs in male and female collections.
+                actionsLeft:
+                  component: TextHyperlink
+                  text: Explore NIH 3D
+                  icon: open_in_new
+                  url: https://3d.nih.gov/collections/hra
+              - component: ActionCard
+                variant: outlined
+                styles:
+                  max-width: none
+                image: assets/content/release-notes-page/images/v2.6/nih-bioart.webp
+                tagline: NIH BioArt
+                content:
+                  - component: Markdown
+                    data: |
+                      Download HRA illustrations that show how cells are arranged in tissues, available as Illustrator, SVG, and PNG files.
+                actionsLeft:
+                  component: TextHyperlink
+                  text: Explore NIH BioArt
+                  icon: open_in_new
+                  url: https://bioart.niaid.nih.gov/discover?sort=date_desc&collection=2
+              - component: ActionCard
+                variant: outlined
+                styles:
+                  max-width: none
+                image: assets/content/release-notes-page/images/v2.6/cfde-workbench.webp
+                tagline: Common Fund Data Ecosystem (CFDE) Workbench
+                content:
+                  - component: Markdown
+                    data: |
+                      See where tissue samples from GTEx, the Cellular Senescence Network (SenNet), and HuBMAP fit on the body in the [3D anatomy viewer](https://apps.humanatlas.io/eui/cfde.html).
+                actionsLeft:
+                  component: TextHyperlink
+                  text: Explore CFDE Workbench
+                  icon: open_in_new
+                  url: https://cfde.cloud/info/dcc/HuBMAP
+              - component: ActionCard
+                variant: outlined
+                styles:
+                  max-width: none
+                image: assets/content/release-notes-page/images/v2.6/human-gut-cell-atlas.webp
+                tagline: Human Gut Cell Atlas
+                content:
+                  - component: Markdown
+                    data: |
+                      See the HRA’s 3D intestine model in the gut atlas and browse the [project files on GitHub](https://github.com/Comparative-Pathology/GCA-Models).
+                actionsLeft:
+                  component: TextHyperlink
+                  text: Explore Human Gut Cell Atlas
+                  icon: open_in_new
+                  url: https://comparative-pathology.github.io/GCA-Models/GCA-ModelViewer3D.html?config=HuBMAPVHF_3D_00080_1_6.json
+              - component: ActionCard
+                variant: outlined
+                styles:
+                  max-width: none
+                image: assets/content/release-notes-page/images/v2.6/human-organ-atlas.webp
+                tagline: Human Organ Atlas
+                content:
+                  - component: Markdown
+                    data: |
+                      See how [heart imaging data](https://doi.esrf.fr/10.15151/ESRF-DC-1773966225) from the [Human Organ Atlas](https://human-organ-atlas.esrf.fr/) lines up with the HRA’s 3D heart model.
+                actionsLeft:
+                  component: TextHyperlink
+                  text: Explore Human Organ Atlas
+                  icon: open_in_new
+                  url: https://hubmapconsortium.github.io/hra-registrations/hoa-heart-walsh-2025/
+              - component: ActionCard
+                variant: outlined
+                styles:
+                  max-width: none
+                image: assets/content/release-notes-page/images/v2.6/swiss-digitaltwin-project.webp
+                tagline: Swiss DigitalTwin Project
+                content:
+                  - component: Markdown
+                    data: |
+                      Open Twin XR uses the HRA’s male and female anatomy models in a 3D viewer for browsers and virtual reality (VR) headsets.
+                actionsLeft:
+                  component: TextHyperlink
+                  text: Explore Swiss DigitalTwin Project
+                  icon: open_in_new
+                  url: https://github.com/Opening-Science/open-twin-xr
+              - component: ActionCard
+                variant: outlined
+                styles:
+                  max-width: none
+                image: assets/content/release-notes-page/images/v2.6/docusalud.webp
+                tagline: DocuSalud
+                content:
+                  - component: Markdown
+                    data: |
+                      A digital health platform for clinicians and patients in Venezuela.
+                actionsLeft:
+                  component: TextHyperlink
+                  text: Explore DocuSalud
+                  icon: open_in_new
+                  url: https://docusalud.org/
+              - component: ActionCard
+                variant: outlined
+                styles:
+                  max-width: none
+                image: assets/content/release-notes-page/images/v2.6/kpmp.webp
+                tagline: Kidney Precision Medicine Project (KPMP)
+                content:
+                  - component: Markdown
+                    data: |
+                      See where different cell types are found in illustrated kidney structures.
+                actionsLeft:
+                  component: TextHyperlink
+                  text: Explore KPMP
+                  icon: open_in_new
+                  url: https://atlas.kpmp.org/explorer/
+              - component: ActionCard
+                variant: outlined
+                styles:
+                  max-width: none
+                image: assets/content/release-notes-page/images/v2.6/cellcards.webp
+                tagline: CellCards
+                content:
+                  - component: Markdown
+                    data: |
+                      Browse cards about individual cell types and how groups of cells work together in tissues.
+                actionsLeft:
+                  component: TextHyperlink
+                  text: Explore CellCards
+                  icon: open_in_new
+                  url: https://cellcards.org/cellshow2.php?cl=CL_1000717&uberon=UBERON_0004204
+              - component: ActionCard
+                variant: outlined
+                styles:
+                  max-width: none
+                image: assets/content/release-notes-page/images/v2.6/cifar-macmillan-multiscale-human.webp
+                tagline: Canadian Institute for Advanced Research (CIFAR) MacMillan Multiscale Human Data Showcase
+                content:
+                  - component: Markdown
+                    data: |
+                      See HRA anatomy alongside visualizations of research data at different scales, from tissues to organs.
+                actionsLeft:
+                  component: TextHyperlink
+                  text: Explore CIFAR MacMillan Showcase
+                  icon: open_in_new
+                  url: https://multiscalehuman.github.io/
+              - component: ActionCard
+                variant: outlined
+                styles:
+                  max-width: none
+                image: assets/content/release-notes-page/images/v2.6/hra-computational-model-atlas.webp
+                tagline: HRA Computational Model Atlas
+                content:
+                  - component: Markdown
+                    data: |
+                      See which parts of the body have computer models and where those models map to HRA organs.
+                actionsLeft:
+                  component: TextHyperlink
+                  text: Explore Computational Model Atlas
+                  icon: open_in_new
+                  url: https://vivarium-collective.github.io/viva-human-atlas/workbench/studies/hra-atlas-browser/viz/atlas/
+
   - component: PageSection
     tagline: Other updates
     anchor: other-updates
