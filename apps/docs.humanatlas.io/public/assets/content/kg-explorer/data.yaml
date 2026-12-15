@@ -32,7 +32,7 @@ content:
 
           Each item in the Knowledge Graph Explorer is a digital object belonging to one of 13 digital object types. Each digital object has a metadata page with rich details and download options in commonly used formats (for example, tabular files, RDF exports, and GLB 3D model files). Some digital objects may include previews that provide a quick visual sense of the content (e.g., 3D reference objects and functional tissue unit illustrations).
 
-          This page focuses on how any user can explore and reuse the Knowledge Graph through the app.
+          This page focuses on how any user can explore the Knowledge Graph through the app.
 
       - component: PageSection
         tagline: Demo video
