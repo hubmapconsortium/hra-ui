@@ -233,7 +233,7 @@ content:
           - component: Markdown
             data: |
               * [Supertree](https://cns-iu.github.io/lung-azimuth-comparison/): Compare how cell type annotation tools label lung cells against a supertree built from 10 Human Reference Atlas crosswalks.
-              * Senotype Explorer
+              * Senotype Explorer: Explore and compare evidence-backed relationships between senotypes, senescence hallmarks, tissues, and biomarkers.
 
       - component: PageSection
         tagline: HRA Time Capsule
@@ -278,7 +278,7 @@ content:
                 content:
                   - component: Markdown
                     data: |
-                      See where tissue samples from the [GTEx single-cell study](https://gtexportal.org/home/singleCellOverviewPage) came from on a 3D map of the body.
+                      Explore tissue samples from the [GTEx single-cell study](https://gtexportal.org/home/singleCellOverviewPage) within the HRA common coordinate framework for the human male and female body.
                 actionsLeft:
                   component: TextHyperlink
                   text: Explore GTEx Portal
@@ -293,7 +293,7 @@ content:
                 content:
                   - component: Markdown
                     data: |
-                      Browse expert-reviewed 3D models of human organs in male and female collections.
+                      Browse more than 1,000 expert-reviewed 3D models of anatomical structures in vital human organs in the male and female collections.
                 actionsLeft:
                   component: TextHyperlink
                   text: Explore NIH 3D
@@ -308,7 +308,7 @@ content:
                 content:
                   - component: Markdown
                     data: |
-                      Download HRA illustrations that show how cells are arranged in tissues, available as Illustrator, SVG, and PNG files.
+                      Download HRA illustrations that show how cells are arranged in human tissues, available as semantically annotated Illustrator, SVG, and PNG files.
                 actionsLeft:
                   component: TextHyperlink
                   text: Explore NIH BioArt
@@ -323,7 +323,7 @@ content:
                 content:
                   - component: Markdown
                     data: |
-                      See where tissue samples from GTEx, the Cellular Senescence Network (SenNet), and HuBMAP fit on the body in the [3D anatomy viewer](https://apps.humanatlas.io/eui/cfde.html).
+                      Explore tissue samples from GTEx, the Cellular Senescence Network (SenNet), and HuBMAP within the male and female body using the [3D anatomy viewer](https://apps.humanatlas.io/eui/cfde.html).
                 actionsLeft:
                   component: TextHyperlink
                   text: Explore CFDE Workbench
@@ -353,7 +353,7 @@ content:
                 content:
                   - component: Markdown
                     data: |
-                      See how [heart imaging data](https://doi.esrf.fr/10.15151/ESRF-DC-1773966225) from the [Human Organ Atlas](https://human-organ-atlas.esrf.fr/) lines up with the HRA’s 3D heart model.
+                      See how [heart imaging data](https://doi.esrf.fr/10.15151/ESRF-DC-1773966225) from the [Human Organ Atlas](https://human-organ-atlas.esrf.fr/) lines up with HRA’s 3D heart model.
                 actionsLeft:
                   component: TextHyperlink
                   text: Explore Human Organ Atlas
@@ -413,7 +413,7 @@ content:
                 content:
                   - component: Markdown
                     data: |
-                      Browse cards about individual cell types and how groups of cells work together in tissues.
+                      Browse websites about individual cell types and learn how groups of cells are spatially organized and work together to deliver vital functions.
                 actionsLeft:
                   component: TextHyperlink
                   text: Explore CellCards
@@ -428,7 +428,7 @@ content:
                 content:
                   - component: Markdown
                     data: |
-                      See HRA anatomy alongside visualizations of research data at different scales, from tissues to organs.
+                      See how the HRA can be used to harmonize and explore data from teams around the world, across scales, from tissues to organs.
                 actionsLeft:
                   component: TextHyperlink
                   text: Explore CIFAR MacMillan Showcase
@@ -443,7 +443,7 @@ content:
                 content:
                   - component: Markdown
                     data: |
-                      See which parts of the body have computer models and where those models map to HRA organs.
+                      See what computational models exist for which anatomical structures in the human body.
                 actionsLeft:
                   component: TextHyperlink
                   text: Explore Computational Model Atlas
