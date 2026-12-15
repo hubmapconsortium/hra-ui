@@ -23,6 +23,8 @@
       @include utils.use-font(body, large);
       color: vars.$on-surface-variant;
       margin-bottom: 2rem;
+      // Firefox fallback
+      text-wrap: balance;
       text-wrap: pretty;
     }
   }
