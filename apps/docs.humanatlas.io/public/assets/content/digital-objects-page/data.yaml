@@ -17,7 +17,7 @@ content:
         Each digital object in the HRA Knowledge Graph is uniquely identified by a Persistent Uniform Resource Locator (PURL).
         This PURL incorporates the digital object's type, name, and version, allowing for reliable access to specific data versions.
 
-        For instance, the PURL [kidney (v1.6) graph data](https://lod.humanatlas.io/asct-b/kidney/v1.6) identifies the ASCT+B table for the kidney at version 1.6.
+        For instance, the PURL [kidney (v1.6) graph data](https://purl.humanatlas.io/asct-b/kidney/v1.6) identifies the ASCT+B table for the kidney at version 1.6.
         Each digital object is linked to established ontologies such as Uberon, Cell Ontology (CL),
         and Provisional Cell Ontology (PCL) through crosswalk tables, ensuring semantic consistency and interoperability.
 

@@ -35,7 +35,7 @@ content:
 
       - component: TextHyperlink
         text: Go to developer documentation
-        url: https://docs.humanatlas.io/web-components
+        url: https://docs.humanatlas.io/dev/web-components
         icon: arrow_right_alt
 
   - component: PageSection
