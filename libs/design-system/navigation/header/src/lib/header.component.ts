@@ -106,6 +106,13 @@ export class HeaderComponent {
 
   /** Whether the screen is too narrow for the desktop menus (below Material's medium breakpoint) */
   protected readonly isMobile = watchBreakpoint('(max-width: 959.98px)');
+  /** Icon for the main menu button */
+  protected readonly mainMenuIcon = computed(() => {
+    if (this.isMenuActive('main')) {
+      return 'close';
+    }
+    return this.isMobile() ? 'menu' : 'apps';
+  });
   /** Reference to this component's html element */
   private readonly elementRef = inject<ElementRef<Element>>(ElementRef);
 
