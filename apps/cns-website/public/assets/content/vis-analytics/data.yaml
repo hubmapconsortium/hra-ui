@@ -181,6 +181,13 @@ content:
               - The MIT Press
               - '2015'
           - component: ContentButton
+            imageSrc: assets/content/vis-analytics/images/visual-insights.jpg
+            tagline: 'Visual Insights: A Practical Guide to Making Sense of Data'
+            link: https://www.amazon.com/dp/0262526190
+            tags:
+              - The MIT Press
+              - '2014'
+          - component: ContentButton
             imageSrc: assets/content/vis-analytics/images/atlas-of-science.jpg
             tagline: 'Atlas of Science: Visualizing What We Know'
             link: https://www.amazon.com/dp/0262014459
