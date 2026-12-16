@@ -91,15 +91,7 @@
       (click)="toggleMenu('main')"
       #mainMenuOrigin="cdkOverlayOrigin"
     >
-      <mat-icon>
-        @if (isMenuActive('main')) {
-          close
-        } @else if (isMobile()) {
-          menu
-        } @else {
-          apps
-        }
-      </mat-icon>
+      <mat-icon [fontIcon]="mainMenuIcon()" />
     </button>
 
     @if (isMobile()) {
