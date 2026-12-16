@@ -516,6 +516,7 @@ markdown ol {
 }
 
 html {
+  color-scheme: light only;
   --mat-sys-background: #f8fafc;
   --mat-sys-error: #883700;
   --mat-sys-error-container: #ffe8d8;
