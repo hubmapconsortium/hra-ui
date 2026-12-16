@@ -424,6 +424,13 @@ export class HeaderComponent {
 
   /** Whether the screen is too narrow for the desktop menus (below Material&#x27;s medium breakpoint) */
   protected readonly isMobile &#x3D; watchBreakpoint(&#x27;(max-width: 959.98px)&#x27;);
+  /** Icon for the main menu button */
+  protected readonly mainMenuIcon &#x3D; computed(() &#x3D;&gt; {
+    if (this.isMenuActive(&#x27;main&#x27;)) {
+      return &#x27;close&#x27;;
+    }
+    return this.isMobile() ? &#x27;menu&#x27; : &#x27;apps&#x27;;
+  });
   /** Reference to this component&#x27;s html element */
   private readonly elementRef &#x3D; inject&lt;ElementRef&lt;Element&gt;&gt;(ElementRef);
 

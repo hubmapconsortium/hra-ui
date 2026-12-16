@@ -179,6 +179,8 @@ declare class HeaderComponent {
     protected readonly progressMode: _angular_core.Signal<ProgressBarMode>;
     /** Whether the screen is too narrow for the desktop menus (below Material's medium breakpoint) */
     protected readonly isMobile: _angular_core.Signal<boolean>;
+    /** Icon for the main menu button */
+    protected readonly mainMenuIcon: _angular_core.Signal<"menu" | "close" | "apps">;
     /** Reference to this component's html element */
     private readonly elementRef;
     /** Overlay positions for the mobile menu */
