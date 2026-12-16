@@ -767,6 +767,9 @@ customElements.define('compodoc-menu', class extends HTMLElement {
                                 <a href="components/ButtonComponent.html" data-type="entity-link" >ButtonComponent</a>
                             </li>
                             <li class="link">
+                                <a href="components/CalloutComponent.html" data-type="entity-link" >CalloutComponent</a>
+                            </li>
+                            <li class="link">
                                 <a href="components/CardMenuComponent.html" data-type="entity-link" >CardMenuComponent</a>
                             </li>
                             <li class="link">
@@ -1231,6 +1234,9 @@ customElements.define('compodoc-menu', class extends HTMLElement {
                                     <a href="injectables/IconConfigRegistryService.html" data-type="entity-link" >IconConfigRegistryService</a>
                                 </li>
                                 <li class="link">
+                                    <a href="injectables/PageMetadataStrategy.html" data-type="entity-link" >PageMetadataStrategy</a>
+                                </li>
+                                <li class="link">
                                     <a href="injectables/PageSectionActivationService.html" data-type="entity-link" >PageSectionActivationService</a>
                                 </li>
                                 <li class="link">
@@ -1311,6 +1317,9 @@ customElements.define('compodoc-menu', class extends HTMLElement {
                             </li>
                             <li class="link">
                                 <a href="interfaces/ObservedElementsDiff.html" data-type="entity-link" >ObservedElementsDiff</a>
+                            </li>
+                            <li class="link">
+                                <a href="interfaces/PageMetadataOptions.html" data-type="entity-link" >PageMetadataOptions</a>
                             </li>
                             <li class="link">
                                 <a href="interfaces/PageSectionActivationOptions.html" data-type="entity-link" >PageSectionActivationOptions</a>

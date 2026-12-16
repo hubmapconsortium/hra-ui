@@ -130,6 +130,9 @@
                 <td class="col-md-4">
                     <ul class="index-list">
                         <li>
+                            <a href="#cleanText" title="/home/workflows/workspace/libs/design-system/content-templates/page-metadata/src/lib/page-metadata-strategy.ts" ><b>cleanText</b>&nbsp;&nbsp;&nbsp;(/.../page-metadata-strategy.ts)</a>
+                        </li>
+                        <li>
                             <a href="#coerceIconList" title="/home/workflows/workspace/libs/design-system/icons/src/lib/utils/coercion.ts" ><b>coerceIconList</b>&nbsp;&nbsp;&nbsp;(/.../coercion.ts)</a>
                         </li>
                         <li>
@@ -152,6 +155,12 @@
                         </li>
                         <li>
                             <a href="#createYamlSpecResolver" title="/home/workflows/workspace/libs/design-system/content-templates/resolvers/src/lib/spec.resolver.ts" ><b>createYamlSpecResolver</b>&nbsp;&nbsp;&nbsp;(/.../spec.resolver.ts)</a>
+                        </li>
+                        <li>
+                            <a href="#getCanonicalUrl" title="/home/workflows/workspace/libs/design-system/content-templates/page-metadata/src/lib/page-metadata-strategy.ts" ><b>getCanonicalUrl</b>&nbsp;&nbsp;&nbsp;(/.../page-metadata-strategy.ts)</a>
+                        </li>
+                        <li>
+                            <a href="#getDeepestChild" title="/home/workflows/workspace/libs/design-system/content-templates/page-metadata/src/lib/page-metadata-strategy.ts" ><b>getDeepestChild</b>&nbsp;&nbsp;&nbsp;(/.../page-metadata-strategy.ts)</a>
                         </li>
                         <li>
                             <a href="#getSectionElement" title="/home/workflows/workspace/libs/design-system/content-templates/page-section/src/lib/services/page-section.service.ts" ><b>getSectionElement</b>&nbsp;&nbsp;&nbsp;(/.../page-section.service.ts)</a>
@@ -193,6 +202,9 @@
                             <a href="#provideOrganLogos" title="/home/workflows/workspace/libs/design-system/brand/organ-logo/src/lib/providers.ts" ><b>provideOrganLogos</b>&nbsp;&nbsp;&nbsp;(/.../providers.ts)</a>
                         </li>
                         <li>
+                            <a href="#providePageMetadata" title="/home/workflows/workspace/libs/design-system/content-templates/page-metadata/src/lib/providers.ts" ><b>providePageMetadata</b>&nbsp;&nbsp;&nbsp;(/.../providers.ts)</a>
+                        </li>
+                        <li>
                             <a href="#providePageSectionNavigation" title="/home/workflows/workspace/libs/design-system/content-templates/page-section/src/lib/providers.ts" ><b>providePageSectionNavigation</b>&nbsp;&nbsp;&nbsp;(/.../providers.ts)</a>
                         </li>
                         <li>
@@ -229,7 +241,252 @@
     </table>
 </section>
 
-    <h3>/home/workflows/workspace/libs/design-system/icons/src/lib/utils/coercion.ts</h3>
+    <h3>/home/workflows/workspace/libs/design-system/content-templates/page-metadata/src/lib/page-metadata-strategy.ts</h3>
+    <section data-compodoc="block-methods">
+    <h3></h3>    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="cleanText"></a>
+                    <span class="name">
+                        <span ><b>cleanText</b></span>
+                        <a href="#cleanText"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>cleanText(text)</code>
+                </td>
+            </tr>
+
+
+
+
+            <tr>
+                <td class="col-md-4">
+                        <div class="io-description"><p>Strips HTML tags and markdown links, and collapses whitespace</p>
+</div>
+
+                            <div class="io-description">
+                                <b>Parameters :</b>
+                                
+                                <table class="params">
+                                    <thead>
+                                        <tr>
+                                            <td>Name</td>
+                                            <td>Optional</td>
+                                                <td>Description</td>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                                <td>text</td>
+
+                                            <td>
+                                                    No
+                                            </td>
+
+
+                                            <td>
+                                                    <p>Text from content data</p>
+
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        <div class="io-description">
+                            <b>Returns : </b>    <code>string | undefined</code>
+
+                        </div>
+                            <div class="io-description">
+                                <p>Plain text, or undefined if empty</p>
+
+                            </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="getCanonicalUrl"></a>
+                    <span class="name">
+                        <span ><b>getCanonicalUrl</b></span>
+                        <a href="#getCanonicalUrl"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>getCanonicalUrl(path: <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank">string</a>, siteUrl: <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank">string</a>, trailingSlash: unknown)</code>
+                </td>
+            </tr>
+
+
+
+
+            <tr>
+                <td class="col-md-4">
+                        <div class="io-description"><p>Builds a canonical url without the query or fragment</p>
+</div>
+
+                            <div class="io-description">
+                                <b>Parameters :</b>
+                                
+                                <table class="params">
+                                    <thead>
+                                        <tr>
+                                            <td>Name</td>
+                                                <td>Type</td>
+                                            <td>Optional</td>
+                                                <td>Default value</td>
+                                                <td>Description</td>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                                <td>path</td>
+                                            <td>
+                                                            <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+                                            </td>
+
+                                            <td>
+                                                    No
+                                            </td>
+
+                                            <td>
+                                            </td>
+
+                                            <td>
+                                                    <p>Router url</p>
+
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                                <td>siteUrl</td>
+                                            <td>
+                                                            <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+                                            </td>
+
+                                            <td>
+                                                    No
+                                            </td>
+
+                                            <td>
+                                            </td>
+
+                                            <td>
+                                                    <p>Site url</p>
+
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                                <td>trailingSlash</td>
+                                            <td>
+                                                        <code>unknown</code>
+                                            </td>
+
+                                            <td>
+                                                    No
+                                            </td>
+
+                                            <td>
+                                                    <code>false</code>
+                                            </td>
+
+                                            <td>
+                                                    <p>Whether the url should end with a slash</p>
+
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        <div class="io-description">
+                            <b>Returns : </b>        <code><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/string" target="_blank" >string</a></code>
+
+                        </div>
+                            <div class="io-description">
+                                <p>Canonical url</p>
+
+                            </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="getDeepestChild"></a>
+                    <span class="name">
+                        <span ><b>getDeepestChild</b></span>
+                        <a href="#getDeepestChild"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>getDeepestChild(route: <a href="https://angular.io/api/router/ActivatedRouteSnapshot" target="_blank">ActivatedRouteSnapshot</a>)</code>
+                </td>
+            </tr>
+
+
+
+
+            <tr>
+                <td class="col-md-4">
+                        <div class="io-description"><p>Finds the deepest activated route</p>
+</div>
+
+                            <div class="io-description">
+                                <b>Parameters :</b>
+                                
+                                <table class="params">
+                                    <thead>
+                                        <tr>
+                                            <td>Name</td>
+                                                <td>Type</td>
+                                            <td>Optional</td>
+                                                <td>Description</td>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                                <td>route</td>
+                                            <td>
+                                                            <code><a href="https://angular.io/api/router/ActivatedRouteSnapshot" target="_blank" >ActivatedRouteSnapshot</a></code>
+                                            </td>
+
+                                            <td>
+                                                    No
+                                            </td>
+
+
+                                            <td>
+                                                    <p>Root route</p>
+
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        <div class="io-description">
+                            <b>Returns : </b>        <code><a href="https://angular.io/api/router/ActivatedRouteSnapshot" target="_blank" >ActivatedRouteSnapshot</a></code>
+
+                        </div>
+                            <div class="io-description">
+                                <p>The deepest child route</p>
+
+                            </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</section>    <h3>/home/workflows/workspace/libs/design-system/icons/src/lib/utils/coercion.ts</h3>
     <section data-compodoc="block-methods">
     <h3></h3>    <table class="table table-sm table-bordered">
         <tbody>
@@ -1588,6 +1845,79 @@ namespace and name.</p>
                                         </tr>
                                     </tbody>
                                 </table>
+                            </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</section>    <h3>/home/workflows/workspace/libs/design-system/content-templates/page-metadata/src/lib/providers.ts</h3>
+    <section data-compodoc="block-methods">
+    <h3></h3>    <table class="table table-sm table-bordered">
+        <tbody>
+            <tr>
+                <td class="col-md-4">
+                    <a name="providePageMetadata"></a>
+                    <span class="name">
+                        <span ><b>providePageMetadata</b></span>
+                        <a href="#providePageMetadata"><span class="icon ion-ios-link"></span></a>
+                    </span>
+                </td>
+            </tr>
+            <tr>
+                <td class="col-md-4">
+<code>providePageMetadata(options: <a href="../interfaces/PageMetadataOptions.html" target="_self">PageMetadataOptions</a>)</code>
+                </td>
+            </tr>
+
+
+
+
+            <tr>
+                <td class="col-md-4">
+                        <div class="io-description"><p>Provides page titles, descriptions, canonical links, and Open Graph tags
+from route titles and content page data.
+Must be used alongside <code>provideRouter</code> and <code>provideAppConfiguration</code>.</p>
+</div>
+
+                            <div class="io-description">
+                                <b>Parameters :</b>
+                                
+                                <table class="params">
+                                    <thead>
+                                        <tr>
+                                            <td>Name</td>
+                                                <td>Type</td>
+                                            <td>Optional</td>
+                                                <td>Description</td>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                                <td>options</td>
+                                            <td>
+                                                            <code><a href="../interfaces/PageMetadataOptions.html" target="_self" >PageMetadataOptions</a></code>
+                                            </td>
+
+                                            <td>
+                                                    No
+                                            </td>
+
+
+                                            <td>
+                                                    <p>Site defaults</p>
+
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        <div class="io-description">
+                            <b>Returns : </b>    <code>EnvironmentProviders</code>
+
+                        </div>
+                            <div class="io-description">
+                                <p>Environment providers</p>
+
                             </div>
                 </td>
             </tr>
