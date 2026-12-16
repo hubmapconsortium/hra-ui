@@ -3,7 +3,7 @@
 
 :host {
   display: flex;
-  padding: 0.25rem 0.75rem 0.25rem 0;
+  padding: 0.25rem var(--hra-header-horizontal-padding, 0.5rem) 0.25rem 0;
   background-color: vars.$inverse-surface;
 
   .content {
