@@ -80,7 +80,7 @@
 
       .title {
         @include utils.use-font(headline, medium);
-        margin-bottom: 0.75rem;
+        margin: 0 0 0.75rem;
       }
 
       .description {

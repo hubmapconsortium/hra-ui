@@ -1,6 +1,6 @@
 <main class="content">
   <h1 class="title">{{ spec().title }}</h1>
-  <h4 class="description mat-body-2">{{ spec().description }}</h4>
+  <p class="description mat-body-2">{{ spec().description }}</p>
   <div class="cards">
     @for (card of spec().items; track card) {
       <hra-long-card [spec]="card" />

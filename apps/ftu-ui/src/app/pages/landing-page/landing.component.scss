@@ -86,6 +86,7 @@
         .thank-you-header {
           @include utils.use-font(headline, large);
           color: vars.$on-background;
+          margin: 0;
         }
 
         .thank-you-description {
