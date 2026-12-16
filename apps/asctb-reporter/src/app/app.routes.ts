@@ -17,6 +17,7 @@ export const appRoutes: Route[] = [
   },
   {
     path: 'vis',
+    title: 'ASCT+B Visualization',
     component: RootComponent,
     data: {
       crumbs: [
@@ -30,7 +31,9 @@ export const appRoutes: Route[] = [
 
   {
     path: '**',
+    title: 'Page Not Found',
     component: NotFoundPageComponent,
+    data: { robots: 'noindex' },
   },
 
   // TODO external redirect to docs.humanatlas.io
