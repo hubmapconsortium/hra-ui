@@ -7,9 +7,9 @@
   display: block;
   background-color: vars.$surface-container-low;
   border-right: 0.0625rem solid vars.$outline;
-  height: calc(100vh - var(--hra-header-height, 4.5rem));
+  height: calc(100vh - var(--hra-header-height, 3.5rem));
   position: sticky;
-  top: var(--hra-site-navigation-top-offset, var(--hra-header-height, 4.5rem));
+  top: var(--hra-site-navigation-top-offset, var(--hra-header-height, 3.5rem));
   width: 20rem;
 
   @include atlasng-text-colors.overrides();

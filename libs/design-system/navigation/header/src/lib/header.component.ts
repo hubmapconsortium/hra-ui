@@ -42,7 +42,7 @@ export interface CtaConfig {
 }
 
 /** Header bar height in pixels, for inputs that take a number. Matches `--hra-header-height` */
-export const HEADER_HEIGHT_PX = 72;
+export const HEADER_HEIGHT_PX = 56;
 /** Breadcrumb row height in pixels, with the divider above it. Matches `--hra-header-breadcrumbs-height` */
 export const HEADER_BREADCRUMBS_HEIGHT_PX = 41;
 

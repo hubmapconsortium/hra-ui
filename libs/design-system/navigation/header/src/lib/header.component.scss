@@ -28,7 +28,11 @@
     }
 
     .menus {
-      height: var(--hra-header-height, 4.5rem);
+      height: var(--hra-header-height, 3.5rem);
+
+      hra-brand-logo {
+        --hra-brand-logo-height: 2.5rem;
+      }
     }
 
     // Sized like AtlasNG's header shell divider

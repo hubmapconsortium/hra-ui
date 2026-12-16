@@ -279,6 +279,6 @@ export class MainPageComponent {
    * Sets the table scrollbar viewport height according to the screen size.
    */
   private setScrollViewportHeight(): void {
-    this.scrollHeight.set(window.innerHeight - (this.isSmallScreen() ? 259 : 299));
+    this.scrollHeight.set(window.innerHeight - (this.sidenavTopGap() + 186));
   }
 }
