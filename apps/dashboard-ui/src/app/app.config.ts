@@ -15,6 +15,7 @@ import {
   provideDashboardComponents,
 } from '@hra-ui/dashboard';
 import { provideDesignSystem } from '@hra-ui/design-system';
+import { providePageMetadata } from '@hra-ui/design-system/content-templates/page-metadata';
 import { appRoutes } from './app.routes';
 import { provideAnalytics, withRouterEvents, withErrorHandler } from '@hra-ui/common/analytics';
 import { provideAppConfiguration } from '@hra-ui/common/injectors';
@@ -35,6 +36,12 @@ export const appConfig: ApplicationConfig = {
       withInMemoryScrolling({ anchorScrolling: 'disabled', scrollPositionRestoration: 'disabled' }),
     ),
     provideRouterExt(),
+    providePageMetadata({
+      siteName: 'Human Reference Atlas',
+      defaultTitle: 'Human Reference Atlas Dashboard',
+      defaultDescription:
+        'Explore the size and coverage of Human Reference Atlas (HRA) data, HRA usage over time, publications linked to the HRA, and experimental data used to build it.',
+    }),
     provideHttpClient(),
     provideAnimations(),
     provideDesignSystem(),
