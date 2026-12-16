@@ -2,7 +2,7 @@
 
 :host {
   display: block;
-  top: 7.0625rem;
+  top: calc(var(--hra-header-height) + var(--hra-header-breadcrumbs-height));
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
