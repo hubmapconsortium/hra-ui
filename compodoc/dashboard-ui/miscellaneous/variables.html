@@ -190,6 +190,12 @@
       withInMemoryScrolling({ anchorScrolling: &#x27;disabled&#x27;, scrollPositionRestoration: &#x27;disabled&#x27; }),
     ),
     provideRouterExt(),
+    providePageMetadata({
+      siteName: &#x27;Human Reference Atlas&#x27;,
+      defaultTitle: &#x27;Human Reference Atlas Dashboard&#x27;,
+      defaultDescription:
+        &#x27;Explore the size and coverage of Human Reference Atlas (HRA) data, HRA usage over time, publications linked to the HRA, and experimental data used to build it.&#x27;,
+    }),
     provideHttpClient(),
     provideAnimations(),
     provideDesignSystem(),
@@ -256,18 +262,12 @@
   },
   {
     path: &#x27;:dashboard&#x27;,
+    title: getDashboardTitle,
     component: DashboardComponentOutletComponent,
     canActivate: [dashboardCanActivate(INDEX_SPEC_URL)],
     resolve: {
       spec: dashboardDataResolver(INDEX_SPEC_URL),
-      crumbs: (route: ActivatedRouteSnapshot) &#x3D;&gt; {
-        const dashboard &#x3D; route.params[&#x27;dashboard&#x27;];
-        const crumb &#x3D; DASHBOARD_PAGE_CRUMBS[dashboard];
-        if (crumb) {
-          return [...BASE_ROUTE_CRUMB, crumb];
-        }
-        return undefined;
-      },
+      crumbs: getDashboardCrumbs,
     },
   },
   { path: &#x27;**&#x27;, redirectTo: &#x27;/&#x27; },

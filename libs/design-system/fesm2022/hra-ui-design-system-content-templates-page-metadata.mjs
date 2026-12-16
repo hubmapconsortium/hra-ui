@@ -109,12 +109,12 @@ function cleanText(text) {
 /**
  * Builds a canonical url without the query or fragment
  * @param path Router url
- * @param siteUrl Site url
+ * @param siteUrl Site url, ending with a slash
  * @param trailingSlash Whether the url should end with a slash
- * @returns Canonical url
+ * @returns Canonical url, under the site url's path
  */
 function getCanonicalUrl(path, siteUrl, trailingSlash = false) {
-    const url = new URL(path, siteUrl);
+    const url = new URL(`.${path}`, siteUrl);
     url.search = '';
     url.hash = '';
     if (trailingSlash && !url.pathname.endsWith('/')) {

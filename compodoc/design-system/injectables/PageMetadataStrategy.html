@@ -403,12 +403,12 @@ function cleanText(text: string | undefined): string | undefined {
 /**
  * Builds a canonical url without the query or fragment
  * @param path Router url
- * @param siteUrl Site url
+ * @param siteUrl Site url, ending with a slash
  * @param trailingSlash Whether the url should end with a slash
- * @returns Canonical url
+ * @returns Canonical url, under the site url&#x27;s path
  */
 function getCanonicalUrl(path: string, siteUrl: string, trailingSlash &#x3D; false): string {
-  const url &#x3D; new URL(path, siteUrl);
+  const url &#x3D; new URL(&#x60;.${path}&#x60;, siteUrl);
   url.search &#x3D; &#x27;&#x27;;
   url.hash &#x3D; &#x27;&#x27;;
   if (trailingSlash &amp;&amp; !url.pathname.endsWith(&#x27;/&#x27;)) {
