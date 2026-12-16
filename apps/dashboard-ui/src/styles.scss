@@ -1,5 +1,8 @@
 @use 'light-theme';
 @use 'theming';
+@use 'utils';
+
+@include utils.root-background();
 
 .hra-app {
   @include theming.theme(light-theme.$theme);

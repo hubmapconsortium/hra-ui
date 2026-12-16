@@ -4,6 +4,8 @@
 @use 'vars';
 @use '@angular/material' as mat;
 
+@include utils.root-background();
+
 html,
 body {
   height: 100%;

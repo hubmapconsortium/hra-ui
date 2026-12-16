@@ -2,6 +2,8 @@
 @use 'theming';
 @use 'utils';
 
+@include utils.root-background();
+
 @include utils.global-styles() {
   @include theming.theme(light-theme.$theme);
 }
