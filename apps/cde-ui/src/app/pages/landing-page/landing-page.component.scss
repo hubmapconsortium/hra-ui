@@ -63,6 +63,7 @@
       color: vars.$secondary;
       margin-bottom: 3.5rem;
       text-align: center;
+      text-wrap: balance;
     }
   }
 
@@ -81,6 +82,7 @@
       .title {
         @include utils.use-font(headline, medium);
         margin-bottom: 0.75rem;
+        text-wrap: balance;
       }
 
       .description {
