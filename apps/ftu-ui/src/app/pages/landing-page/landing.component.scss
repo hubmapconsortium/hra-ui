@@ -44,6 +44,7 @@
       .header {
         @include utils.use-font(display, large);
         color: vars.$on-background;
+        margin: 0;
       }
 
       .description {

@@ -61,7 +61,7 @@
     .title {
       @include utils.use-font(display, large);
       color: vars.$secondary;
-      margin-bottom: 3.5rem;
+      margin: 0 0 3.5rem;
       text-align: center;
     }
   }
