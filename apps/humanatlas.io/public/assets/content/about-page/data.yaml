@@ -58,7 +58,7 @@ content:
             name: Bruce W. Herr II
             description: |
               Technical Director, Cyberinfrastructure for Network Science Center, Luddy School, Indiana University
-            pictureUrl: assets/content/about-page/images/bruce.png
+            pictureUrl: assets/content/about-page/images/bruce.jpg
             actions:
               component: TextHyperlink
               text: Email

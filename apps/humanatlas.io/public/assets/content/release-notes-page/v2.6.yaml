@@ -28,6 +28,7 @@ content:
           Many experts are contributing to the HRA:
             * 429 HRA working group members
             * 235 unique HRA digital object authors and reviewers
+            * 520 HRA publication authors
 
   - component: PageSection
     tagline: Data
@@ -246,8 +247,8 @@ content:
               that preserves each release for long-term access and use. Developers can use it to create local installations,
               mirror sites, and custom deployments without depending on external infrastructure.
           - component: Button
-            label: Get code
-            href: https://doi.org/10.5281/zenodo.15323983
+            label: Get v2.6 code
+            href: https://doi.org/10.5281/zenodo.25242445
             type: cta
 
       - component: PageSection
@@ -476,7 +477,7 @@ content:
               and key personnel from teams in the Human BioMolecular Atlas Program ([HuBMAP](https://hubmapconsortium.org)), the Cellular
               Senescence Network ([SenNet](https://sennetconsortium.org/)), the Common Fund Data Ecosystem ([CFDE](https://cfde.cloud/)),
               the Kidney Precision Medicine Project ([KPMP](https://www.kpmp.org/)), and the Whole Person Physiome project
-              ([WPP](https://www.nih.gov/news-events/news-releases/nih-launches-landmark-project-whole-person-health-function))
+              ([WPP](https://wholepersonphysiome.org/))
               to discuss the integration of the HRA with other atlassing efforts.
       - component: PageSection
         tagline: '5th Hackathon in Berlin: August 27-28, 2026'
@@ -490,7 +491,7 @@ content:
               and key personnel from teams in the Human BioMolecular Atlas Program ([HuBMAP](https://hubmapconsortium.org)), the Cellular
               Senescence Network ([SenNet](https://sennetconsortium.org/)), the Common Fund Data Ecosystem ([CFDE](https://cfde.cloud/)),
               the Kidney Precision Medicine Project ([KPMP](https://www.kpmp.org/)), and the Whole Person Physiome project
-              ([WPP](https://www.nih.gov/news-events/news-releases/nih-launches-landmark-project-whole-person-health-function)) to
+              ([WPP](https://wholepersonphysiome.org/)) to
               discuss the integration of the HRA with other atlassing efforts. Over the course of 2 days, hackathon participants
               identified focused coding and data projects, set up timelines, and implemented minimum viable products (MVPs) and
               prototypes on site.
