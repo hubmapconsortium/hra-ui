@@ -146,6 +146,5 @@ content:
           Several browser-based tools enable visual exploration of HRA-KG data and its associated ontologies.
           These tools support ontology browsing, data inspection, and semantic navigation without requiring SPARQL or API interaction.
 
-          - [Knowledge Graph Explorer](https://lod.humanatlas.io/)
+          - [Knowledge Graph Explorer](https://apps.humanatlas.io/kg-explorer/)
           - [HRA Dashboard](https://apps.humanatlas.io/dashboard/data)
-          - Exploration interfaces on the [HRA Portal](https://humanatlas.io/)

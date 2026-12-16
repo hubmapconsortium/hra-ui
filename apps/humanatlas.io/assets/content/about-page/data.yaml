@@ -39,6 +39,7 @@ content:
         styles:
           margin-top: 1rem
       - component: GridContainer
+        maxColumns: 3
         styles:
           margin-top: 3rem
           row-gap: 2.5rem
@@ -57,7 +58,7 @@ content:
             name: Bruce W. Herr II
             description: |
               Technical Director, Cyberinfrastructure for Network Science Center, Luddy School, Indiana University
-            pictureUrl: assets/content/about-page/images/bruce.png
+            pictureUrl: assets/content/about-page/images/bruce.jpg
             actions:
               component: TextHyperlink
               text: Email
@@ -90,6 +91,7 @@ content:
           - discuss commercial and other funding opportunities to sustain the HRA effort, and
           - act as ambassadors for the HRA—promoting the HRA at relevant conferences and within key communities.
       - component: GridContainer
+        maxColumns: 3
         styles:
           margin-top: 3rem
           row-gap: 2.5rem
