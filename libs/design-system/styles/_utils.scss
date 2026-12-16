@@ -7,6 +7,12 @@
   letter-spacing: var(--mat-sys-#{$variant}-#{$size}-tracking);
 }
 
+@mixin text-wrap-pretty() {
+  // Fallback for browsers without `pretty`, such as Firefox
+  text-wrap: wrap;
+  text-wrap: pretty;
+}
+
 @mixin inset-outline($color, $style: solid, $width: 2px) {
   outline: $width $style $color;
   outline-offset: calc(-1 * $width);

@@ -5,6 +5,7 @@ import { provideAnalytics, withErrorHandler, withRouterEvents } from '@hra-ui/co
 import { provideAppConfiguration } from '@hra-ui/common/injectors';
 import { provideRouterExt } from '@hra-ui/common/router-ext';
 import { provideDesignSystem } from '@hra-ui/design-system';
+import { providePageMetadata } from '@hra-ui/design-system/content-templates/page-metadata';
 import { provideIcons } from '@hra-ui/design-system/icons';
 import { provideScrolling } from '@hra-ui/design-system/scrolling';
 import { withNgxsLoggerPlugin } from '@ngxs/logger-plugin';
@@ -52,5 +53,10 @@ export const appConfig: ApplicationConfig = {
     provideMarkdown({ loader: HttpClient }),
     provideRouter(appRoutes),
     provideRouterExt(),
+    providePageMetadata({
+      siteName: 'Human Reference Atlas',
+      defaultTitle: 'ASCT+B Reporter',
+      defaultDescription: 'Explore relationships between anatomical structures, cell types, and biomarkers.',
+    }),
   ],
 };

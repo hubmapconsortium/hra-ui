@@ -16,9 +16,18 @@ export const EXAMPLE_INDEX_PARAM = 'index';
  */
 export function getExampleCrumbs(route: ActivatedRouteSnapshot): BreadcrumbItem[] {
   const index = getRequiredRouteParam(route, EXAMPLE_INDEX_PARAM);
+  return [{ name: getExampleTitle(route), route: `/example/${index}` }];
+}
+
+/**
+ * Gets the example page title from the route
+ * @param route Activated route snapshot
+ * @returns Example page title
+ */
+export function getExampleTitle(route: ActivatedRouteSnapshot): string {
+  const index = getRequiredRouteParam(route, EXAMPLE_INDEX_PARAM);
   const { metadata = {} } = getExampleData(route);
-  const name = (metadata as Metadata).sourceFileName ?? `Example ${index}`;
-  return [{ name, route: `/example/${index}` }];
+  return (metadata as Metadata).sourceFileName ?? `Example ${index}`;
 }
 
 /**
