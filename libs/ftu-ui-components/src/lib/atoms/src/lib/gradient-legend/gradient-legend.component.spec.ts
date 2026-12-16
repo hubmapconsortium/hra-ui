@@ -28,16 +28,16 @@ describe('GradientLegendComponent', () => {
   });
 
   describe('labels', () => {
-    it('defaults to 0.000 and 1.000 without an expression range', async () => {
+    it('defaults to 0 and 1 without an expression range', async () => {
       const { find } = await shallow.render();
-      expect(find('.start').nativeElement.textContent.trim()).toEqual('0.000');
-      expect(find('.end').nativeElement.textContent.trim()).toEqual('1.000');
+      expect(find('.start').nativeElement.textContent.trim()).toEqual('0');
+      expect(find('.end').nativeElement.textContent.trim()).toEqual('1');
     });
 
-    it('shows the min and max expression with 3 decimal places', async () => {
+    it('shows the min and max expression with up to 3 decimal places', async () => {
       const { find } = await shallow.render({ bind: { minExpression: 0.012345, maxExpression: 2.5 } });
       expect(find('.start').nativeElement.textContent.trim()).toEqual('0.012');
-      expect(find('.end').nativeElement.textContent.trim()).toEqual('2.500');
+      expect(find('.end').nativeElement.textContent.trim()).toEqual('2.5');
     });
   });
 });

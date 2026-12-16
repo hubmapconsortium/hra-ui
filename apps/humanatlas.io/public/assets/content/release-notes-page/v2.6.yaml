@@ -53,7 +53,7 @@ content:
 
       - component: Button
         label: Get data
-        href: https://purl.humanatlas.io/collection/hra
+        href: https://purl.humanatlas.io/collection/hra/v2.6
         type: cta
 
       - component: PageSection
@@ -64,25 +64,25 @@ content:
           - component: Markdown
             data: |
               * 2 2D functional tissue unit illustrations
-                * Mouth, gingival attachment
-                * Pancreas, exocrine pancreas
+                * [Mouth, gingival attachment](https://purl.humanatlas.io/2d-ftu/mouth-gingival-attachment/v1.0)
+                * [Pancreas, exocrine pancreas](https://purl.humanatlas.io/2d-ftu/pancreas-exocrine-pancreas/v1.0)
               * 3 ASCT+B tables
-                * Prostate, female
-                * Urethra, female
-                * Urethra, male
+                * [Prostate, female](https://purl.humanatlas.io/asct-b/prostate-female/v1.0)
+                * [Urethra, female](https://purl.humanatlas.io/asct-b/urethra-female/v1.0)
+                * [Urethra, male](https://purl.humanatlas.io/asct-b/urethra-male/v1.0)
               * 5 organ mapping antibody panels (OMAPs)
-                * OMAP-39: Large intestine, PhenoCycler-Fusion
-                * OMAP-40: Lung, PhenoCycler-Fusion
-                * OMAP-41: Skin and lung, IF or 4i
-                * OMAP-42: Skin, COMET
-                * OMAP-43: Spleen and thymus, CODEX (mouse)
+                * [OMAP-39: Large intestine, PhenoCycler-Fusion](https://purl.humanatlas.io/omap/39-large-intestine-ffpe/v1.0)
+                * [OMAP-40: Lung, PhenoCycler-Fusion](https://purl.humanatlas.io/omap/40-lung-ffpe/v1.0)
+                * [OMAP-41: Skin and lung, IF or 4i](https://purl.humanatlas.io/omap/41-skin-lung-ffpe/v1.0)
+                * [OMAP-42: Skin, COMET](https://purl.humanatlas.io/omap/42-skin-comet/v1.0)
+                * [OMAP-43: Spleen and thymus, CODEX (mouse)](https://purl.humanatlas.io/omap/43-murine-immune-codex/v1.0)
               * 6 millitomes
-                * Lung, female, large
-                * Lung, female, medium
-                * Lung, female, small
-                * Lung, male, large
-                * Lung, male, medium
-                * Lung, male, small
+                * [Lung, female, large](https://purl.humanatlas.io/millitome/lung-female-large/v1.0)
+                * [Lung, female, medium](https://purl.humanatlas.io/millitome/lung-female-medium/v1.0)
+                * [Lung, female, small](https://purl.humanatlas.io/millitome/lung-female-small/v1.0)
+                * [Lung, male, large](https://purl.humanatlas.io/millitome/lung-male-large/v1.0)
+                * [Lung, male, medium](https://purl.humanatlas.io/millitome/lung-male-medium/v1.0)
+                * [Lung, male, small](https://purl.humanatlas.io/millitome/lung-male-small/v1.0)
 
       - component: PageSection
         tagline: Revised data
@@ -92,44 +92,44 @@ content:
           - component: Markdown
             data: |
               * 4 2D functional tissue unit illustrations
-                * Mouth, parotid gland
-                * Mouth, sublingual gland
-                * Mouth, submandibular gland
-                * Pancreas, endocrine pancreas
+                * [Mouth, parotid gland](https://purl.humanatlas.io/2d-ftu/mouth-parotid-gland/v1.3)
+                * [Mouth, sublingual gland](https://purl.humanatlas.io/2d-ftu/mouth-sublingual-gland/v1.3)
+                * [Mouth, submandibular gland](https://purl.humanatlas.io/2d-ftu/mouth-submandibular-gland/v1.3)
+                * [Pancreas, endocrine pancreas](https://purl.humanatlas.io/2d-ftu/pancreas-endocrine-pancreas/v1.1)
               * 21 ASCT+B tables
-                * Anatomical systems
-                * Blood vasculature
-                * Bone marrow
-                * Brain
-                * Eye
-                * Fallopian tube
-                * Kidney
-                * Liver
-                * Lymph vasculature
-                * Mouth
-                * Ovary
-                * Pancreas
-                * Peripheral nervous system
-                * Placenta
-                * Prostate
-                * Skeleton
-                * Small intestine
-                * Spleen
-                * Ureter
-                * Urinary bladder
-                * Uterus
+                * [Anatomical systems](https://purl.humanatlas.io/asct-b/anatomical-systems/v1.3)
+                * [Blood vasculature](https://purl.humanatlas.io/asct-b/blood-vasculature/v1.11)
+                * [Bone marrow](https://purl.humanatlas.io/asct-b/bone-marrow/v1.7)
+                * [Brain](https://purl.humanatlas.io/asct-b/allen-brain/v1.10)
+                * [Eye](https://purl.humanatlas.io/asct-b/eye/v1.6)
+                * [Fallopian tube](https://purl.humanatlas.io/asct-b/fallopian-tube/v1.6)
+                * [Kidney](https://purl.humanatlas.io/asct-b/kidney/v1.9)
+                * [Liver](https://purl.humanatlas.io/asct-b/liver/v1.6)
+                * [Lymph vasculature](https://purl.humanatlas.io/asct-b/lymph-vasculature/v1.6)
+                * [Mouth](https://purl.humanatlas.io/asct-b/mouth/v1.3)
+                * [Ovary](https://purl.humanatlas.io/asct-b/ovary/v1.5)
+                * [Pancreas](https://purl.humanatlas.io/asct-b/pancreas/v1.5)
+                * [Peripheral nervous system](https://purl.humanatlas.io/asct-b/peripheral-nervous-system/v1.4)
+                * [Placenta](https://purl.humanatlas.io/asct-b/placenta/v1.4)
+                * [Prostate](https://purl.humanatlas.io/asct-b/prostate/v1.2)
+                * [Skeleton](https://purl.humanatlas.io/asct-b/skeleton/v1.4)
+                * [Small intestine](https://purl.humanatlas.io/asct-b/small-intestine/v1.5)
+                * [Spleen](https://purl.humanatlas.io/asct-b/spleen/v1.7)
+                * [Ureter](https://purl.humanatlas.io/asct-b/ureter/v1.1)
+                * [Urinary bladder](https://purl.humanatlas.io/asct-b/urinary-bladder/v1.1)
+                * [Uterus](https://purl.humanatlas.io/asct-b/uterus/v1.4)
               * 8 cell type annotation crosswalks
-                * CellTypist crosswalk
-                * DeepCell Types crosswalk
-                * DeepCell Types (HuBMAP Edition) crosswalk
-                * FRMatch crosswalk
-                * Pan-human Azimuth crosswalk
-                * popV crosswalk
-                * SpaTial cELl LeARning (STELLAR) crosswalk
-                * Vasculature Common Coordinate Framework (VCCF) crosswalk
+                * [CellTypist crosswalk](https://purl.humanatlas.io/ctann/celltypist/v1.4)
+                * [DeepCell Types crosswalk](https://purl.humanatlas.io/ctann/deepcelltypes/v1.3)
+                * [DeepCell Types (HuBMAP Edition) crosswalk](https://purl.humanatlas.io/ctann/deepcelltypes-hubmap/v1.3)
+                * [FRMatch crosswalk](https://purl.humanatlas.io/ctann/frmatch/v1.1)
+                * [Pan-human Azimuth crosswalk](https://purl.humanatlas.io/ctann/pan-human-azimuth/v1.3)
+                * [popV crosswalk](https://purl.humanatlas.io/ctann/popv/v1.5)
+                * [SpaTial cELl LeARning (STELLAR) crosswalk](https://purl.humanatlas.io/ctann/stellar/v1.1)
+                * [Vasculature Common Coordinate Framework (VCCF) crosswalk](https://purl.humanatlas.io/ctann/vccf/v1.3)
               * 2 crosswalk tables
-                * 3D reference object crosswalk
-                * Functional tissue unit crosswalk
+                * [3D reference object crosswalk](https://purl.humanatlas.io/ref-organ/asct-b-3d-models-crosswalk/v1.11)
+                * [Functional tissue unit crosswalk](https://purl.humanatlas.io/2d-ftu/asct-b-2d-models-crosswalk/v1.7)
 
       - component: PageSection
         tagline: Updated ontologies
