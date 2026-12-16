@@ -8,6 +8,8 @@
 @use './typography';
 
 @mixin theme($theme, $overrides: typography.$overrides) {
+  // Keeps embedded web components out of browser auto-dark modes on host pages
+  color-scheme: light only;
   @include mat.theme($theme, $overrides: $overrides);
   @include typography.custom-variants();
   @include overrides.button-toggle-overrides();
