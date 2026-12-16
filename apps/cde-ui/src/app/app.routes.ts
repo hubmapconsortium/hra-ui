@@ -21,6 +21,7 @@ import {
   EXAMPLE_INDEX_PARAM,
   EXAMPLES_DATA_KEY,
   getExampleCrumbs,
+  getExampleTitle,
 } from './shared/resolvers/example.resolver';
 import { jsonFileResolver } from './shared/resolvers/json-file/json-file.resolver';
 import { organsResolver } from './shared/resolvers/organs.resolver';
@@ -30,6 +31,8 @@ import {
   DATASET_ID_PARAM,
   getStudyCrumbs,
   getStudyDatasetCrumbs,
+  getStudyDatasetTitle,
+  getStudyTitle,
   STUDIES_DATA_KEY,
   STUDY_DATA_KEY,
   STUDY_ID_PARAM,
@@ -62,6 +65,7 @@ export const ROUTES: Routes = [
   },
   {
     path: 'create',
+    title: 'Create Visualization',
     component: CreateVisualizationPageComponent,
     resolve: {
       [CRUMBS_DATA_KEY]: createCrumbsResolver([{ name: 'Create Visualization', route: '/create' }]),
@@ -92,6 +96,7 @@ export const ROUTES: Routes = [
           {
             path: '',
             pathMatch: 'full',
+            title: getStudyTitle,
             component: StudyPageComponent,
             resolve: {
               [CRUMBS_DATA_KEY]: createCrumbsResolver(getStudyCrumbs),
@@ -99,6 +104,7 @@ export const ROUTES: Routes = [
           },
           {
             path: `:${DATASET_ID_PARAM}`,
+            title: getStudyDatasetTitle,
             component: VisualizationPageComponent,
             resolve: {
               [CRUMBS_DATA_KEY]: createCrumbsResolver(getStudyDatasetCrumbs),
@@ -117,6 +123,7 @@ export const ROUTES: Routes = [
     children: [
       {
         path: `:${EXAMPLE_INDEX_PARAM}`,
+        title: getExampleTitle,
         component: VisualizationPageComponent,
         resolve: {
           [CRUMBS_DATA_KEY]: createCrumbsResolver(getExampleCrumbs),
@@ -127,10 +134,12 @@ export const ROUTES: Routes = [
   },
   {
     path: 'visualize',
+    title: 'Custom Visualization',
     component: VisualizationPageComponent,
     canActivate: [visualizationDataCanActivate()],
     data: {
       isCustomVisualization: true,
+      robots: 'noindex',
     },
     resolve: {
       [CRUMBS_DATA_KEY]: createCrumbsResolver([{ name: 'Custom Visualization', route: '/visualize' }]),
@@ -141,16 +150,20 @@ export const ROUTES: Routes = [
   // Error paths
   {
     path: '500',
+    title: 'Server Error',
     component: ServerErrorPageComponent,
     data: {
       isErrorPage: true,
+      robots: 'noindex',
     },
   },
   {
     path: '**',
+    title: 'Page Not Found',
     component: NotFoundPageComponent,
     data: {
       isErrorPage: true,
+      robots: 'noindex',
     },
   },
 ];

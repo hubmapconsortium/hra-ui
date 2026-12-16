@@ -1,7 +1,13 @@
 import { ActivatedRouteSnapshot, convertToParamMap, RouterStateSnapshot } from '@angular/router';
 import { CdeVisualizationElementProps, Metadata } from '@hra-ui/cde-visualization';
 import { NotFoundError } from '../utils/not-found-error';
-import { createExampleResolver, EXAMPLE_INDEX_PARAM, EXAMPLES_DATA_KEY, getExampleCrumbs } from './example.resolver';
+import {
+  createExampleResolver,
+  EXAMPLE_INDEX_PARAM,
+  EXAMPLES_DATA_KEY,
+  getExampleCrumbs,
+  getExampleTitle,
+} from './example.resolver';
 
 function createMockRoute(
   data: Record<string, unknown> = {},
@@ -79,6 +85,19 @@ describe('getExampleCrumbs', () => {
 
     expect(() => getExampleCrumbs(route)).toThrow(NotFoundError);
     expect(() => getExampleCrumbs(route)).toThrow('Example 10 not found');
+  });
+});
+
+describe('getExampleTitle', () => {
+  const examples = [{ metadata: { sourceFileName: 'Test Example' } as Metadata }, {}];
+
+  it('should return the file name from metadata, or a default name', () => {
+    expect(getExampleTitle(createMockRoute({ [EXAMPLES_DATA_KEY]: examples }, { [EXAMPLE_INDEX_PARAM]: '0' }))).toBe(
+      'Test Example',
+    );
+    expect(getExampleTitle(createMockRoute({ [EXAMPLES_DATA_KEY]: examples }, { [EXAMPLE_INDEX_PARAM]: '1' }))).toBe(
+      'Example 1',
+    );
   });
 });
 
