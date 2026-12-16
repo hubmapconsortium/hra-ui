@@ -11,7 +11,7 @@
     flex-direction: column;
     justify-content: center;
     margin: 0;
-    min-height: calc(100vh - 113px);
+    min-height: calc(100vh - var(--hra-header-height) - var(--hra-header-breadcrumbs-height));
     height: auto;
     background-size: cover;
     background-position: center;

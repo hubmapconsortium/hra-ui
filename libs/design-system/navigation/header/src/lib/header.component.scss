@@ -28,7 +28,7 @@
     }
 
     .menus {
-      height: 4.5rem;
+      height: var(--hra-header-height, 4.5rem);
     }
 
     // Sized like AtlasNG's header shell divider
