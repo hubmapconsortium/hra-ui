@@ -10,9 +10,9 @@
     }
 
     &.cta-active {
-      // The CTA bar adds 3rem to the header
-      --hra-table-of-contents-layout-top-offset: calc(var(--hra-header-height) + 3rem + 2.5rem);
-      --hra-site-navigation-top-offset: calc(var(--hra-header-height) + 3rem);
+      // The CTA bar adds 2.5rem to the header
+      --hra-table-of-contents-layout-top-offset: calc(var(--hra-header-height) + 2.5rem + 2.5rem);
+      --hra-site-navigation-top-offset: calc(var(--hra-header-height) + 2.5rem);
     }
   }
 
