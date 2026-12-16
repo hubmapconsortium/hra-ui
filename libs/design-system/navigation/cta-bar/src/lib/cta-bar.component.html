@@ -2,7 +2,7 @@
   <span class="description">{{ description() }}</span>
   <a hraHyperlink class="action" target="_blank" rel="noopener noreferrer" [attr.href]="url()">
     {{ action() }}
-    <mat-icon>arrow_right_alt</mat-icon>
+    <mat-icon fontIcon="arrow_right_alt" />
   </a>
 </div>
 
@@ -12,5 +12,5 @@
   aria-label="Hide the call to action bar"
   (click)="closeClick.emit()"
 >
-  <mat-icon>close</mat-icon>
+  <mat-icon fontIcon="close" />
 </button>
