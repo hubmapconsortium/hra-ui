@@ -19,6 +19,7 @@ import { FlexContainerDef } from '@hra-ui/design-system/content-templates/flex-c
 import { GridContainerDef } from '@hra-ui/design-system/content-templates/grid-container';
 import { ImageDef } from '@hra-ui/design-system/content-templates/image';
 import { MarkdownDef } from '@hra-ui/design-system/content-templates/markdown';
+import { providePageMetadata } from '@hra-ui/design-system/content-templates/page-metadata';
 import { PageSectionDef } from '@hra-ui/design-system/content-templates/page-section';
 import { IconDef, provideIcons } from '@hra-ui/design-system/icons';
 import { PageTableDef } from '@hra-ui/design-system/table';
@@ -63,5 +64,11 @@ export const appConfig: ApplicationConfig = {
       withNavigationErrorHandler(handleNavigationError),
     ),
     provideRouterExt(),
+    providePageMetadata({
+      siteName: 'Human Reference Atlas',
+      defaultTitle: 'Cell Distance Explorer',
+      defaultDescription:
+        'Compute, visualize, and explore distance distributions between different cells, cell types, anatomical structures, and more.',
+    }),
   ],
 };
