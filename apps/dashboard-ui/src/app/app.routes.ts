@@ -29,6 +29,35 @@ const DASHBOARD_PAGE_CRUMBS: Record<string, BreadcrumbItem> = {
   'diversity-and-inclusion': { name: 'Diversity and Inclusion' },
 };
 
+/**
+ * Gets the breadcrumb item for a dashboard page
+ * @param route Dashboard page route
+ * @returns The page's breadcrumb item, or undefined for unknown pages
+ */
+function getDashboardCrumb(route: ActivatedRouteSnapshot): BreadcrumbItem | undefined {
+  return DASHBOARD_PAGE_CRUMBS[route.params['dashboard']];
+}
+
+/**
+ * Gets the breadcrumbs for a dashboard page
+ * @param route Dashboard page route
+ * @returns The page's breadcrumbs, or undefined for unknown pages
+ */
+export function getDashboardCrumbs(route: ActivatedRouteSnapshot): BreadcrumbItem[] | undefined {
+  const crumb = getDashboardCrumb(route);
+  return crumb && [...BASE_ROUTE_CRUMB, crumb];
+}
+
+/**
+ * Gets the title of a dashboard page, for example `Data Dashboard`
+ * @param route Dashboard page route
+ * @returns The page title
+ */
+export function getDashboardTitle(route: ActivatedRouteSnapshot): string {
+  const crumb = getDashboardCrumb(route);
+  return crumb ? `${crumb.name} Dashboard` : 'Dashboard';
+}
+
 /** Application routes definition */
 export const appRoutes: Route[] = [
   {
@@ -48,18 +77,12 @@ export const appRoutes: Route[] = [
   },
   {
     path: ':dashboard',
+    title: getDashboardTitle,
     component: DashboardComponentOutletComponent,
     canActivate: [dashboardCanActivate(INDEX_SPEC_URL)],
     resolve: {
       spec: dashboardDataResolver(INDEX_SPEC_URL),
-      crumbs: (route: ActivatedRouteSnapshot) => {
-        const dashboard = route.params['dashboard'];
-        const crumb = DASHBOARD_PAGE_CRUMBS[dashboard];
-        if (crumb) {
-          return [...BASE_ROUTE_CRUMB, crumb];
-        }
-        return undefined;
-      },
+      crumbs: getDashboardCrumbs,
     },
   },
   { path: '**', redirectTo: '/' },
