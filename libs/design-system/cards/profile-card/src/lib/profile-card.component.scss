@@ -6,7 +6,8 @@
 :host {
   display: flex;
   flex-direction: column;
-  width: 17rem;
+  width: 100%;
+  max-width: 20rem;
 
   @include atlasng-typography.overrides();
   @include atlasng-text-colors.overrides();
@@ -16,12 +17,13 @@
     height: 13.375rem;
     clip-path: polygon(0% 0%, 100% 0%, 100% 90%, 90% 100%, 0% 100%);
     border-left: 0.75rem solid #ff0043;
-    margin-bottom: 2rem;
+    margin-bottom: 1.5rem;
 
     img {
       height: 100%;
       width: 100%;
       object-fit: cover;
+      filter: saturate(32%);
     }
   }
 
@@ -40,6 +42,7 @@
       @include utils.use-font(body, medium);
       color: vars.$on-surface-variant;
       margin-top: 0;
+      text-wrap: pretty;
 
       ::ng-deep p {
         margin-top: 0;
@@ -51,7 +54,7 @@
     text-align: center;
 
     .picture {
-      margin: 0 auto 2rem auto;
+      margin: 0 auto 1.5rem auto;
     }
 
     .actions {
@@ -61,6 +64,6 @@
   }
 
   .actions {
-    @include utils.use-font(label, medium);
+    @include utils.use-font(body, medium);
   }
 }

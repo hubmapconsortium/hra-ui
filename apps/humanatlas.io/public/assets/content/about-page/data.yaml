@@ -41,7 +41,9 @@ content:
       - component: GridContainer
         styles:
           margin-top: 3rem
-          row-gap: 2.5rem
+          justify-items: start
+        gap: 2.5rem
+        itemMinWidth: 15.5rem
         content:
           - component: ProfileCard
             name: Katy Börner
@@ -92,7 +94,9 @@ content:
       - component: GridContainer
         styles:
           margin-top: 3rem
-          row-gap: 2.5rem
+          justify-items: start
+        gap: 2.5rem
+        itemMinWidth: 15.5rem
         content:
           - component: ProfileCard
             name: Kristin Ardlie
