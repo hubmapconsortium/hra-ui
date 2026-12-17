@@ -17,6 +17,12 @@
         "icons": {
           "$ref": "#/$defs/IconList"
         },
+        "breadcrumbs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/BreadcrumbItem"
+          }
+        },
         "action": {
           "type": "object",
           "properties": {
@@ -93,6 +99,21 @@
       },
       "additionalProperties": false
     },
+    "BreadcrumbItem": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "route": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "additionalProperties": false
+    },
     "ProjectedContentTemplate": {
       "anyOf": [
         {
@@ -119,6 +140,9 @@
         },
         {
           "$ref": "#/$defs/Button"
+        },
+        {
+          "$ref": "#/$defs/ClickableCard"
         },
         {
           "$ref": "#/$defs/CodeBlock"
@@ -254,6 +278,9 @@
           "type": "string"
         },
         "description": {
+          "type": "string"
+        },
+        "image": {
           "type": "string"
         },
         "content": {
@@ -454,6 +481,73 @@
         "href"
       ],
       "additionalProperties": false
+    },
+    "ClickableCard": {
+      "type": "object",
+      "properties": {
+        "component": {
+          "type": "string",
+          "const": "ClickableCard"
+        },
+        "classes": {
+          "$ref": "#/$defs/Classes"
+        },
+        "styles": {
+          "$ref": "#/$defs/Styles"
+        },
+        "controllers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Controller"
+          }
+        },
+        "appearance": {
+          "$ref": "#/$defs/ClickableCardAppearance"
+        },
+        "media": {
+          "$ref": "#/$defs/ProjectedContentTemplate"
+        },
+        "eyebrow": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "link": {
+          "type": "string"
+        },
+        "external": {
+          "type": "boolean"
+        },
+        "trailingIcon": {
+          "type": "string"
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "content": {
+          "$ref": "#/$defs/ProjectedContentTemplate"
+        }
+      },
+      "required": [
+        "component",
+        "label",
+        "link"
+      ],
+      "additionalProperties": false
+    },
+    "ClickableCardAppearance": {
+      "type": "string",
+      "enum": [
+        "outlined",
+        "elevated",
+        "filled"
+      ]
     },
     "CodeBlock": {
       "type": "object",
@@ -858,6 +952,12 @@
         "anchor": {
           "type": "string"
         },
+        "breadcrumbs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/BreadcrumbItem"
+          }
+        },
         "content": {
           "$ref": "#/$defs/ProjectedContentTemplate"
         }
@@ -941,6 +1041,10 @@
                 },
                 {
                   "type": "string",
+                  "const": "date"
+                },
+                {
+                  "type": "string",
                   "const": "numeric"
                 },
                 {
@@ -965,6 +1069,9 @@
               "anyOf": [
                 {
                   "$ref": "#/$defs/TextColumnType"
+                },
+                {
+                  "$ref": "#/$defs/DateColumnType"
                 },
                 {
                   "$ref": "#/$defs/NumericColumnType"
@@ -1002,6 +1109,19 @@
         "type": {
           "type": "string",
           "const": "text"
+        }
+      },
+      "required": [
+        "type"
+      ],
+      "additionalProperties": false
+    },
+    "DateColumnType": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "const": "date"
         }
       },
       "required": [
@@ -1235,6 +1355,9 @@
         "external": {
           "type": "boolean"
         },
+        "ariaLabel": {
+          "type": "string"
+        },
         "download": {
           "type": [
             "string",
@@ -1272,6 +1395,12 @@
           "type": "array",
           "items": {
             "$ref": "#/$defs/TableColumn"
+          }
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/TableRow"
           }
         },
         "variant": {

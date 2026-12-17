@@ -107,3 +107,29 @@ export const MixedContent: Story = {
     ],
   },
 };
+
+export const WithImages: Story = {
+  args: {
+    divider: true,
+    panels: [
+      {
+        title: 'Visualizing symptom clusters',
+        description: 'Sponsor: Health research lab',
+        image: 'assets/ui-images/cell_population_graph.png',
+        content: {
+          component: 'Markdown',
+          data: 'Header images are decorative: the title already names the panel, so screen readers skip them.',
+        },
+      },
+      {
+        title: 'Mapping research funding over time',
+        description: 'Sponsor: University library',
+        image: 'assets/ui-images/dashboard.png',
+        content: {
+          component: 'Markdown',
+          data: 'The goal of the project is to show how research funding has shifted across fields and institutions over the past 20 years.',
+        },
+      },
+    ],
+  },
+};

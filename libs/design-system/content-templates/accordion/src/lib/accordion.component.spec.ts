@@ -53,6 +53,17 @@ describe('AccordionComponent', () => {
     expect(screen.getAllByRole('separator', { hidden: true })).toHaveLength(2);
   });
 
+  it('should show a decorative image in headers that set one', async () => {
+    const { container } = await render(AccordionComponent, {
+      inputs: { panels: [{ ...panels[0], image: 'assets/thumbnail.webp' }, panels[1]] },
+      providers: [provideMarkdown(), provideContentTemplateDefs([MarkdownDef])],
+    });
+    const images = container.querySelectorAll('mat-expansion-panel-header img');
+    expect(images).toHaveLength(1);
+    expect(images[0]).toHaveAttribute('alt', '');
+    expect(screen.getByRole('button', { name: /First panel/ })).toHaveClass('with-image');
+  });
+
   it('should not show dividers by default', async () => {
     await setup();
     expect(screen.queryAllByRole('separator', { hidden: true })).toHaveLength(0);

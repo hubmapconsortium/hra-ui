@@ -6,6 +6,14 @@ import { ChipSizeDirective } from '@hra-ui/design-system/chips';
 import { PlainTooltipDirective } from '@hra-ui/design-system/tooltips/plain-tooltip';
 import { TextHyperlinkDirective } from '@hra-ui/design-system/buttons/text-hyperlink';
 
+/** Tag item interface for gallery card tags */
+export interface TagItem {
+  /** Tag name */
+  name: string;
+  /** Tag description */
+  description: string;
+}
+
 /**
  * Gallery card component for displaying content with images, dates, and tags
  */
@@ -31,9 +39,9 @@ export class GalleryCardComponent {
   /** Date to display */
   readonly date = input.required<string>();
   /** URL for the tagline link */
-  readonly link = input.required<string>();
+  readonly link = input<string>();
   /** Whether the link opens in new tab */
   readonly external = input<boolean>(false);
   /** Tags to display */
-  readonly tags = input<string[]>([]);
+  readonly tags = input<TagItem[]>([]);
 }

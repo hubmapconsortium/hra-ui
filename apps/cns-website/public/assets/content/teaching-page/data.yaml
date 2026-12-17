@@ -1,0 +1,106 @@
+$schema: ../../../../src/app/schemas/content-page/content-page.schema.json
+title: Teaching at Indiana University
+subtitle: Empowering students to turn data into actionable knowledge.
+breadcrumbs:
+  - name: Home
+    route: /
+  - name: Teaching
+content:
+  - component: PageSection
+    tagline: Current courses
+    anchor: current-courses
+    level: 2
+    content:
+      - component: GridContainer
+        content:
+          - component: ActionCard
+            variant: outlined
+            image: assets/content/teaching-page/images/info-vis.jpg
+            tagline: Information Visualization (E483 & E583)
+            content:
+              - component: Markdown
+                data: |
+                  Indiana University · 3 credits
+
+                  Learn to visualize temporal, geospatial, topical, and network data, and work on hands-on projects for real-world clients.
+            actionsLeft:
+              component: Button
+              type: flat
+              label: View course details
+              href: teaching/info-vis
+              external: false
+              icon: arrow_right_alt
+          - component: ActionCard
+            variant: outlined
+            image: assets/content/teaching-page/images/visible-human-mooc.jpg
+            tagline: Visible Human Massive Open Online Course
+            content:
+              - component: Markdown
+                data: |
+                  Online · Self-paced · Free
+
+                  Learn how to help construct and properly use the evolving Human Reference Atlas.
+            actionsLeft:
+              component: Button
+              type: flat
+              label: Enroll for free
+              href: https://expand.iu.edu/browse/sice/cns/courses/visible-human-mooc
+              icon: open_in_new
+          - component: ActionCard
+            variant: outlined
+            image: assets/content/teaching-page/images/vis-analytics.jpg
+            tagline: Visual Analytics Certificate
+            content:
+              - component: Markdown
+                data: |
+                  Online · 6 weeks
+
+                  Learn to read and create data visualizations that turn complex data into actionable insights.
+            actionsLeft:
+              component: Button
+              type: flat
+              label: View certificate details
+              href: teaching/vis-analytics
+              external: false
+              icon: arrow_right_alt
+
+  - component: PageSection
+    tagline: Past courses
+    anchor: past-courses
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          Courses taught previously at Indiana University.
+      - component: PageSection
+        tagline: Readings in Library and Information Science (S601)
+        anchor: s601
+        level: 3
+        content:
+          component: Markdown
+          data: |
+            Readings and study in any area of library or information science having an extensive literature.
+      - component: PageSection
+        tagline: Structural Data Mining and Modeling (S604 & L597)
+        anchor: s604-l597
+        level: 3
+        content:
+          component: Markdown
+          data: |
+            This course introduces students to major methods, theories, and applications of structural data mining and modeling. It covers elementary graph theory and matrix algebra, data collection, structural data mining, data modeling, and applications.
+      - component: PageSection
+        tagline: User Interface Design for Information Systems (L578)
+        anchor: l578
+        level: 3
+        content:
+          component: Markdown
+          data: |
+            The explosion of digitally available information is driving the need for more effective, efficient, and natural user interfaces to intelligently support access to information, applications, and people. This course provides an overview of the state of the art in text-based, 2D, and 3D (collaborative) interface design. It will cover task and user analysis, interface goals and interface design methods, empirical evaluation, and conclude with a discussion of remaining fundamental issues in the field.
+      - component: PageSection
+        tagline: Introduction to Human Computer Interaction (L542)
+        anchor: l542
+        level: 3
+        content:
+          component: Markdown
+          data: |
+            Human-Computer Interaction, or HCI, tries to extend our understanding of what it means to interact with computers and how to use this knowledge to improve the design and evaluation of products. This course will examine human performance, aspects of technology, methods, techniques, and evaluation of interface design, as well as societal impact.

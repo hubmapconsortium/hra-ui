@@ -8,7 +8,7 @@ export type ContentButton = z.infer<typeof ContentButtonSchema>;
 export const ContentButtonSchema = ContentTemplateSchema.extend({
   component: z.literal('ContentButton'),
   imageSrc: z.string(),
-  date: z.string(),
+  date: z.string().optional(),
   tagline: z.string(),
   tags: z.array(z.string()).optional(),
   link: z.string(),

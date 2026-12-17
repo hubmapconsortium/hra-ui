@@ -4,8 +4,11 @@
 @use '../../../../styles/vars';
 
 :host {
-  min-width: 17rem;
+  display: flex;
+  flex-direction: column;
+  min-width: 16.25rem;
   max-width: 28rem;
+  width: 100%;
 
   @include atlasng-typography.overrides();
   @include atlasng-text-colors.overrides();
@@ -21,26 +24,36 @@
   .content {
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
+    flex-grow: 1;
     padding-top: 1rem;
-    min-height: 6.875rem;
 
     .date {
       @include utils.use-font(title, small);
       color: vars.$on-surface-variant;
     }
 
-    .tagline-link {
+    .tagline-link,
+    .tagline {
       color: vars.$on-surface;
-      text-decoration: underline;
+      margin-top: 0.5rem;
       text-wrap: balance;
-      cursor: pointer;
       @include utils.use-font(title, medium);
       @include utils.line-clamp(2);
     }
 
+    .tagline-link {
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
     .tags {
       padding-top: 0.75rem;
+      margin-top: auto;
     }
+  }
+
+  mat-chip {
+    margin: 0;
+    margin-left: 0.5rem;
   }
 }

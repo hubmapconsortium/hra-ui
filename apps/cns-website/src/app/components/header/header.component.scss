@@ -1,0 +1,156 @@
+@use '@angular/material' as mat;
+@use 'nav-text-button';
+@use 'utils';
+@use 'vars';
+
+$z-index: 900;
+
+:host {
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: $z-index;
+  background: vars.$surface-variant;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: $z-index + 1;
+    pointer-events: none;
+    backdrop-filter: blur(6.25rem);
+    mask-image: linear-gradient(to bottom, rgba(255, 255, 255, 1) 35.71%, rgba(255, 255, 255, 0) 100%);
+  }
+
+  .header {
+    position: relative;
+    z-index: $z-index + 2;
+
+    @include mat.icon-button-overrides(
+      (
+        state-layer-size: 3rem,
+        icon-color: vars.$on-surface,
+      )
+    );
+  }
+
+  .header-content {
+    height: 3.5rem;
+    display: flex;
+    align-items: center;
+    padding: 0 max(0.75rem, env(safe-area-inset-right)) 0 max(0.75rem, env(safe-area-inset-left));
+
+    .filler {
+      flex-grow: 1;
+    }
+  }
+
+  .logo {
+    display: flex;
+    justify-content: center;
+    height: 2.5rem;
+    padding: 0.25rem;
+    border-radius: vars.$corner-extra-small;
+    color: vars.$on-surface;
+
+    ::ng-deep svg {
+      height: 2rem;
+    }
+
+    &:focus-visible {
+      @include utils.inset-outline(vars.$tertiary);
+    }
+  }
+
+  .menu-button {
+    @include mat.button-overrides(
+      (
+        text-label-text-font: vars.$title-medium-font,
+        text-label-text-size: vars.$title-medium-size,
+        text-label-text-weight: vars.$title-medium-weight,
+        text-label-text-tracking: vars.$title-medium-tracking,
+        text-horizontal-padding: 0.625rem,
+      )
+    );
+
+    @include mat.button-toggle-overrides(
+      (
+        label-text-font: vars.$title-medium-font,
+        label-text-size: vars.$title-medium-size,
+        label-text-weight: vars.$title-medium-weight,
+        label-text-tracking: vars.$title-medium-tracking,
+      )
+    );
+
+    ::ng-deep .mat-button-toggle-label-content {
+      display: flex;
+      height: 2.5rem;
+      align-items: center;
+      padding: 0 0.625rem !important;
+    }
+  }
+
+  .link {
+    @include mat.button-overrides(
+      (
+        text-container-shape: vars.$corner-extra-small,
+        text-label-text-color: vars.$on-surface,
+        text-state-layer-color: transparent,
+      )
+    );
+
+    &:is(:hover, :focus-visible) .link-text {
+      @include nav-text-button.underline();
+    }
+
+    &:focus-visible {
+      @include utils.inset-outline(vars.$on-surface);
+    }
+  }
+}
+
+// Angular only scopes keyframe names in top-level rules of minified CSS, so the animations stay outside the media
+// query. Unscoped names never run, and Angular's leave fallback then keeps the closed menu visible
+.menu-enter {
+  animation: menu-enter vars.$motion-duration-short4 vars.$motion-easing-emphasized-decelerate;
+}
+
+.menu-leave {
+  animation: menu-leave vars.$motion-duration-short2 vars.$motion-easing-linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-enter,
+  .menu-leave {
+    animation: none;
+  }
+}
+
+@keyframes menu-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-0.5rem);
+  }
+}
+
+@keyframes menu-leave {
+  to {
+    opacity: 0;
+  }
+}
+
+// Reduce z-index of overlay container when menu is open to allow backdrop effect
+// For other overlays we want to keep the higher z-index as they should appear above the header
+::ng-deep .cdk-overlay-container:has(.menu-open-backdrop) {
+  z-index: $z-index - 1;
+
+  .menu-open-backdrop {
+    top: 3.5rem;
+    background-color: utils.with-alpha(#405d40, 0.16);
+    backdrop-filter: blur(0.5rem);
+    mask: linear-gradient(to bottom, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 100%);
+    transition: 0.3s;
+    z-index: $z-index - 1;
+    top: 3.5rem;
+  }
+}

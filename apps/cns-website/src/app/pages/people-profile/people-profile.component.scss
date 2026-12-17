@@ -1,0 +1,56 @@
+@use '@angular/material' as mat;
+@use 'vars' as vars;
+
+:host {
+  display: block;
+
+  .container {
+    height: calc(100dvh - 3.5rem);
+    --hra-table-of-contents-layout-top-offset: 2.5rem;
+
+    @include mat.sidenav-overrides(
+      (
+        container-background-color: vars.$surface-container-low,
+        container-divider-color: vars.$outline,
+        container-shape: vars.$corner-none,
+        container-width: calc(16rem + env(safe-area-inset-left)),
+        content-background-color: vars.$on-secondary,
+      )
+    );
+
+    @media (min-width: 924px) {
+      @include mat.sidenav-overrides(
+        (
+          container-width: calc(18.75rem + env(safe-area-inset-left)),
+        )
+      );
+    }
+
+    .sidenav {
+      padding-left: env(safe-area-inset-left);
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+
+      .layout-container {
+        margin: 2.5rem max(1.5rem, env(safe-area-inset-right)) 2.5rem max(1.5rem, env(safe-area-inset-left));
+
+        .section {
+          width: 100%;
+          max-width: 87.5rem;
+          margin: auto;
+        }
+
+        @media (min-width: 640px) {
+          margin: 2.5rem max(2.5rem, env(safe-area-inset-right)) 2.5rem max(2.5rem, env(safe-area-inset-left));
+        }
+      }
+
+      .spacer {
+        flex-grow: 1;
+      }
+    }
+  }
+}

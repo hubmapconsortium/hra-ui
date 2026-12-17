@@ -9,6 +9,7 @@ export const AccordionPanelSchema = z
   .object({
     title: z.string(),
     description: z.string().optional(),
+    image: z.string().optional(),
     content: ProjectedContentTemplateSchema,
   })
   .meta({ id: 'AccordionPanel' });

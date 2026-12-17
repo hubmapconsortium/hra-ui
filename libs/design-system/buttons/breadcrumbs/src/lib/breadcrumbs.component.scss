@@ -59,7 +59,7 @@
 
     .separator {
       padding: 0.125rem 0.25rem;
-      color: var(--ang-breadcrumbs-separator-color, #{vars.$outline});
+      color: var(--ang-breadcrumbs-separator-color, #{vars.$on-surface-variant});
       user-select: none;
     }
   }
