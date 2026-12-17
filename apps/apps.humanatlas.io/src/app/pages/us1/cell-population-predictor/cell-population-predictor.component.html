@@ -73,42 +73,39 @@
         }
       </div>
     </hra-workflow-card>
-
-    <!-- CARD 2 -->
-    <hra-workflow-card hraFeature="create" tagline="Create" class="card card-2">
-      <p class="card-text">
-        Create a new tissue extraction site by placing a tissue block spatially using the Registration User Interface
-        (RUI).
-      </p>
-
-      <div class="buttons buttons-container">
-        <button
-          hraClickEvent
-          hraFeature="create-tissue-extraction-site"
-          mat-button
-          hraButtonSize="medium"
-          (click)="ruiOpen = true"
-        >
-          Create
-        </button>
-
-        <ng-template
-          cdkConnectedOverlay
-          cdkConnectedOverlayDisposeOnNavigation="true"
-          cdkConnectedOverlayHeight="100vh"
-          cdkConnectedOverlayPanelClass="rui-panel"
-          cdkConnectedOverlayWidth="100vw"
-          [cdkConnectedOverlayDisableClose]="true"
-          [cdkConnectedOverlayOpen]="ruiOpen"
-          [cdkConnectedOverlayOrigin]="{ x: 0, y: 0 }"
-        >
-          <hra-embedded-rui
-            [supportedOrgans]="supportedOrgans.value()"
-            (locationCreated)="onFileCreated($event); ruiOpen = false"
-            (closed)="ruiOpen = false"
-          />
-        </ng-template>
-      </div>
-    </hra-workflow-card>
   </div>
+
+  <section class="card" hraFeature="create" aria-labelledby="create-heading">
+    <div class="header">
+      <h2 class="heading" id="create-heading">
+        <span class="eyebrow">Option 2<span class="cdk-visually-hidden">:</span></span>
+        <span class="card-title">Create</span>
+      </h2>
+      <p class="description">Place a tissue block in the RUI to create a new extraction site.</p>
+    </div>
+
+    <div class="actions">
+      <button mat-flat-button hraFeature="create-tissue-extraction-site" hraClickEvent (click)="ruiOpen = true">
+        <mat-icon fontIcon="add_circle" />
+        Create
+      </button>
+
+      <ng-template
+        cdkConnectedOverlay
+        cdkConnectedOverlayDisposeOnNavigation="true"
+        cdkConnectedOverlayHeight="100vh"
+        cdkConnectedOverlayPanelClass="rui-panel"
+        cdkConnectedOverlayWidth="100vw"
+        [cdkConnectedOverlayDisableClose]="true"
+        [cdkConnectedOverlayOpen]="ruiOpen"
+        [cdkConnectedOverlayOrigin]="{ x: 0, y: 0 }"
+      >
+        <hra-embedded-rui
+          [supportedOrgans]="supportedOrgans.value()"
+          (locationCreated)="onFileCreated($event); ruiOpen = false"
+          (closed)="ruiOpen = false"
+        />
+      </ng-template>
+    </div>
+  </section>
 </div>
