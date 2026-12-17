@@ -32,6 +32,7 @@ export class AppComponent extends BaseApplicationComponent {
     description: '🎉  12th Release (v2.6) has arrived!',
     action: 'Learn more',
     url: 'https://humanatlas.io/release-notes/v2.6',
+    external: true,
   };
 
   /** Whether the CTA is dismissed or not */

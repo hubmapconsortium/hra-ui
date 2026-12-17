@@ -14,6 +14,7 @@ const meta: Meta<CtaBarComponent> = {
     description: 'Join the Human Reference Atlas Working Group:',
     action: 'Register',
     url: 'https://google.com',
+    external: true,
   },
 };
 

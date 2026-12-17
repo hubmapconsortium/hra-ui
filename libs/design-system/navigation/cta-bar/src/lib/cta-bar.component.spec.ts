@@ -27,4 +27,22 @@ describe('CtaBarComponent', () => {
     await userEvent.click(button as HTMLElement);
     expect(onCloseClick).toHaveBeenCalledTimes(1);
   });
+
+  it('opens the link in the same tab by default', async () => {
+    await render(CtaBarComponent, {
+      inputs: { action: 'register', description: 'register for the thing', url: 'https://example.com' },
+    });
+
+    expect(screen.getByRole('link')).not.toHaveAttribute('target');
+  });
+
+  it('opens an external link in a new tab', async () => {
+    await render(CtaBarComponent, {
+      inputs: { action: 'register', description: 'register for the thing', url: 'https://example.com', external: true },
+    });
+
+    const link = screen.getByRole('link');
+    expect(link).toHaveAttribute('target', '_blank');
+    expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+  });
 });
