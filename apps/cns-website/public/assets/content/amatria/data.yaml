@@ -129,7 +129,8 @@ content:
           Over the years, CNS has hosted public tours, birthday celebrations, workshops, and special tours showcasing _Amatria_'s interactive architecture.
       - component: Button
         label: View events
-        href: https://cns.iu.edu/research?category=event&view=list&group-by=year&project=amatria
+        href: research?category=event&view=list&group-by=year&project=amatria
+        external: false
         type: cta
 
   - component: PageSection

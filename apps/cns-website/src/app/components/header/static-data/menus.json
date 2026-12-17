@@ -162,9 +162,7 @@
     {
       "type": "item",
       "label": "Teaching",
-      "url": "https://ivmooc.cns.iu.edu/",
-      "external": true,
-      "target": "_blank"
+      "url": "https://cns.iu.edu/teaching"
     },
     {
       "type": "item",

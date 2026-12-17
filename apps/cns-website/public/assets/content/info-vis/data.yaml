@@ -1,0 +1,163 @@
+$schema: ../../../../src/app/schemas/content-page/content-page.schema.json
+title: Information Visualization (E483 & E583)
+subtitle: This course aims to improve data visualization literacy—the expertise and skills needed to read and make data visualizations. It teaches theoretical foundations and advanced tools that help turn data into insights.
+breadcrumbs:
+  - name: Home
+    route: /
+  - name: Teaching
+    route: /teaching
+  - name: Information Visualization
+content:
+  - component: PageSection
+    tagline: Course description
+    anchor: course-description
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          The visual representation of information requires a deep understanding of human perceptual and cognitive capabilities, data mining and visualization algorithms, interface and interaction design, as well as creativity. If done successfully, data visualizations combine human and machine intelligence to solve tasks that neither could accomplish alone.
+
+          This course uses the Data Visualization Literacy Framework to teach key data visualization literacy terminology and typology, as well as the workflow process steps required to produce effective temporal, geospatial, topical, and network visualizations. Börner, Bueckle, and Ginda introduced the framework in their 2019 _Proceedings of the National Academy of Sciences_ article "[Data visualization literacy: Definitions, conceptual frameworks, exercises, and assessments](https://doi.org/10.1073/pnas.1807180116)."
+      - component: PageSection
+        tagline: Learning objectives
+        anchor: learning-objectives
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              The course objective is to provide students with a working knowledge of how to effectively visualize abstract and spatial information. The course uses a combination of online lectures, hands-on assignments, quizzes, and projects. In the first part of the course, students are expected to work through weekly materials, complete assignments and quizzes, actively participate in the online discussion, and work individually on the My Visualization Project. In the second part of the course, students work in teams on real-world client projects.
+      - component: PageSection
+        tagline: Course schedule
+        anchor: course-schedule
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              Each week, the course combines data visualization theory with practical hands-on material and case studies.
+
+              - **Week 1:** Data-driven decision-making, visual analytics framework, workflow design
+              - **Week 2:** Temporal data analysis and visualization ("when")
+              - **Week 3:** Geospatial data analysis and visualization ("where")
+              - **Week 4:** Topical data analysis and visualization ("what")
+              - **Week 5:** Network analysis and visualization ("with whom")
+              - **Week 6:** Future developments, value creation via data-driven decision-making
+              - **Weeks 7–16:** Client projects, where students form teams and tackle a real-world visual analytics project
+      - component: PageSection
+        tagline: Client projects
+        anchor: client-projects
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              In the second half of the course, students collaborate on real-world projects for a variety of clients. Selected results also appear in the _Visual Insights_ textbook.
+          - component: Button
+            label: View past client projects
+            href: teaching/info-vis/projects
+            external: false
+            type: flat
+            icon: arrow_right_alt
+
+  - component: PageSection
+    tagline: Taking the course
+    anchor: taking-the-course
+    level: 2
+    content:
+      - component: PageSection
+        tagline: Credit and enrollment
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              The course may be taken at Indiana University (IU) for three credits as part of the Engineering, Data Science, or Information and Library Science program offered by the Luddy School of Informatics, Computing, and Engineering. For enrollment information, contact the Office of Online Education at 812-856-5953, [siceooe@indiana.edu](mailto:siceooe@indiana.edu), or [datasci@indiana.edu](mailto:datasci@indiana.edu).
+      - component: PageSection
+        tagline: Course access
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              The course runs on Canvas. Students [log in to Canvas](https://canvas.iu.edu) with their IU credentials. After logging in for the first time, students confirm their enrollment and complete a pre-course questionnaire.
+      - component: PageSection
+        tagline: Due dates
+        level: 3
+        content:
+          - component: Markdown
+            data: |
+              The syllabus lists all due dates, and any updates are posted on Canvas. Instructors recommend setting aside a dedicated time each week for coursework.
+
+  - component: PageSection
+    tagline: Syllabus
+    anchor: syllabus
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          The syllabus includes:
+
+          - Course description
+          - Learning objectives
+          - Course and event schedule
+          - Course grading and late hand-in policies
+          - IU academic honesty and plagiarism policies
+          - IU disability accommodation policies
+      - component: Button
+        label: View syllabus
+        href: assets/content/info-vis/e483-e583-course-syllabus.pdf
+        type: outlined
+        icon: open_in_new
+
+  - component: PageSection
+    tagline: Grading
+    anchor: grading
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          Course completion is determined by performance in different types of graded activities. Final grades are the sum of the weighted scores for each activity type:
+
+          - Data visualization literacy quizzes (20%)
+          - Hands-on assignments with Power BI and Gephi (20%)
+          - My Visualization Project (20%)
+          - Group client project (30%)
+          - Participation (10%)
+
+  - component: PageSection
+    tagline: Readings
+    anchor: readings
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          [_Visual Insights: A Practical Guide to Making Sense of Data_](https://www.amazon.com/dp/0262526190) by Katy Börner and David E. Polley is the course's companion textbook. It blends theory and practice, and each chapter includes a hands-on section that shows how to run advanced data mining and visualization algorithms with plug-and-play macroscope tools.
+
+          [_Atlas of Knowledge: Anyone Can Map_](https://www.amazon.com/dp/0262028816) by Katy Börner introduces a theoretical visualization framework that helps anyone systematically turn data into insights. It explains types of insight needs, data scales, visualizations, graphic symbols, and graphic variables, and it integrates statistical, geospatial, topical, and network analysis and visualization.
+
+  - component: PageSection
+    tagline: Accessibility
+    anchor: accessibility
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          Slides are provided for all lectures, and course content is made as accessible as possible. Because the course relies on visual image comparisons, some content can't be made accessible for print-disabled users.
+
+  - component: PageSection
+    tagline: Getting help
+    anchor: getting-help
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          Students should post questions about the course in the discussion forums, so other students can see common questions and answers. Instructors and teaching assistants monitor the forums and answer questions that other students haven't. For exam problems, grades, or academic dishonesty, students can message instructors in Canvas.
+
+  - component: PageSection
+    tagline: Course history
+    anchor: course-history
+    level: 2
+    content:
+      - component: Markdown
+        data: |
+          The Cyberinfrastructure for Network Science Center (CNS) launched its inaugural Information Visualization Massive Open Online Course (MOOC) in January 2013, attracting participants from more than 100 countries. Participants have come from academia, industry, and government, with backgrounds ranging from high school to PhD. The course has moved from Google Coursebuilder to the Canvas platform to improve student communication and feedback, and also to facilitate gamification of learning materials.
+
+          It was one of the first MOOCs offered by Indiana University and the first to offer an opportunity for students to work in teams with actual clients like researchers interested in understanding data patterns and trends, government agencies developing visual interfaces for data holdings, industry representatives looking to maximize return on investment, medical doctors seeking cures, and not-for-profit organizations hoping to communicate impacts and achievements.
+
+          Information visualization continues to broaden its reach from computer science and human-computer interaction into fields like drug discovery, financial analysis, and scientific research.
