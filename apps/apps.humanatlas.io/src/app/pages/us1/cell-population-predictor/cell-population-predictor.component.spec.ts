@@ -37,12 +37,13 @@ describe('CellPopulationPredictorComponent', () => {
     expect(screen.getByRole('note')).toHaveTextContent(/^An extraction site defines/);
   });
 
-  it('should name the create card heading with its option number', async () => {
+  it('should name each card heading with its option number', async () => {
     await render(CellPopulationPredictorComponent, {
       providers,
       imports: [MatIconTestingModule],
     });
 
+    expect(screen.getByRole('heading', { level: 2, name: /^Option 1 ?: ?Upload$/ })).toBeInTheDocument();
     expect(screen.getByRole('heading', { level: 2, name: /^Option 2 ?: ?Create$/ })).toBeInTheDocument();
   });
 
@@ -61,8 +62,8 @@ describe('CellPopulationPredictorComponent', () => {
     expect(file).toBeInTheDocument();
   });
 
-  it('should use sample file when clicks on use sample button', async () => {
-    const mockFile = new File([''], 'sample.json', { type: 'application/json' });
+  it('should use the example file when clicks on use example button', async () => {
+    const mockFile = new File([''], 'example.json', { type: 'application/json' });
 
     const { fixture } = await render(CellPopulationPredictorComponent, {
       providers: [
@@ -72,11 +73,11 @@ describe('CellPopulationPredictorComponent', () => {
       imports: [MatIconTestingModule],
     });
 
-    const useSampleButton = screen.getByText('Use sample');
-    await userEvent.click(useSampleButton);
+    const useExampleButton = screen.getByText('Use example');
+    await userEvent.click(useExampleButton);
     fixture.detectChanges();
 
-    const file = screen.getByText('sample.json');
+    const file = screen.getByText('example.json');
     expect(file).toBeInTheDocument();
   });
 
@@ -97,5 +98,20 @@ describe('CellPopulationPredictorComponent', () => {
     await userEvent.click(predictButton);
 
     expect(routerSpy).toHaveBeenCalled();
+  });
+
+  it('should link to the template in a new tab', async () => {
+    await render(CellPopulationPredictorComponent, {
+      providers,
+      imports: [MatIconTestingModule],
+    });
+
+    const link = screen.getByRole('link', { name: 'View template for extraction sites (opens in a new tab)' });
+    expect(link).toHaveAttribute(
+      'href',
+      'https://github.com/x-atlas-consortia/hra-apps/blob/main/applications/us1-spatial-to-cell/registration-data.json',
+    );
+    expect(link).toHaveAttribute('target', '_blank');
+    expect(link).toHaveAttribute('rel', 'noopener noreferrer');
   });
 });
