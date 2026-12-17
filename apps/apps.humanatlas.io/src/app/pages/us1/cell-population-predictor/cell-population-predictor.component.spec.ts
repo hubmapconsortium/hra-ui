@@ -1,6 +1,6 @@
 import { provideHttpClient } from '@angular/common/http';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
-import { signal } from '@angular/core';
+import { ApplicationRef, signal } from '@angular/core';
 import { render, screen } from '@testing-library/angular';
 import { userEvent } from '@testing-library/user-event';
 import { CellPopulationPredictorComponent, SAMPLE_JSON_FILE } from './cell-population-predictor.component';
@@ -79,6 +79,63 @@ describe('CellPopulationPredictorComponent', () => {
 
     const file = screen.getByText('example.json');
     expect(file).toBeInTheDocument();
+  });
+
+  it('should move focus to the delete button after loading a file, and back after deleting it', async () => {
+    const mockFile = new File([''], 'example.json', { type: 'application/json' });
+
+    await render(CellPopulationPredictorComponent, {
+      providers: [
+        ...providers,
+        { provide: SAMPLE_JSON_FILE, useValue: { value: { asReadonly: () => signal(mockFile) } } },
+      ],
+      imports: [MatIconTestingModule],
+    });
+    const appRef = TestBed.inject(ApplicationRef);
+
+    await userEvent.click(screen.getByRole('button', { name: 'Use example' }));
+    appRef.tick();
+    expect(screen.getByRole('button', { name: 'Delete file' })).toHaveFocus();
+
+    await userEvent.click(screen.getByRole('button', { name: 'Delete file' }));
+    appRef.tick();
+    expect(screen.getByRole('button', { name: 'Use example' })).toHaveFocus();
+  });
+
+  it('should return focus to the Create button when the RUI closes', async () => {
+    await render(CellPopulationPredictorComponent, {
+      providers,
+      imports: [MatIconTestingModule],
+    });
+    const appRef = TestBed.inject(ApplicationRef);
+
+    await userEvent.click(screen.getByRole('button', { name: 'Create' }));
+    appRef.tick();
+    const rui = screen.getByTestId('rui') as HTMLElement & { cancelRegistration: () => void };
+    rui.tabIndex = -1;
+    rui.focus();
+    rui.cancelRegistration();
+    appRef.tick();
+
+    expect(screen.queryByTestId('rui')).not.toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Create' })).toHaveFocus();
+  });
+
+  it('should move focus to the delete button when the RUI creates a file', async () => {
+    await render(CellPopulationPredictorComponent, {
+      providers,
+      imports: [MatIconTestingModule],
+    });
+    const appRef = TestBed.inject(ApplicationRef);
+
+    await userEvent.click(screen.getByRole('button', { name: 'Create' }));
+    appRef.tick();
+    const rui = screen.getByTestId('rui') as HTMLElement & { register: (location: object) => void };
+    rui.register({});
+    appRef.tick();
+
+    expect(screen.getByText('rui-location.json')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Delete file' })).toHaveFocus();
   });
 
   it('should navigate to the result page when predict button is clicked', async () => {

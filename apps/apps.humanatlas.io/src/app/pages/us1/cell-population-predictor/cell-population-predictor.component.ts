@@ -1,8 +1,17 @@
 import { OverlayModule } from '@angular/cdk/overlay';
 import { DOCUMENT } from '@angular/common';
 import { httpResource, HttpResourceRef } from '@angular/common/http';
-import { ChangeDetectionStrategy, Component, inject, InjectionToken, Renderer2 } from '@angular/core';
-import { MatButtonModule } from '@angular/material/button';
+import {
+  afterNextRender,
+  ChangeDetectionStrategy,
+  Component,
+  inject,
+  InjectionToken,
+  Injector,
+  Renderer2,
+  viewChild,
+} from '@angular/core';
+import { MatButton, MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { Router, RouterModule } from '@angular/router';
 import { assetUrl } from '@hra-ui/common/url';
@@ -83,6 +92,18 @@ export class CellPopulationPredictorComponent {
   /** Whether to show RUI form */
   protected ruiOpen = false;
 
+  /** Injector for scheduling focus moves */
+  private readonly injector = inject(Injector);
+
+  /** Use example button, shown while no file is loaded */
+  private readonly useExampleButton = viewChild('useExampleButton', { read: MatButton });
+
+  /** Create button, which opens the RUI */
+  private readonly createButton = viewChild('createButton', { read: MatButton });
+
+  /** Delete button, shown while a file is loaded */
+  private readonly deleteButton = viewChild(DeleteFileButtonComponent);
+
   /** Supported organs */
   protected readonly supportedOrgans = this.predictionsService.supportedOrgans;
 
@@ -106,18 +127,43 @@ export class CellPopulationPredictorComponent {
   onFileSelected(event: Event): void {
     const input = event.target as HTMLInputElement;
     if (input.files && input.files.length > 0) {
-      this.file = input.files[0];
+      this.setFile(input.files[0]);
     }
   }
 
-  /** Output file from RUI */
+  /** Output file from RUI, which closes it */
   onFileCreated(file: File): void {
-    this.file = file;
+    this.ruiOpen = false;
+    this.setFile(file);
+  }
+
+  /** Closes the RUI without a file and returns focus to the button that opened it */
+  onRuiClosed(): void {
+    this.ruiOpen = false;
+    afterNextRender(() => this.createButton()?.focus(), { injector: this.injector });
   }
 
   /** Use the example JSON file */
   async onUseSampleClicked(): Promise<void> {
-    this.file = this.sampleFile();
+    this.setFile(this.sampleFile());
+  }
+
+  /** Removes the loaded file and returns focus to the use example button */
+  clearFile(): void {
+    this.file = undefined;
+    afterNextRender(() => this.useExampleButton()?.focus(), { injector: this.injector });
+  }
+
+  /**
+   * Sets the file and moves focus to its delete button, which replaces the focused button
+   *
+   * @param file File to use
+   */
+  private setFile(file: File | undefined): void {
+    this.file = file;
+    if (file) {
+      afterNextRender(() => this.deleteButton()?.focus(), { injector: this.injector });
+    }
   }
 
   /** Method that sets script and link tags with appropriate URLs */
