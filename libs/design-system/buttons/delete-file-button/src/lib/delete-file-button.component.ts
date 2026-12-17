@@ -1,5 +1,5 @@
-import { ChangeDetectionStrategy, Component, input, output } from '@angular/core';
-import { MatButtonModule } from '@angular/material/button';
+import { ChangeDetectionStrategy, Component, input, output, viewChild } from '@angular/core';
+import { MatButtonModule, MatIconButton } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { HraCommonModule } from '@hra-ui/common';
 
@@ -19,4 +19,12 @@ export class DeleteFileButtonComponent {
 
   /** Cancels load */
   readonly cancelLoad = output<void>();
+
+  /** Delete button */
+  private readonly button = viewChild.required(MatIconButton);
+
+  /** Moves keyboard focus to the delete button */
+  focus(): void {
+    this.button().focus();
+  }
 }
