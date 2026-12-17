@@ -280,6 +280,9 @@
         "description": {
           "type": "string"
         },
+        "image": {
+          "type": "string"
+        },
         "content": {
           "$ref": "#/$defs/ProjectedContentTemplate"
         }

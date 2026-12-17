@@ -6,7 +6,10 @@
         [attr.role]="level() ? 'heading' : null"
         [attr.aria-level]="level() ?? null"
       >
-        <mat-expansion-panel-header>
+        <mat-expansion-panel-header [class.with-image]="panel.image">
+          @if (panel.image) {
+            <img class="image" alt="" [src]="panel.image | assetUrl" />
+          }
           <mat-panel-title>{{ panel.title }}</mat-panel-title>
           @if (panel.description) {
             <mat-panel-description>{{ panel.description }}</mat-panel-description>

@@ -1,5 +1,4 @@
 import { booleanAttribute, ChangeDetectionStrategy, Component, input } from '@angular/core';
-import { MatChipsModule } from '@angular/material/chips';
 import { HraCommonModule } from '@hra-ui/common';
 import { LinkDirective } from '@hra-ui/common/router-ext';
 import { ButtonsModule } from '@hra-ui/design-system/buttons';
@@ -9,7 +8,7 @@ import { ButtonsModule } from '@hra-ui/design-system/buttons';
  */
 @Component({
   selector: 'hra-content-button',
-  imports: [HraCommonModule, MatChipsModule, ButtonsModule, LinkDirective],
+  imports: [HraCommonModule, ButtonsModule, LinkDirective],
   templateUrl: './content-button.component.html',
   styleUrl: './content-button.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -18,7 +17,7 @@ export class ContentButtonComponent {
   /** Image url */
   readonly imageSrc = input.required<string>();
   /** Date to display on card */
-  readonly date = input.required<string | Date>();
+  readonly date = input<string | Date>();
   /** Card tagline (less than 2 lines or truncated) */
   readonly tagline = input.required<string>();
   /** Tags to display on bottom of card */
