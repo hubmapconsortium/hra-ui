@@ -109,6 +109,36 @@ $z-index: 900;
   }
 }
 
+// Angular only scopes keyframe names in top-level rules of minified CSS, so the animations stay outside the media
+// query. Unscoped names never run, and Angular's leave fallback then keeps the closed menu visible
+.menu-enter {
+  animation: menu-enter vars.$motion-duration-short4 vars.$motion-easing-emphasized-decelerate;
+}
+
+.menu-leave {
+  animation: menu-leave vars.$motion-duration-short2 vars.$motion-easing-linear forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-enter,
+  .menu-leave {
+    animation: none;
+  }
+}
+
+@keyframes menu-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-0.5rem);
+  }
+}
+
+@keyframes menu-leave {
+  to {
+    opacity: 0;
+  }
+}
+
 // Reduce z-index of overlay container when menu is open to allow backdrop effect
 // For other overlays we want to keep the higher z-index as they should appear above the header
 ::ng-deep .cdk-overlay-container:has(.menu-open-backdrop) {
