@@ -45,7 +45,7 @@ describe('TissueOriginPredictorComponent', () => {
     expect(screen.getByRole('combobox', { name: 'Annotation tool' })).toBeInTheDocument();
   });
 
-  it('should use user uploaded file when user clicks on the Upload File', async () => {
+  it('should use user uploaded file when user clicks on the Upload CSV button', async () => {
     const mockCSVFile = new File([''], 'uploaded-file.csv', { type: 'text/csv' });
 
     const { fixture } = await render(TissueOriginPredictorComponent, { imports, providers });
@@ -58,8 +58,8 @@ describe('TissueOriginPredictorComponent', () => {
     expect(file).toBeInTheDocument();
   });
 
-  it('should use sample file when user clicks on the Use sample button', async () => {
-    const mockFile = new File([''], 'sample.csv', { type: 'text/plain' });
+  it('should use the example file when user clicks on the Use example button', async () => {
+    const mockFile = new File([''], 'example.csv', { type: 'text/plain' });
 
     const { fixture } = await render(TissueOriginPredictorComponent, {
       imports,
@@ -68,11 +68,11 @@ describe('TissueOriginPredictorComponent', () => {
 
     TestBed.inject(SAMPLE_FILE);
 
-    const useSampleButton = screen.getByText('Use sample');
-    await userEvent.click(useSampleButton);
+    const useExampleButton = screen.getByText('Use example');
+    await userEvent.click(useExampleButton);
     fixture.detectChanges();
 
-    const file = screen.getByText('sample.csv');
+    const file = screen.getByText('example.csv');
     expect(file).toBeInTheDocument();
   });
 
@@ -90,5 +90,24 @@ describe('TissueOriginPredictorComponent', () => {
     await userEvent.click(predictButton);
 
     expect(routerSpy).toHaveBeenCalled();
+  });
+
+  it('should name the upload card heading with its step', async () => {
+    await render(TissueOriginPredictorComponent, { imports, providers });
+
+    expect(
+      screen.getByRole('heading', { level: 2, name: /^Step 1 of 3: ?Upload cell population$/ }),
+    ).toBeInTheDocument();
+  });
+
+  it('should link to the template in a new tab', async () => {
+    await render(TissueOriginPredictorComponent, { imports, providers });
+
+    const link = screen.getByRole('link', { name: 'View template for cell populations (opens in a new tab)' });
+    expect(link).toHaveAttribute(
+      'href',
+      'https://github.com/x-atlas-consortia/hra-apps/blob/main/applications/us2-cell-to-spatial/heart-cell-summary.csv',
+    );
+    expect(link).toHaveAttribute('target', '_blank');
   });
 });

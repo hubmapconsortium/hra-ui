@@ -1,8 +1,20 @@
 @use 'preview-app';
+@use 'utils';
 @use 'vars';
 
 :host {
   @include preview-app.styles();
+
+  .requirements {
+    margin: 0;
+    padding-left: 1.5rem;
+    color: vars.$on-surface-variant;
+    @include utils.use-font(body, large);
+
+    li + li {
+      margin-top: 0.25rem;
+    }
+  }
 
   .filters {
     display: grid;

@@ -8,67 +8,56 @@
     </p>
   </div>
 
-  <!-- CARDS -->
-  <div class="cards">
-    <!-- CARD 1 -->
-    <hra-workflow-card
-      hraFeature="upload-cell-population"
-      tagline="Upload Cell Population"
-      step="1"
-      class="card card-1"
-    >
-      <hra-workflow-card-extra>
-        <a target="_blank" rel="noopener noreferrer" [attr.href]="sampleLinkWithDefault()">
-          <button hraClickEvent hraFeature="view-sample" mat-button hraButtonSize="medium">View sample</button>
+  <section class="card" hraFeature="upload-cell-population" aria-labelledby="upload-heading">
+    <div class="header">
+      <h2 class="heading" id="upload-heading">
+        <hra-step-indicator class="step-number" aria-hidden="true" [value]="1" />
+        <span class="cdk-visually-hidden">Step 1 of 3: </span>
+        <span class="card-title">Upload cell population</span>
+      </h2>
+      <p class="description">
+        Upload a cell population file in the comma-separated values (CSV) format or use the example file.
+      </p>
+    </div>
+
+    <ul class="requirements">
+      <li>Required columns: Cell ID, percentage</li>
+      <li>Supported format: CSV</li>
+    </ul>
+
+    <div class="actions">
+      @if (file; as f) {
+        <hra-delete-file-button [fileName]="f.name" (cancelLoad)="file = undefined" />
+      } @else {
+        <button mat-flat-button hraFeature="use-sample" hraClickEvent (click)="onUseSampleClicked()">
+          Use example
+        </button>
+        <input
+          type="file"
+          accept=".csv"
+          style="display: none"
+          data-testid="file-input"
+          (change)="onFileSelected($event)"
+          #fileInput
+        />
+        <button mat-stroked-button hraFeature="upload-file" hraClickEvent (click)="fileInput.click()">
+          <mat-icon fontIcon="upload" />
+          Upload CSV
+        </button>
+        <a
+          mat-button
+          hraFeature="view-sample"
+          hraClickEvent
+          target="_blank"
+          rel="noopener noreferrer"
+          [href]="sampleLinkWithDefault()"
+        >
+          View template<span class="cdk-visually-hidden"> for cell populations (opens in a new tab)</span>
+          <mat-icon iconPositionEnd fontIcon="open_in_new" />
         </a>
-      </hra-workflow-card-extra>
-
-      <p class="card-info-text">Upload a cell population CSV file or use the sample file.</p>
-
-      <div class="file-format-info">
-        <div>
-          <span>Required Columns</span>
-          <ul>
-            <li>Cell ID</li>
-            <li>Percentage</li>
-          </ul>
-        </div>
-        <div>
-          <span>Supported Format</span>
-          <ul>
-            <li>CSV</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="buttons">
-        @if (file; as f) {
-          <hra-delete-file-button [fileName]="f.name" (cancelLoad)="file = undefined" />
-        } @else {
-          <button
-            hraClickEvent
-            hraFeature="use-sample"
-            mat-button
-            hraButtonSize="medium"
-            (click)="onUseSampleClicked()"
-          >
-            Use sample
-          </button>
-          <input
-            type="file"
-            accept=".csv"
-            style="display: none"
-            data-testid="file-input"
-            (change)="onFileSelected($event)"
-            #fileInput
-          />
-          <button hraClickEvent hraFeature="upload-file" mat-button hraButtonSize="medium" (click)="fileInput.click()">
-            Upload file
-          </button>
-        }
-      </div>
-    </hra-workflow-card>
-  </div>
+      }
+    </div>
+  </section>
 
   <section class="card" hraFeature="filter-data" aria-labelledby="filter-heading">
     <div class="header">
