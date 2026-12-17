@@ -1,4 +1,5 @@
 @use '@angular/material' as mat;
+@use 'nav-text-button';
 @use 'utils';
 @use 'vars';
 
@@ -86,6 +87,24 @@ $z-index: 900;
       height: 2.5rem;
       align-items: center;
       padding: 0 0.625rem !important;
+    }
+  }
+
+  .link {
+    @include mat.button-overrides(
+      (
+        text-container-shape: vars.$corner-extra-small,
+        text-label-text-color: vars.$on-surface,
+        text-state-layer-color: transparent,
+      )
+    );
+
+    &:is(:hover, :focus-visible) .link-text {
+      @include nav-text-button.underline();
+    }
+
+    &:focus-visible {
+      @include utils.inset-outline(vars.$on-surface);
     }
   }
 }

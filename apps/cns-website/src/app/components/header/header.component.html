@@ -63,8 +63,8 @@
         } @else {
           <a
             mat-button
-            hraSecondaryButton
-            class="menu-button"
+            class="menu-button link"
+            disableRipple
             tabindex="0"
             [hraFeature]="category.label | slugify"
             [hraLink]="category.url"
@@ -72,7 +72,7 @@
             (click)="maybeScrollToTop(category)"
             (keyup.enter)="maybeScrollToTop(category)"
           >
-            {{ category.label }}
+            <span class="link-text">{{ category.label }}</span>
           </a>
         }
       }
