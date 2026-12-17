@@ -39,6 +39,8 @@ export interface CtaConfig {
   description: string;
   /** Action url */
   url: string;
+  /** Whether the url is on another site and opens in a new tab */
+  external?: boolean;
 }
 
 /** Header bar height in pixels, for inputs that take a number. Matches `--hra-header-height` */

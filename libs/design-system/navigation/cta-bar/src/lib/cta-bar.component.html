@@ -1,6 +1,6 @@
 <div class="content">
   <span class="description">{{ description() }}</span>
-  <a hraHyperlink class="action" target="_blank" rel="noopener noreferrer" [attr.href]="url()">
+  <a hraHyperlink class="action" [hraLink]="url()" [hraLinkExternal]="external()">
     {{ action() }}
     <mat-icon fontIcon="arrow_right_alt" />
   </a>
