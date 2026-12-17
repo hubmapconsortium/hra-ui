@@ -3,6 +3,16 @@
 
 :host {
   @include preview-app.styles();
+
+  .filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+
+    @media (max-width: 599.98px) {
+      grid-template-columns: 1fr;
+    }
+  }
 }
 
 @media only screen and (max-width: 768px) {

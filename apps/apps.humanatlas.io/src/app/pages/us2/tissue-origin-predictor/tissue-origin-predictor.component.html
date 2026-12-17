@@ -68,36 +68,42 @@
         }
       </div>
     </hra-workflow-card>
-
-    <!-- CARD 2 -->
-    <hra-workflow-card hraFeature="filter-data" tagline="Optional: Filter Data" step="2" class="card card-2">
-      <p class="card-info-text">Pick one tool to avoid double counting of predicted cell types.</p>
-
-      <div class="data-filters">
-        <mat-form-field hraFeature="organ" class="filters">
-          <mat-label>Organ</mat-label>
-          <mat-select hraModelChangeEvent hraPlainTooltip="Organs that have cell type populations." [(ngModel)]="organ">
-            @for (organ of supportedOrgans.value(); track $index) {
-              <mat-option [value]="organ.id">{{ organ.label | titlecase }}</mat-option>
-            }
-          </mat-select>
-        </mat-form-field>
-
-        <mat-form-field hraFeature="annotation-tool" class="filters">
-          <mat-label>Annotation Tool</mat-label>
-          <mat-select
-            hraModelChangeEvent
-            hraPlainTooltip="Cell type annotation tool used for assigning cell types based on biomarker information."
-            [(ngModel)]="tool"
-          >
-            @for (tool of supportedTools.value(); track $index) {
-              <mat-option [value]="tool.id">{{ tool.label | titlecase }}</mat-option>
-            }
-          </mat-select>
-        </mat-form-field>
-      </div>
-    </hra-workflow-card>
   </div>
+
+  <section class="card" hraFeature="filter-data" aria-labelledby="filter-heading">
+    <div class="header">
+      <h2 class="heading" id="filter-heading">
+        <hra-step-indicator class="step-number" aria-hidden="true" [value]="2" />
+        <span class="cdk-visually-hidden">Step 2 of 3: </span>
+        <span class="card-title">Optional: filter data</span>
+      </h2>
+      <p class="description">Pick one tool to avoid double counting of predicted cell types.</p>
+    </div>
+
+    <div class="filters">
+      <mat-form-field hraFeature="organ" subscriptSizing="dynamic">
+        <mat-label>Organ</mat-label>
+        <mat-select hraModelChangeEvent hraPlainTooltip="Organs that have cell type populations." [(ngModel)]="organ">
+          @for (organ of supportedOrgans.value(); track $index) {
+            <mat-option [value]="organ.id">{{ organ.label | titlecase }}</mat-option>
+          }
+        </mat-select>
+      </mat-form-field>
+
+      <mat-form-field hraFeature="annotation-tool" subscriptSizing="dynamic">
+        <mat-label>Annotation tool</mat-label>
+        <mat-select
+          hraModelChangeEvent
+          hraPlainTooltip="Cell type annotation tool used for assigning cell types based on biomarker information."
+          [(ngModel)]="tool"
+        >
+          @for (tool of supportedTools.value(); track $index) {
+            <mat-option [value]="tool.id">{{ tool.label | titlecase }}</mat-option>
+          }
+        </mat-select>
+      </mat-form-field>
+    </div>
+  </section>
 
   <section class="card" hraFeature="predict-tissue-origin" aria-labelledby="predict-heading">
     <div class="header">
