@@ -15,11 +15,11 @@
     margin: 0;
     padding: 0;
     color: var(--ang-breadcrumbs-crumb-color, #{vars.$primary});
-    font-family: var(--ang-breadcrumbs-text-font, #{vars.$label-medium-font});
-    font-size: var(--ang-breadcrumbs-text-size, #{vars.$label-medium-size});
-    font-weight: var(--ang-breadcrumbs-text-weight, #{vars.$label-medium-weight});
-    line-height: var(--ang-breadcrumbs-text-line-height, #{vars.$label-medium-line-height});
-    letter-spacing: var(--ang-breadcrumbs-text-tracking, #{vars.$label-medium-tracking});
+    font-family: var(--ang-breadcrumbs-text-font, #{vars.$body-medium-font});
+    font-size: var(--ang-breadcrumbs-text-size, #{vars.$body-medium-size});
+    font-weight: var(--ang-breadcrumbs-text-weight, #{vars.$body-medium-weight});
+    line-height: var(--ang-breadcrumbs-text-line-height, #{vars.$body-medium-line-height});
+    letter-spacing: var(--ang-breadcrumbs-text-tracking, #{vars.$body-medium-tracking});
     white-space: nowrap;
 
     .crumb {
@@ -29,7 +29,7 @@
     }
 
     .crumb:last-child {
-      text-wrap: auto;
+      text-wrap: balance;
     }
 
     .label {

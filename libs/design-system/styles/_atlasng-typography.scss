@@ -1,0 +1,7 @@
+@use '@angular/material' as mat;
+@use './atlasng-hra/typography';
+
+// AtlasNG HRA's typescale, until hra-ui moves to it
+@mixin overrides() {
+  @include mat.theme-overrides(typography.$typography-overrides);
+}

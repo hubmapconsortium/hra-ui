@@ -2,9 +2,9 @@ import { ChangeDetectionStrategy, Component, input } from '@angular/core';
 import { MatChipsModule } from '@angular/material/chips';
 import { LinkDirective } from '@hra-ui/common/router-ext';
 import { AssetUrlPipe } from '@hra-ui/common/url';
-import { TextHyperlinkDirective } from '@hra-ui/design-system/buttons/text-hyperlink';
 import { ChipSizeDirective } from '@hra-ui/design-system/chips';
 import { PlainTooltipDirective } from '@hra-ui/design-system/tooltips/plain-tooltip';
+import { TextHyperlinkDirective } from '@hra-ui/design-system/buttons/text-hyperlink';
 
 /** Tag item interface for gallery card tags */
 export interface TagItem {
@@ -21,11 +21,11 @@ export interface TagItem {
   selector: 'hra-gallery-card',
   imports: [
     AssetUrlPipe,
+    ChipSizeDirective,
     LinkDirective,
     MatChipsModule,
     PlainTooltipDirective,
     TextHyperlinkDirective,
-    ChipSizeDirective,
   ],
   templateUrl: './gallery-card.component.html',
   styleUrl: './gallery-card.component.scss',

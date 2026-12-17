@@ -6,7 +6,7 @@
     <span class="title">{{ tagline() }}</span>
     <mat-chip-set>
       @for (taglineChip of taglineChips(); track taglineChip) {
-        <mat-chip hraChipSize="small">{{ taglineChip }}</mat-chip>
+        <mat-chip hraChipSize="large">{{ taglineChip }}</mat-chip>
       }
     </mat-chip-set>
   </div>
@@ -21,7 +21,7 @@
   <div class="supporting-text">{{ supportingText() }}</div>
   <mat-chip-set>
     @for (tag of tags(); track tag) {
-      <mat-chip hraChipSize="small">
+      <mat-chip hraChipSize="large">
         <mat-icon>{{ tag['icon'] }} </mat-icon>
         {{ tag['text'] }}
       </mat-chip>

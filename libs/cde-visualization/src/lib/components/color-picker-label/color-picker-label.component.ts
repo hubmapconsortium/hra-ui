@@ -1,17 +1,20 @@
 import { OverlayModule } from '@angular/cdk/overlay';
 import { HraCommonModule } from '@hra-ui/common';
-import { ChangeDetectionStrategy, Component, computed, input, linkedSignal, model, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, effect, input, model, output, signal } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
-import { Rgb, rgbToHex } from '@hra-ui/design-system/color-picker';
+import { ColorPickerDirective } from 'ngx-color-picker';
+import { Rgb, colorEquals, hexToRgb, rgbToHex } from '@hra-ui/design-system/color-picker';
 import { TOOLTIP_POSITION_COLOR_PICKER_LABEL } from '../../shared/tooltip-position';
-import { ColorPickerComponent } from '../color-picker/color-picker.component';
+
+/** Maximum cell width for the cell type label */
+const MAX_LABEL_WIDTH = 104;
 
 /**
  * Color Picker Label Component
  */
 @Component({
   selector: 'cde-color-picker-label',
-  imports: [HraCommonModule, ColorPickerComponent, MatIconModule, OverlayModule],
+  imports: [HraCommonModule, ColorPickerDirective, MatIconModule, OverlayModule],
   templateUrl: './color-picker-label.component.html',
   styleUrl: './color-picker-label.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -26,14 +29,14 @@ export class ColorPickerLabelComponent {
   /** Indicates if the row is an anchor */
   readonly isAnchor = input<boolean>(false);
 
-  /** Swatch color: the color, or the color shown while picking */
-  protected readonly swatchColor = linkedSignal(() => rgbToHex(this.color()));
+  /** Emits when the color picker is opened or closed */
+  readonly colorPickerOpen = output<ColorPickerDirective | null>();
 
-  /** Whether the color picker is open */
-  protected readonly pickerOpen = signal(false);
+  /** Hex representation of the color */
+  readonly hexColor = signal('#000000');
 
-  /** Accessible name of the swatch and the color picker */
-  protected readonly pickerLabel = computed(() => `${this.label()} color`);
+  /** Effect to sync the hex color with the RGB color */
+  readonly hexColorSyncRef = effect(() => this.hexColor.set(rgbToHex(this.color())));
 
   /** Tooltip position for the color picker label */
   readonly tooltipPosition = TOOLTIP_POSITION_COLOR_PICKER_LABEL;
@@ -44,10 +47,18 @@ export class ColorPickerLabelComponent {
   /** Anchor open state */
   anchorOpen = false;
 
-  /** Handle hover event to open the tooltip if the label is truncated */
+  /** Select a new color from the color picker */
+  selectColor(hex: string): void {
+    const rgb = hexToRgb(hex);
+    if (!colorEquals(this.color(), rgb)) {
+      this.color.set(rgb);
+    }
+  }
+
+  /** Handle hover event to open the tooltip if label width exceeds the max width */
   handleHover(event: MouseEvent): void {
-    const label = event.currentTarget as HTMLElement;
-    if (label.scrollWidth > label.clientWidth) {
+    const width = Math.floor((event.target as HTMLElement).getBoundingClientRect().width);
+    if (width >= MAX_LABEL_WIDTH) {
       this.tooltipOpen = true;
     }
   }

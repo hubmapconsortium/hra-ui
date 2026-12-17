@@ -18,11 +18,15 @@
 
     p {
       margin: 0.75rem 0;
-      line-height: var(--hra-markdown-paragraph-line-height, 1.6875rem);
+      line-height: var(--hra-markdown-paragraph-line-height); // Unset by default: inherits
     }
 
     *:first-child {
       margin-top: 0;
+    }
+
+    *:last-child {
+      margin-bottom: 0;
     }
   }
 }

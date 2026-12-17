@@ -1,5 +1,6 @@
 <mat-button-toggle
   class="toggle"
+  disableRipple
   [hraClickEvent]="{ toggled: toggled() }"
   [checked]="toggled()"
   (change)="toggled.set($event.source.checked)"
@@ -8,11 +9,5 @@
     <ng-content />
   </span>
 
-  <mat-icon class="icon">
-    @if (toggled()) {
-      expand_less
-    } @else {
-      expand_more
-    }
-  </mat-icon>
+  <mat-icon class="icon">expand_more</mat-icon>
 </mat-button-toggle>

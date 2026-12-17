@@ -20,9 +20,22 @@ const meta: Meta<HeaderComponent> = {
     breadcrumbs: [{ name: 'path' }, { name: 'to' }, { name: 'current' }, { name: 'page' }],
     progress: false,
   },
+  argTypes: {
+    navigationPosition: {
+      control: 'inline-radio',
+      options: ['start', 'end'],
+    },
+  },
 };
 
 export default meta;
 type Story = StoryObj<HeaderComponent>;
 
 export const Primary: Story = {};
+
+/** Below 960px, the categories move into the menu button's menu */
+export const Mobile: Story = {
+  globals: {
+    viewport: { value: 'mobile2', isRotated: false },
+  },
+};
