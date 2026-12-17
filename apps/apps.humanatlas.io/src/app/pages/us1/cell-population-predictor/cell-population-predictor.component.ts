@@ -6,7 +6,7 @@ import { Router, RouterModule } from '@angular/router';
 import { assetUrl } from '@hra-ui/common/url';
 import { ButtonsModule } from '@hra-ui/design-system/buttons';
 import { DeleteFileButtonComponent } from '@hra-ui/design-system/buttons/delete-file-button';
-import { AppLabelComponent } from '@hra-ui/design-system/content-templates/app-label';
+import { IconComponent } from '@hra-ui/design-system/icons';
 import { InfoMessageIndicatorComponent } from '@hra-ui/design-system/indicators/message-indicator/info-message-indicator';
 import { WorkflowCardModule } from '@hra-ui/design-system/workflow-card';
 import { HraPopPredictionsService } from '../../../services/hra-pop-predictions/hra-pop-predictions.service';
@@ -54,9 +54,9 @@ function loadSampleFileFactory(): HttpResourceRef<File | undefined> {
     OverlayModule,
     RouterModule,
     WorkflowCardModule,
-    AppLabelComponent,
     DeleteFileButtonComponent,
     EmbeddedRuiComponent,
+    IconComponent,
     InfoMessageIndicatorComponent,
   ],
   templateUrl: './cell-population-predictor.component.html',

@@ -19,6 +19,15 @@ describe('CellPopulationPredictorComponent', () => {
     await expect(result).resolves.toBeTruthy();
   });
 
+  it('should title the page with the tool name', async () => {
+    await render(CellPopulationPredictorComponent, {
+      providers,
+      imports: [MatIconTestingModule],
+    });
+
+    expect(screen.getByRole('heading', { level: 1, name: 'Cell Type Population Predictor' })).toBeInTheDocument();
+  });
+
   it('should explain extraction sites in a note', async () => {
     await render(CellPopulationPredictorComponent, {
       providers,
