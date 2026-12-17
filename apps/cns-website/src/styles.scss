@@ -38,6 +38,11 @@ html {
     )
   );
 
+  & {
+    --ang-text-selection-background-color: #{map.get(cns.$theme, color, tertiary, 90)};
+    --ang-text-selection-text-color: #{map.get(cns.$theme, color, tertiary, 30)};
+  }
+
   @media (prefers-color-scheme: dark) {
     @include theming.theme(cns.$theme-dark, cns-typography.$overrides);
     @include cns-typography.custom-variants();
@@ -76,6 +81,11 @@ html {
         tertiary-container: map.get(cns.$theme, color, tertiary, 80),
       )
     );
+
+    & {
+      --ang-text-selection-background-color: #{map.get(cns.$theme, color, tertiary, 30)};
+      --ang-text-selection-text-color: #{map.get(cns.$theme, color, tertiary, 90)};
+    }
   }
 
   body {
