@@ -1,24 +1,17 @@
-import { ConnectedPosition, OverlayModule } from '@angular/cdk/overlay';
+import { OverlayModule } from '@angular/cdk/overlay';
 import { DOCUMENT } from '@angular/common';
 import { httpResource, HttpResourceRef } from '@angular/common/http';
 import { ChangeDetectionStrategy, Component, inject, InjectionToken, Renderer2 } from '@angular/core';
-import { MatIconModule } from '@angular/material/icon';
 import { Router, RouterModule } from '@angular/router';
 import { assetUrl } from '@hra-ui/common/url';
 import { ButtonsModule } from '@hra-ui/design-system/buttons';
 import { DeleteFileButtonComponent } from '@hra-ui/design-system/buttons/delete-file-button';
 import { AppLabelComponent } from '@hra-ui/design-system/content-templates/app-label';
-import { TooltipCardComponent, TooltipContent } from '@hra-ui/design-system/tooltip-card';
+import { InfoMessageIndicatorComponent } from '@hra-ui/design-system/indicators/message-indicator/info-message-indicator';
 import { WorkflowCardModule } from '@hra-ui/design-system/workflow-card';
 import { HraPopPredictionsService } from '../../../services/hra-pop-predictions/hra-pop-predictions.service';
 import { EmbeddedRuiComponent } from './rui/embedded-rui.component';
 import { HraCommonModule } from '@hra-ui/common';
-
-/** Tooltip Content */
-const TOOLTIP_CONTENT = `An extraction site defines the 3D spatial size, translation, rotation, reference organ (with laterality and sex)
-and metadata (creator name, creation date) for a tissue block. Importantly, an extraction site also contains a
-list of anatomical structures that a tissue block collides with, either via bounding-box or mesh-based
-collision detection. Extraction sites are generated using the Registration User Interface (RUI).`;
 
 /** RUI script URL */
 const SCRIPT_URL = 'https://cdn.humanatlas.io/ui/ccf-rui/wc.js';
@@ -58,14 +51,13 @@ function loadSampleFileFactory(): HttpResourceRef<File | undefined> {
   imports: [
     ButtonsModule,
     HraCommonModule,
-    MatIconModule,
     OverlayModule,
     RouterModule,
     WorkflowCardModule,
     AppLabelComponent,
     DeleteFileButtonComponent,
     EmbeddedRuiComponent,
-    TooltipCardComponent,
+    InfoMessageIndicatorComponent,
   ],
   templateUrl: './cell-population-predictor.component.html',
   styleUrl: './cell-population-predictor.component.scss',
@@ -81,33 +73,8 @@ export class CellPopulationPredictorComponent {
   /** HRA pop Predictions Service */
   private readonly predictionsService = inject(HraPopPredictionsService);
 
-  /** Whether to show upload info tooltip */
-  protected uploadInfoOpen = false;
-
-  /** Whether to show create info tooltip   */
-  protected createInfoOpen = false;
-
   /** Whether to show RUI form */
   protected ruiOpen = false;
-
-  /** Tooltip Position */
-  protected readonly tooltipPosition: ConnectedPosition[] = [
-    {
-      originX: 'start',
-      originY: 'bottom',
-      overlayX: 'start',
-      overlayY: 'top',
-      offsetX: 12,
-      offsetY: 12,
-    },
-  ];
-
-  /** Tooltip content */
-  protected readonly tooltip: TooltipContent[] = [
-    {
-      description: TOOLTIP_CONTENT,
-    },
-  ];
 
   /** Supported organs */
   protected readonly supportedOrgans = this.predictionsService.supportedOrgans;

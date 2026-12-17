@@ -19,6 +19,15 @@ describe('CellPopulationPredictorComponent', () => {
     await expect(result).resolves.toBeTruthy();
   });
 
+  it('should explain extraction sites in a note', async () => {
+    await render(CellPopulationPredictorComponent, {
+      providers,
+      imports: [MatIconTestingModule],
+    });
+
+    expect(screen.getByRole('note')).toHaveTextContent(/^An extraction site defines/);
+  });
+
   it('should set file when user clicks on upload button is called', async () => {
     const mockFile = new File([''], 'uploaded-file.json', { type: 'application/json' });
     const { fixture } = await render(CellPopulationPredictorComponent, {

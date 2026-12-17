@@ -1,3 +1,4 @@
+@use 'utils';
 @use 'vars';
 
 :host {
@@ -6,6 +7,11 @@
   max-width: 58.75rem;
   margin: 10rem auto;
   padding: 0 1rem;
+
+  .notice .notice-text {
+    margin: 0;
+    @include utils.use-font(body, medium);
+  }
 }
 
 .info-text {
@@ -22,11 +28,6 @@
   gap: 3rem;
   margin-top: 3.5rem;
   --hra-workflow-card-header-padding: 0 0 0.5rem 0;
-
-  .info-icon {
-    display: flex;
-    align-self: center;
-  }
 
   .card-text {
     color: vars.$inverse-surface;
@@ -70,19 +71,6 @@
         justify-content: flex-end;
       }
     }
-  }
-}
-
-::ng-deep {
-  .tooltip-panel {
-    background-color: white;
-    margin-left: 0.5rem;
-    box-shadow: rgb(from vars.$secondary r g b / 24%);
-    border-radius: 0.5rem;
-    max-width: 21rem;
-    font: vars.$label-medium;
-    letter-spacing: vars.$label-medium-tracking;
-    color: vars.$primary;
   }
 }
 
