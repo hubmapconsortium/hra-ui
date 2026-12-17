@@ -378,6 +378,7 @@
           "enum": [
             "default",
             "flat",
+            "outlined",
             "cta",
             "fab"
           ]
