@@ -58,7 +58,7 @@
             (overlayOutsideClick)="closeMenu(category)"
             (detach)="closeMenu(category)"
           >
-            <cns-mega-menu cdkTrapFocus [menu]="category" />
+            <cns-mega-menu cdkTrapFocus animate.enter="menu-enter" animate.leave="menu-leave" [menu]="category" />
           </ng-template>
         } @else {
           <a

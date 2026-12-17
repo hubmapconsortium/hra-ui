@@ -6,7 +6,9 @@
   display: flex;
   min-width: 40rem;
   max-width: 81.25rem;
+  border: 0.0625rem solid vars.$outline-variant;
   border-radius: vars.$corner-small;
+  box-shadow: var(--mat-sys-level1);
   overflow: hidden;
   width: calc(100vw);
 
@@ -32,6 +34,7 @@
 
   .featured-image {
     border-radius: vars.$corner-small;
+    filter: saturate(32%);
   }
 
   .featured-bottom {
@@ -94,7 +97,6 @@
   }
 
   .group {
-    @include utils.use-font(label, large);
     display: flex;
     flex-direction: column;
     min-width: 12rem;
@@ -112,7 +114,8 @@
   }
 
   .group-label {
-    color: vars.$on-surface-variant;
+    @include utils.use-font(title, small);
+    color: vars.$on-surface;
     height: 2rem;
     padding: 0 0.75rem;
     display: flex;
@@ -120,6 +123,12 @@
   }
 
   .item-label {
+    @include utils.use-font(label, large);
+    @include mat.button-overrides(
+      (
+        text-label-text-color: vars.$on-surface-variant,
+      )
+    );
     min-height: 2.75rem;
     justify-content: start;
     padding: 0.5rem 0.75rem;
