@@ -1,7 +1,7 @@
 @if (!disableSearch()) {
   <mat-form-field hraFeature="search" hraClickEvent class="search field" subscriptSizing="dynamic">
     <mat-label class="search-label">Search</mat-label>
-    <mat-icon class="search-icon" matPrefix>search</mat-icon>
+    <mat-icon class="search-icon" matPrefix fontIcon="search" />
     <input matInput type="text" [(ngModel)]="search" />
   </mat-form-field>
 }

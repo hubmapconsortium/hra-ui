@@ -9,7 +9,7 @@
   (expandedChange)="expandedChange.emit($event)"
 >
   <mat-expansion-panel-header class="header">
-    <mat-icon>{{ navigationCategory().icon }}</mat-icon>
+    <mat-icon [fontIcon]="navigationCategory().icon" />
     <div>{{ navigationCategory().label }}</div>
   </mat-expansion-panel-header>
 

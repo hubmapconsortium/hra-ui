@@ -31,7 +31,7 @@
         <mat-chip disableRipple (removed)="removeChip(chip)">
           {{ chip.label }}
           <button matChipRemove [attr.aria-label]="`Remove ${chip.label}`">
-            <mat-icon>close</mat-icon>
+            <mat-icon fontIcon="close" />
           </button>
         </mat-chip>
       }

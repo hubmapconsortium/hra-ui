@@ -38,7 +38,7 @@ Heart,Ventricle,UBERON:0002084,Cardiomyocyte,CL:0000746,30,15`;
 
     const button = await screen.findByRole('button');
     expect(button).toBeInTheDocument();
-    expect(button.textContent).toContain('download');
+    expect(button.querySelector('mat-icon')).toHaveAttribute('fontIcon', 'download');
 
     httpMock.verify();
   });

@@ -24,7 +24,7 @@
   </div>
 
   @if (trailingIcon(); as icon) {
-    <mat-icon class="trailing-icon">{{ icon }}</mat-icon>
+    <mat-icon class="trailing-icon" [fontIcon]="icon" />
   }
 </a>
 

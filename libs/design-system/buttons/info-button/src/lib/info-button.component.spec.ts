@@ -21,7 +21,7 @@ describe('InfoButtonComponent', () => {
     const button = screen.getByRole('button', { name: /more information/i });
     expect(button).toBeInTheDocument();
     expect(button).toHaveAttribute('aria-label', 'Click for more information');
-    expect(screen.getByText('info')).toBeInTheDocument();
+    expect(button.querySelector('mat-icon')).toHaveAttribute('fontIcon', 'info');
   });
 
   it('opens rich tooltip with simple content on click', async () => {

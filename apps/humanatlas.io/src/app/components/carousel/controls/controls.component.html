@@ -8,17 +8,17 @@
       [attr.aria-label]="playing() ? 'Pause slideshow' : 'Play slideshow'"
       (click)="playing.set(!playing())"
     >
-      <mat-icon>{{ playing() ? 'pause' : 'play_arrow' }}</mat-icon>
+      <mat-icon [fontIcon]="playing() ? 'pause' : 'play_arrow'" />
     </button>
   }
 
   <button mat-icon-button class="prev-button" hraFeature="previous-slide" hraClickEvent #prevButton>
-    <mat-icon>chevron_left</mat-icon>
+    <mat-icon fontIcon="chevron_left" />
   </button>
 
   <div class="pagination-container" hraFeature="slide-dot" hraClickEvent #paginationContainer></div>
 
   <button mat-icon-button class="next-button" hraFeature="next-slide" hraClickEvent #nextButton>
-    <mat-icon>chevron_right</mat-icon>
+    <mat-icon fontIcon="chevron_right" />
   </button>
 </ng-container>

@@ -15,12 +15,12 @@
       [href]="getLink(item())"
     >
       {{ item().action }}<span class="cdk-visually-hidden"> {{ item().description }} (opens in a new tab)</span>
-      <mat-icon iconPositionEnd>arrow_right_alt</mat-icon>
+      <mat-icon iconPositionEnd fontIcon="arrow_right_alt" />
     </a>
   } @else {
     <a mat-button hraCtaButton class="action" hraFeature="action" hraClickEvent [routerLink]="getLink(item())">
       {{ item().action }}<span class="cdk-visually-hidden"> {{ item().description }}</span>
-      <mat-icon iconPositionEnd>arrow_right_alt</mat-icon>
+      <mat-icon iconPositionEnd fontIcon="arrow_right_alt" />
     </a>
   }
 </div>

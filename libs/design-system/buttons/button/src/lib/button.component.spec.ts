@@ -79,6 +79,9 @@ describe('ButtonComponent', () => {
       },
     });
 
-    expect(getByRole('link', { name: /Click Me/ }).querySelector('mat-icon')).toHaveTextContent('open_in_new');
+    expect(getByRole('link', { name: /Click Me/ }).querySelector('mat-icon')).toHaveAttribute(
+      'fontIcon',
+      'open_in_new',
+    );
   });
 });

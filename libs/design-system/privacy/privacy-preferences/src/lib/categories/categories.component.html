@@ -17,9 +17,7 @@
           [attr.aria-label]="detailToggleLabel"
           (click)="item.toggle()"
         >
-          <mat-icon>
-            {{ item.expanded ? 'remove' : 'add' }}
-          </mat-icon>
+          <mat-icon [fontIcon]="item.expanded ? 'remove' : 'add'" />
         </button>
 
         <span class="title">{{ def.title }}</span>
@@ -49,7 +47,7 @@
                 <a hraHyperlink class="provider-link" [attr.href]="def.providerLink">
                   Learn more about this provider
                 </a>
-                <mat-icon>open_in_new</mat-icon>
+                <mat-icon fontIcon="open_in_new" />
               </div>
             }
           </div>

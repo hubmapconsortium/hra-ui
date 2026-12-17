@@ -9,7 +9,7 @@
       @if (appUrl(); as url) {
         <a hraClickEvent mat-button hraCtaButton [hraLink]="url">
           Use app
-          <mat-icon iconPositionEnd>arrow_right_alt</mat-icon>
+          <mat-icon iconPositionEnd fontIcon="arrow_right_alt" />
         </a>
       }
     </ng-container>
@@ -26,7 +26,7 @@
           [attr.href]="documentationUrl()"
         >
           Learn more
-          <mat-icon iconPositionEnd>arrow_right_alt</mat-icon>
+          <mat-icon iconPositionEnd fontIcon="arrow_right_alt" />
         </a>
       }
     </ng-container>

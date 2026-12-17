@@ -9,7 +9,7 @@
       aria-label="Open link"
       [attr.href]="url()"
     >
-      <mat-icon>open_in_new</mat-icon>
+      <mat-icon fontIcon="open_in_new" />
     </a>
     <span class="text">
       {{ url() }}
@@ -23,7 +23,7 @@
     [hraClickEvent]="{ url: url() }"
     (click)="copyUrl()"
   >
-    <mat-icon>content_copy</mat-icon>
+    <mat-icon fontIcon="content_copy" />
     Copy
   </button>
 </ng-container>
