@@ -27,9 +27,9 @@
 
     <div class="actions">
       @if (file; as f) {
-        <hra-delete-file-button [fileName]="f.name" (cancelLoad)="file = undefined" />
+        <hra-delete-file-button [fileName]="f.name" (cancelLoad)="clearFile()" />
       } @else {
-        <button mat-flat-button hraFeature="use-sample" hraClickEvent (click)="onUseSampleClicked()">
+        <button mat-flat-button hraFeature="use-sample" hraClickEvent (click)="onUseSampleClicked()" #useExampleButton>
           Use example
         </button>
         <input
