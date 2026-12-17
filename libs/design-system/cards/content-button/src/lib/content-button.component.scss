@@ -11,7 +11,6 @@
 
   width: 100%;
   min-width: 16.25rem;
-  max-width: 23.75rem;
 
   @include mat.button-overrides(
     (
@@ -21,16 +20,9 @@
     )
   );
 
-  mat-chip {
-    @include mat.chips-overrides(
-      (
-        container-height: 1.625rem,
-        elevated-container-color: transparent,
-      )
-    );
-  }
-
   .content-button {
+    flex-grow: 1;
+    align-items: stretch;
     text-align: start;
     justify-content: start;
     height: fit-content;
@@ -40,10 +32,19 @@
     border-radius: 0.75rem;
     background-color: vars.$background;
 
-    &:hover,
-    &:focus-visible {
-      .image {
-        max-width: 13.5rem;
+    ::ng-deep .mdc-button__label {
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      min-width: 0;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      &:hover,
+      &:focus-visible {
+        .image {
+          transform: scale(1.05);
+        }
       }
     }
 
@@ -53,15 +54,16 @@
   }
 
   .header {
-    height: 8.25rem;
+    margin-bottom: 1rem;
+    overflow: hidden;
+    border-radius: 0.75rem;
 
     .image {
+      display: block;
       width: 100%;
       aspect-ratio: 16 / 9;
-      max-width: 11.75rem;
-      border-radius: 0.75rem;
       object-fit: cover;
-      transition: 0.3s ease-in-out;
+      transition: transform 0.3s ease-in-out;
       background: vars.$on-primary;
     }
   }
@@ -77,18 +79,21 @@
       @include utils.use-font(title, small);
     }
 
-    .tag {
-      margin-top: 0;
-      margin-bottom: 0;
-      pointer-events: none;
-    }
-
     .tagline {
       min-height: 3rem;
       color: vars.$on-surface;
       margin-bottom: 1rem;
       @include utils.use-font(title, medium);
       @include utils.line-clamp(2);
+    }
+
+    .tags {
+      margin-top: auto;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      color: vars.$on-surface-variant;
+      @include utils.use-font(label, large);
     }
   }
 }

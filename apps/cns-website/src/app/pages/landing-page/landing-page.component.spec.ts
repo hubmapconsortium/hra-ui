@@ -25,6 +25,7 @@ describe('LandingPageComponent', () => {
     link: '/featured',
     people: [],
     featured: false,
+    organizedByCns: false,
     projects: ['project-publications'] as ResearchProjectId[],
     thumbnail: 'featured-image.jpg',
   };
@@ -40,6 +41,7 @@ describe('LandingPageComponent', () => {
     link: 'https://external-domain.com/publication',
     people: [],
     featured: false,
+    organizedByCns: false,
     projects: [] as ResearchProjectId[],
   };
 
@@ -54,6 +56,7 @@ describe('LandingPageComponent', () => {
     link: 'http://news.example.com/story',
     people: [],
     featured: false,
+    organizedByCns: false,
     projects: [] as ResearchProjectId[],
   };
 
@@ -209,7 +212,7 @@ describe('LandingPageComponent', () => {
       const card = getCardByTagline('Featured Item Title');
       const cardScope = within(card);
 
-      expect(cardScope.getByText('Research')).toBeInTheDocument();
+      expect(cardScope.getByText('Research · Publications')).toBeInTheDocument();
     });
 
     it('should map dateStart to the card date', async () => {
@@ -234,8 +237,8 @@ describe('LandingPageComponent', () => {
       const card = getCardByTagline('Featured Item Title');
       const cardScope = within(card);
 
-      expect(cardScope.getByText('Research')).toBeInTheDocument();
-      expect(cardScope.queryByText('unknown-tag')).not.toBeInTheDocument();
+      expect(cardScope.getByText('Research · Publications')).toBeInTheDocument();
+      expect(cardScope.queryByText(/unknown-tag/)).not.toBeInTheDocument();
     });
 
     it('should include all available tag labels for an item with multiple tags', async () => {
@@ -254,8 +257,7 @@ describe('LandingPageComponent', () => {
       const card = getCardByTagline('Featured Item Title');
       const cardScope = within(card);
 
-      expect(cardScope.getByText('Research')).toBeInTheDocument();
-      expect(cardScope.getByText('Publications')).toBeInTheDocument();
+      expect(cardScope.getByText('Research · Publications')).toBeInTheDocument();
     });
 
     it('should detect internal links correctly', async () => {
