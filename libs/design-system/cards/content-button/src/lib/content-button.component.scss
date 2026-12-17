@@ -85,6 +85,10 @@
       margin-bottom: 1rem;
       @include utils.use-font(title, medium);
       @include utils.line-clamp(2);
+
+      &:last-child {
+        margin-bottom: 0;
+      }
     }
 
     .tags {
