@@ -21,6 +21,12 @@ describe('TissueOriginPredictorComponent', () => {
     await expect(result).resolves.toBeTruthy();
   });
 
+  it('should title the page with the tool name', async () => {
+    await render(TissueOriginPredictorComponent, { imports, providers });
+
+    expect(screen.getByRole('heading', { level: 1, name: 'Tissue Origin Predictor' })).toBeInTheDocument();
+  });
+
   it('should use user uploaded file when user clicks on the Upload File', async () => {
     const mockCSVFile = new File([''], 'uploaded-file.csv', { type: 'text/csv' });
 

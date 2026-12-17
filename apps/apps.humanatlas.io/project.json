@@ -26,6 +26,9 @@
         "loader": {
           ".html": "text"
         },
+        "stylePreprocessorOptions": {
+          "includePaths": ["node_modules/", "libs/design-system/styles", "apps/apps.humanatlas.io/src/sass"]
+        },
         "styles": [
           "apps/apps.humanatlas.io/src/styles.scss",
           {
