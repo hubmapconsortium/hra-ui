@@ -525,18 +525,18 @@ export class ControlsComponent {
       [attr.aria-label]&#x3D;&quot;playing() ? &#x27;Pause slideshow&#x27; : &#x27;Play slideshow&#x27;&quot;
       (click)&#x3D;&quot;playing.set(!playing())&quot;
     &gt;
-      &lt;mat-icon&gt;{{ playing() ? &#x27;pause&#x27; : &#x27;play_arrow&#x27; }}&lt;/mat-icon&gt;
+      &lt;mat-icon [fontIcon]&#x3D;&quot;playing() ? &#x27;pause&#x27; : &#x27;play_arrow&#x27;&quot; /&gt;
     &lt;/button&gt;
   }
 
   &lt;button mat-icon-button class&#x3D;&quot;prev-button&quot; hraFeature&#x3D;&quot;previous-slide&quot; hraClickEvent #prevButton&gt;
-    &lt;mat-icon&gt;chevron_left&lt;/mat-icon&gt;
+    &lt;mat-icon fontIcon&#x3D;&quot;chevron_left&quot; /&gt;
   &lt;/button&gt;
 
   &lt;div class&#x3D;&quot;pagination-container&quot; hraFeature&#x3D;&quot;slide-dot&quot; hraClickEvent #paginationContainer&gt;&lt;/div&gt;
 
   &lt;button mat-icon-button class&#x3D;&quot;next-button&quot; hraFeature&#x3D;&quot;next-slide&quot; hraClickEvent #nextButton&gt;
-    &lt;mat-icon&gt;chevron_right&lt;/mat-icon&gt;
+    &lt;mat-icon fontIcon&#x3D;&quot;chevron_right&quot; /&gt;
   &lt;/button&gt;
 &lt;/ng-container&gt;
 </code></pre>
@@ -568,7 +568,7 @@ export class ControlsComponent {
 <script src="../js/libs/htmlparser.js"></script>
 <script src="../js/libs/deep-iterator.js"></script>
 <script>
-        var COMPONENT_TEMPLATE = '<div><ng-container hraFeature="controls">  @if (autoplay()) {    <button      mat-icon-button      class="pause-button"      hraFeature="pause-slides"      hraClickEvent      [attr.aria-label]="playing() ? \'Pause slideshow\' : \'Play slideshow\'"      (click)="playing.set(!playing())"    >      <mat-icon>{{ playing() ? \'pause\' : \'play_arrow\' }}</mat-icon>    </button>  }  <button mat-icon-button class="prev-button" hraFeature="previous-slide" hraClickEvent #prevButton>    <mat-icon>chevron_left</mat-icon>  </button>  <div class="pagination-container" hraFeature="slide-dot" hraClickEvent #paginationContainer></div>  <button mat-icon-button class="next-button" hraFeature="next-slide" hraClickEvent #nextButton>    <mat-icon>chevron_right</mat-icon>  </button></ng-container></div>'
+        var COMPONENT_TEMPLATE = '<div><ng-container hraFeature="controls">  @if (autoplay()) {    <button      mat-icon-button      class="pause-button"      hraFeature="pause-slides"      hraClickEvent      [attr.aria-label]="playing() ? \'Pause slideshow\' : \'Play slideshow\'"      (click)="playing.set(!playing())"    >      <mat-icon [fontIcon]="playing() ? \'pause\' : \'play_arrow\'" />    </button>  }  <button mat-icon-button class="prev-button" hraFeature="previous-slide" hraClickEvent #prevButton>    <mat-icon fontIcon="chevron_left" />  </button>  <div class="pagination-container" hraFeature="slide-dot" hraClickEvent #paginationContainer></div>  <button mat-icon-button class="next-button" hraFeature="next-slide" hraClickEvent #nextButton>    <mat-icon fontIcon="chevron_right" />  </button></ng-container></div>'
     var COMPONENTS = [{'name': 'AppComponent', 'selector': 'hra-portal'},{'name': 'CarouselComponent', 'selector': 'hra-carousel'},{'name': 'ContentComponent', 'selector': 'hra-carousel-content'},{'name': 'ControlsComponent', 'selector': 'hra-carousel-controls'},{'name': 'CountInfoComponent', 'selector': 'hra-count-info'},{'name': 'DataViewerWithQueryParamsComponent', 'selector': 'hra-data-viewer-with-query-params'},{'name': 'LandingPageComponent', 'selector': 'hra-landing-page'},{'name': 'PublicationsPageComponent', 'selector': 'hra-publications-page'},{'name': 'ReleaseNotesVersionSelectorComponent', 'selector': 'hra-release-notes-version-selector'},{'name': 'SectionCardsComponent', 'selector': 'hra-section-cards'},{'name': 'SummaryStatisticsTableComponent', 'selector': 'hra-summary-statistics-table'}];
     var DIRECTIVES = [];
     var ACTUAL_COMPONENT = {'name': 'ControlsComponent'};

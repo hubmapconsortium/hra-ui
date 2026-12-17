@@ -593,7 +593,7 @@ export class SummaryStatisticsTableComponent {
     hraClickEvent
     (click)&#x3D;&quot;download()&quot;
   &gt;
-    &lt;mat-icon&gt;download&lt;/mat-icon&gt;
+    &lt;mat-icon fontIcon&#x3D;&quot;download&quot; /&gt;
   &lt;/button&gt;
   &lt;hra-table [csvUrl]&#x3D;&quot;csvUrl()&quot; [columns]&#x3D;&quot;columns()&quot; [rows]&#x3D;&quot;rows()&quot; /&gt;
 &lt;/ng-container&gt;
@@ -626,7 +626,7 @@ export class SummaryStatisticsTableComponent {
 <script src="../js/libs/htmlparser.js"></script>
 <script src="../js/libs/deep-iterator.js"></script>
 <script>
-        var COMPONENT_TEMPLATE = '<div><ng-container hraFeature="summary-statistics">  <button    mat-icon-button    class="download"    hraPlainTooltip="Download data"    hraFeature="download"    hraClickEvent    (click)="download()"  >    <mat-icon>download</mat-icon>  </button>  <hra-table [csvUrl]="csvUrl()" [columns]="columns()" [rows]="rows()" /></ng-container></div>'
+        var COMPONENT_TEMPLATE = '<div><ng-container hraFeature="summary-statistics">  <button    mat-icon-button    class="download"    hraPlainTooltip="Download data"    hraFeature="download"    hraClickEvent    (click)="download()"  >    <mat-icon fontIcon="download" />  </button>  <hra-table [csvUrl]="csvUrl()" [columns]="columns()" [rows]="rows()" /></ng-container></div>'
     var COMPONENTS = [{'name': 'AppComponent', 'selector': 'hra-portal'},{'name': 'CarouselComponent', 'selector': 'hra-carousel'},{'name': 'ContentComponent', 'selector': 'hra-carousel-content'},{'name': 'ControlsComponent', 'selector': 'hra-carousel-controls'},{'name': 'CountInfoComponent', 'selector': 'hra-count-info'},{'name': 'DataViewerWithQueryParamsComponent', 'selector': 'hra-data-viewer-with-query-params'},{'name': 'LandingPageComponent', 'selector': 'hra-landing-page'},{'name': 'PublicationsPageComponent', 'selector': 'hra-publications-page'},{'name': 'ReleaseNotesVersionSelectorComponent', 'selector': 'hra-release-notes-version-selector'},{'name': 'SectionCardsComponent', 'selector': 'hra-section-cards'},{'name': 'SummaryStatisticsTableComponent', 'selector': 'hra-summary-statistics-table'}];
     var DIRECTIVES = [];
     var ACTUAL_COMPONENT = {'name': 'SummaryStatisticsTableComponent'};
