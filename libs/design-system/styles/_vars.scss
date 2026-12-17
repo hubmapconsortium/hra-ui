@@ -213,6 +213,14 @@ $corner-medium: var(--mat-sys-corner-medium);
 $corner-none: var(--mat-sys-corner-none);
 $corner-small: var(--mat-sys-corner-small);
 
+// Motion: Material 3 durations and easings, which Material keeps internal. Interim until AtlasNG adds motion tokens
+// (cns-iu/AtlasNG#707)
+$motion-duration-short2: 100ms;
+$motion-duration-short4: 200ms;
+$motion-easing-linear: linear;
+$motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+$motion-easing-emphasized-decelerate: cubic-bezier(0.05, 0.7, 0.1, 1);
+
 // Arrows
 $arrow-color: var(--mat-sort-arrow-color);
 

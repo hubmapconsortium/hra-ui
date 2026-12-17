@@ -217,6 +217,7 @@ export const appRoutes: Route[] = [
   },
   {
     path: 'publications',
+    title: 'Publications',
     component: PublicationsPageComponent,
     resolve: {
       publications: createJsonSpecResolver(HRA_PUBLICATIONS_URL, PublicationDataSchema),
@@ -234,10 +235,11 @@ export const appRoutes: Route[] = [
     pathMatch: 'full',
     // Preferably this would redirect to the latest version based on the versions data
     // But it is not available at this point. Async redirectTo may become available in angular 20
-    redirectTo: '/release-notes/v2.5',
+    redirectTo: '/release-notes/v2.6',
   },
   {
     path: 'release-notes/:version',
+    title: (route) => `Release Notes ${route.params['version']}`,
     component: ContentPageComponent,
     resolve: {
       versions: createYamlSpecResolver('assets/content/release-notes-page/versions.yaml', ReleaseNotesVersionsSchema),
@@ -329,9 +331,11 @@ export const appRoutes: Route[] = [
   // Error pages and redirects
   {
     path: '**',
+    title: 'Page Not Found',
     component: NotFoundPageComponent,
     data: {
       siteNavigation: false,
+      robots: 'noindex',
     },
   },
 ];

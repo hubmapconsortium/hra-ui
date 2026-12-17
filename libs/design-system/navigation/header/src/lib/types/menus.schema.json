@@ -11,7 +11,14 @@
         "menus": {
           "type": "array",
           "items": {
-            "$ref": "#/$defs/HeaderMenu"
+            "anyOf": [
+              {
+                "$ref": "#/$defs/HeaderMenu"
+              },
+              {
+                "$ref": "#/$defs/HeaderMenuLink"
+              }
+            ]
           }
         }
       },
@@ -162,6 +169,35 @@
       },
       "required": [
         "type"
+      ],
+      "additionalProperties": false
+    },
+    "HeaderMenuLink": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "const": "link"
+        },
+        "id": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "external": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "type",
+        "id",
+        "label",
+        "url"
       ],
       "additionalProperties": false
     }

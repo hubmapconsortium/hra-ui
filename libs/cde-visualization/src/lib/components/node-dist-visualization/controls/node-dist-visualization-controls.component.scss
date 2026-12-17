@@ -1,4 +1,4 @@
-@use '../../../../../../../libs/design-system/styles/vars';
+@use '@angular/material' as mat;
 
 :host {
   display: flex;
@@ -10,19 +10,12 @@
   }
 }
 
-// Over the visualization, each control sits on its own raised surface, so it reads over any cell colors
-:host(.floating) {
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.5rem;
-
-  .delete {
-    margin-right: 0;
-  }
-
-  .delete,
+::ng-deep {
   mat-button-toggle-group {
-    background-color: vars.$surface-container;
-    box-shadow: var(--mat-sys-level3);
+    @include mat.button-toggle-overrides(
+      (
+        height: 1.3125rem,
+      )
+    );
   }
 }
