@@ -17,63 +17,49 @@
     </p>
   </hra-info-message-indicator>
 
-  <!-- CARDS -->
-  <div class="cards">
-    <!-- CARD 1 -->
-    <hra-workflow-card hraFeature="upload" tagline="Upload" class="card card-1" [class.card-with-file]="file">
-      <p class="card-text">
-        Upload an existing extraction site made with the Registration User Interface (RUI) in the JSON format or use the
-        sample file.
-      </p>
+  <section class="card" hraFeature="upload" aria-labelledby="upload-heading">
+    <div class="header">
+      <h2 class="heading" id="upload-heading">
+        <span class="eyebrow">Option 1<span class="cdk-visually-hidden">:</span></span>
+        <span class="card-title">Upload</span>
+      </h2>
+      <p class="description">Upload an extraction site saved from the RUI.</p>
+    </div>
 
-      <div class="buttons-container">
-        @if (file; as f) {
-          <div class="file-buttons">
-            <hra-delete-file-button [fileName]="f.name" (cancelLoad)="file = undefined" />
-            <button
-              hraClickEvent
-              hraFeature="predict"
-              mat-flat-button
-              hraPrimaryButton
-              hraButtonSize="large"
-              (click)="onPredictClicked()"
-            >
-              Predict
-            </button>
-          </div>
-        } @else {
-          <div class="buttons">
-            <button
-              hraClickEvent
-              hraFeature="use-sample"
-              mat-button
-              hraButtonSize="medium"
-              (click)="onUseSampleClicked()"
-            >
-              Use sample
-            </button>
-            <input
-              type="file"
-              accept="application/json"
-              style="display: none"
-              data-testid="file-input"
-              (change)="onFileSelected($event)"
-              #fileInput
-            />
-            <button
-              hraClickEvent
-              hraFeature="upload-file"
-              mat-button
-              hraButtonSize="medium"
-              (click)="fileInput.click()"
-            >
-              Upload file
-            </button>
-          </div>
-        }
-      </div>
-    </hra-workflow-card>
-  </div>
+    <div class="actions">
+      @if (file; as f) {
+        <hra-delete-file-button [fileName]="f.name" (cancelLoad)="file = undefined" />
+        <button mat-flat-button hraFeature="predict" hraClickEvent (click)="onPredictClicked()">Predict</button>
+      } @else {
+        <button mat-flat-button hraFeature="use-sample" hraClickEvent (click)="onUseSampleClicked()">
+          Use example
+        </button>
+        <input
+          type="file"
+          accept="application/json"
+          style="display: none"
+          data-testid="file-input"
+          (change)="onFileSelected($event)"
+          #fileInput
+        />
+        <button mat-stroked-button hraFeature="upload-file" hraClickEvent (click)="fileInput.click()">
+          <mat-icon fontIcon="upload" />
+          Upload JSON
+        </button>
+        <a
+          mat-button
+          hraFeature="view-sample"
+          hraClickEvent
+          target="_blank"
+          rel="noopener noreferrer"
+          [href]="exampleFileUrl"
+        >
+          View template<span class="cdk-visually-hidden"> for extraction sites (opens in a new tab)</span>
+          <mat-icon iconPositionEnd fontIcon="open_in_new" />
+        </a>
+      }
+    </div>
+  </section>
 
   <section class="card" hraFeature="create" aria-labelledby="create-heading">
     <div class="header">

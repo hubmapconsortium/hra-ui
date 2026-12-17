@@ -2,14 +2,13 @@ import { OverlayModule } from '@angular/cdk/overlay';
 import { DOCUMENT } from '@angular/common';
 import { httpResource, HttpResourceRef } from '@angular/common/http';
 import { ChangeDetectionStrategy, Component, inject, InjectionToken, Renderer2 } from '@angular/core';
+import { MatButtonModule } from '@angular/material/button';
 import { MatIconModule } from '@angular/material/icon';
 import { Router, RouterModule } from '@angular/router';
 import { assetUrl } from '@hra-ui/common/url';
-import { ButtonsModule } from '@hra-ui/design-system/buttons';
 import { DeleteFileButtonComponent } from '@hra-ui/design-system/buttons/delete-file-button';
 import { IconComponent } from '@hra-ui/design-system/icons';
 import { InfoMessageIndicatorComponent } from '@hra-ui/design-system/indicators/message-indicator/info-message-indicator';
-import { WorkflowCardModule } from '@hra-ui/design-system/workflow-card';
 import { HraPopPredictionsService } from '../../../services/hra-pop-predictions/hra-pop-predictions.service';
 import { EmbeddedRuiComponent } from './rui/embedded-rui.component';
 import { HraCommonModule } from '@hra-ui/common';
@@ -19,6 +18,10 @@ const SCRIPT_URL = 'https://cdn.humanatlas.io/ui/ccf-rui/wc.js';
 
 /** RUI style URL */
 const STYLE_URL = 'https://cdn.humanatlas.io/ui/ccf-rui/styles.css';
+
+/** Extraction site template on GitHub, the same file as the example */
+const EXAMPLE_FILE_URL =
+  'https://github.com/x-atlas-consortia/hra-apps/blob/main/applications/us1-spatial-to-cell/registration-data.json';
 
 /** Sample JSON file URL */
 export const SAMPLE_JSON_FILE_URL = new InjectionToken<string>('', {
@@ -40,7 +43,7 @@ function loadSampleFileFactory(): HttpResourceRef<File | undefined> {
   const fileUrl = inject(SAMPLE_JSON_FILE_URL);
   const url = assetUrl(fileUrl);
   return httpResource.text(url, {
-    parse: (content) => new File([content], 'sample.json', { type: 'application/json' }),
+    parse: (content) => new File([content], 'example.json', { type: 'application/json' }),
   });
 }
 
@@ -50,12 +53,11 @@ function loadSampleFileFactory(): HttpResourceRef<File | undefined> {
 @Component({
   selector: 'hra-cell-population-predictor',
   imports: [
-    ButtonsModule,
     HraCommonModule,
+    MatButtonModule,
     MatIconModule,
     OverlayModule,
     RouterModule,
-    WorkflowCardModule,
     DeleteFileButtonComponent,
     EmbeddedRuiComponent,
     IconComponent,
@@ -68,6 +70,9 @@ function loadSampleFileFactory(): HttpResourceRef<File | undefined> {
 export class CellPopulationPredictorComponent {
   /** File */
   protected file?: File = undefined;
+
+  /** Extraction site template link */
+  protected readonly exampleFileUrl = EXAMPLE_FILE_URL;
 
   /** Sample file */
   private readonly sampleFile = inject(SAMPLE_JSON_FILE).value.asReadonly();
@@ -110,7 +115,7 @@ export class CellPopulationPredictorComponent {
     this.file = file;
   }
 
-  /** Use sample JSON file */
+  /** Use the example JSON file */
   async onUseSampleClicked(): Promise<void> {
     this.file = this.sampleFile();
   }
