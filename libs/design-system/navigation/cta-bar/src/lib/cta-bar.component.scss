@@ -3,46 +3,37 @@
 
 :host {
   display: flex;
-  padding: 0.25rem var(--hra-header-horizontal-padding, 0.5rem) 0.25rem 0;
+  align-items: center;
+  padding-inline-end: var(--hra-header-horizontal-padding, 0.5rem);
   background-color: vars.$inverse-surface;
 
   .content {
     display: flex;
-    flex-direction: column;
     flex-grow: 1;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+    padding-inline-start: 1rem;
     @include utils.use-font(body, medium);
 
     .description {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
       color: vars.$inverse-on-surface;
-      padding: 0.5rem 0 0 1rem;
     }
 
     .action {
       display: flex;
+      flex-shrink: 0;
       align-items: center;
       color: vars.$inverse-primary;
-      gap: 0.25rem;
       height: 2.5rem;
-      padding: 0 1rem;
+      padding: 0 0.5rem;
 
       mat-icon {
         color: vars.$inverse-primary;
       }
     }
-
-    @media (min-width: 535px) {
-      flex-direction: row;
-      justify-content: center;
-      align-items: center;
-      padding: 0 1rem 0 0;
-
-      .description {
-        padding: 0;
-      }
-    }
-  }
-
-  @media (min-width: 535px) {
-    padding-block: 0;
   }
 }
