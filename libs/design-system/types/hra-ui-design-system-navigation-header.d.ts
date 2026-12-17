@@ -103,7 +103,13 @@ interface CtaConfig {
     description: string;
     /** Action url */
     url: string;
+    /** Whether the url is on another site and opens in a new tab */
+    external?: boolean;
 }
+/** Header bar height in pixels, for inputs that take a number. Matches `--hra-header-height` */
+declare const HEADER_HEIGHT_PX = 56;
+/** Breadcrumb row height in pixels, with the divider above it. Matches `--hra-header-breadcrumbs-height` */
+declare const HEADER_BREADCRUMBS_HEIGHT_PX = 41;
 /**
  * Global navigation header.
  * Includes a call to action bar, navigation menus, breadcrumbs, and a progress bar.
@@ -289,5 +295,5 @@ declare const HUBMAP_MENU: HubmapMenuGroup[];
 /** Menus objects */
 declare const MENUS: (Menu | MenuLink)[];
 
-export { HUBMAP_MENU as DEFAULT_HUBMAP_MENU, MENUS as DEFAULT_MENUS, HeaderComponent };
+export { HUBMAP_MENU as DEFAULT_HUBMAP_MENU, MENUS as DEFAULT_MENUS, HEADER_BREADCRUMBS_HEIGHT_PX, HEADER_HEIGHT_PX, HeaderComponent };
 export type { CtaConfig, HubmapMenu, HubmapMenuGroup, HubmapMenuItem, Menu, MenuDivider, MenuGroup, MenuItem, MenuLink };

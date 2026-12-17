@@ -267,7 +267,7 @@
                 </tr>
                         <tr>
                             <td class="col-md-4">
-                                <div class="io-line">Defined in <a href="" data-line="80" class="link-to-prism">src/app/app.component.ts:80</a></div>
+                                <div class="io-line">Defined in <a href="" data-line="81" class="link-to-prism">src/app/app.component.ts:81</a></div>
                             </td>
                         </tr>
 
@@ -334,7 +334,7 @@
                 </tr>
                     <tr>
                         <td class="col-md-4">
-                                <div class="io-line">Defined in <a href="" data-line="63" class="link-to-prism">src/app/app.component.ts:63</a></div>
+                                <div class="io-line">Defined in <a href="" data-line="64" class="link-to-prism">src/app/app.component.ts:64</a></div>
                         </td>
                     </tr>
 
@@ -373,7 +373,7 @@
                 </tr>
                     <tr>
                         <td class="col-md-4">
-                                <div class="io-line">Defined in <a href="" data-line="47" class="link-to-prism">src/app/app.component.ts:47</a></div>
+                                <div class="io-line">Defined in <a href="" data-line="48" class="link-to-prism">src/app/app.component.ts:48</a></div>
                         </td>
                     </tr>
 
@@ -404,6 +404,7 @@ import { CustomScrollService } from &#x27;@hra-ui/common/custom-scroll&#x27;;
 import { LinkDirective } from &#x27;@hra-ui/common/router-ext&#x27;;
 import { ButtonsModule } from &#x27;@hra-ui/design-system/buttons&#x27;;
 import { NavigationModule } from &#x27;@hra-ui/design-system/navigation&#x27;;
+import { HEADER_BREADCRUMBS_HEIGHT_PX, HEADER_HEIGHT_PX } from &#x27;@hra-ui/design-system/navigation/header&#x27;;
 import { PlainTooltipDirective } from &#x27;@hra-ui/design-system/tooltips/plain-tooltip&#x27;;
 import { createNotifier } from &#x27;ngxtension/create-notifier&#x27;;
 import { CRUMBS_DATA_KEY, removeLastCrumbRoute, ROOT_CRUMBS } from &#x27;./shared/resolvers/crumbs.resolver&#x27;;
@@ -481,7 +482,7 @@ export class AppComponent extends BaseApplicationComponent {
     inject(Router).initialNavigation();
 
     const scroller &#x3D; inject(ViewportScroller);
-    scroller.setOffset([0, 113 + 24]);
+    scroller.setOffset([0, HEADER_HEIGHT_PX + HEADER_BREADCRUMBS_HEIGHT_PX + 24]);
   }
 }
 </code></pre>

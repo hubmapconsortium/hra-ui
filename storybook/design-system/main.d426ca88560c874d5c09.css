@@ -517,6 +517,9 @@ markdown ol {
 
 html {
   color-scheme: light only;
+  --hra-header-height: 3.5rem;
+  --hra-header-breadcrumbs-height: calc(2.5rem + 1px);
+  --hra-header-horizontal-padding: 0.5rem;
   --mat-sys-background: #f8fafc;
   --mat-sys-error: #883700;
   --mat-sys-error-container: #ffe8d8;
