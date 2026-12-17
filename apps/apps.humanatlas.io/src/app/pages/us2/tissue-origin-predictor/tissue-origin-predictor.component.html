@@ -97,21 +97,31 @@
         </mat-form-field>
       </div>
     </hra-workflow-card>
+  </div>
 
-    <!-- CARD 3 -->
-    <hra-workflow-card hraFeature="predict-tissue-origin" tagline="Predict Tissue Origin" step="3" class="card card-3">
-      @if (file === undefined) {
-        <hra-error-indicator class="error-message" [errors]="['Please upload a dataset.']" />
-      }
+  <section class="card" hraFeature="predict-tissue-origin" aria-labelledby="predict-heading">
+    <div class="header">
+      <h2 class="heading" id="predict-heading">
+        <hra-step-indicator class="step-number" aria-hidden="true" [value]="3" />
+        <span class="cdk-visually-hidden">Step 3 of 3: </span>
+        <span class="card-title">Predict tissue origin</span>
+      </h2>
+    </div>
+
+    @if (file === undefined) {
+      <hra-error-indicator [errors]="['Please upload a dataset.']" />
+    }
+
+    <div class="actions">
       <button
-        hraClickEvent
-        hraFeature="predict"
         mat-flat-button
+        hraFeature="predict"
+        hraClickEvent
         [disabled]="file === undefined || isNavigating()"
         (click)="onPredictClicked()"
       >
         Predict
       </button>
-    </hra-workflow-card>
-  </div>
+    </div>
+  </section>
 </div>

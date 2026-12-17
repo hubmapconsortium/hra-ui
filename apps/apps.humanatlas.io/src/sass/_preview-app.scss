@@ -50,4 +50,60 @@
       @include utils.text-wrap-pretty();
     }
   }
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    width: 100%;
+    padding: 2rem;
+    background-color: vars.$surface-container-low;
+    border: 1px solid vars.$outline-variant;
+    border-radius: vars.$corner-large;
+    box-shadow: var(--mat-sys-level1);
+
+    @media (max-width: 599.98px) {
+      padding: 1.5rem;
+    }
+  }
+
+  .header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    .heading {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin: 0;
+    }
+
+    // AtlasNG HRA's tertiary and on-tertiary; hra-ui's tertiary is red
+    .step-number ::ng-deep .step-number {
+      background-color: light-dark(#4b4b5e, #c6c4db);
+      color: light-dark(#ffffff, #2f2f41);
+      @include utils.use-font(title, small);
+    }
+
+    .card-title {
+      color: vars.$on-surface;
+      text-wrap: balance;
+      @include utils.use-font(title, large);
+    }
+
+    .description {
+      margin: 0;
+      color: vars.$on-surface-variant;
+      @include utils.use-font(body, large);
+      @include utils.text-wrap-pretty();
+    }
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+  }
 }
