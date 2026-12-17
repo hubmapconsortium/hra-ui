@@ -11,6 +11,7 @@ import { ButtonsModule } from '@hra-ui/design-system/buttons';
 import { DeleteFileButtonComponent } from '@hra-ui/design-system/buttons/delete-file-button';
 import { IconComponent } from '@hra-ui/design-system/icons';
 import { ErrorIndicatorComponent } from '@hra-ui/design-system/indicators/error-indicator';
+import { StepIndicatorComponent } from '@hra-ui/design-system/indicators/step-indicator';
 import { PlainTooltipDirective } from '@hra-ui/design-system/tooltips/plain-tooltip';
 import { WorkflowCardModule } from '@hra-ui/design-system/workflow-card';
 import {
@@ -65,6 +66,7 @@ const SAMPLE_URL_LINK =
     IconComponent,
     MatInputModule,
     PlainTooltipDirective,
+    StepIndicatorComponent,
   ],
   templateUrl: './tissue-origin-predictor.component.html',
   styleUrl: './tissue-origin-predictor.component.scss',

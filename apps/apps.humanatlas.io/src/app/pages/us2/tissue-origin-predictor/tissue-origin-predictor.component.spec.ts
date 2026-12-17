@@ -27,6 +27,14 @@ describe('TissueOriginPredictorComponent', () => {
     expect(screen.getByRole('heading', { level: 1, name: 'Tissue Origin Predictor' })).toBeInTheDocument();
   });
 
+  it('should name the predict card heading with its step', async () => {
+    await render(TissueOriginPredictorComponent, { imports, providers });
+
+    expect(
+      screen.getByRole('heading', { level: 2, name: /^Step 3 of 3: ?Predict tissue origin$/ }),
+    ).toBeInTheDocument();
+  });
+
   it('should use user uploaded file when user clicks on the Upload File', async () => {
     const mockCSVFile = new File([''], 'uploaded-file.csv', { type: 'text/csv' });
 
