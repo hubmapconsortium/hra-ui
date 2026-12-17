@@ -1,24 +1,19 @@
+@use 'preview-app';
 @use 'utils';
 @use 'vars';
 
 :host {
-  display: block;
-  width: 100%;
-  max-width: 58.75rem;
-  margin: 10rem auto;
-  padding: 0 1rem;
+  @include preview-app.styles();
 
-  .notice .notice-text {
-    margin: 0;
-    @include utils.use-font(body, medium);
+  .notice {
+    width: 100%;
+    margin-bottom: 1rem;
+
+    .notice-text {
+      margin: 0;
+      @include utils.use-font(body, medium);
+    }
   }
-}
-
-.info-text {
-  margin-top: 3.5rem;
-  font: vars.$body-large;
-  letter-spacing: vars.$body-large-tracking;
-  color: vars.$on-secondary-container;
 }
 
 .cards {
