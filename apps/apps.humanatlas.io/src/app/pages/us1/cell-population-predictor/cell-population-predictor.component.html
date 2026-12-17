@@ -28,10 +28,10 @@
 
     <div class="actions">
       @if (file; as f) {
-        <hra-delete-file-button [fileName]="f.name" (cancelLoad)="file = undefined" />
+        <hra-delete-file-button [fileName]="f.name" (cancelLoad)="clearFile()" />
         <button mat-flat-button hraFeature="predict" hraClickEvent (click)="onPredictClicked()">Predict</button>
       } @else {
-        <button mat-flat-button hraFeature="use-sample" hraClickEvent (click)="onUseSampleClicked()">
+        <button mat-flat-button hraFeature="use-sample" hraClickEvent (click)="onUseSampleClicked()" #useExampleButton>
           Use example
         </button>
         <input
@@ -71,7 +71,13 @@
     </div>
 
     <div class="actions">
-      <button mat-flat-button hraFeature="create-tissue-extraction-site" hraClickEvent (click)="ruiOpen = true">
+      <button
+        mat-flat-button
+        hraFeature="create-tissue-extraction-site"
+        hraClickEvent
+        (click)="ruiOpen = true"
+        #createButton
+      >
         <mat-icon fontIcon="add_circle" />
         Create
       </button>
@@ -88,8 +94,8 @@
       >
         <hra-embedded-rui
           [supportedOrgans]="supportedOrgans.value()"
-          (locationCreated)="onFileCreated($event); ruiOpen = false"
-          (closed)="ruiOpen = false"
+          (locationCreated)="onFileCreated($event)"
+          (closed)="onRuiClosed()"
         />
       </ng-template>
     </div>
