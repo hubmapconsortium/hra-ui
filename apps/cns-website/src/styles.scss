@@ -8,6 +8,11 @@
 @use 'animate.css';
 @use 'vars';
 
+// The design system's `light-dark()` colors follow this, so they match the CNS dark theme
+html {
+  color-scheme: light dark;
+}
+
 @include utils.global-styles() {
   @include theming.theme(cns.$theme, cns-typography.$overrides);
   @include cns-typography.custom-variants();
