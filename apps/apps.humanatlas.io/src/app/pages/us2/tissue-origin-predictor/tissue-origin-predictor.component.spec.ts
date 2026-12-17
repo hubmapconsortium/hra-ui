@@ -1,6 +1,6 @@
 import { provideHttpClient } from '@angular/common/http';
 import { provideHttpClientTesting } from '@angular/common/http/testing';
-import { signal } from '@angular/core';
+import { ApplicationRef, signal } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { render, screen } from '@testing-library/angular';
 import userEvent from '@testing-library/user-event';
@@ -56,6 +56,24 @@ describe('TissueOriginPredictorComponent', () => {
 
     const file = screen.getByText('uploaded-file.csv');
     expect(file).toBeInTheDocument();
+  });
+
+  it('should move focus to the delete button after loading a file, and back after deleting it', async () => {
+    const mockFile = new File([''], 'example.csv', { type: 'text/plain' });
+
+    await render(TissueOriginPredictorComponent, {
+      imports,
+      providers: [...providers, { provide: SAMPLE_FILE, useValue: { value: { asReadonly: () => signal(mockFile) } } }],
+    });
+    const appRef = TestBed.inject(ApplicationRef);
+
+    await userEvent.click(screen.getByRole('button', { name: 'Use example' }));
+    appRef.tick();
+    expect(screen.getByRole('button', { name: 'Delete file' })).toHaveFocus();
+
+    await userEvent.click(screen.getByRole('button', { name: 'Delete file' }));
+    appRef.tick();
+    expect(screen.getByRole('button', { name: 'Use example' })).toHaveFocus();
   });
 
   it('should use the example file when user clicks on the Use example button', async () => {
