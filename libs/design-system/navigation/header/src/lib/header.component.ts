@@ -41,6 +41,11 @@ export interface CtaConfig {
   url: string;
 }
 
+/** Header bar height in pixels, for inputs that take a number. Matches `--hra-header-height` */
+export const HEADER_HEIGHT_PX = 56;
+/** Breadcrumb row height in pixels, with the divider above it. Matches `--hra-header-breadcrumbs-height` */
+export const HEADER_BREADCRUMBS_HEIGHT_PX = 41;
+
 /** Position of the mobile menu overlay */
 const MOBILE_MENU_POSITIONS: ConnectedPosition[] = [
   { originX: 'start', originY: 'bottom', overlayX: 'start', overlayY: 'top' },

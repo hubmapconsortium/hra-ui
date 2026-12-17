@@ -43,7 +43,7 @@
 
   .accordion {
     display: block;
-    padding: 0.5rem;
+    padding: 0.5rem var(--hra-header-horizontal-padding, 0.5rem);
   }
 
   .category-divider {
@@ -101,7 +101,7 @@
     &::after {
       content: '';
       position: absolute;
-      inset: 0 -0.5rem;
+      inset: 0 calc(-1 * var(--hra-header-horizontal-padding, 0.5rem));
       z-index: -1;
       background-color: vars.$surface-bright;
       pointer-events: none;

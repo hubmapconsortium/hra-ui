@@ -19,7 +19,7 @@
   .main {
     display: flex;
     flex: 1;
-    height: calc(100vh - 7.125rem);
+    height: calc(100vh - var(--hra-header-height) - var(--hra-header-breadcrumbs-height) - 1px);
     background-color: vars.$surface-container-low;
 
     ftu-tissue-library-behavior {

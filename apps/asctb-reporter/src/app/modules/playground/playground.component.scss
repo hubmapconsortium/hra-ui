@@ -1,5 +1,5 @@
 app-tree::ng-deep > div {
-  height: calc(100vh - 15.2rem) !important;
+  height: calc(100vh - var(--hra-header-height) - var(--hra-header-breadcrumbs-height) - 8.1rem) !important;
 }
 
 .jexcel_about {

@@ -10,6 +10,7 @@ import { CustomScrollService } from '@hra-ui/common/custom-scroll';
 import { LinkDirective } from '@hra-ui/common/router-ext';
 import { ButtonsModule } from '@hra-ui/design-system/buttons';
 import { NavigationModule } from '@hra-ui/design-system/navigation';
+import { HEADER_BREADCRUMBS_HEIGHT_PX, HEADER_HEIGHT_PX } from '@hra-ui/design-system/navigation/header';
 import { PlainTooltipDirective } from '@hra-ui/design-system/tooltips/plain-tooltip';
 import { createNotifier } from 'ngxtension/create-notifier';
 import { CRUMBS_DATA_KEY, removeLastCrumbRoute, ROOT_CRUMBS } from './shared/resolvers/crumbs.resolver';
@@ -87,6 +88,6 @@ export class AppComponent extends BaseApplicationComponent {
     inject(Router).initialNavigation();
 
     const scroller = inject(ViewportScroller);
-    scroller.setOffset([0, 113 + 24]);
+    scroller.setOffset([0, HEADER_HEIGHT_PX + HEADER_BREADCRUMBS_HEIGHT_PX + 24]);
   }
 }

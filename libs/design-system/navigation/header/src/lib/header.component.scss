@@ -20,7 +20,7 @@
     .navigation {
       display: flex;
       align-items: center;
-      padding: 0 0.75rem;
+      padding: 0 var(--hra-header-horizontal-padding, 0.5rem);
 
       .filler {
         flex-grow: 1;
@@ -28,7 +28,11 @@
     }
 
     .menus {
-      height: 4.5rem;
+      height: var(--hra-header-height, 3.5rem);
+
+      hra-brand-logo {
+        --hra-brand-logo-height: 2.5rem;
+      }
     }
 
     // Sized like AtlasNG's header shell divider

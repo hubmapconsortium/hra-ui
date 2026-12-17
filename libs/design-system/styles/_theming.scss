@@ -10,6 +10,11 @@
 @mixin theme($theme, $overrides: typography.$overrides) {
   // Keeps embedded web components out of browser auto-dark modes on host pages
   color-scheme: light only;
+  // Header bar, and its breadcrumb row with the divider above it, for layouts that fill or stick below the header
+  --hra-header-height: 3.5rem;
+  --hra-header-breadcrumbs-height: calc(2.5rem + 1px);
+  // Side padding of the header bar, breadcrumb row, CTA bar, and mobile menu
+  --hra-header-horizontal-padding: 0.5rem;
   @include mat.theme($theme, $overrides: $overrides);
   @include typography.custom-variants();
   @include overrides.button-toggle-overrides();

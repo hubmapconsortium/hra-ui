@@ -19,7 +19,7 @@
     flex-direction: column;
     justify-content: center;
     padding: 6rem 2.5rem;
-    min-height: calc(100vh - 113px);
+    min-height: calc(100vh - var(--hra-header-height) - var(--hra-header-breadcrumbs-height));
   }
 
   .visualize {

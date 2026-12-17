@@ -3,10 +3,11 @@
 
 :host {
   display: flex;
-  height: calc(100vh - 4.5rem - 1px);
+  // Small screens hide the header breadcrumb row but keep its divider
+  height: calc(100vh - var(--hra-header-height) - 1px);
 
   @media (min-width: 640px) {
-    height: calc(100vh - 7rem - 1px);
+    height: calc(100vh - var(--hra-header-height) - var(--hra-header-breadcrumbs-height));
   }
 
   @include mat.sidenav-overrides(

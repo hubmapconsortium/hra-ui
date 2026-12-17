@@ -386,7 +386,7 @@ describe('MainPageComponent', () => {
     window.dispatchEvent(new Event('resize'));
 
     // instance['setScrollViewportHeight']();
-    expect(instance.scrollHeight()).toBe(701);
+    expect(instance.scrollHeight()).toBe(717);
   });
 
   it('should calculate scroll height on a small screen', async () => {
@@ -405,7 +405,7 @@ describe('MainPageComponent', () => {
     window.dispatchEvent(new Event('resize'));
 
     // instance['setScrollViewportHeight']();
-    expect(instance.scrollHeight()).toBe(741);
+    expect(instance.scrollHeight()).toBe(757);
   });
 
   it('should attach download options to a row', async () => {

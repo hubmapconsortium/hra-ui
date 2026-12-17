@@ -1,5 +1,5 @@
 import { HttpClient } from '@angular/common/http';
-import { ChangeDetectionStrategy, Component, effect, inject, input, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, effect, inject, input, signal } from '@angular/core';
 import { ReactiveFormsModule, UntypedFormControl } from '@angular/forms';
 import { MatFormFieldModule } from '@angular/material/form-field';
 import { MatInputModule } from '@angular/material/input';
@@ -12,6 +12,7 @@ import { ButtonsModule } from '@hra-ui/design-system/buttons';
 import { IconsModule } from '@hra-ui/design-system/icons';
 import { ResultsIndicatorComponent } from '@hra-ui/design-system/indicators/results-indicator';
 import { NavigationModule } from '@hra-ui/design-system/navigation';
+import { HEADER_BREADCRUMBS_HEIGHT_PX, HEADER_HEIGHT_PX } from '@hra-ui/design-system/navigation/header';
 import { TableColumn, TableComponent, TableRow } from '@hra-ui/design-system/table';
 import { catchError, fromEvent, of } from 'rxjs';
 
@@ -78,6 +79,10 @@ export class MainPageComponent {
   protected isWideScreen = watchBreakpoint('(min-width: 1100px)');
   /** Whether the user is on a small screen */
   protected isSmallScreen = watchBreakpoint('(max-width: 639px)');
+  /** Sidenav gap below the header. Small screens hide the breadcrumb row but keep its divider */
+  protected readonly sidenavTopGap = computed(() =>
+    this.isSmallScreen() ? HEADER_HEIGHT_PX + 1 : HEADER_HEIGHT_PX + HEADER_BREADCRUMBS_HEIGHT_PX,
+  );
 
   /** Raw digital objects data */
   readonly data = input.required<DigitalObjectsJsonLd>();
@@ -274,6 +279,6 @@ export class MainPageComponent {
    * Sets the table scrollbar viewport height according to the screen size.
    */
   private setScrollViewportHeight(): void {
-    this.scrollHeight.set(window.innerHeight - (this.isSmallScreen() ? 259 : 299));
+    this.scrollHeight.set(window.innerHeight - (this.sidenavTopGap() + 186));
   }
 }

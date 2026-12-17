@@ -17,7 +17,7 @@
       [mode]="!isWideScreen() ? 'over' : 'side'"
       [opened]="isWideScreen()"
       [fixedInViewport]="true"
-      [fixedTopGap]="isSmallScreen() ? 73 : 113"
+      [fixedTopGap]="sidenavTopGap()"
       #sidenav
     >
       <hra-filter-menu

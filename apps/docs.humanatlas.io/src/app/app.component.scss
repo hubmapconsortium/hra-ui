@@ -24,8 +24,9 @@
       }
 
       &.cta-active {
-        --hra-table-of-contents-layout-top-offset: 10rem;
-        --hra-site-navigation-top-offset: 7.5rem;
+        // The CTA bar adds 2.5rem to the header
+        --hra-table-of-contents-layout-top-offset: calc(var(--hra-header-height) + 2.5rem + 2.5rem);
+        --hra-site-navigation-top-offset: calc(var(--hra-header-height) + 2.5rem);
       }
     }
   }
