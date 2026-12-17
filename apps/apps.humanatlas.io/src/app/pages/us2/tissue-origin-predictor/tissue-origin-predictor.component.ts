@@ -2,18 +2,18 @@ import { HraCommonModule } from '@hra-ui/common';
 import { httpResource, HttpResourceRef } from '@angular/common/http';
 import { ChangeDetectionStrategy, Component, computed, inject, InjectionToken, input } from '@angular/core';
 import { FormsModule } from '@angular/forms';
+import { MatButtonModule } from '@angular/material/button';
 import { MatFormFieldModule } from '@angular/material/form-field';
+import { MatIconModule } from '@angular/material/icon';
 import { MatInputModule } from '@angular/material/input';
 import { MatSelectModule } from '@angular/material/select';
 import { Router } from '@angular/router';
 import { assetUrl } from '@hra-ui/common/url';
-import { ButtonsModule } from '@hra-ui/design-system/buttons';
 import { DeleteFileButtonComponent } from '@hra-ui/design-system/buttons/delete-file-button';
 import { IconComponent } from '@hra-ui/design-system/icons';
 import { ErrorIndicatorComponent } from '@hra-ui/design-system/indicators/error-indicator';
 import { StepIndicatorComponent } from '@hra-ui/design-system/indicators/step-indicator';
 import { PlainTooltipDirective } from '@hra-ui/design-system/tooltips/plain-tooltip';
-import { WorkflowCardModule } from '@hra-ui/design-system/workflow-card';
 import {
   HraPopPredictionsService,
   TissuePredictionData,
@@ -40,7 +40,7 @@ function loadSampleFileFactory(): HttpResourceRef<File | undefined> {
   const fileUrl = inject(SAMPLE_FILE_URL);
   const url = assetUrl(fileUrl);
   return httpResource.text(url, {
-    parse: (content) => new File([content], 'sample.csv', { type: 'text/csv' }),
+    parse: (content) => new File([content], 'example.csv', { type: 'text/csv' }),
   });
 }
 
@@ -55,12 +55,11 @@ const SAMPLE_URL_LINK =
   selector: 'hra-tissue-origin-predictor',
   imports: [
     HraCommonModule,
-    ButtonsModule,
     FormsModule,
+    MatButtonModule,
     MatFormFieldModule,
+    MatIconModule,
     MatSelectModule,
-    WorkflowCardModule,
-
     DeleteFileButtonComponent,
     ErrorIndicatorComponent,
     IconComponent,
@@ -106,7 +105,7 @@ export class TissueOriginPredictorComponent {
   /** Signal that determines the navigation status of the router */
   protected readonly isNavigating = isNavigating(0);
 
-  /** Use sample CSV File */
+  /** Use the example CSV file */
   onUseSampleClicked(): void {
     this.file = this.sampleFile();
   }
