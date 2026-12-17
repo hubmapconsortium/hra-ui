@@ -35,6 +35,16 @@ describe('TissueOriginPredictorComponent', () => {
     ).toBeInTheDocument();
   });
 
+  it('should name the filter card heading with its step, and label its fields', async () => {
+    await render(TissueOriginPredictorComponent, { imports, providers });
+
+    expect(
+      screen.getByRole('heading', { level: 2, name: /^Step 2 of 3: ?Optional: filter data$/ }),
+    ).toBeInTheDocument();
+    expect(screen.getByRole('combobox', { name: 'Organ' })).toBeInTheDocument();
+    expect(screen.getByRole('combobox', { name: 'Annotation tool' })).toBeInTheDocument();
+  });
+
   it('should use user uploaded file when user clicks on the Upload File', async () => {
     const mockCSVFile = new File([''], 'uploaded-file.csv', { type: 'text/csv' });
 
