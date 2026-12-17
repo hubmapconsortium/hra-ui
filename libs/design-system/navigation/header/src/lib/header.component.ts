@@ -118,8 +118,8 @@ export class HeaderComponent {
   protected readonly mobileMenuBlockScroll = inject(Overlay).scrollStrategies.block();
   /** Offset from top to the menu. Used to calculate menu heights and max heights */
   protected readonly menuOffsetPx = signal<number>(0);
-  /** Mobile menu height. Fills the entire screen */
-  protected readonly mobileMenuHeight = computed(() => `calc(100vh - ${this.menuOffsetPx()}px)`);
+  /** Mobile menu height. Fills the visible screen, so mobile browser toolbars don't cover its bottom */
+  protected readonly mobileMenuHeight = computed(() => `calc(100dvh - ${this.menuOffsetPx()}px)`);
   /** Desktop menu max height */
   protected readonly desktopMenuMaxHeight = computed(() => `calc(100vh - ${this.menuOffsetPx()}px - 16px)`);
   /** Mobile menu overlay origin */
