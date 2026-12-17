@@ -1,29 +1,14 @@
+@use 'preview-app';
 @use 'vars';
 
 :host {
-  display: block;
-  max-width: 65rem;
-  margin: 10rem auto;
-  padding-right: 7.5rem;
-  padding-left: 7.5rem;
-  width: 100%;
+  @include preview-app.styles();
 }
 
 @media only screen and (max-width: 768px) {
-  :host {
-    padding: 0 1rem;
-
-    .cards .card {
-      width: 100%;
-    }
+  :host .cards .card {
+    width: 100%;
   }
-}
-
-.info-text {
-  margin-top: 3.5rem;
-  font: vars.$body-large;
-  letter-spacing: vars.$body-large-tracking;
-  color: vars.$on-secondary-fixed;
 }
 
 .cards {

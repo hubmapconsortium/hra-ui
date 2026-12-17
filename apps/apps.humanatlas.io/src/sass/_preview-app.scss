@@ -1,0 +1,53 @@
+@use 'atlasng-text-colors';
+@use 'atlasng-typography';
+@use 'utils';
+@use 'vars';
+
+/// Page layout shared by the preview app pages, modeled on the CDE create page
+@mixin styles() {
+  @include atlasng-typography.overrides();
+  @include atlasng-text-colors.overrides();
+
+  display: block;
+
+  .page {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    width: 100%;
+    // 42rem for the cards, title and description, plus the side padding
+    max-width: 47rem;
+    margin: 0 auto;
+    padding: 5rem 2.5rem;
+
+    @media (max-width: 599.98px) {
+      padding-inline: 1.25rem;
+    }
+  }
+
+  // With the cards' gap, 2.5rem below the title and description
+  .page-header {
+    margin-bottom: 1rem;
+
+    .logo {
+      width: 4rem;
+      height: 4rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .title {
+      margin: 0;
+      color: vars.$on-surface;
+      text-wrap: balance;
+      @include utils.use-font(display, small);
+    }
+
+    .description {
+      margin: 0.75rem 0 0;
+      color: vars.$on-surface-variant;
+      @include utils.use-font(body, large);
+      @include utils.text-wrap-pretty();
+    }
+  }
+}

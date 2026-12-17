@@ -9,7 +9,7 @@ import { Router } from '@angular/router';
 import { assetUrl } from '@hra-ui/common/url';
 import { ButtonsModule } from '@hra-ui/design-system/buttons';
 import { DeleteFileButtonComponent } from '@hra-ui/design-system/buttons/delete-file-button';
-import { AppLabelComponent } from '@hra-ui/design-system/content-templates/app-label';
+import { IconComponent } from '@hra-ui/design-system/icons';
 import { ErrorIndicatorComponent } from '@hra-ui/design-system/indicators/error-indicator';
 import { PlainTooltipDirective } from '@hra-ui/design-system/tooltips/plain-tooltip';
 import { WorkflowCardModule } from '@hra-ui/design-system/workflow-card';
@@ -60,9 +60,9 @@ const SAMPLE_URL_LINK =
     MatSelectModule,
     WorkflowCardModule,
 
-    AppLabelComponent,
     DeleteFileButtonComponent,
     ErrorIndicatorComponent,
+    IconComponent,
     MatInputModule,
     PlainTooltipDirective,
   ],
