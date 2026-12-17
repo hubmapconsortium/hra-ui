@@ -17,7 +17,9 @@ import { ButtonDef } from '@hra-ui/design-system/buttons/button';
 import { provideSocials } from '@hra-ui/design-system/buttons/social-media-button';
 import { TextHyperlinkDef } from '@hra-ui/design-system/buttons/text-hyperlink';
 import { ActionCardDef } from '@hra-ui/design-system/cards/action-card';
+import { ContentButtonDef } from '@hra-ui/design-system/cards/content-button';
 import { ProfileCardDef } from '@hra-ui/design-system/cards/profile-card';
+import { AccordionDef } from '@hra-ui/design-system/content-templates/accordion';
 import { ApiCommandDef } from '@hra-ui/design-system/content-templates/api-command';
 import { FlexContainerDef } from '@hra-ui/design-system/content-templates/flex-container';
 import { GoogleMapsDef } from '@hra-ui/design-system/content-templates/google-maps';
@@ -66,9 +68,11 @@ export const appConfig: ApplicationConfig = {
       privacyPolicyUrl: 'https://cns.iu.edu/privacy-policy',
     }),
     provideContentTemplateDefs([
+      AccordionDef,
       ActionCardDef,
       ApiCommandDef,
       ButtonDef,
+      ContentButtonDef,
       FlexContainerDef,
       GoogleMapsDef,
       GridContainerDef,
