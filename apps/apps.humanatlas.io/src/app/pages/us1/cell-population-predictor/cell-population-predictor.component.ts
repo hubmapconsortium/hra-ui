@@ -2,6 +2,7 @@ import { OverlayModule } from '@angular/cdk/overlay';
 import { DOCUMENT } from '@angular/common';
 import { httpResource, HttpResourceRef } from '@angular/common/http';
 import { ChangeDetectionStrategy, Component, inject, InjectionToken, Renderer2 } from '@angular/core';
+import { MatIconModule } from '@angular/material/icon';
 import { Router, RouterModule } from '@angular/router';
 import { assetUrl } from '@hra-ui/common/url';
 import { ButtonsModule } from '@hra-ui/design-system/buttons';
@@ -51,6 +52,7 @@ function loadSampleFileFactory(): HttpResourceRef<File | undefined> {
   imports: [
     ButtonsModule,
     HraCommonModule,
+    MatIconModule,
     OverlayModule,
     RouterModule,
     WorkflowCardModule,

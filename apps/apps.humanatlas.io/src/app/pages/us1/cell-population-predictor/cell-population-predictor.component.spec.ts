@@ -37,6 +37,15 @@ describe('CellPopulationPredictorComponent', () => {
     expect(screen.getByRole('note')).toHaveTextContent(/^An extraction site defines/);
   });
 
+  it('should name the create card heading with its option number', async () => {
+    await render(CellPopulationPredictorComponent, {
+      providers,
+      imports: [MatIconTestingModule],
+    });
+
+    expect(screen.getByRole('heading', { level: 2, name: /^Option 2 ?: ?Create$/ })).toBeInTheDocument();
+  });
+
   it('should set file when user clicks on upload button is called', async () => {
     const mockFile = new File([''], 'uploaded-file.json', { type: 'application/json' });
     const { fixture } = await render(CellPopulationPredictorComponent, {
