@@ -8,38 +8,19 @@
     site.
   </p>
 
+  <hra-info-message-indicator class="notice" role="note">
+    <p class="notice-text">
+      An extraction site defines the 3D spatial size, translation, rotation, reference organ (with laterality and sex)
+      and metadata (creator name, creation date) for a tissue block. Importantly, an extraction site also contains a
+      list of anatomical structures that a tissue block collides with, either via bounding-box or mesh-based collision
+      detection. Extraction sites are generated using the Registration User Interface (RUI).
+    </p>
+  </hra-info-message-indicator>
+
   <!-- CARDS -->
   <div class="cards">
     <!-- CARD 1 -->
     <hra-workflow-card hraFeature="upload" tagline="Upload" class="card card-1" [class.card-with-file]="file">
-      <hra-workflow-card-actions>
-        <mat-icon
-          hraHoverEvent
-          hraFeature="upload-info"
-          aria-hidden="false"
-          aria-label="Upload data informational tooltip"
-          class="info-icon"
-          fontIcon="info"
-          cdkOverlayOrigin
-          (mouseover)="uploadInfoOpen = true"
-          (mouseout)="uploadInfoOpen = false"
-          (focus)="uploadInfoOpen = true"
-          (blur)="uploadInfoOpen = false"
-          #uploadDataTooltipTrigger="cdkOverlayOrigin"
-        />
-        <ng-template
-          cdkConnectedOverlay
-          [cdkConnectedOverlayPanelClass]="['tooltip-panel']"
-          [cdkConnectedOverlayPositions]="tooltipPosition"
-          [cdkConnectedOverlayOrigin]="uploadDataTooltipTrigger"
-          [cdkConnectedOverlayOpen]="uploadInfoOpen"
-          [cdkConnectedOverlayViewportMargin]="8"
-          [cdkConnectedOverlayPush]="true"
-        >
-          <hra-tooltip-card [content]="tooltip" />
-        </ng-template>
-      </hra-workflow-card-actions>
-
       <p class="card-text">
         Upload an existing extraction site made with the Registration User Interface (RUI) in the JSON format or use the
         sample file.
@@ -95,33 +76,6 @@
 
     <!-- CARD 2 -->
     <hra-workflow-card hraFeature="create" tagline="Create" class="card card-2">
-      <hra-workflow-card-actions>
-        <mat-icon
-          hraHoverEvent
-          hraFeature="create-info"
-          aria-hidden="false"
-          aria-label="Create custom data informational tooltip"
-          class="info-icon"
-          fontIcon="info"
-          cdkOverlayOrigin
-          (mouseover)="createInfoOpen = true"
-          (mouseout)="createInfoOpen = false"
-          #createDataTooltipTrigger="cdkOverlayOrigin"
-        >
-          <ng-template
-            cdkConnectedOverlay
-            [cdkConnectedOverlayPanelClass]="['tooltip-panel']"
-            [cdkConnectedOverlayPositions]="tooltipPosition"
-            [cdkConnectedOverlayOrigin]="createDataTooltipTrigger"
-            [cdkConnectedOverlayOpen]="createInfoOpen"
-            [cdkConnectedOverlayViewportMargin]="8"
-            [cdkConnectedOverlayPush]="true"
-          >
-            <hra-tooltip-card [content]="tooltip" />
-          </ng-template>
-        </mat-icon>
-      </hra-workflow-card-actions>
-
       <p class="card-text">
         Create a new tissue extraction site by placing a tissue block spatially using the Registration User Interface
         (RUI).
