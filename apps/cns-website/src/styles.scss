@@ -170,8 +170,25 @@ html {
       filled-container-color: vars.$primary-container,
       text-label-text-color: vars.$on-surface,
       text-state-layer-color: vars.$on-surface,
+      outlined-label-text-color: vars.$primary,
+      outlined-state-layer-color: vars.$primary,
+      outlined-outline-color: vars.$outline,
+      text-container-shape: vars.$corner-full,
+      filled-container-shape: vars.$corner-full,
+      outlined-container-shape: vars.$corner-full,
+      protected-container-shape: vars.$corner-full,
+      tonal-container-shape: vars.$corner-full,
     )
   );
+
+  cns-header,
+  cns-mobile-menu {
+    @include mat.button-overrides(
+      (
+        text-container-shape: vars.$corner-extra-small,
+      )
+    );
+  }
 
   hra-breadcrumbs {
     .label {
@@ -207,6 +224,32 @@ html {
     color: vars.$on-surface-variant !important;
   }
 
+  hra-markdown h4 {
+    margin: 1.5rem 0 0.5rem;
+
+    // The markdown component's paragraph margin is more specific
+    + * {
+      margin-top: 0 !important;
+    }
+  }
+
+  hra-accordion {
+    @include mat.expansion-overrides(
+      (
+        container-background-color: vars.$surface-bright,
+        header-text-font: vars.$title-large-font,
+        header-text-line-height: vars.$title-large-line-height,
+        header-text-size: 1.25rem,
+        header-text-tracking: vars.$title-large-tracking,
+        header-text-weight: vars.$title-large-weight,
+      )
+    );
+
+    .mat-expansion-panel:not(.mat-expanded) + .mat-expansion-panel:not(.mat-expanded) {
+      border-top: 1px solid vars.$outline-variant;
+    }
+  }
+
   a.hra-text-hyperlink {
     color: vars.$on-surface !important;
 
@@ -236,6 +279,8 @@ html {
       background-color: vars.$background;
 
       .content {
+        margin: 1rem !important;
+
         .tagline {
           color: vars.$on-surface !important;
         }
@@ -243,6 +288,18 @@ html {
           color: vars.$on-surface-variant !important;
         }
       }
+    }
+  }
+
+  hra-grid-container > hra-action-card {
+    max-width: none !important;
+  }
+
+  hra-action-card:has(.actions > .spacer:only-child) .description {
+    margin-bottom: 0 !important;
+
+    p:last-child {
+      margin-bottom: 0;
     }
   }
 
@@ -271,6 +328,14 @@ html {
   }
 
   [mat-button] {
+    &.hra-cta-button {
+      @include mat.button-overrides(
+        (
+          text-container-height: 2.5rem,
+        )
+      );
+    }
+
     &.hra-button-variant-secondary.hra-cta-button {
       --mat-button-text-label-text-color: #{vars.$primary};
       --mat-button-text-state-layer-color: #{vars.$primary};
