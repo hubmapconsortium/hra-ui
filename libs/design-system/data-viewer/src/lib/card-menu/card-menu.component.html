@@ -1,8 +1,8 @@
 <mat-menu #menu="matMenu">
   <button mat-menu-item hraFeature="download-submenu" hraClickEvent [matMenuTriggerFor]="submenu">
-    <mat-icon>download</mat-icon>
+    <mat-icon fontIcon="download" />
     Downloads
-    <mat-icon class="expand-arrow">arrow_right</mat-icon>
+    <mat-icon class="expand-arrow" fontIcon="arrow_right" />
   </button>
 
   <mat-divider class="menu-divider" />
@@ -15,7 +15,7 @@
     rel="noopener noreferrer"
     [attr.href]="card().sourceDataUrl"
   >
-    <mat-icon class="reset icon">database</mat-icon>
+    <mat-icon class="reset icon" fontIcon="database" />
     View source data
   </a>
 </mat-menu>
@@ -23,7 +23,7 @@
 <mat-menu class="hra-data-viewer-download-menu" hraFeature="download" #submenu="matMenu">
   @for (file of card().files; track file) {
     <a mat-menu-item hraClickEvent download [attr.href]="file.url">
-      <mat-icon>download</mat-icon>
+      <mat-icon fontIcon="download" />
       {{ file.label }}
     </a>
   }
@@ -33,7 +33,7 @@
   }
 
   <a mat-menu-item hraClickEvent class="download-csv" download [attr.href]="card().crosswalkUrl">
-    <mat-icon>download</mat-icon>
+    <mat-icon fontIcon="download" />
     <div class="container">
       <span class="label">CSV-Crosswalk</span>
       <span class="description">A CSV file connecting digital objects to ontology terms in ASCT+B Tables.</span>

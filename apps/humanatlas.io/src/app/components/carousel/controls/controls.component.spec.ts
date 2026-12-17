@@ -20,12 +20,10 @@ describe('ControlsComponent', () => {
   });
 
   it('should render navigation buttons and pagination container', async () => {
-    await setup();
+    const { container } = await setup();
 
-    const prevIcon = screen.getByText('chevron_left');
-    const nextIcon = screen.getByText('chevron_right');
-    expect(prevIcon).toBeInTheDocument();
-    expect(nextIcon).toBeInTheDocument();
+    expect(container.querySelector('mat-icon[fontIcon="chevron_left"]')).toBeInTheDocument();
+    expect(container.querySelector('mat-icon[fontIcon="chevron_right"]')).toBeInTheDocument();
   });
 
   it('should hide the pause button without autoplay', async () => {
@@ -35,12 +33,12 @@ describe('ControlsComponent', () => {
   });
 
   it('should toggle playing with the pause button', async () => {
-    const { fixture } = await setup();
-    expect(screen.getByText('pause')).toBeInTheDocument();
+    const { container, fixture } = await setup();
+    expect(container.querySelector('mat-icon[fontIcon="pause"]')).toBeInTheDocument();
 
     await userEvent.click(screen.getByRole('button', { name: 'Pause slideshow' }));
     expect(fixture.componentInstance.playing()).toBe(false);
-    expect(screen.getByText('play_arrow')).toBeInTheDocument();
+    expect(container.querySelector('mat-icon[fontIcon="play_arrow"]')).toBeInTheDocument();
 
     await userEvent.click(screen.getByRole('button', { name: 'Play slideshow' }));
     expect(fixture.componentInstance.playing()).toBe(true);

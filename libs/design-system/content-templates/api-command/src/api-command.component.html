@@ -3,11 +3,11 @@
 </mat-card>
 <div class="buttons">
   <button mat-button (click)="clipboard.copy(request())">
-    <mat-icon>content_copy</mat-icon>
+    <mat-icon fontIcon="content_copy" />
     Copy
   </button>
   <a mat-button target="_blank" [attr.href]="rightButton().url">
     {{ rightButton().label }}
-    <mat-icon>{{ rightButton().icon }}</mat-icon>
+    <mat-icon [fontIcon]="rightButton().icon ?? ''" />
   </a>
 </div>

@@ -9,22 +9,22 @@
       [hraLinkExternal]="external()"
     >
       {{ label() }}
-      @if (size() !== 'small' && icon()) {
-        <mat-icon>{{ icon() }}</mat-icon>
+      @if (size() !== 'small' && icon(); as iconName) {
+        <mat-icon [fontIcon]="iconName" />
       }
     </a>
   }
   @case ('flat') {
     <a mat-flat-button [disabled]="disabled()" [hraLink]="href()" [hraLinkExternal]="external()">
       {{ label() }}
-      <mat-icon>{{ icon() }}</mat-icon>
+      <mat-icon [fontIcon]="icon() ?? ''" />
     </a>
   }
   @case ('outlined') {
     <a mat-stroked-button [disabled]="disabled()" [hraLink]="href()" [hraLinkExternal]="external()">
       {{ label() }}
-      @if (icon()) {
-        <mat-icon>{{ icon() }}</mat-icon>
+      @if (icon(); as iconName) {
+        <mat-icon [fontIcon]="iconName" />
       }
     </a>
   }
@@ -38,12 +38,12 @@
       [hraLinkExternal]="external()"
     >
       {{ label() }}
-      <mat-icon iconPositionEnd>arrow_right_alt</mat-icon>
+      <mat-icon iconPositionEnd fontIcon="arrow_right_alt" />
     </a>
   }
   @case ('fab') {
     <a mat-fab extended [disabled]="disabled()" [hraLink]="href()" [hraLinkExternal]="external()">
-      <mat-icon>{{ icon() }}</mat-icon>
+      <mat-icon [fontIcon]="icon() ?? ''" />
       {{ label() }}
     </a>
   }

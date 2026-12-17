@@ -10,7 +10,7 @@
 >
   <div class="nav-content">
     @if (navigationItem().icon; as icon) {
-      <mat-icon matListItemIcon>{{ icon }}</mat-icon>
+      <mat-icon matListItemIcon [fontIcon]="icon" />
     }
 
     <span matListItemTitle>

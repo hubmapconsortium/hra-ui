@@ -77,7 +77,7 @@ describe('ClickableCardComponent', () => {
     });
 
     const icon = container.querySelector('.trailing-icon');
-    expect(icon).toHaveTextContent('arrow_right_alt');
+    expect(icon).toHaveAttribute('fontIcon', 'arrow_right_alt');
     expect(icon).toHaveAttribute('aria-hidden', 'true');
   });
 

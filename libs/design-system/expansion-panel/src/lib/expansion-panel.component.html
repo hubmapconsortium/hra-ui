@@ -14,9 +14,10 @@
           [hraClickEvent]="{ expanded: accordionItem.expanded }"
           (click)="accordionItem.toggle()"
         >
-          <mat-icon [hraPlainTooltip]="accordionItem.expanded ? 'Collapse' : 'Expand'">
-            {{ accordionItem.expanded ? 'remove' : 'add' }}
-          </mat-icon>
+          <mat-icon
+            [hraPlainTooltip]="accordionItem.expanded ? 'Collapse' : 'Expand'"
+            [fontIcon]="accordionItem.expanded ? 'remove' : 'add'"
+          />
         </button>
       }
 

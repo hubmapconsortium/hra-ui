@@ -22,7 +22,7 @@
   <mat-chip-set>
     @for (tag of tags(); track tag) {
       <mat-chip hraChipSize="large">
-        <mat-icon>{{ tag['icon'] }} </mat-icon>
+        <mat-icon [fontIcon]="tag['icon']" />
         {{ tag['text'] }}
       </mat-chip>
     }

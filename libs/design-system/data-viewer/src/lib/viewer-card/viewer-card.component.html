@@ -36,7 +36,7 @@
         class="close"
         alt="Close fullscreen image viewer"
       >
-        <mat-icon>clear</mat-icon>
+        <mat-icon fontIcon="clear" />
       </button>
     </div>
     <div class="img-container">
@@ -56,7 +56,7 @@
       hraPlainTooltip="More"
       [matMenuTriggerFor]="cardMenu.menu()"
     >
-      <mat-icon>more_vert</mat-icon>
+      <mat-icon fontIcon="more_vert" />
     </button>
     <hra-card-menu [card]="viewerCardData()" #cardMenu />
   </div>

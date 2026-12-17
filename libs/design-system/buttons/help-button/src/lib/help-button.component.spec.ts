@@ -33,7 +33,7 @@ describe('HelpButtonComponent', () => {
     expect(link).toBeInTheDocument();
     expect(link).toHaveAttribute('href', 'https://example.com/help');
 
-    expect(screen.getByText('help')).toBeInTheDocument();
+    expect(link.querySelector('mat-icon')).toHaveAttribute('fontIcon', 'help');
   });
 
   it('renders a button and opens the menu when `action` is a MatMenuPanel', async () => {

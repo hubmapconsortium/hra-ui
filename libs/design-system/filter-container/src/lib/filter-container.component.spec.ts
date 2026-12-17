@@ -32,20 +32,18 @@ describe('FilterContainerComponent', () => {
   });
 
   it('should show info button when tooltip is provided', async () => {
-    await setup({
+    const { container } = await setup({
       action: 'Test',
       showTooltip: true,
     });
 
-    const infoIcon = screen.getByText('info');
-    expect(infoIcon).toBeInTheDocument();
+    expect(container.querySelector('mat-icon[fontIcon="info"]')).toBeInTheDocument();
   });
 
   it('should not show info button when tooltip is not provided', async () => {
-    await setup({ action: 'Test' });
+    const { container } = await setup({ action: 'Test' });
 
-    const infoIcon = screen.queryByText('info');
-    expect(infoIcon).not.toBeInTheDocument();
+    expect(container.querySelector('mat-icon[fontIcon="info"]')).not.toBeInTheDocument();
   });
 
   it('should display chips', async () => {
