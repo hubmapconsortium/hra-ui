@@ -34,10 +34,11 @@
     padding-top: 9rem;
     gap: 3rem;
 
-    p {
+    h1 {
       margin: 0;
       font: vars.$display-large;
       text-align: center;
+      text-wrap: balance;
       color: vars.$on-background;
     }
 
@@ -83,6 +84,7 @@
     max-width: 36rem;
     color: vars.$on-background;
     text-align: center;
+    text-wrap: balance;
     padding: 6rem 0rem 5rem 0rem;
     margin: 0;
   }

@@ -37,11 +37,14 @@ const OPTIONS: PageMetadataOptions = {
   defaultDescription: 'The Human Reference Atlas (HRA) is an atlas of the healthy human body.',
 };
 
-async function setup(options: Partial<PageMetadataOptions> = {}): Promise<RouterTestingHarness> {
+async function setup(
+  options: Partial<PageMetadataOptions> = {},
+  url = 'https://humanatlas.io/',
+): Promise<RouterTestingHarness> {
   TestBed.configureTestingModule({
     providers: [
       provideRouter(ROUTES),
-      provideAppConfiguration({ url: 'https://humanatlas.io/' }),
+      provideAppConfiguration({ url }),
       providePageMetadata({ ...OPTIONS, ...options }),
     ],
   });
@@ -115,5 +118,17 @@ describe('PageMetadataStrategy with trailingSlash', () => {
 
     await harness.navigateByUrl('/');
     expect(getCanonicalUrl()).toBe('https://humanatlas.io/');
+  });
+});
+
+describe('PageMetadataStrategy under a base path', () => {
+  it('keeps the base path in canonical urls', async () => {
+    const harness = await setup({}, 'https://apps.humanatlas.io/cde/');
+
+    await harness.navigateByUrl('/about');
+    expect(getCanonicalUrl()).toBe('https://apps.humanatlas.io/cde/about');
+
+    await harness.navigateByUrl('/');
+    expect(getCanonicalUrl()).toBe('https://apps.humanatlas.io/cde/');
   });
 });

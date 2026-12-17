@@ -44,6 +44,8 @@
       .header {
         @include utils.use-font(display, large);
         color: vars.$on-background;
+        margin: 0;
+        text-wrap: balance;
       }
 
       .description {
@@ -85,6 +87,8 @@
         .thank-you-header {
           @include utils.use-font(headline, large);
           color: vars.$on-background;
+          margin: 0;
+          text-wrap: balance;
         }
 
         .thank-you-description {

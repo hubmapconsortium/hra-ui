@@ -30,6 +30,25 @@ export function getStudyCrumbs(route: ActivatedRouteSnapshot): BreadcrumbItem[] 
 }
 
 /**
+ * Gets the study page title from the route
+ * @param route Activated route snapshot
+ * @returns Study page title
+ */
+export function getStudyTitle(route: ActivatedRouteSnapshot): string {
+  return getRequiredRouteData<Study>(route, STUDY_DATA_KEY, true).tagline;
+}
+
+/**
+ * Gets the study dataset page title from the route
+ * @param route Activated route snapshot
+ * @returns Study dataset page title
+ */
+export function getStudyDatasetTitle(route: ActivatedRouteSnapshot): string {
+  const datasetId = getRequiredRouteParam(route, DATASET_ID_PARAM);
+  return `${datasetId} (${getStudyTitle(route)})`;
+}
+
+/**
  * Gets the study dataset breadcrumbs from the route
  * @param route Activated route snapshot
  * @returns Breadcrumb items for the study dataset

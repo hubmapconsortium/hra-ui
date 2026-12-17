@@ -19,12 +19,12 @@ describe('DashboardIndexComponent', () => {
   });
 
   it('should render heading', () => {
-    const title = screen.getByRole('heading', { level: 2 });
+    const title = screen.getByRole('heading', { level: 1 });
     expect(title).toHaveTextContent('test title');
   });
 
   it('should render the description', async () => {
-    const description = screen.getByRole('heading', { level: 4 });
+    const description = screen.getByRole('paragraph');
     expect(description).toBeInTheDocument();
   });
 });

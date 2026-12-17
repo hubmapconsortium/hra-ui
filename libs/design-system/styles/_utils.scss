@@ -39,3 +39,11 @@
     @content;
   }
 }
+
+/// Paints the root background that browsers otherwise leave to the web view, which Firefox for iOS's night mode
+/// turns dark. Only for full-page apps: in a web component it would repaint the host page
+@mixin root-background() {
+  html {
+    background-color: Canvas;
+  }
+}
